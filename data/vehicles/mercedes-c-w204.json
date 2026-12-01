@@ -1,0 +1,363 @@
+{
+  "brand": "Mercedes-Benz",
+  "brand_slug": "mercedes",
+  "model": "C-Klasa (W204 / S204)",
+  "model_slug": "c-w204",
+  "years": "2007–2014",
+  "engines": [
+    {
+      "name": "C 180 CDI / C 200 CDI / C 220 CDI / C 250 CDI (88–150 kW / 120–204 KS)",
+      "slug": "c180-c200-c220-c250-cdi",
+      "engine_codes": ["OM 646.811 / 812 (2007–2009)", "OM 651.911 / 912 / 913 (2008–2014)"],
+      "fuel": "diesel",
+      "specs": {
+        "oil": {
+          "viscosity": "5W-30 / 0W-30 / 5W-40",
+          "oem_spec": "MB 229.51 | MB 229.52 (Low SAPS za DPF)",
+          "capacity_with_filter": "6.5 L (OM646 i OM651 RWD) | 6.0 L (OM651 4MATIC)",
+          "drain_plug_torque": "25–30 Nm (M14x1.5)",
+          "coolant_spec": "MB 325.0 (Plavo-zeleni G48 do 04/2014)",
+          "coolant_capacity": "8.5–9.0 L",
+          "ac_gas": "R134a (590 g)"
+        },
+        "filters": {
+          "oil_filter_type": "Uložak filtera (Cartridge)",
+          "air_filter_type": "Panelni filter",
+          "cabin_filter_type": "Polen filter sa aktivnim ugljem (ispod pretinca suvozača)",
+          "fuel_filter_type": "Metalni filter sa grijačem (OM646) | Kompletni filter sa integrisanim senzorom vode (OM651)"
+        },
+        "battery": {
+          "type_key": "agm_or_efb",
+          "capacity_ah": "70–80 Ah AGM (glavni akumulator) + 12 Ah pomoćni ECO Start-Stop akumulator u prtljažniku (facelift 2011–2014)",
+          "cca_en": "760–800 A",
+          "dimensions_mm": "278 x 175 x 190 mm | 315 x 175 x 190 mm",
+          "polarity_key": "right_plus"
+        },
+        "bulbs": {
+          "headlight_type_key": "bixenon",
+          "low_beam": "Halogeni projektor: H7 (55W) | Bi-Xenon ILS: D1S (35W)",
+          "high_beam": "Halogeni: H7 (55W) | Bi-Xenon ILS: D1S (35W)",
+          "fog_light": "H7 (55W) / HB4 (2007–2011) | LED dnevna svjetla u braniku (facelift 2011–2014)",
+          "front_turn": "PY21W (pre-facelift) | PWY24W / LED (facelift)",
+          "license_plate": "C5W (36 mm) | Fabrički LED (facelift)"
+        },
+        "wheels": {
+          "bolt_pattern": "5x112",
+          "center_bore": "66.6 mm",
+          "lug_torque": "130 Nm (M14x1.5 – kuglasta glava šarafa R14)",
+          "rim_sizes": ["7Jx16 ET43 (samo C180/C200/C220 CDI – 295 mm diskovi)", "7.5Jx17 ET47 (minimum za C250 CDI i AMG-Paket – 322 mm diskovi)", "7.5Jx18 ET47 (naprijed) / 8.5Jx18 ET54 (nazad)"],
+          "tire_sizes": ["205/55 R16", "225/50 R16", "225/45 R17", "225/40 R18 (naprijed) / 255/35 R18 (nazad)"],
+          "tire_pressure_normal": "2.2 bar / 2.2 bar",
+          "tire_pressure_loaded": "2.5 bar / 2.9 bar"
+        },
+        "ignition_drivetrain": {
+          "glow_or_spark": "4x grijač 4.4V (Beru GE105 / Bosch 0 250 403 008)",
+          "flywheel_type": "Plivajući zamajac DMF (manuelni 6 brzina) | Konverter obrtnog momenta (5G-Tronic / 7G-Tronic Plus)",
+          "transmission_oil": "Manuelni 6 brzina: 1.5 L (MB 235.10) | Automatik 5G-Tronic (722.6): ~7.5 L (MB 236.14 crveno) | Automatik 7G-Tronic Plus (722.9 od 2011): ~9.0 L (MB 236.15 plavo-zeleno)"
+        },
+        "service_intervals": {
+          "oil_change_km": "15.000 km / 1 god. (Assyst Plus fabrički do 25.000 km)",
+          "timing_drive_key": "timing_chain",
+          "timing_interval": "Dvostruki lanac (OM646) | Jednostruki razvodni lanac sa zadnje strane motora (OM651 – kontrola zatezača na 180.000–200.000 km)",
+          "wiper_front": "600 mm / 600 mm (Bosch Aerotwin A938S)",
+          "wiper_rear": "350 mm (S204 T-Model karavan)"
+        }
+      }
+    },
+    {
+      "name": "C 300 CDI / C 320 CDI / C 350 CDI V6 (165–195 kW / 224–265 KS)",
+      "slug": "c300-c320-c350-cdi-v6",
+      "engine_codes": ["OM 642.960 / 961 (224 KS)", "OM 642.830 / 832 (231 KS)", "OM 642.834 / 835 (265 KS)"],
+      "fuel": "diesel",
+      "specs": {
+        "oil": {
+          "viscosity": "5W-30 / 0W-30",
+          "oem_spec": "MB 229.51 | MB 229.52",
+          "capacity_with_filter": "8.0 L (RWD) | 8.5 L (4MATIC)",
+          "drain_plug_torque": "25–30 Nm (M14x1.5)",
+          "coolant_spec": "MB 325.0 (Plavo-zeleni G48)",
+          "coolant_capacity": "10.5 L",
+          "ac_gas": "R134a (590 g)"
+        },
+        "filters": {
+          "oil_filter_type": "Uložak filtera (Cartridge)",
+          "air_filter_type": "2x panelni filter (lijevo i desno kućište za V6)",
+          "cabin_filter_type": "Polen filter sa aktivnim ugljem",
+          "fuel_filter_type": "Centralni filter između cilindara sa senzorom vode"
+        },
+        "battery": {
+          "type_key": "agm_or_efb",
+          "capacity_ah": "80–95 Ah AGM (+ 12 Ah pomoćni akumulator u prtljažniku kod facelift modela)",
+          "cca_en": "800–850 A",
+          "dimensions_mm": "315 x 175 x 190 mm | 353 x 175 x 190 mm",
+          "polarity_key": "right_plus"
+        },
+        "bulbs": {
+          "headlight_type_key": "bixenon",
+          "low_beam": "Bi-Xenon ILS: D1S (35W) | Halogeni: H7 (55W)",
+          "high_beam": "Bi-Xenon ILS: D1S (35W) | Halogeni: H7 (55W)",
+          "fog_light": "H7 / HB4 (2007–2011) | LED dnevna svjetla (facelift 2011–2014)",
+          "front_turn": "PY21W | PWY24W / LED",
+          "license_plate": "C5W (36 mm) | Fabrički LED"
+        },
+        "wheels": {
+          "bolt_pattern": "5x112",
+          "center_bore": "66.6 mm",
+          "lug_torque": "130 Nm (M14x1.5)",
+          "rim_sizes": ["7.5Jx17 ET47 (minimum – 322 mm prednji diskovi)", "7.5Jx18 ET47 (naprijed) / 8.5Jx18 ET54 (nazad)"],
+          "tire_sizes": ["225/45 R17", "225/40 R18 (naprijed) / 255/35 R18 (nazad)"],
+          "tire_pressure_normal": "2.3 bar / 2.2 bar",
+          "tire_pressure_loaded": "2.6 bar / 2.9 bar"
+        },
+        "ignition_drivetrain": {
+          "glow_or_spark": "6x keramički grijač 4.4V (Beru GE105)",
+          "flywheel_type": "Plivajući zamajac DMF (rijetki manuelni C320 CDI) | Konverter obrtnog momenta (7G-Tronic / 7G-Tronic Plus)",
+          "transmission_oil": "Automatik 7G-Tronic (722.9 do 2010): ~9.0 L (MB 236.14 crveno) | 7G-Tronic Plus (od 2011): ~9.0 L (MB 236.15 plavo-zeleno)"
+        },
+        "service_intervals": {
+          "oil_change_km": "15.000 km / 1 god.",
+          "timing_drive_key": "timing_chain",
+          "timing_interval": "Dvostruki razvodni lanac",
+          "wiper_front": "600 mm / 600 mm",
+          "wiper_rear": "350 mm (S204 T-Model karavan)"
+        }
+      }
+    },
+    {
+      "name": "C 180 Kompressor & C 200 Kompressor (115 kW / 156 KS & 135 kW / 184 KS)",
+      "slug": "c180-c200-kompressor",
+      "engine_codes": ["M 271.910 (1.6 K)", "M 271.952 (1.8 K)", "M 271.950 (1.8 K)"],
+      "fuel": "petrol",
+      "specs": {
+        "oil": {
+          "viscosity": "5W-40 / 0W-40 / 5W-30",
+          "oem_spec": "MB 229.5 (Full SAPS za benzince bez DPF-a)",
+          "capacity_with_filter": "5.5 L",
+          "drain_plug_torque": "25–30 Nm (M14x1.5)",
+          "coolant_spec": "MB 325.0 (Plavo-zeleni G48)",
+          "coolant_capacity": "7.5 L",
+          "ac_gas": "R134a (590 g)"
+        },
+        "filters": {
+          "oil_filter_type": "Uložak filtera (Cartridge)",
+          "air_filter_type": "Panelni filter",
+          "cabin_filter_type": "Polen filter sa aktivnim ugljem",
+          "fuel_filter_type": "Integrisan u sklopu pumpe u rezervoaru"
+        },
+        "battery": {
+          "type_key": "standard_lead",
+          "capacity_ah": "70–74 Ah",
+          "cca_en": "640–680 A",
+          "dimensions_mm": "278 x 175 x 190 mm",
+          "polarity_key": "right_plus"
+        },
+        "bulbs": {
+          "headlight_type_key": "halogen",
+          "low_beam": "Halogeni projektor: H7 (55W) | Bi-Xenon ILS: D1S (35W)",
+          "high_beam": "Halogeni: H7 (55W) | Bi-Xenon ILS: D1S (35W)",
+          "fog_light": "H7 (55W) / HB4",
+          "front_turn": "PY21W",
+          "license_plate": "C5W (36 mm)"
+        },
+        "wheels": {
+          "bolt_pattern": "5x112",
+          "center_bore": "66.6 mm",
+          "lug_torque": "130 Nm (M14x1.5)",
+          "rim_sizes": ["7Jx16 ET43", "7.5Jx17 ET47", "7.5Jx18 ET47 / 8.5Jx18 ET54"],
+          "tire_sizes": ["205/55 R16", "225/45 R17", "225/40 R18 / 255/35 R18"],
+          "tire_pressure_normal": "2.1 bar / 2.1 bar",
+          "tire_pressure_loaded": "2.4 bar / 2.8 bar"
+        },
+        "ignition_drivetrain": {
+          "glow_or_spark": "4x iridijumska svjećica NGK ILFR6A (zamjena na 60.000 km)",
+          "flywheel_type": "Plivajući zamajac DMF (manuelni 6 brzina) | Konverter obrtnog momenta (5G-Tronic automatik)",
+          "transmission_oil": "Manuelni 6 brzina: 1.5 L (MB 235.10) | Automatik 5G-Tronic (722.6): ~7.5 L (MB 236.14)"
+        },
+        "service_intervals": {
+          "oil_change_km": "12.000–15.000 km / 1 god.",
+          "timing_drive_key": "timing_chain",
+          "timing_interval": "Jednostruki razvodni lanac (poznata slaba tačka M271 motora – obavezna provjera istegnutosti lanca i lančanika bregastih oko 120.000–150.000 km)",
+          "wiper_front": "600 mm / 600 mm",
+          "wiper_rear": "350 mm (S204 T-Model karavan)"
+        }
+      }
+    },
+    {
+      "name": "C 180 CGI / C 200 CGI / C 250 CGI Turbo (115–150 kW / 156–204 KS)",
+      "slug": "c180-c200-c250-cgi",
+      "engine_codes": ["M 271.820 / 860 (1.8 Turbo)", "M 274.910 (1.6 Turbo – C180 2012–2014)"],
+      "fuel": "petrol",
+      "specs": {
+        "oil": {
+          "viscosity": "5W-40 / 0W-40 / 5W-30",
+          "oem_spec": "MB 229.5",
+          "capacity_with_filter": "5.5 L (M271 EVO) | 6.1 L (M274 1.6 Turbo)",
+          "drain_plug_torque": "25–30 Nm (M14x1.5)",
+          "coolant_spec": "MB 325.0 (Plavo-zeleni G48)",
+          "coolant_capacity": "7.5–8.0 L",
+          "ac_gas": "R134a (590 g)"
+        },
+        "filters": {
+          "oil_filter_type": "Uložak filtera (Cartridge)",
+          "air_filter_type": "Panelni filter",
+          "cabin_filter_type": "Polen filter sa aktivnim ugljem",
+          "fuel_filter_type": "Integrisan u sklopu pumpe u rezervoaru"
+        },
+        "battery": {
+          "type_key": "agm_or_efb",
+          "capacity_ah": "70–80 Ah AGM (+ 12 Ah pomoćni ECO akumulator u prtljažniku kod BlueEFFICIENCY Start-Stop)",
+          "cca_en": "760–800 A",
+          "dimensions_mm": "278 x 175 x 190 mm | 315 x 175 x 190 mm",
+          "polarity_key": "right_plus"
+        },
+        "bulbs": {
+          "headlight_type_key": "halogen",
+          "low_beam": "Halogeni projektor: H7 (55W) | Bi-Xenon ILS: D1S (35W)",
+          "high_beam": "Halogeni: H7 (55W) | Bi-Xenon ILS: D1S (35W)",
+          "fog_light": "LED dnevna svjetla u braniku (BlueEFFICIENCY / facelift)",
+          "front_turn": "PY21W | PWY24W / LED",
+          "license_plate": "C5W (36 mm) | Fabrički LED"
+        },
+        "wheels": {
+          "bolt_pattern": "5x112",
+          "center_bore": "66.6 mm",
+          "lug_torque": "130 Nm (M14x1.5)",
+          "rim_sizes": ["7Jx16 ET43 (C180/C200)", "7.5Jx17 ET47 (minimum za C250 CGI – 322 mm diskovi)", "7.5Jx18 ET47 / 8.5Jx18 ET54"],
+          "tire_sizes": ["205/55 R16", "225/45 R17", "225/40 R18 / 255/35 R18"],
+          "tire_pressure_normal": "2.2 bar / 2.1 bar",
+          "tire_pressure_loaded": "2.5 bar / 2.8 bar"
+        },
+        "ignition_drivetrain": {
+          "glow_or_spark": "4x iridijumska svjećica NGK SILZKFR8D7S (M271 EVO) / SILZKFR8A7S (M274) – zamjena na 50.000–60.000 km",
+          "flywheel_type": "Plivajući zamajac DMF (manuelni 6 brzina) | Konverter obrtnog momenta (5G-Tronic / 7G-Tronic Plus)",
+          "transmission_oil": "Manuelni 6 brzina: 1.5 L | Automatik 5G-Tronic (722.6): ~7.5 L (MB 236.14) | 7G-Tronic Plus (722.9): ~9.0 L (MB 236.15)"
+        },
+        "service_intervals": {
+          "oil_change_km": "10.000–12.000 km / 1 god. (M271 EVO osjetljiv na razrjeđivanje ulja benzinom kod kratkih relacija i istezanje lanca)",
+          "timing_drive_key": "timing_chain",
+          "timing_interval": "Razvodni lanac (kontrola zatezača i varijatora bregastih oko 120.000 km kod M271 EVO)",
+          "wiper_front": "600 mm / 600 mm",
+          "wiper_rear": "350 mm (S204 T-Model karavan)"
+        }
+      }
+    },
+    {
+      "name": "C 230 / C 280 / C 300 / C 350 V6 (150–225 kW / 204–306 KS)",
+      "slug": "c230-c280-c300-c350-v6",
+      "engine_codes": ["M 272.921 (2.5 V6)", "M 272.947 / 948 (3.0 V6)", "M 272.961 / 982 (3.5 V6)", "M 276.957 (3.5 V6 CGI 306 KS – facelift)"],
+      "fuel": "petrol",
+      "specs": {
+        "oil": {
+          "viscosity": "5W-40 / 0W-40 / 5W-30",
+          "oem_spec": "MB 229.5",
+          "capacity_with_filter": "8.0 L (M272) | 6.5 L (M276 CGI)",
+          "drain_plug_torque": "25–30 Nm (M14x1.5)",
+          "coolant_spec": "MB 325.0 (Plavo-zeleni G48)",
+          "coolant_capacity": "9.5 L",
+          "ac_gas": "R134a (590 g)"
+        },
+        "filters": {
+          "oil_filter_type": "Uložak filtera (Cartridge)",
+          "air_filter_type": "2x panelni filter (V6 kućište)",
+          "cabin_filter_type": "Polen filter sa aktivnim ugljem",
+          "fuel_filter_type": "Integrisan u sklopu pumpe u rezervoaru"
+        },
+        "battery": {
+          "type_key": "agm_or_efb",
+          "capacity_ah": "74–80 Ah (AGM kod M276 BlueEFFICIENCY)",
+          "cca_en": "680–800 A",
+          "dimensions_mm": "278 x 175 x 190 mm | 315 x 175 x 190 mm",
+          "polarity_key": "right_plus"
+        },
+        "bulbs": {
+          "headlight_type_key": "bixenon",
+          "low_beam": "Bi-Xenon ILS: D1S (35W) | Halogeni: H7 (55W)",
+          "high_beam": "Bi-Xenon ILS: D1S (35W) | Halogeni: H7 (55W)",
+          "fog_light": "H7 / HB4 (2007–2011) | LED dnevna svjetla (facelift)",
+          "front_turn": "PY21W | PWY24W / LED",
+          "license_plate": "C5W (36 mm) | Fabrički LED"
+        },
+        "wheels": {
+          "bolt_pattern": "5x112",
+          "center_bore": "66.6 mm",
+          "lug_torque": "130 Nm (M14x1.5)",
+          "rim_sizes": ["7.5Jx17 ET47 (minimum – 322 mm prednji diskovi)", "7.5Jx18 ET47 (naprijed) / 8.5Jx18 ET54 (nazad)"],
+          "tire_sizes": ["225/45 R17", "225/40 R18 (naprijed) / 255/35 R18 (nazad)"],
+          "tire_pressure_normal": "2.2 bar / 2.2 bar",
+          "tire_pressure_loaded": "2.5 bar / 2.8 bar"
+        },
+        "ignition_drivetrain": {
+          "glow_or_spark": "6x iridijumska svjećica NGK PLKR7A (M272) / SILZKFR8A7S (M276) – zamjena na 60.000 km",
+          "flywheel_type": "Plivajući zamajac DMF (manuelni 6 brzina) | Konverter obrtnog momenta (7G-Tronic / 7G-Tronic Plus)",
+          "transmission_oil": "Manuelni 6 brzina: 1.5 L | Automatik 7G-Tronic (722.9): ~9.0 L (MB 236.14 do 2010 / MB 236.15 od 2011)"
+        },
+        "service_intervals": {
+          "oil_change_km": "15.000 km / 1 god.",
+          "timing_drive_key": "timing_chain",
+          "timing_interval": "Dvostruki razvodni lanac (M272) | Lanac (M276)",
+          "wiper_front": "600 mm / 600 mm",
+          "wiper_rear": "350 mm (S204 T-Model karavan)"
+        }
+      }
+    },
+    {
+      "name": "C 63 AMG V8 (336 kW / 457 KS, 358 kW / 487 KS & 380 kW / 517 KS)",
+      "slug": "c63-amg-v8",
+      "engine_codes": ["M 156.985 (6.2 V8)", "M 156.985 Performance Package / Edition 507 / Black Series"],
+      "fuel": "petrol",
+      "specs": {
+        "oil": {
+          "viscosity": "0W-40 / 5W-40 (ISKLJUČIVO!)",
+          "oem_spec": "MB 229.5 (npr. Mobil 1 New Life / FS 0W-40)",
+          "capacity_with_filter": "8.5 L (9.7 L sa dodatnim hladnjakom ulja)",
+          "drain_plug_torque": "30 Nm (M14x1.5)",
+          "coolant_spec": "MB 325.0 (Plavo-zeleni G48)",
+          "coolant_capacity": "11.5 L",
+          "ac_gas": "R134a (590 g)"
+        },
+        "filters": {
+          "oil_filter_type": "Uložak filtera (Cartridge)",
+          "air_filter_type": "2x sportski panelni filter",
+          "cabin_filter_type": "Polen filter sa aktivnim ugljem",
+          "fuel_filter_type": "Integrisan u sklopu pumpe u rezervoaru"
+        },
+        "battery": {
+          "type_key": "agm_or_efb",
+          "capacity_ah": "80–95 Ah AGM",
+          "cca_en": "800–850 A",
+          "dimensions_mm": "315 x 175 x 190 mm | 353 x 175 x 190 mm",
+          "polarity_key": "right_plus"
+        },
+        "bulbs": {
+          "headlight_type_key": "bixenon",
+          "low_beam": "Bi-Xenon ILS: D1S (35W) | Halogeni (rijetki osnovni): H7 (55W)",
+          "high_beam": "Bi-Xenon ILS: D1S (35W)",
+          "fog_light": "H7 / HB4 (2008–2011) | LED dnevna svjetla (facelift 2011–2014)",
+          "front_turn": "PY21W | PWY24W / LED",
+          "license_plate": "C5W (36 mm) | Fabrički LED"
+        },
+        "wheels": {
+          "bolt_pattern": "5x112",
+          "center_bore": "66.6 mm",
+          "lug_torque": "130 Nm (M14x1.5)",
+          "rim_sizes": ["8Jx18 ET45 (naprijed) / 9Jx18 ET54 (nazad – minimum 18\" zbog 360 mm AMG diskova)", "8Jx19 ET45 (naprijed) / 9Jx19 ET54 (nazad)"],
+          "tire_sizes": ["235/40 R18 (naprijed) / 255/35 R18 (nazad)", "235/35 R19 (naprijed) / 255/30 R19 (nazad)"],
+          "tire_pressure_normal": "2.6 bar / 2.5 bar",
+          "tire_pressure_loaded": "2.9 bar / 3.0 bar"
+        },
+        "ignition_drivetrain": {
+          "glow_or_spark": "8x platinasta svjećica NGK ILZKAR7A10 (zamjena na 50.000 km)",
+          "flywheel_type": "Konverter obrtnog momenta (7G-Tronic 2008–2011) | Mokro startno kvačilo (AMG SPEEDSHIFT MCT 7 brzina 2011–2014)",
+          "transmission_oil": "AMG 7G-Tronic / MCT (722.930): ~9.0 L (MB 236.14 / 236.15 – zamjena svakih 50.000 km) | Zadnji diferencijal (LSD): 1.2 L (Castrol Syntrax Limited Slip 75W-140)"
+        },
+        "service_intervals": {
+          "oil_change_km": "10.000 km / 1 god.",
+          "timing_drive_key": "timing_chain",
+          "timing_interval": "Dvostruki razvodni lanac",
+          "wiper_front": "600 mm / 600 mm",
+          "wiper_rear": "350 mm (S204 T-Model karavan)"
+        }
+      }
+    }
+  ]
+}

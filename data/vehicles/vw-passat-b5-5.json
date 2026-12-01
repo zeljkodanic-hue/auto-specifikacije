@@ -1,0 +1,363 @@
+{
+  "brand": "Volkswagen",
+  "brand_slug": "vw",
+  "model": "Passat B5.5 (3BG)",
+  "model_slug": "passat-b5-5",
+  "years": "2000–2005",
+  "engines": [
+    {
+      "name": "1.9 TDI PD (74 kW / 101 KS & 96 kW / 130 KS)",
+      "slug": "1-9-tdi",
+      "engine_codes": ["AVB (101 KS)", "AWX (130 KS – 5 brzina)", "AVF (130 KS – 6 brzina / 4MOTION)"],
+      "fuel": "diesel",
+      "specs": {
+        "oil": {
+          "viscosity": "5W-40 / 5W-30 (ISKLJUČIVO Pumpa-Dizna norma!)",
+          "oem_spec": "VW 505 01 (obavezno – obično VW 505 00 uništava bregastu osovinu i PD dizne!) | VW 507 00",
+          "capacity_with_filter": "3.6 L (AVB) | 3.8 L (AWX / AVF)",
+          "drain_plug_torque": "30 Nm (M14x1.5)",
+          "coolant_spec": "VW TL 774-D / F (G12 / G12+ crveno-rozi)",
+          "coolant_capacity": "6.0 L",
+          "ac_gas": "R134a (600–650 g – obratiti pažnju na vrstu kompresora Zexel / Denso)"
+        },
+        "filters": {
+          "oil_filter_type": "Uložak filtera (Cartridge)",
+          "air_filter_type": "Panelni filter (254 x 213 x 57 mm)",
+          "cabin_filter_type": "Polen filter sa aktivnim ugljem (280 x 206 x 30 mm – ispod plastike kod akumulatora)",
+          "fuel_filter_type": "Navojni metalni filter sa grijačem (povratni ventil na vrhu)"
+        },
+        "battery": {
+          "type_key": "standard_lead",
+          "capacity_ah": "74–80 Ah",
+          "cca_en": "680–760 A",
+          "dimensions_mm": "278 x 175 x 190 mm | 315 x 175 x 190 mm",
+          "polarity_key": "right_plus"
+        },
+        "bulbs": {
+          "headlight_type_key": "halogen",
+          "low_beam": "Halogeni projektor: H7 (55W) | Bi-Xenon: D2S (35W)",
+          "high_beam": "Halogeni: H7 (55W) | Bi-Xenon: D2S (35W) + H7",
+          "fog_light": "H3 (55W)",
+          "front_turn": "PY21W",
+          "license_plate": "C5W (36 mm)"
+        },
+        "wheels": {
+          "bolt_pattern": "5x112",
+          "center_bore": "57.1 mm",
+          "lug_torque": "120 Nm (M14x1.5 – kuglasta glava šarafa R13)",
+          "rim_sizes": ["6Jx15 ET37", "7Jx15 ET37", "7Jx16 ET37", "7Jx17 ET37"],
+          "tire_sizes": ["195/65 R15", "205/60 R15", "205/55 R16", "225/45 R17"],
+          "tire_pressure_normal": "2.2 bar / 2.0 bar",
+          "tire_pressure_loaded": "2.6 bar / 2.9 bar"
+        },
+        "ignition_drivetrain": {
+          "glow_or_spark": "4x grijač 11V (Bosch 0 250 202 022 / Beru GN855)",
+          "flywheel_type": "Plivajući zamajac DMF (uzdužno postavljen motor – manuelni 5 brzina 012/01W ili manuelni 6 brzina 01E/0A2)",
+          "transmission_oil": "Manuelni 5 brzina (012 / 01W): 2.25 L (75W-90 GL-4+ – VW G 052 911) | Manuelni 6 brzina (01E): 2.5 L (VW G 052 911) | Automatik Tiptronic 5 brzina (ZF 5HP19): ~9.0 L total / ~5.5 L pri zamjeni (VW G 052 162 / ZF LifeguardFluid 5)"
+        },
+        "service_intervals": {
+          "oil_change_km": "10.000–12.000 km / 1 god. (stroga zamjena zbog zaštite bregaste osovine PD motora)",
+          "timing_drive_key": "timing_belt",
+          "timing_interval": "90.000 km (AVB/AWX/AVF 2000–2003) | 120.000 km (2004–2005) ili 6 godina (sa vodenom pumpom i hidrauličnim/mehaničkim zatezačem)",
+          "wiper_front": "530 mm / 530 mm (2000–2001 kukica) | 530 mm / 475 mm (od 2002. Aero prihvat – Bosch Aerotwin A926S)",
+          "wiper_rear": "380 mm (Variant karavan)"
+        }
+      }
+    },
+    {
+      "name": "2.0 TDI 8V PD (100 kW / 136 KS)",
+      "slug": "2-0-tdi",
+      "engine_codes": ["BGW", "BHW (sa aditivnim DPF filterom)"],
+      "fuel": "diesel",
+      "specs": {
+        "oil": {
+          "viscosity": "5W-30 (ISKLJUČIVO Low SAPS ulje zbog DPF filtera!)",
+          "oem_spec": "VW 507 00 (obavezno!)",
+          "capacity_with_filter": "4.0 L",
+          "drain_plug_torque": "30 Nm (M14x1.5)",
+          "coolant_spec": "VW TL 774-D / F (G12 / G12+ crveno-rozi)",
+          "coolant_capacity": "6.5 L",
+          "ac_gas": "R134a (600–650 g)"
+        },
+        "filters": {
+          "oil_filter_type": "Uložak filtera (Cartridge)",
+          "air_filter_type": "Panelni filter (254 x 213 x 57 mm)",
+          "cabin_filter_type": "Polen filter sa aktivnim ugljem (280 x 206 x 30 mm)",
+          "fuel_filter_type": "Navojni metalni filter sa grijačem"
+        },
+        "battery": {
+          "type_key": "standard_lead",
+          "capacity_ah": "74–80 Ah",
+          "cca_en": "680–760 A",
+          "dimensions_mm": "278 x 175 x 190 mm | 315 x 175 x 190 mm",
+          "polarity_key": "right_plus"
+        },
+        "bulbs": {
+          "headlight_type_key": "halogen",
+          "low_beam": "Halogeni projektor: H7 (55W) | Bi-Xenon: D2S (35W)",
+          "high_beam": "Halogeni: H7 (55W) | Bi-Xenon: D2S + H7",
+          "fog_light": "H3 (55W)",
+          "front_turn": "PY21W",
+          "license_plate": "C5W (36 mm)"
+        },
+        "wheels": {
+          "bolt_pattern": "5x112",
+          "center_bore": "57.1 mm",
+          "lug_torque": "120 Nm (M14x1.5)",
+          "rim_sizes": ["6Jx15 ET37", "7Jx16 ET37", "7Jx17 ET37"],
+          "tire_sizes": ["195/65 R15", "205/55 R16", "225/45 R17"],
+          "tire_pressure_normal": "2.3 bar / 2.1 bar",
+          "tire_pressure_loaded": "2.6 bar / 2.9 bar"
+        },
+        "ignition_drivetrain": {
+          "glow_or_spark": "4x grijač 11V (Bosch 0 250 202 022)",
+          "flywheel_type": "Plivajući zamajac DMF (manuelni 6 brzina 0A2)",
+          "transmission_oil": "Manuelni 6 brzina (0A2): 2.5 L (75W-90 GL-4+ – VW G 052 911)"
+        },
+        "service_intervals": {
+          "oil_change_km": "10.000–15.000 km / 1 god. (redovno provjeravati nivo Satacen 25 aditiva za DPF u rezervoaru u prtljažniku!)",
+          "timing_drive_key": "timing_belt",
+          "timing_interval": "120.000 km ili 6 godina (sa vodenom pumpom)",
+          "wiper_front": "530 mm / 475 mm",
+          "wiper_rear": "380 mm (Variant karavan)"
+        }
+      }
+    },
+    {
+      "name": "2.5 V6 TDI (110–132 kW / 150–180 KS)",
+      "slug": "2-5-v6-tdi",
+      "engine_codes": ["AKN (150 KS)", "BDG (163 KS – poboljšane bregaste sa rolerima)", "BAU / BDH (180 KS – 4MOTION)"],
+      "fuel": "diesel",
+      "specs": {
+        "oil": {
+          "viscosity": "5W-40 / 5W-30 / 0W-40",
+          "oem_spec": "VW 505 00 | VW 507 00",
+          "capacity_with_filter": "5.4 L",
+          "drain_plug_torque": "30 Nm (M14x1.5)",
+          "coolant_spec": "VW TL 774-D / F (G12 / G12+ crveno-rozi)",
+          "coolant_capacity": "10.0 L",
+          "ac_gas": "R134a (600–650 g)"
+        },
+        "filters": {
+          "oil_filter_type": "Uložak filtera (Cartridge)",
+          "air_filter_type": "Panelni filter (254 x 213 x 57 mm)",
+          "cabin_filter_type": "Polen filter sa aktivnim ugljem (280 x 206 x 30 mm)",
+          "fuel_filter_type": "Navojni metalni filter sa grijačem (VP44 pumpa – obavezno odzračivanje pri zamjeni!)"
+        },
+        "battery": {
+          "type_key": "standard_lead",
+          "capacity_ah": "80–95 Ah",
+          "cca_en": "740–850 A",
+          "dimensions_mm": "315 x 175 x 190 mm | 353 x 175 x 190 mm",
+          "polarity_key": "right_plus"
+        },
+        "bulbs": {
+          "headlight_type_key": "bixenon",
+          "low_beam": "Halogeni projektor: H7 (55W) | Bi-Xenon: D2S (35W)",
+          "high_beam": "Halogeni: H7 (55W) | Bi-Xenon: D2S + H7",
+          "fog_light": "H3 (55W)",
+          "front_turn": "PY21W",
+          "license_plate": "C5W (36 mm)"
+        },
+        "wheels": {
+          "bolt_pattern": "5x112",
+          "center_bore": "57.1 mm",
+          "lug_torque": "120 Nm (M14x1.5)",
+          "rim_sizes": ["6.5Jx16 ET37 (minimum za 2.5 V6 TDI – 312 mm prednji diskovi!)", "7Jx16 ET37", "7Jx17 ET37"],
+          "tire_sizes": ["205/55 R16", "225/45 R17"],
+          "tire_pressure_normal": "2.4 bar / 2.2 bar",
+          "tire_pressure_loaded": "2.7 bar / 3.0 bar"
+        },
+        "ignition_drivetrain": {
+          "glow_or_spark": "6x grijač 11V (Bosch 0 250 202 102 / Beru GN008)",
+          "flywheel_type": "Plivajući zamajac DMF (manuelni 6 brzina 01E – Torsen stalni 4MOTION pogon kod 4x4 modela!)",
+          "transmission_oil": "Manuelni 6 brzina (01E): 2.5 L (FWD) / 2.75 L (4MOTION) – VW G 052 911 | Automatik Tiptronic 5 brzina (ZF 5HP19): ~9.0 L total / ~5.5 L pri zamjeni (VW G 052 162) | Zadnji Torsen diferencijal (4MOTION): 1.5 L (75W-90 GL-5)"
+        },
+        "service_intervals": {
+          "oil_change_km": "10.000 km / 1 god. (obavezna zamjena filtera uljnih para / separatora na 60.000 km da ne probije semeringe!)",
+          "timing_drive_key": "timing_belt",
+          "timing_interval": "120.000 km ili 6 godina (2 zupčasta kaiša – glavni kaiš + kaiš Bosch VP44 pumpe visokog pritiska)",
+          "wiper_front": "530 mm / 475 mm",
+          "wiper_rear": "380 mm (Variant karavan)"
+        }
+      }
+    },
+    {
+      "name": "1.6 8V & 2.0 8V / 20V Atmosferski (75–96 kW / 102–130 KS)",
+      "slug": "1-6-2-0-benzin",
+      "engine_codes": ["ALZ (1.6 8V 102 KS)", "AZM (2.0 8V 115 KS)", "ALT (2.0 20V 130 KS)"],
+      "fuel": "petrol",
+      "specs": {
+        "oil": {
+          "viscosity": "5W-40 / 10W-40 / 5W-30 (preporuka 5W-40 za 2.0 ALT zbog potrošnje ulja)",
+          "oem_spec": "VW 502 00",
+          "capacity_with_filter": "3.5 L (1.6 ALZ) | 3.7 L (2.0 8V AZM) | 4.2 L (2.0 20V ALT)",
+          "drain_plug_torque": "30 Nm (M14x1.5)",
+          "coolant_spec": "VW TL 774-D / F (G12 / G12+ crveno-rozi)",
+          "coolant_capacity": "6.0 L",
+          "ac_gas": "R134a (600–650 g)"
+        },
+        "filters": {
+          "oil_filter_type": "Navojni filter (Spin-on)",
+          "air_filter_type": "Panelni filter (254 x 213 x 57 mm)",
+          "cabin_filter_type": "Polen filter (280 x 206 x 30 mm)",
+          "fuel_filter_type": "Linijski metalni filter ispod podnice kod zadnjeg desnog točka"
+        },
+        "battery": {
+          "type_key": "standard_lead",
+          "capacity_ah": "55–64 Ah",
+          "cca_en": "480–600 A",
+          "dimensions_mm": "242 x 175 x 190 mm",
+          "polarity_key": "right_plus"
+        },
+        "bulbs": {
+          "headlight_type_key": "halogen",
+          "low_beam": "Halogeni projektor: H7 (55W)",
+          "high_beam": "Halogeni: H7 (55W)",
+          "fog_light": "H3 (55W)",
+          "front_turn": "PY21W",
+          "license_plate": "C5W (36 mm)"
+        },
+        "wheels": {
+          "bolt_pattern": "5x112",
+          "center_bore": "57.1 mm",
+          "lug_torque": "120 Nm (M14x1.5)",
+          "rim_sizes": ["6Jx15 ET37", "7Jx15 ET37", "7Jx16 ET37", "7Jx17 ET37"],
+          "tire_sizes": ["195/65 R15", "205/60 R15", "205/55 R16", "225/45 R17"],
+          "tire_pressure_normal": "2.1 bar / 2.0 bar",
+          "tire_pressure_loaded": "2.5 bar / 2.8 bar"
+        },
+        "ignition_drivetrain": {
+          "glow_or_spark": "4x svjećica NGK BKUR6ET-10 (1.6 ALZ & 2.0 AZM – 60.000 km; na LPG 30.000 km) | NGK BKUR5ET-10 (2.0 ALT)",
+          "flywheel_type": "Fiksni zamajac (1.6 ALZ) | Plivajući zamajac DMF (2.0 AZM / ALT – manuelni 5 brzina 012/01W)",
+          "transmission_oil": "Manuelni 5 brzina (012 / 01W): 2.25 L (75W-90 GL-4+ – VW G 052 911) | Automatik 4 brzine (01N kod 2.0 AZM): ~5.3 L (VW G 052 162)"
+        },
+        "service_intervals": {
+          "oil_change_km": "10.000–15.000 km / 1 god.",
+          "timing_drive_key": "timing_belt",
+          "timing_interval": "90.000–120.000 km ili 6 godina (sa vodenom pumpom; 2.0 ALT ima i mali lanac bregastih sa zadnje strane)",
+          "wiper_front": "530 mm / 475 mm",
+          "wiper_rear": "380 mm (Variant karavan)"
+        }
+      }
+    },
+    {
+      "name": "1.8 T 20V Turbo (110 kW / 150 KS & 125 kW / 170 KS)",
+      "slug": "1-8-t",
+      "engine_codes": ["AWT (150 KS – EU)", "AWM (170 KS – US/kanadsko tržište)"],
+      "fuel": "petrol",
+      "specs": {
+        "oil": {
+          "viscosity": "5W-40 / 0W-40 (ISKLJUČIVO puna sintetika!)",
+          "oem_spec": "VW 502 00",
+          "capacity_with_filter": "4.1 L (obavezno koristiti veliki filter ulja 068 115 561 F!)",
+          "drain_plug_torque": "30 Nm (M14x1.5)",
+          "coolant_spec": "VW TL 774-D / F (G12 / G12+ crveno-rozi)",
+          "coolant_capacity": "6.5 L",
+          "ac_gas": "R134a (600–650 g)"
+        },
+        "filters": {
+          "oil_filter_type": "Navojni filter (Spin-on – uvećani filter za uzdužni 1.8T)",
+          "air_filter_type": "Panelni filter (254 x 213 x 57 mm)",
+          "cabin_filter_type": "Polen filter sa aktivnim ugljem (280 x 206 x 30 mm)",
+          "fuel_filter_type": "Linijski metalni filter ispod podnice"
+        },
+        "battery": {
+          "type_key": "standard_lead",
+          "capacity_ah": "60–70 Ah",
+          "cca_en": "540–640 A",
+          "dimensions_mm": "242 x 175 x 190 mm | 278 x 175 x 190 mm",
+          "polarity_key": "right_plus"
+        },
+        "bulbs": {
+          "headlight_type_key": "halogen",
+          "low_beam": "Halogeni projektor: H7 (55W) | Bi-Xenon: D2S (35W)",
+          "high_beam": "Halogeni: H7 (55W) | Bi-Xenon: D2S + H7",
+          "fog_light": "H3 (55W)",
+          "front_turn": "PY21W",
+          "license_plate": "C5W (36 mm)"
+        },
+        "wheels": {
+          "bolt_pattern": "5x112",
+          "center_bore": "57.1 mm",
+          "lug_torque": "120 Nm (M14x1.5)",
+          "rim_sizes": ["6Jx15 ET37", "7Jx16 ET37", "7Jx17 ET37"],
+          "tire_sizes": ["195/65 R15", "205/55 R16", "225/45 R17"],
+          "tire_pressure_normal": "2.2 bar / 2.0 bar",
+          "tire_pressure_loaded": "2.5 bar / 2.8 bar"
+        },
+        "ignition_drivetrain": {
+          "glow_or_spark": "4x platinasta svjećica NGK PFR6Q (zamjena na 40.000–50.000 km)",
+          "flywheel_type": "Plivajući zamajac DMF (manuelni 5 brzina 012/01W)",
+          "transmission_oil": "Manuelni 5 brzina (012 / 01W): 2.25 L (75W-90 GL-4+ – VW G 052 911) | Automatik Tiptronic 5 brzina (ZF 5HP19): ~9.0 L total / ~5.5 L pri zamjeni (VW G 052 162)"
+        },
+        "service_intervals": {
+          "oil_change_km": "8.000–10.000 km / 1 god. (uzdužni 1.8T ima manji karter – stroga zamjena ulja da se ne zapuši sito uljne pumpe!)",
+          "timing_drive_key": "timing_belt",
+          "timing_interval": "120.000 km ili 6 godina (preporuka 90.000 km sa metalnom vodenom pumpom)",
+          "wiper_front": "530 mm / 475 mm",
+          "wiper_rear": "380 mm (Variant karavan)"
+        }
+      }
+    },
+    {
+      "name": "2.3 V5, 2.8 V6 4MOTION & 4.0 W8 4MOTION (125–202 kW / 170–275 KS)",
+      "slug": "2-3-v5-2-8-v6-w8",
+      "engine_codes": ["AZX (2.3 V5 170 KS)", "AMX / ATQ (2.8 V6 30V 193 KS)", "BDN / BDP (4.0 W8 32V 275 KS)"],
+      "fuel": "petrol",
+      "specs": {
+        "oil": {
+          "viscosity": "5W-40 / 0W-40",
+          "oem_spec": "VW 502 00",
+          "capacity_with_filter": "4.5 L (2.3 V5) | 5.7 L (2.8 V6 30V) | 8.5 L (4.0 W8)",
+          "drain_plug_torque": "30 Nm (M14x1.5)",
+          "coolant_spec": "VW TL 774-D / F (G12 / G12+ crveno-rozi)",
+          "coolant_capacity": "8.5 L (V5/V6) | 12.0 L (4.0 W8)",
+          "ac_gas": "R134a (600–650 g)"
+        },
+        "filters": {
+          "oil_filter_type": "Uložak filtera (V5 & W8) | Navojni filter (2.8 V6 30V)",
+          "air_filter_type": "Panelni filter (254 x 213 x 57 mm)",
+          "cabin_filter_type": "Polen filter sa aktivnim ugljem (280 x 206 x 30 mm)",
+          "fuel_filter_type": "Linijski metalni filter ispod podnice"
+        },
+        "battery": {
+          "type_key": "standard_lead",
+          "capacity_ah": "74–95 Ah (W8 ima 95 Ah akumulator)",
+          "cca_en": "680–850 A",
+          "dimensions_mm": "278 x 175 x 190 mm | 353 x 175 x 190 mm",
+          "polarity_key": "right_plus"
+        },
+        "bulbs": {
+          "headlight_type_key": "bixenon",
+          "low_beam": "Bi-Xenon (standard na W8 / opcija na V6): D2S (35W) | Halogeni: H7 (55W)",
+          "high_beam": "Bi-Xenon: D2S + H7 | Halogeni: H7 (55W)",
+          "fog_light": "H3 (55W)",
+          "front_turn": "PY21W",
+          "license_plate": "C5W (36 mm)"
+        },
+        "wheels": {
+          "bolt_pattern": "5x112",
+          "center_bore": "57.1 mm",
+          "lug_torque": "120 Nm (M14x1.5)",
+          "rim_sizes": ["6.5Jx16 ET37 (minimum za V5/V6 – 312 mm diskovi)", "7.5Jx17 ET45 (apsolutni minimum za 4.0 W8 – 334 mm dvoklipni diskovi!)", "7.5Jx17 ET37 (Madras W8)"],
+          "tire_sizes": ["205/55 R16", "225/45 R17"],
+          "tire_pressure_normal": "2.4 bar / 2.2 bar (W8: 2.6 / 2.4 bar)",
+          "tire_pressure_loaded": "2.7 bar / 3.0 bar"
+        },
+        "ignition_drivetrain": {
+          "glow_or_spark": "5x NGK BKR5EKUP (V5) | 6x NGK BKR6EKUB (2.8 V6) | 8x NGK BKR6EQUPA (4.0 W8) – zamjena na 60.000 km",
+          "flywheel_type": "Plivajući zamajac DMF (manuelni 5/6 brzina – Torsen stalni 4MOTION pogon kod 2.8 V6 i 4.0 W8!)",
+          "transmission_oil": "Manuelni 5/6 brzina (012 / 01E): 2.25–2.75 L (VW G 052 911) | Automatik Tiptronic 5 brzina (ZF 5HP19 / 5HP19FLA): ~9.0 L total / ~5.5 L pri zamjeni (VW G 052 162) | Zadnji Torsen diferencijal: 1.5 L (75W-90 GL-5)"
+        },
+        "service_intervals": {
+          "oil_change_km": "10.000 km / 1 god.",
+          "timing_drive_key": "timing_belt",
+          "timing_interval": "Zupčasti kaiš 120.000 km / 6 god. (2.8 V6 30V) | Razvodni lanac (2.3 V5 AZX i 4.0 W8)",
+          "wiper_front": "530 mm / 475 mm",
+          "wiper_rear": "380 mm (Variant karavan)"
+        }
+      }
+    }
+  ]
+}

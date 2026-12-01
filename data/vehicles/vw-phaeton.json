@@ -1,0 +1,304 @@
+{
+  "brand": "Volkswagen",
+  "brand_slug": "vw",
+  "model": "Phaeton (3D)",
+  "model_slug": "phaeton",
+  "years": "2002–2016",
+  "engines": [
+    {
+      "name": "3.0 V6 TDI 4MOTION (165–180 kW / 224–245 KS)",
+      "slug": "3-0-v6-tdi",
+      "engine_codes": ["BMK (224 KS)", "CARA (233 KS)", "CEXA (240 KS)", "CEXB (245 KS – od 2013.)"],
+      "fuel": "diesel",
+      "specs": {
+        "oil": {
+          "viscosity": "5W-30 / 0W-30",
+          "oem_spec": "VW 507 00 (obavezno za DPF filter)",
+          "capacity_with_filter": "8.2 L",
+          "drain_plug_torque": "30 Nm (M14x1.5)",
+          "coolant_spec": "VW TL 774-F / G / J (G12+ / G12++ / G13 crveno-ljubičasti)",
+          "coolant_capacity": "12.5 L",
+          "ac_gas": "R134a (600 g – 4-zonska Climatronic klima bez direktnog puhanja)"
+        },
+        "filters": {
+          "oil_filter_type": "Uložak filtera (Cartridge – na vrhu motora)",
+          "air_filter_type": "Okrugli cilindrični filter (160 x 260 mm)",
+          "cabin_filter_type": "Polen filter sa aktivnim ugljem (2 komada u setu – ispod haube kod vjetrobrana)",
+          "fuel_filter_type": "Uložak / metalni linijski filter sa grijačem"
+        },
+        "battery": {
+          "type_key": "agm_or_efb",
+          "capacity_ah": "95–110 Ah AGM (PAŽNJA: Phaeton ima DVA akumulatora u prtljažniku – lijevo za potrošače/komfor, desno startni akumulator za pokretanje motora!)",
+          "cca_en": "850–950 A",
+          "dimensions_mm": "353 x 175 x 190 mm | 393 x 175 x 190 mm",
+          "polarity_key": "right_plus"
+        },
+        "bulbs": {
+          "headlight_type_key": "bixenon",
+          "low_beam": "Bi-Xenon AFS (standard na svim Phaeton modelima): D2S (35W – 2002–2010) | D1S (35W – facelift 2010–2016)",
+          "high_beam": "Bi-Xenon AFS: D2S / D1S (35W) + H7 (svjetlo za krivinu / blicanje)",
+          "fog_light": "H11 (55W – 2002–2010) | Fabrički LED (facelift 2010–2016)",
+          "front_turn": "PY21W (2002–2010) | Integrisani LED (facelift 2010–2016)",
+          "license_plate": "C5W (36 mm) | Fabrički LED modul (facelift)"
+        },
+        "wheels": {
+          "bolt_pattern": "5x112",
+          "center_bore": "57.1 mm",
+          "lug_torque": "140 Nm (M14x1.5 – kuglasta glava šarafa R14 sa pokretnom podloškom!)",
+          "rim_sizes": ["7.5Jx16 ET40 (samo rani 224 KS – 323 mm diskovi)", "7.5Jx17 ET40 (standard za 360 mm prednje kočnice)", "8.5Jx18 ET45 (Champion / Experience)", "9Jx19 ET40 (Omanyt / Helios)", "9Jx20 ET46 (Megara)"],
+          "tire_sizes": ["215/60 R16", "235/55 R17", "235/50 R18", "255/45 R18", "255/40 R19", "275/35 R20"],
+          "tire_pressure_normal": "2.6 bar / 2.5 bar",
+          "tire_pressure_loaded": "2.9 bar / 3.1 bar"
+        },
+        "ignition_drivetrain": {
+          "glow_or_spark": "6x keramički / metalni grijač 4.4V (Beru GE115 / NGK Y-609AS – paziti na napon pri zamjeni!)",
+          "flywheel_type": "Konverter obrtnog momenta (automatik 6 brzina Tiptronic ZF 6HP19A / 6HP26A + stalni Torsen 4MOTION pogon)",
+          "transmission_oil": "Automatik Tiptronic 6 brzina (ZF 6HP19A / 6HP26A): ~9.0 L total / ~6.0 L pri zamjeni (VW G 055 005 / ZF LifeguardFluid 6) | Prednji, centralni Torsen i zadnji diferencijal: 1.1 L + 0.8 L + 1.5 L (75W-90 GL-5 / VW G 055 145 za Torsen)"
+        },
+        "service_intervals": {
+          "oil_change_km": "15.000 km / 1 god. (LongLife fabrički 30.000 km)",
+          "timing_drive_key": "timing_chain",
+          "timing_interval": "Razvodni lanac V6 TDI (sa zadnje strane motora – kontrola zatezača pri hladnom startu oko 200.000–250.000 km)",
+          "wiper_front": "650 mm / 530 mm (specifični Phaeton nosači – Bosch Aerotwin A937S)",
+          "wiper_rear": "Nema (limuzina)"
+        }
+      }
+    },
+    {
+      "name": "5.0 V10 TDI 4MOTION (230 kW / 313 KS)",
+      "slug": "5-0-v10-tdi",
+      "engine_codes": ["AJS"],
+      "fuel": "diesel",
+      "specs": {
+        "oil": {
+          "viscosity": "0W-30 / 5W-30 (ISKLJUČIVO Pumpa-Dizna V10 norma!)",
+          "oem_spec": "VW 506 01 (0W-30 – obavezna norma za rane V10 TDI bez DPF-a!) | VW 507 00 (5W-30 za modele sa naknadnim/fabričkim DPF-om)",
+          "capacity_with_filter": "11.5 L",
+          "drain_plug_torque": "30 Nm (M14x1.5 – dva čepa na karteru)",
+          "coolant_spec": "VW TL 774-F / G (G12+ / G12++ crveno-ljubičasti)",
+          "coolant_capacity": "16.0 L",
+          "ac_gas": "R134a (600 g)"
+        },
+        "filters": {
+          "oil_filter_type": "Uložak filtera (Cartridge)",
+          "air_filter_type": "2x panelni filter zraka (lijeva i desna strana motora)",
+          "cabin_filter_type": "Polen filter sa aktivnim ugljem (2 komada u setu)",
+          "fuel_filter_type": "2x filter goriva u motornom prostoru"
+        },
+        "battery": {
+          "type_key": "agm_or_efb",
+          "capacity_ah": "95–110 Ah AGM (DVA akumulatora u prtljažniku – komforni + startni)",
+          "cca_en": "850–950 A",
+          "dimensions_mm": "353 x 175 x 190 mm | 393 x 175 x 190 mm",
+          "polarity_key": "right_plus"
+        },
+        "bulbs": {
+          "headlight_type_key": "bixenon",
+          "low_beam": "Bi-Xenon AFS: D2S (35W)",
+          "high_beam": "Bi-Xenon AFS: D2S (35W) + H7",
+          "fog_light": "H11 (55W)",
+          "front_turn": "PY21W",
+          "license_plate": "C5W (36 mm)"
+        },
+        "wheels": {
+          "bolt_pattern": "5x112",
+          "center_bore": "57.1 mm",
+          "lug_torque": "140 Nm (M14x1.5 – R14)",
+          "rim_sizes": ["7.5Jx17 ET40 (apsolutni minimum za V10 TDI – 360 mm prednji diskovi sa 8-klipnim Brembo čeljustima!)", "8.5Jx18 ET45", "9Jx19 ET40", "9Jx20 ET46"],
+          "tire_sizes": ["235/55 R17", "235/50 R18", "255/45 R18", "255/40 R19", "275/35 R20"],
+          "tire_pressure_normal": "2.7 bar / 2.6 bar",
+          "tire_pressure_loaded": "3.0 bar / 3.2 bar"
+        },
+        "ignition_drivetrain": {
+          "glow_or_spark": "10x grijač 5V (ispod poklopaca ventila obe glave motora)",
+          "flywheel_type": "Konverter obrtnog momenta (ojačani automatik 6 brzina Tiptronic ZF 6HP26A + stalni Torsen 4MOTION)",
+          "transmission_oil": "Automatik Tiptronic 6 brzina (ZF 6HP26A): ~9.5 L total / ~6.0 L pri zamjeni (VW G 055 005 / ZF LifeguardFluid 6) | Prednji, centralni Torsen i zadnji diferencijal: 1.1 L + 0.8 L + 1.5 L"
+        },
+        "service_intervals": {
+          "oil_change_km": "10.000 km / 1 god.",
+          "timing_drive_key": "timing_chain",
+          "timing_interval": "Kaskadni zupčanici (bez kaiša i lanca – doživotni pogon bregastih)",
+          "wiper_front": "650 mm / 530 mm",
+          "wiper_rear": "Nema"
+        }
+      }
+    },
+    {
+      "name": "3.2 V6 & 3.6 V6 FSI (177 kW / 241 KS & 206 kW / 280 KS)",
+      "slug": "3-2-3-6-v6",
+      "engine_codes": ["AYT / BKL / BRK (3.2 V6 241 KS – prednji pogon ili 4MOTION)", "CHNA / CMVA (3.6 V6 FSI 280 KS – od 2008.)"],
+      "fuel": "petrol",
+      "specs": {
+        "oil": {
+          "viscosity": "5W-40 / 0W-40 / 5W-30",
+          "oem_spec": "VW 502 00 (fiksni interval 10.000–15.000 km) | VW 504 00",
+          "capacity_with_filter": "5.5 L (3.2 V6) | 6.5 L (3.6 V6 FSI)",
+          "drain_plug_torque": "30 Nm (M14x1.5)",
+          "coolant_spec": "VW TL 774-F / G / J (G12+ / G12++ / G13 crveno-ljubičasti)",
+          "coolant_capacity": "12.0 L",
+          "ac_gas": "R134a (600 g)"
+        },
+        "filters": {
+          "oil_filter_type": "Uložak filtera (Cartridge)",
+          "air_filter_type": "Panelni filter",
+          "cabin_filter_type": "Polen filter sa aktivnim ugljem (2 komada u setu)",
+          "fuel_filter_type": "Linijski metalni filter ispod podnice (6.4 bar kod 3.6 FSI)"
+        },
+        "battery": {
+          "type_key": "agm_or_efb",
+          "capacity_ah": "80–95 Ah (DVA akumulatora u prtljažniku – komforni + startni)",
+          "cca_en": "740–850 A",
+          "dimensions_mm": "315 x 175 x 190 mm | 353 x 175 x 190 mm",
+          "polarity_key": "right_plus"
+        },
+        "bulbs": {
+          "headlight_type_key": "bixenon",
+          "low_beam": "Bi-Xenon AFS: D2S (2002–2010) | D1S (facelift 2010–2016)",
+          "high_beam": "Bi-Xenon AFS: D2S / D1S + H7",
+          "fog_light": "H11 (55W) | Fabrički LED (facelift)",
+          "front_turn": "PY21W | Integrisani LED",
+          "license_plate": "C5W | Fabrički LED modul"
+        },
+        "wheels": {
+          "bolt_pattern": "5x112",
+          "center_bore": "57.1 mm",
+          "lug_torque": "140 Nm (M14x1.5 – R14)",
+          "rim_sizes": ["7.5Jx16 ET40 (samo rani 3.2 V6 FWD – 323 mm diskovi)", "7.5Jx17 ET40 (minimum za 3.6 FSI – 360 mm diskovi!)", "8.5Jx18 ET45", "9Jx19 ET40", "9Jx20 ET46"],
+          "tire_sizes": ["215/60 R16", "235/55 R17", "235/50 R18", "255/45 R18", "255/40 R19", "275/35 R20"],
+          "tire_pressure_normal": "2.5 bar / 2.4 bar",
+          "tire_pressure_loaded": "2.8 bar / 3.0 bar"
+        },
+        "ignition_drivetrain": {
+          "glow_or_spark": "6x iridijumska svjećica NGK IZKR7B (3.2 V6) / ILZKR7A (3.6 V6 FSI – zamjena na 60.000 km)",
+          "flywheel_type": "Konverter obrtnog momenta (automatik 5 brzina Tiptronic 09G kod 3.2 FWD / automatik 6 brzina ZF 6HP19A kod 4MOTION)",
+          "transmission_oil": "Automatik 5 brzina FWD (09G): ~7.0 L (VW G 055 025) | Automatik 6 brzina 4MOTION (ZF 6HP19A): ~9.0 L total / ~6.0 L pri zamjeni (VW G 055 005) | Diferencijali (4MOTION): 1.1 L + 0.8 L + 1.5 L"
+        },
+        "service_intervals": {
+          "oil_change_km": "10.000–15.000 km / 1 god.",
+          "timing_drive_key": "timing_chain",
+          "timing_interval": "Dvostruki razvodni lanac VR6 (kontrola istegnutosti lanca dijagnostikom u blokovima 208/209 oko 180.000 km)",
+          "wiper_front": "650 mm / 530 mm",
+          "wiper_rear": "Nema"
+        }
+      }
+    },
+    {
+      "name": "4.2 V8 4MOTION (246 kW / 335 KS)",
+      "slug": "4-2-v8",
+      "engine_codes": ["BGH", "BGJ (40V V8)"],
+      "fuel": "petrol",
+      "specs": {
+        "oil": {
+          "viscosity": "5W-40 / 0W-40 / 5W-30",
+          "oem_spec": "VW 502 00 (fiksni interval 10.000 km) | VW 504 00",
+          "capacity_with_filter": "7.5 L",
+          "drain_plug_torque": "30 Nm (M14x1.5)",
+          "coolant_spec": "VW TL 774-F / G / J (G12+ / G12++ / G13 crveno-ljubičasti)",
+          "coolant_capacity": "13.5 L",
+          "ac_gas": "R134a (600 g)"
+        },
+        "filters": {
+          "oil_filter_type": "Uložak filtera (Cartridge)",
+          "air_filter_type": "Panelni filter",
+          "cabin_filter_type": "Polen filter sa aktivnim ugljem (2 komada u setu)",
+          "fuel_filter_type": "Linijski metalni filter ispod podnice"
+        },
+        "battery": {
+          "type_key": "agm_or_efb",
+          "capacity_ah": "95 Ah AGM (DVA akumulatora u prtljažniku – komforni + startni)",
+          "cca_en": "850 A",
+          "dimensions_mm": "353 x 175 x 190 mm",
+          "polarity_key": "right_plus"
+        },
+        "bulbs": {
+          "headlight_type_key": "bixenon",
+          "low_beam": "Bi-Xenon AFS: D2S (2002–2010) | D1S (facelift 2010–2016)",
+          "high_beam": "Bi-Xenon AFS: D2S / D1S + H7",
+          "fog_light": "H11 (55W) | Fabrički LED (facelift)",
+          "front_turn": "PY21W | Integrisani LED",
+          "license_plate": "C5W | Fabrički LED modul"
+        },
+        "wheels": {
+          "bolt_pattern": "5x112",
+          "center_bore": "57.1 mm",
+          "lug_torque": "140 Nm (M14x1.5 – R14)",
+          "rim_sizes": ["7.5Jx17 ET40 (minimum za 4.2 V8 – 360 mm prednji diskovi)", "8.5Jx18 ET45", "9Jx19 ET40", "9Jx20 ET46"],
+          "tire_sizes": ["235/55 R17", "235/50 R18", "255/45 R18", "255/40 R19", "275/35 R20"],
+          "tire_pressure_normal": "2.6 bar / 2.5 bar",
+          "tire_pressure_loaded": "2.9 bar / 3.1 bar"
+        },
+        "ignition_drivetrain": {
+          "glow_or_spark": "8x iridijumska / platinasta svjećica NGK BKR6EQUA (zamjena na 60.000 km)",
+          "flywheel_type": "Konverter obrtnog momenta (automatik 6 brzina Tiptronic ZF 6HP26A + stalni Torsen 4MOTION)",
+          "transmission_oil": "Automatik Tiptronic 6 brzina (ZF 6HP26A): ~9.5 L total / ~6.0 L pri zamjeni (VW G 055 005 / ZF LifeguardFluid 6) | Prednji, centralni Torsen i zadnji diferencijal: 1.1 L + 0.8 L + 1.5 L"
+        },
+        "service_intervals": {
+          "oil_change_km": "10.000 km / 1 god.",
+          "timing_drive_key": "timing_belt",
+          "timing_interval": "120.000 km ili 6 godina (zupčasti kaiš sa vodenom pumpom + 2 mala lanca bregastih u glavama motora)",
+          "wiper_front": "650 mm / 530 mm",
+          "wiper_rear": "Nema"
+        }
+      }
+    },
+    {
+      "name": "6.0 W12 4MOTION (309 kW / 420 KS & 331 kW / 450 KS)",
+      "slug": "6-0-w12",
+      "engine_codes": ["BAN (420 KS)", "BAP / BRN / BTT (450 KS)"],
+      "fuel": "petrol",
+      "specs": {
+        "oil": {
+          "viscosity": "0W-40 / 5W-40 / 5W-30 (ISKLJUČIVO puna sintetika!)",
+          "oem_spec": "VW 502 00 (fiksni interval 10.000 km) | VW 504 00",
+          "capacity_with_filter": "12.5 L",
+          "drain_plug_torque": "30 Nm (M14x1.5)",
+          "coolant_spec": "VW TL 774-F / G / J (G12+ / G12++ / G13 crveno-ljubičasti)",
+          "coolant_capacity": "16.5 L",
+          "ac_gas": "R134a (600 g)"
+        },
+        "filters": {
+          "oil_filter_type": "Uložak filtera (Cartridge)",
+          "air_filter_type": "2x panelni filter zraka (lijevi i desni usis)",
+          "cabin_filter_type": "Polen filter sa aktivnim ugljem (2 komada u setu)",
+          "fuel_filter_type": "Linijski metalni filter ispod podnice"
+        },
+        "battery": {
+          "type_key": "agm_or_efb",
+          "capacity_ah": "95–110 Ah AGM (DVA akumulatora u prtljažniku – komforni + startni)",
+          "cca_en": "850–950 A",
+          "dimensions_mm": "353 x 175 x 190 mm | 393 x 175 x 190 mm",
+          "polarity_key": "right_plus"
+        },
+        "bulbs": {
+          "headlight_type_key": "bixenon",
+          "low_beam": "Bi-Xenon AFS: D2S (2002–2010) | D1S (facelift 2010–2016)",
+          "high_beam": "Bi-Xenon AFS: D2S / D1S + H7",
+          "fog_light": "H11 (55W) | Fabrički LED (facelift)",
+          "front_turn": "PY21W | Integrisani LED",
+          "license_plate": "C5W | Fabrički LED modul"
+        },
+        "wheels": {
+          "bolt_pattern": "5x112",
+          "center_bore": "57.1 mm",
+          "lug_torque": "140 Nm (M14x1.5 – R14)",
+          "rim_sizes": ["7.5Jx17 ET40 (apsolutni minimum za W12 – 360 mm prednji diskovi sa 8-klipnim Brembo čeljustima!)", "8.5Jx18 ET45 (Champion W12)", "9Jx19 ET40 (Helios)", "9Jx20 ET46"],
+          "tire_sizes": ["235/55 R17 (zimski)", "235/50 R18", "255/45 R18", "255/40 R19", "275/35 R20"],
+          "tire_pressure_normal": "2.7 bar / 2.6 bar",
+          "tire_pressure_loaded": "3.0 bar / 3.2 bar"
+        },
+        "ignition_drivetrain": {
+          "glow_or_spark": "12x iridijumska svjećica NGK ILZKR7A (zamjena na 60.000 km)",
+          "flywheel_type": "Konverter obrtnog momenta (automatik 5 brzina ZF 5HP24A kod 420 KS / automatik 6 brzina ZF 6HP26A kod 450 KS + stalni Torsen 4MOTION)",
+          "transmission_oil": "Automatik Tiptronic 5/6 brzina (ZF 5HP24A / 6HP26A): ~9.5 L total / ~6.0 L pri zamjeni (VW G 052 162 za 5HP / VW G 055 005 za 6HP) | Prednji, centralni Torsen i zadnji diferencijal: 1.1 L + 0.8 L + 1.5 L"
+        },
+        "service_intervals": {
+          "oil_change_km": "10.000 km / 1 god.",
+          "timing_drive_key": "timing_chain",
+          "timing_interval": "Razvodni lanac W12 (sa strane mjenjača)",
+          "wiper_front": "650 mm / 530 mm",
+          "wiper_rear": "Nema"
+        }
+      }
+    }
+  ]
+}

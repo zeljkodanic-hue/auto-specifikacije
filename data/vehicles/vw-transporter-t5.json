@@ -1,0 +1,304 @@
+{
+  "brand": "Volkswagen",
+  "brand_slug": "vw",
+  "model": "Transporter T5 / Multivan (7H / 7E)",
+  "model_slug": "transporter-t5",
+  "years": "2003–2015",
+  "engines": [
+    {
+      "name": "1.9 TDI PD (62–77 kW / 84–105 KS – 2003–2009)",
+      "slug": "1-9-tdi",
+      "engine_codes": ["AXC (86 KS bez DPF)", "BRR (84 KS sa DPF)", "AXB (105 KS bez DPF)", "BRS (102 KS sa DPF)"],
+      "fuel": "diesel",
+      "specs": {
+        "oil": {
+          "viscosity": "5W-40 / 5W-30 (AXC/AXB bez DPF) | 5W-30 (BRR/BRS sa DPF-om)",
+          "oem_spec": "VW 505 01 (obavezno za PD motore AXC / AXB bez DPF-a!) | VW 507 00 (obavezno za BRR / BRS sa DPF-om!)",
+          "capacity_with_filter": "5.8 L (uvećani karter za kombi vozila)",
+          "drain_plug_torque": "30 Nm (M14x1.5)",
+          "coolant_spec": "VW TL 774-F / G (G12+ / G12++ crveno-ljubičasti)",
+          "coolant_capacity": "9.5 L (11.5 L sa zadnjim grijačem kabine)",
+          "ac_gas": "R134a (600–650 g – jednostruki isparivač | 950–1000 g – dupla klima za zadnji dio)"
+        },
+        "filters": {
+          "oil_filter_type": "Uložak filtera (Cartridge)",
+          "air_filter_type": "Panelni filter (323 x 252 x 58 mm)",
+          "cabin_filter_type": "Polen filter sa aktivnim ugljem (280 x 215 x 34 mm – ispod kasete suvozača)",
+          "fuel_filter_type": "Metalni filter sa grijačem (2 ili 4 priključka – paziti na godište i verziju sa/bez hladnjaka goriva)"
+        },
+        "battery": {
+          "type_key": "standard_lead",
+          "capacity_ah": "80–95 Ah (Multivan / California imaju i drugi pomoćni AGM akumulator ispod vozačevog sjedišta)",
+          "cca_en": "740–850 A",
+          "dimensions_mm": "315 x 175 x 190 mm | 353 x 175 x 190 mm",
+          "polarity_key": "right_plus"
+        },
+        "bulbs": {
+          "headlight_type_key": "halogen",
+          "low_beam": "Transporter (jedan reflektor): H4 (60/55W) | Multivan / Caravelle (dupli far): H7 (55W) | Xenon Projektzwo: D2S (35W)",
+          "high_beam": "Transporter: H4 | Multivan / Caravelle: H1 (55W)",
+          "fog_light": "HB4 / 9006 (51W)",
+          "front_turn": "PY21W",
+          "license_plate": "C5W (36 mm – 2 komada)"
+        },
+        "wheels": {
+          "bolt_pattern": "5x120 (svi Transporter T5 / T6 / T6.1 modeli koriste teretni raspon rupa 5x120!)",
+          "center_bore": "65.1 mm",
+          "lug_torque": "180 Nm (M14x1.5 – kuglasta glava šarafa R14 sa pokretnom podloškom; T5 koristi 180 Nm!)",
+          "rim_sizes": ["6.5Jx16 ET51 (čelične ili aluminijske – 308 mm prednji diskovi)", "7Jx17 ET55 (Solace / Thunder)"],
+          "tire_sizes": ["205/65 R16C (107/105T)", "215/65 R16C (109/107T – standard)", "215/60 R17C (109/107T)", "235/55 R17 (103W XL – Multivan)"],
+          "tire_pressure_normal": "3.0 bar / 2.8 bar (Multivan XL) | 3.4 bar / 3.2 bar (C gume)",
+          "tire_pressure_loaded": "3.5 bar / 3.8 bar (C gume pod punim opterećenjem)"
+        },
+        "ignition_drivetrain": {
+          "glow_or_spark": "4x grijač 11V (Bosch 0 250 202 022 – AXC/AXB) | 4x grijač 7V (Beru GE100 – BRR/BRS)",
+          "flywheel_type": "Plivajući zamajac DMF (manuelni 5 brzina 02Z)",
+          "transmission_oil": "Manuelni 5 brzina (02Z): 2.0 L (VW G 052 512 / 75W GL-4)"
+        },
+        "service_intervals": {
+          "oil_change_km": "10.000–15.000 km / 1 god. (obavezna kontrola osovinice poluosovine desnog točka i zupčastog kaiša)",
+          "timing_drive_key": "timing_belt",
+          "timing_interval": "90.000 km (2003–2006) | 120.000 km (2006–2009) ili 6 godina (zajedno sa vodenom pumpom)",
+          "wiper_front": "600 mm / 600 mm (Bosch Aerotwin A948S)",
+          "wiper_rear": "400 mm (podizna vrata) | 400 mm / 400 mm (dvokrilna vrata)"
+        }
+      }
+    },
+    {
+      "name": "2.5 R5 TDI PD 5-cilindara (96 kW / 130 KS & 128 kW / 174 KS – 2003–2009)",
+      "slug": "2-5-r5-tdi",
+      "engine_codes": ["AXD (130 KS bez DPF – VW 506 01)", "BNZ (130 KS sa DPF – VW 507 00)", "AXE (174 KS bez DPF – VW 506 01)", "BPC (174 KS sa DPF – VW 507 00)"],
+      "fuel": "diesel",
+      "specs": {
+        "oil": {
+          "viscosity": "0W-30 (ISKLJUČIVO za AXD/AXE bez DPF-a!) | 5W-30 (BNZ/BPC sa DPF-om)",
+          "oem_spec": "VW 506 01 (0W-30 – STROGO OBAVEZNO za AXD/AXE bez DPF-a jer svako drugo ulje uništava ležajeve bregaste i pumpe vode!) | VW 507 00 (obavezno za BNZ/BPC sa DPF-om)",
+          "capacity_with_filter": "7.4 L",
+          "drain_plug_torque": "30 Nm (M14x1.5)",
+          "coolant_spec": "VW TL 774-F / G (G12+ / G12++ crveno-ljubičasti)",
+          "coolant_capacity": "11.0 L (13.0 L sa zadnjim grijačem kabine)",
+          "ac_gas": "R134a (600–650 g | 950–1000 g – dupla klima)"
+        },
+        "filters": {
+          "oil_filter_type": "Uložak filtera (Cartridge)",
+          "air_filter_type": "Panelni filter (323 x 252 x 58 mm)",
+          "cabin_filter_type": "Polen filter sa aktivnim ugljem (280 x 215 x 34 mm)",
+          "fuel_filter_type": "Metalni filter sa grijačem"
+        },
+        "battery": {
+          "type_key": "standard_lead",
+          "capacity_ah": "95 Ah (glavni akumulator u motornom prostoru + opcija drugog akumulatora ispod vozačevog sjedišta)",
+          "cca_en": "800–850 A",
+          "dimensions_mm": "353 x 175 x 190 mm",
+          "polarity_key": "right_plus"
+        },
+        "bulbs": {
+          "headlight_type_key": "halogen",
+          "low_beam": "Transporter: H4 (60/55W) | Multivan / Caravelle: H7 (55W) | Xenon Projektzwo: D2S (35W)",
+          "high_beam": "Transporter: H4 | Multivan / Caravelle: H1 (55W)",
+          "fog_light": "HB4 / 9006 (51W)",
+          "front_turn": "PY21W",
+          "license_plate": "C5W (36 mm)"
+        },
+        "wheels": {
+          "bolt_pattern": "5x120",
+          "center_bore": "65.1 mm",
+          "lug_torque": "180 Nm (M14x1.5 – R14)",
+          "rim_sizes": ["6.5Jx16 ET51 (308 mm prednji diskovi; teške verzije od 3.2t i 174 KS imaju 333 mm diskove – minimum 17\"!)", "7Jx17 ET55 (Solace / Thunder / Miyato)"],
+          "tire_sizes": ["205/65 R16C", "215/65 R16C", "215/60 R17C", "235/55 R17 (103W XL)"],
+          "tire_pressure_normal": "3.0 bar / 2.8 bar (Multivan XL) | 3.4 bar / 3.2 bar (C gume)",
+          "tire_pressure_loaded": "3.6 bar / 4.0 bar (C gume pod punim opterećenjem)"
+        },
+        "ignition_drivetrain": {
+          "glow_or_spark": "5x grijač 5V (Bosch 0 250 402 005 – ispod poklopca ventila)",
+          "flywheel_type": "Plivajući zamajac DMF (manuelni 6 brzina 0A5) / Konverter obrtnog momenta (automatik 6 brzina Aisin TF-60SN / 09K)",
+          "transmission_oil": "Manuelni 6 brzina (0A5): 2.7 L (VW G 052 171 / G 052 911) | Automatik 6 brzina (Aisin 09K): ~8.5 L total / ~5.5 L pri zamjeni (VW G 055 025) | Haldex Gen 2 4MOTION spojnica (130/174 KS 4MOTION): 0.42 L (VW G 052 175) + zadnji diferencijal 1.0 L"
+        },
+        "service_intervals": {
+          "oil_change_km": "10.000–15.000 km / 1 god.",
+          "timing_drive_key": "timing_chain",
+          "timing_interval": "Kaskadni zupčanici (bez kaiša i lanca – doživotni pogon bregastih i pumpe vode; zamjena gumenih spojnica alternatora i klime na 150.000 km!)",
+          "wiper_front": "600 mm / 600 mm",
+          "wiper_rear": "400 mm"
+        }
+      }
+    },
+    {
+      "name": "2.0 TDI & 2.0 BiTDI Common-Rail (62–132 kW / 84–180 KS – T5.1 Facelift 2009–2015)",
+      "slug": "2-0-tdi",
+      "engine_codes": ["CAAA (84 KS)", "CAAB (102 KS)", "CAAD (114 KS BlueMotion)", "CAAE / CCHB (136 KS)", "CAAC / CCHA (140 KS)", "CFCA (180 KS BiTDI)"],
+      "fuel": "diesel",
+      "specs": {
+        "oil": {
+          "viscosity": "5W-30 / 0W-30",
+          "oem_spec": "VW 507 00 (obavezno za DPF filter)",
+          "capacity_with_filter": "7.0 L (uvećani karter za kombi vozila!)",
+          "drain_plug_torque": "30 Nm (M14x1.5)",
+          "coolant_spec": "VW TL 774-G / J (G12++ / G13 ljubičasti)",
+          "coolant_capacity": "9.5 L (11.5 L sa zadnjim grijačem kabine)",
+          "ac_gas": "R134a (600–650 g | 950–1000 g – dupla klima)"
+        },
+        "filters": {
+          "oil_filter_type": "Uložak filtera (Cartridge)",
+          "air_filter_type": "Panelni filter (323 x 252 x 58 mm)",
+          "cabin_filter_type": "Polen filter sa aktivnim ugljem (280 x 215 x 34 mm)",
+          "fuel_filter_type": "Metalni filter sa grijačem"
+        },
+        "battery": {
+          "type_key": "agm_or_efb",
+          "capacity_ah": "80–95 Ah AGM (BlueMotion Start-Stop – obavezno kodiranje putem VCDS/OBDeleven)",
+          "cca_en": "800–850 A",
+          "dimensions_mm": "315 x 175 x 190 mm | 353 x 175 x 190 mm",
+          "polarity_key": "right_plus"
+        },
+        "bulbs": {
+          "headlight_type_key": "bixenon",
+          "low_beam": "Transporter: H4 (60/55W) | Multivan / Caravelle: H7 (55W) | Bi-Xenon: D3S (35W)",
+          "high_beam": "Transporter: H4 | Multivan / Caravelle: H15 (15/55W – dugo + dnevno) | Bi-Xenon: D3S",
+          "fog_light": "HB4 / 9006 (51W)",
+          "front_turn": "PY21W | PSY24W / LED",
+          "license_plate": "C5W (36 mm)"
+        },
+        "wheels": {
+          "bolt_pattern": "5x120",
+          "center_bore": "65.1 mm",
+          "lug_torque": "180 Nm (M14x1.5 – R14)",
+          "rim_sizes": ["6.5Jx16 ET51 (308 mm diskovi na 84–140 KS)", "7Jx17 ET55 (minimum za 180 KS BiTDI i teške verzije od 3.2t – 340 mm prednji diskovi!)", "8Jx18 ET50 (Canberra / Palmerston)"],
+          "tire_sizes": ["205/65 R16C", "215/65 R16C", "215/60 R17C", "235/55 R17 (103W XL)", "255/45 R18 (103H XL)"],
+          "tire_pressure_normal": "3.0 bar / 2.8 bar (Multivan XL) | 3.4 bar / 3.2 bar (C gume)",
+          "tire_pressure_loaded": "3.6 bar / 4.0 bar (C gume pod punim opterećenjem)"
+        },
+        "ignition_drivetrain": {
+          "glow_or_spark": "4x grijač 4.4V (Bosch 0 250 403 009)",
+          "flywheel_type": "Plivajući zamajac DMF (manuelni 5 brzina 02Z kod 84/102 KS / manuelni 6 brzina 0A5 kod 114/140/180 KS / automatik DSG7 DQ500 sa mokrim kvačilima!)",
+          "transmission_oil": "Manuelni 5/6 brzina (02Z / 0A5): 2.0–2.7 L (VW G 052 512 / G 052 171) | Automatik DSG 7 brzina (ojačano mokro kvačilo DQ500): 6.0 L (VW G 052 182 – zamjena svakih 60.000 km) | Haldex Gen 4 4MOTION spojnica (140/180 KS 4MOTION): 0.7 L (VW G 055 175) + zadnji diferencijal 1.0 L"
+        },
+        "service_intervals": {
+          "oil_change_km": "15.000 km / 1 god. (PAŽNJA: kod 2.0 BiTDI CFCA 180 KS 2009–2015 provjeriti reviziju hladnjaka EGR-a D-verzija zbog potrošnje ulja!)",
+          "timing_drive_key": "timing_belt",
+          "timing_interval": "210.000 km bez vremenskog ograničenja fabrički (u praksi preporuka zamjene na 150.000–180.000 km ili 8–10 godina zajedno sa vodenom pumpom)",
+          "wiper_front": "600 mm / 600 mm",
+          "wiper_rear": "400 mm"
+        }
+      }
+    },
+    {
+      "name": "2.0 8V MPI & 2.0 TSI (85–150 kW / 115–204 KS)",
+      "slug": "2-0-mpi-tsi",
+      "engine_codes": ["AXA (2.0 8V MPI 115 KS – 2003–2015)", "CJKB (2.0 TSI 150 KS – T5.1)", "CJKA (2.0 TSI 204 KS – T5.1)"],
+      "fuel": "petrol",
+      "specs": {
+        "oil": {
+          "viscosity": "5W-40 / 10W-40 (2.0 MPI AXA) | 5W-40 / 0W-40 / 5W-30 (2.0 TSI CJKB / CJKA)",
+          "oem_spec": "VW 502 00 (fiksni interval 10.000 km) | VW 504 00 (2.0 TSI)",
+          "capacity_with_filter": "4.5 L (2.0 MPI AXA) | 5.7 L (2.0 TSI CJKB / CJKA)",
+          "drain_plug_torque": "30 Nm (M14x1.5)",
+          "coolant_spec": "VW TL 774-F / G (G12+ / G12++ crveno-ljubičasti)",
+          "coolant_capacity": "9.0 L",
+          "ac_gas": "R134a (600–650 g | 950–1000 g – dupla klima)"
+        },
+        "filters": {
+          "oil_filter_type": "Navojni filter (Spin-on)",
+          "air_filter_type": "Panelni filter (323 x 252 x 58 mm)",
+          "cabin_filter_type": "Polen filter (280 x 215 x 34 mm)",
+          "fuel_filter_type": "Linijski metalni filter ispod podnice (4.0 bar)"
+        },
+        "battery": {
+          "type_key": "agm_or_efb",
+          "capacity_ah": "74–85 Ah (80 Ah AGM na T5.1 Start-Stop)",
+          "cca_en": "680–800 A",
+          "dimensions_mm": "278 x 175 x 190 mm | 315 x 175 x 190 mm",
+          "polarity_key": "right_plus"
+        },
+        "bulbs": {
+          "headlight_type_key": "halogen",
+          "low_beam": "Transporter: H4 (60/55W) | Multivan / Caravelle: H7 (55W) | Bi-Xenon: D3S (35W)",
+          "high_beam": "Transporter: H4 | Multivan / Caravelle: H1 / H15",
+          "fog_light": "HB4 / 9006 (51W)",
+          "front_turn": "PY21W",
+          "license_plate": "C5W (36 mm)"
+        },
+        "wheels": {
+          "bolt_pattern": "5x120",
+          "center_bore": "65.1 mm",
+          "lug_torque": "180 Nm (M14x1.5 – R14)",
+          "rim_sizes": ["6.5Jx16 ET51 (2.0 MPI i 2.0 TSI 150 KS – 308 mm diskovi)", "7Jx17 ET55 (minimum za 2.0 TSI 204 KS – 340 mm prednji diskovi!)", "8Jx18 ET50"],
+          "tire_sizes": ["205/65 R16C", "215/65 R16C", "235/55 R17 (103W XL)", "255/45 R18 (103H XL)"],
+          "tire_pressure_normal": "3.0 bar / 2.8 bar",
+          "tire_pressure_loaded": "3.5 bar / 3.8 bar"
+        },
+        "ignition_drivetrain": {
+          "glow_or_spark": "4x NGK BUR6ET (2.0 MPI AXA – 60.000 km; na LPG 30.000 km) | 4x iridijumska NGK PFR7S8EG (2.0 TSI CJKB / CJKA – 40.000 km)",
+          "flywheel_type": "Fiksni zamajac (2.0 MPI 02Z) | Plivajući zamajac DMF (2.0 TSI manuelni 6 brzina 0A5 / automatik DSG7 DQ500)",
+          "transmission_oil": "Manuelni 5/6 brzina: 2.0–2.7 L (VW G 052 512 / G 052 171) | Automatik DSG 7 brzina (mokro kvačilo DQ500): 6.0 L (VW G 052 182 – zamjena svakih 60.000 km) | Haldex Gen 4 4MOTION spojnica: 0.7 L"
+        },
+        "service_intervals": {
+          "oil_change_km": "10.000 km / 1 god.",
+          "timing_drive_key": "timing_belt",
+          "timing_interval": "Zupčasti kaiš 120.000 km / 6 god. (2.0 MPI AXA) | Razvodni lanac EA888 Gen 2 – fabrički bez fiksnog intervala zamjene (2.0 TSI CJKB / CJKA)",
+          "wiper_front": "600 mm / 600 mm",
+          "wiper_rear": "400 mm"
+        }
+      }
+    },
+    {
+      "name": "3.2 V6 24V FWD / 4MOTION (170 kW / 231 KS & 173 kW / 235 KS)",
+      "slug": "3-2-v6",
+      "engine_codes": ["BDL (231 KS)", "BKK (235 KS – 2003–2009)"],
+      "fuel": "petrol",
+      "specs": {
+        "oil": {
+          "viscosity": "5W-40 / 0W-40 / 5W-30 (preporuka 5W-40 puna sintetika)",
+          "oem_spec": "VW 502 00",
+          "capacity_with_filter": "6.5 L",
+          "drain_plug_torque": "30 Nm (M14x1.5)",
+          "coolant_spec": "VW TL 774-F / G (G12+ / G12++ crveno-ljubičasti)",
+          "coolant_capacity": "11.5 L",
+          "ac_gas": "R134a (650 g | 1000 g – dupla klima)"
+        },
+        "filters": {
+          "oil_filter_type": "Uložak filtera (Cartridge)",
+          "air_filter_type": "Panelni filter (323 x 252 x 58 mm)",
+          "cabin_filter_type": "Polen filter sa aktivnim ugljem (280 x 215 x 34 mm)",
+          "fuel_filter_type": "Linijski filter ispod podnice (4.0 bar)"
+        },
+        "battery": {
+          "type_key": "standard_lead",
+          "capacity_ah": "85–95 Ah",
+          "cca_en": "760–850 A",
+          "dimensions_mm": "315 x 175 x 190 mm | 353 x 175 x 190 mm",
+          "polarity_key": "right_plus"
+        },
+        "bulbs": {
+          "headlight_type_key": "halogen",
+          "low_beam": "Multivan / Caravelle: H7 (55W) | Transporter: H4 | Xenon Projektzwo: D2S",
+          "high_beam": "Multivan / Caravelle: H1 (55W) | Transporter: H4",
+          "fog_light": "HB4 / 9006 (51W)",
+          "front_turn": "PY21W",
+          "license_plate": "C5W (36 mm)"
+        },
+        "wheels": {
+          "bolt_pattern": "5x120",
+          "center_bore": "65.1 mm",
+          "lug_torque": "180 Nm (M14x1.5 – R14)",
+          "rim_sizes": ["7Jx17 ET55 (apsolutni minimum za 3.2 V6 – 333 mm prednji diskovi sa dvoklipnim čeljustima!)", "8Jx18 ET50"],
+          "tire_sizes": ["235/55 R17 (103W XL)", "255/45 R18 (103H XL)"],
+          "tire_pressure_normal": "3.0 bar / 2.8 bar",
+          "tire_pressure_loaded": "3.4 bar / 3.6 bar"
+        },
+        "ignition_drivetrain": {
+          "glow_or_spark": "6x iridijumska svjećica NGK IZKR7B (zamjena na 60.000 km)",
+          "flywheel_type": "Plivajući zamajac DMF (manuelni 6 brzina 0A5) / Konverter obrtnog momenta (automatik 6 brzina Aisin 09K)",
+          "transmission_oil": "Manuelni 6 brzina (0A5): 2.7 L (VW G 052 171) | Automatik 6 brzina (Aisin 09K): ~8.5 L total / ~5.5 L pri zamjeni (VW G 055 025) | Haldex Gen 2 4MOTION spojnica: 0.42 L (VW G 052 175) + zadnji diferencijal 1.0 L"
+        },
+        "service_intervals": {
+          "oil_change_km": "10.000 km / 1 god.",
+          "timing_drive_key": "timing_chain",
+          "timing_interval": "Dvostruki razvodni lanac VR6 – fabrički bez fiksnog intervala zamjene (lifetime)",
+          "wiper_front": "600 mm / 600 mm",
+          "wiper_rear": "400 mm"
+        }
+      }
+    }
+  ]
+}

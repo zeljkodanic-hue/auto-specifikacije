@@ -1,0 +1,422 @@
+{
+  "brand": "Opel",
+  "brand_slug": "opel",
+  "model": "Astra J (P10)",
+  "model_slug": "astra-j",
+  "years": "2009–2015",
+  "engines": [
+    {
+      "name": "1.3 CDTI (70 kW / 95 KS)",
+      "slug": "1-3-cdti",
+      "engine_codes": ["A13DTE"],
+      "fuel": "diesel",
+      "specs": {
+        "oil": {
+          "viscosity": "5W-30 / 0W-30 / 5W-40",
+          "oem_spec": "GM dexos2",
+          "capacity_with_filter": "3.2 L",
+          "drain_plug_torque": "20 Nm (M12x1.5)",
+          "coolant_spec": "GM 6277M / G12+ (Crveni / narandžasti OAT)",
+          "coolant_capacity": "6.0 L",
+          "ac_gas": "R134a (600 g)"
+        },
+        "filters": {
+          "oil_filter_type": "Uložak filtera (Cartridge)",
+          "air_filter_type": "Panelni filter (265 x 255 x 58 mm)",
+          "cabin_filter_type": "Polen filter sa aktivnim ugljem (240 x 204 x 35 mm)",
+          "fuel_filter_type": "Uložak filtera u kućištu sa senzorom vode"
+        },
+        "battery": {
+          "type_key": "agm_or_efb",
+          "capacity_ah": "60–70 Ah (70 Ah AGM kod ecoFLEX Start-Stop)",
+          "cca_en": "640–760 A",
+          "dimensions_mm": "242 x 175 x 190 mm | 278 x 175 x 190 mm",
+          "polarity_key": "right_plus"
+        },
+        "bulbs": {
+          "headlight_type_key": "halogen",
+          "low_beam": "Halogeni farovi: H7 (55W) | Bi-Xenon AFL+: D1S (35W)",
+          "high_beam": "Halogeni: H7 (55W) | Bi-Xenon AFL+: D1S (35W)",
+          "fog_light": "H10 (42W) – 2009–2012 | H11 / H8 – facelift 2012–2015",
+          "front_turn": "W21/5W (dnevno/pozicija kod halogena) + WY21W (žmigavac)",
+          "license_plate": "W5W"
+        },
+        "wheels": {
+          "bolt_pattern": "5x105 (PAŽNJA: 1.3 CDTI, 1.4, 1.6 i 1.4T koriste 5x105!)",
+          "center_bore": "56.6 mm",
+          "lug_torque": "140 Nm (M12x1.5)",
+          "rim_sizes": ["6.5Jx16 ET39", "7Jx17 ET42", "7.5Jx18 ET42", "8Jx19 ET46"],
+          "tire_sizes": ["205/60 R16", "215/50 R17", "225/50 R17", "235/45 R18", "235/40 R19"],
+          "tire_pressure_normal": "2.2 bar / 2.2 bar (ECO: 2.7 bar)",
+          "tire_pressure_loaded": "2.5 bar / 2.8 bar"
+        },
+        "ignition_drivetrain": {
+          "glow_or_spark": "4x grijač 4.4V (Beru GE112)",
+          "flywheel_type": "Plivajući zamajac DMF (manuelni 5 brzina F17)",
+          "transmission_oil": "Manuelni 5 brzina (F17): 1.6 L (GM 1940182 / 75W-85 GL-4)"
+        },
+        "service_intervals": {
+          "oil_change_km": "10.000–15.000 km / 1 god. (fabrički 30.000 km – skratiti zbog lanca i razrjeđivanja ulja DPF regeneracijama)",
+          "timing_drive_key": "timing_chain",
+          "timing_interval": "Razvodni lanac (kontrola zatezača na 150.000–180.000 km)",
+          "wiper_front": "680 mm / 625 mm (suprotni rad brisača – Bosch Aerotwin A540S)",
+          "wiper_rear": "300 mm (Hatchback / Sports Tourer)"
+        }
+      }
+    },
+    {
+      "name": "1.6 CDTI (81 kW / 110 KS & 100 kW / 136 KS)",
+      "slug": "1-6-cdti",
+      "engine_codes": ["B16DTL", "B16DTH (2014–2015)"],
+      "fuel": "diesel",
+      "specs": {
+        "oil": {
+          "viscosity": "5W-30 / 0W-30",
+          "oem_spec": "GM dexos2",
+          "capacity_with_filter": "5.0 L",
+          "drain_plug_torque": "25 Nm (M14x1.5)",
+          "coolant_spec": "GM 6277M / G12+ (Crveni / narandžasti OAT)",
+          "coolant_capacity": "6.8 L",
+          "ac_gas": "R134a (600 g)"
+        },
+        "filters": {
+          "oil_filter_type": "Uložak filtera (Cartridge)",
+          "air_filter_type": "Panelni filter (265 x 255 x 58 mm)",
+          "cabin_filter_type": "Polen filter sa aktivnim ugljem (240 x 204 x 35 mm)",
+          "fuel_filter_type": "Uložak filtera u kućištu"
+        },
+        "battery": {
+          "type_key": "agm_or_efb",
+          "capacity_ah": "70–80 Ah AGM (Start-Stop)",
+          "cca_en": "720–800 A",
+          "dimensions_mm": "278 x 175 x 190 mm | 315 x 175 x 190 mm",
+          "polarity_key": "right_plus"
+        },
+        "bulbs": {
+          "headlight_type_key": "halogen",
+          "low_beam": "Halogeni: H7 (55W) | Bi-Xenon AFL+: D1S (35W)",
+          "high_beam": "Halogeni: H7 (55W) | Bi-Xenon AFL+: D1S (35W)",
+          "fog_light": "H11 / H8 (35W)",
+          "front_turn": "W21/5W + WY21W",
+          "license_plate": "W5W"
+        },
+        "wheels": {
+          "bolt_pattern": "5x115 (PAŽNJA: 1.6 CDTI, 1.7 CDTI, 2.0 CDTI i 1.6T koriste 5x115!)",
+          "center_bore": "70.2 mm",
+          "lug_torque": "140 Nm (M12x1.5)",
+          "rim_sizes": ["6.5Jx16 ET41", "7Jx17 ET44", "7.5Jx18 ET46", "8Jx19 ET46"],
+          "tire_sizes": ["205/60 R16", "215/50 R17", "225/50 R17", "235/45 R18", "235/40 R19"],
+          "tire_pressure_normal": "2.3 bar / 2.2 bar",
+          "tire_pressure_loaded": "2.6 bar / 2.8 bar"
+        },
+        "ignition_drivetrain": {
+          "glow_or_spark": "4x grijač 4.4V (sa senzorom pritiska na 1. ili 3. cilindru)",
+          "flywheel_type": "Plivajući zamajac DMF (manuelni 6 brzina M32-6)",
+          "transmission_oil": "Manuelni 6 brzina (M32 Gen 2): 2.2–2.4 L (GM 1940004 / BOT 303 – preporučeno sipati 2.4 L)"
+        },
+        "service_intervals": {
+          "oil_change_km": "12.000–15.000 km / 1 god.",
+          "timing_drive_key": "timing_chain",
+          "timing_interval": "Razvodni lanac (sa zadnje strane motora – zatezač osjetljiv na hladan start i nizak pritisak ulja)",
+          "wiper_front": "680 mm / 625 mm",
+          "wiper_rear": "300 mm"
+        }
+      }
+    },
+    {
+      "name": "1.7 CDTI (81 kW / 110 KS, 92 kW / 125 KS & 96 kW / 130 KS)",
+      "slug": "1-7-cdti",
+      "engine_codes": ["A17DTJ", "A17DTE", "A17DTR", "A17DTS"],
+      "fuel": "diesel",
+      "specs": {
+        "oil": {
+          "viscosity": "5W-30 / 0W-30 / 5W-40",
+          "oem_spec": "GM dexos2",
+          "capacity_with_filter": "5.4 L",
+          "drain_plug_torque": "30 Nm (M14x1.5)",
+          "coolant_spec": "GM 6277M / G12+ (Crveni / narandžasti OAT)",
+          "coolant_capacity": "7.5 L",
+          "ac_gas": "R134a (600 g)"
+        },
+        "filters": {
+          "oil_filter_type": "Uložak filtera (Cartridge)",
+          "air_filter_type": "Panelni filter (265 x 255 x 58 mm)",
+          "cabin_filter_type": "Polen filter sa aktivnim ugljem (240 x 204 x 35 mm)",
+          "fuel_filter_type": "Uložak filtera u kućištu sa grijačem"
+        },
+        "battery": {
+          "type_key": "agm_or_efb",
+          "capacity_ah": "75–80 Ah (AGM kod Start-Stop modela)",
+          "cca_en": "720–800 A",
+          "dimensions_mm": "278 x 175 x 190 mm | 315 x 175 x 190 mm",
+          "polarity_key": "right_plus"
+        },
+        "bulbs": {
+          "headlight_type_key": "halogen",
+          "low_beam": "Halogeni: H7 (55W) | Bi-Xenon AFL+: D1S (35W)",
+          "high_beam": "Halogeni: H7 (55W) | Bi-Xenon AFL+: D1S (35W)",
+          "fog_light": "H10 (42W) – 2009–2012 | H11 / H8 – facelift",
+          "front_turn": "W21/5W + WY21W",
+          "license_plate": "W5W"
+        },
+        "wheels": {
+          "bolt_pattern": "5x115",
+          "center_bore": "70.2 mm",
+          "lug_torque": "140 Nm (M12x1.5)",
+          "rim_sizes": ["6.5Jx16 ET41", "7Jx17 ET44", "7.5Jx18 ET46", "8Jx19 ET46"],
+          "tire_sizes": ["205/60 R16", "215/50 R17", "225/50 R17", "235/45 R18", "235/40 R19"],
+          "tire_pressure_normal": "2.3 bar / 2.2 bar",
+          "tire_pressure_loaded": "2.6 bar / 2.8 bar"
+        },
+        "ignition_drivetrain": {
+          "glow_or_spark": "4x grijač 11V (Denso DG-193)",
+          "flywheel_type": "Plivajući zamajac DMF (manuelni 6 brzina M32)",
+          "transmission_oil": "Manuelni 6 brzina (M32): 2.2–2.4 L (GM 1940182 do 2012 / GM 1940004 od 2012 – preporučeno 2.4 L zbog podmazivanja ležajeva 5. i 6. brzine)"
+        },
+        "service_intervals": {
+          "oil_change_km": "15.000 km / 1 god. (fabrički 30.000 km)",
+          "timing_drive_key": "timing_belt",
+          "timing_interval": "150.000 km ili 10 godina (preporuka 120.000 km)",
+          "wiper_front": "680 mm / 625 mm",
+          "wiper_rear": "300 mm"
+        }
+      }
+    },
+    {
+      "name": "2.0 CDTI & 2.0 BiTurbo CDTI (118–143 kW / 160–195 KS)",
+      "slug": "2-0-cdti",
+      "engine_codes": ["A20DTH (160/165 KS)", "A20DTR (BiTurbo 195 KS)"],
+      "fuel": "diesel",
+      "specs": {
+        "oil": {
+          "viscosity": "5W-30 / 0W-30 / 5W-40",
+          "oem_spec": "GM dexos2",
+          "capacity_with_filter": "4.5 L",
+          "drain_plug_torque": "25–30 Nm (M14x1.5)",
+          "coolant_spec": "GM 6277M / G12+ (Crveni / narandžasti OAT)",
+          "coolant_capacity": "8.4 L",
+          "ac_gas": "R134a (600 g)"
+        },
+        "filters": {
+          "oil_filter_type": "Uložak filtera (Cartridge)",
+          "air_filter_type": "Panelni filter (265 x 255 x 58 mm)",
+          "cabin_filter_type": "Polen filter sa aktivnim ugljem (240 x 204 x 35 mm)",
+          "fuel_filter_type": "Uložak filtera u kućištu"
+        },
+        "battery": {
+          "type_key": "agm_or_efb",
+          "capacity_ah": "80–85 Ah (AGM kod Start-Stop)",
+          "cca_en": "760–800 A",
+          "dimensions_mm": "315 x 175 x 190 mm",
+          "polarity_key": "right_plus"
+        },
+        "bulbs": {
+          "headlight_type_key": "bixenon",
+          "low_beam": "Halogeni: H7 (55W) | Bi-Xenon AFL+: D1S (35W)",
+          "high_beam": "Halogeni: H7 (55W) | Bi-Xenon AFL+: D1S (35W)",
+          "fog_light": "H10 (42W) – pre-facelift | H11 / H8 – facelift",
+          "front_turn": "W21/5W + WY21W",
+          "license_plate": "W5W"
+        },
+        "wheels": {
+          "bolt_pattern": "5x115",
+          "center_bore": "70.2 mm",
+          "lug_torque": "140 Nm (M12x1.5)",
+          "rim_sizes": ["6.5Jx16 ET41 (samo 2.0 CDTI 160/165 KS – 300 mm diskovi)", "7Jx17 ET44 (minimum za BiTurbo 195 KS – 321 mm diskovi)", "7.5Jx18 ET46", "8Jx19 ET46"],
+          "tire_sizes": ["205/60 R16", "215/50 R17", "225/50 R17", "235/45 R18", "235/40 R19"],
+          "tire_pressure_normal": "2.4 bar / 2.2 bar",
+          "tire_pressure_loaded": "2.7 bar / 2.9 bar"
+        },
+        "ignition_drivetrain": {
+          "glow_or_spark": "4x grijač 4.4V (Beru PSG006 sa senzorom pritiska u cilindrima)",
+          "flywheel_type": "Plivajući zamajac DMF (manuelni 6 brzina F40) | Konverter obrtnog momenta (automatik 6 brzina AF40)",
+          "transmission_oil": "Manuelni 6 brzina (F40): 2.2–2.4 L (GM 1940004) | Automatik 6 brzina (Aisin AF40-6): ~7.0 L (JWS 3309 / AW-1)"
+        },
+        "service_intervals": {
+          "oil_change_km": "15.000 km / 1 god. (obavezna preventivna zamjena gumice uljne pumpe u karteru oko 150.000 km!)",
+          "timing_drive_key": "timing_belt",
+          "timing_interval": "150.000 km ili 10 godina (preporuka 120.000 km)",
+          "wiper_front": "680 mm / 625 mm",
+          "wiper_rear": "300 mm"
+        }
+      }
+    },
+    {
+      "name": "1.4 & 1.6 Atmosferski benzin / LPG (64–85 kW / 87–115 KS)",
+      "slug": "1-4-1-6-atmosferski",
+      "engine_codes": ["A14XEL (87 KS)", "A14XER (100 KS)", "A16XER (115 KS)", "B16XER"],
+      "fuel": "petrol",
+      "specs": {
+        "oil": {
+          "viscosity": "5W-30 / 5W-40",
+          "oem_spec": "GM dexos2 | GM-LL-A-025",
+          "capacity_with_filter": "4.0 L (1.4) | 4.5 L (1.6)",
+          "drain_plug_torque": "14 Nm (1.4 Torx T45) | 25 Nm (1.6 M14x1.5)",
+          "coolant_spec": "GM 6277M / G12+ (Crveni / narandžasti OAT)",
+          "coolant_capacity": "5.8 L (1.4) | 6.3 L (1.6)",
+          "ac_gas": "R134a (600 g)"
+        },
+        "filters": {
+          "oil_filter_type": "Uložak filtera (Cartridge)",
+          "air_filter_type": "Panelni filter (265 x 255 x 58 mm)",
+          "cabin_filter_type": "Polen filter sa aktivnim ugljem (240 x 204 x 35 mm)",
+          "fuel_filter_type": "Integrisan u pumpi u rezervoaru"
+        },
+        "battery": {
+          "type_key": "standard_lead",
+          "capacity_ah": "50–60 Ah",
+          "cca_en": "480–540 A",
+          "dimensions_mm": "207 x 175 x 190 mm | 242 x 175 x 190 mm",
+          "polarity_key": "right_plus"
+        },
+        "bulbs": {
+          "headlight_type_key": "halogen",
+          "low_beam": "Halogeni: H7 (55W) | Bi-Xenon AFL+: D1S (35W)",
+          "high_beam": "Halogeni: H7 (55W) | Bi-Xenon AFL+: D1S (35W)",
+          "fog_light": "H10 (42W) – pre-facelift | H11 / H8 – facelift",
+          "front_turn": "W21/5W + WY21W",
+          "license_plate": "W5W"
+        },
+        "wheels": {
+          "bolt_pattern": "5x105 (svi 1.4 i 1.6 atmosferski motori koriste 5x105!)",
+          "center_bore": "56.6 mm",
+          "lug_torque": "140 Nm (M12x1.5)",
+          "rim_sizes": ["6.5Jx16 ET39", "7Jx17 ET42", "7.5Jx18 ET42", "8Jx19 ET46"],
+          "tire_sizes": ["205/60 R16", "215/50 R17", "225/50 R17", "235/45 R18", "235/40 R19"],
+          "tire_pressure_normal": "2.2 bar / 2.1 bar",
+          "tire_pressure_loaded": "2.5 bar / 2.7 bar"
+        },
+        "ignition_drivetrain": {
+          "glow_or_spark": "4x svjećica NGK ZFR6V-G (zamjena na 60.000 km; na LPG svakih 30.000 km)",
+          "flywheel_type": "Fiksni zamajac SMF (manuelni 5 brzina F17)",
+          "transmission_oil": "Manuelni 5 brzina (F17): 1.6 L (GM 1940182 / 75W-85 GL-4) | Automatik 6 brzina (6T40 – rijedak 1.6): ~8.0 L (Dexron VI)"
+        },
+        "service_intervals": {
+          "oil_change_km": "15.000 km / 1 god.",
+          "timing_drive_key": "timing_chain",
+          "timing_interval": "Razvodni lanac (1.4 A14XER) | Zupčasti kaiš 150.000 km / 10 god. (1.6 A16XER)",
+          "wiper_front": "680 mm / 625 mm",
+          "wiper_rear": "300 mm"
+        }
+      }
+    },
+    {
+      "name": "1.4 Turbo & 1.6 Turbo / SIDI (88–132 kW / 120–180 KS)",
+      "slug": "1-4-1-6-turbo",
+      "engine_codes": ["A14NEL (120 KS)", "A14NET (140 KS – i fabrički LPG)", "A16LET (180 KS)", "A16XHT / B16SHL (1.6 SIDI 170 KS)"],
+      "fuel": "petrol",
+      "specs": {
+        "oil": {
+          "viscosity": "5W-30 / 0W-30 / 5W-40",
+          "oem_spec": "GM dexos1 Gen 2 / Gen 3 (PREPORUČENO za Turbo benzince protiv LSPI!) ili GM dexos2",
+          "capacity_with_filter": "4.0 L (1.4 Turbo) | 4.5 L (1.6 Turbo A16LET) | 5.5 L (1.6 SIDI)",
+          "drain_plug_torque": "14 Nm (1.4T Torx T45) | 25 Nm (1.6T M14x1.5)",
+          "coolant_spec": "GM 6277M / G12+ (Crveni / narandžasti OAT)",
+          "coolant_capacity": "6.2 L (1.4T) | 7.0 L (1.6T)",
+          "ac_gas": "R134a (600 g)"
+        },
+        "filters": {
+          "oil_filter_type": "Uložak filtera (1.4T & 1.6 SIDI) | Navojni filter (1.6 A16LET)",
+          "air_filter_type": "Panelni filter (265 x 255 x 58 mm)",
+          "cabin_filter_type": "Polen filter sa aktivnim ugljem (240 x 204 x 35 mm)",
+          "fuel_filter_type": "Integrisan u pumpi u rezervoaru"
+        },
+        "battery": {
+          "type_key": "standard_lead",
+          "capacity_ah": "60–65 Ah (70 Ah AGM kod Start-Stop modela)",
+          "cca_en": "540–720 A",
+          "dimensions_mm": "242 x 175 x 190 mm | 278 x 175 x 190 mm",
+          "polarity_key": "right_plus"
+        },
+        "bulbs": {
+          "headlight_type_key": "halogen",
+          "low_beam": "Halogeni: H7 (55W) | Bi-Xenon AFL+: D1S (35W)",
+          "high_beam": "Halogeni: H7 (55W) | Bi-Xenon AFL+: D1S (35W)",
+          "fog_light": "H10 (42W) – pre-facelift | H11 / H8 – facelift",
+          "front_turn": "W21/5W + WY21W",
+          "license_plate": "W5W"
+        },
+        "wheels": {
+          "bolt_pattern": "5x105 (1.4 Turbo) | 5x115 (1.6 Turbo & 1.6 SIDI — obavezno provjeriti!)",
+          "center_bore": "56.6 mm (1.4T) | 70.2 mm (1.6T)",
+          "lug_torque": "140 Nm (M12x1.5)",
+          "rim_sizes": ["6.5Jx16 ET39/41", "7Jx17 ET42/44", "7.5Jx18 ET42/46", "8Jx19 ET46"],
+          "tire_sizes": ["205/60 R16", "215/50 R17", "225/50 R17", "235/45 R18", "235/40 R19"],
+          "tire_pressure_normal": "2.2 bar / 2.1 bar",
+          "tire_pressure_loaded": "2.5 bar / 2.8 bar"
+        },
+        "ignition_drivetrain": {
+          "glow_or_spark": "4x iridijumska svjećica NGK IFR7X7G (1.4 Turbo – zamjena na 60.000 km; na LPG 30.000 km) | NGK ZFR6BP-G (1.6T)",
+          "flywheel_type": "Plivajući zamajac DMF (manuelni 6 brzina M32)",
+          "transmission_oil": "Manuelni 6 brzina (M32): 2.2–2.4 L (GM 1940182 / 1940004 – preporučeno sipati 2.4 L) | Automatik 6 brzina (6T40/6T45): ~8.0 L (Dexron VI)"
+        },
+        "service_intervals": {
+          "oil_change_km": "10.000–12.000 km / 1 god.",
+          "timing_drive_key": "timing_chain",
+          "timing_interval": "Razvodni lanac (1.4 Turbo & 1.6 SIDI) | Zupčasti kaiš 150.000 km / 10 god. (1.6 Turbo A16LET)",
+          "wiper_front": "680 mm / 625 mm",
+          "wiper_rear": "300 mm"
+        }
+      }
+    },
+    {
+      "name": "2.0 Turbo OPC (206 kW / 280 KS)",
+      "slug": "2-0-turbo-opc",
+      "engine_codes": ["A20NFT"],
+      "fuel": "petrol",
+      "specs": {
+        "oil": {
+          "viscosity": "5W-30 / 0W-40 / 5W-40",
+          "oem_spec": "GM dexos2 | GM dexos1 Gen 2 / Gen 3",
+          "capacity_with_filter": "5.5 L",
+          "drain_plug_torque": "25 Nm (M14x1.5)",
+          "coolant_spec": "GM 6277M / G12+ (Crveni / narandžasti OAT)",
+          "coolant_capacity": "8.0 L",
+          "ac_gas": "R134a (600 g)"
+        },
+        "filters": {
+          "oil_filter_type": "Uložak filtera (Cartridge)",
+          "air_filter_type": "Sportski panelni filter",
+          "cabin_filter_type": "Polen filter sa aktivnim ugljem (240 x 204 x 35 mm)",
+          "fuel_filter_type": "Integrisan u pumpi u rezervoaru"
+        },
+        "battery": {
+          "type_key": "agm_or_efb",
+          "capacity_ah": "70–75 Ah AGM",
+          "cca_en": "720–760 A",
+          "dimensions_mm": "278 x 175 x 190 mm",
+          "polarity_key": "right_plus"
+        },
+        "bulbs": {
+          "headlight_type_key": "bixenon",
+          "low_beam": "Bi-Xenon AFL+: D1S (35W) | Halogeni: H7 (55W)",
+          "high_beam": "Bi-Xenon AFL+: D1S (35W)",
+          "fog_light": "H11 (55W)",
+          "front_turn": "W21/5W + WY21W",
+          "license_plate": "W5W"
+        },
+        "wheels": {
+          "bolt_pattern": "5x115",
+          "center_bore": "70.2 mm",
+          "lug_torque": "150 Nm (M14x1.5 – OPC ima deblje brezone M14!)",
+          "rim_sizes": ["8Jx18 ET46 (apsolutni minimum – 355 mm Brembo prednji diskovi!)", "8Jx19 ET41", "8.5Jx20 ET41"],
+          "tire_sizes": ["235/45 R18 (zimski set)", "245/40 R19", "245/35 R20"],
+          "tire_pressure_normal": "2.6 bar / 2.4 bar",
+          "tire_pressure_loaded": "2.8 bar / 2.7 bar"
+        },
+        "ignition_drivetrain": {
+          "glow_or_spark": "4x iridijumska svjećica NGK ILTR5D / ILTR6G8G (zamjena na 40.000–50.000 km)",
+          "flywheel_type": "Plivajući zamajac DMF (manuelni 6 brzina F40 sa Drexler mehaničkim šper diferencijalom LSD)",
+          "transmission_oil": "Manuelni 6 brzina (F40 LSD): 2.2–2.4 L (GM 1940004 – preporučena zamjena svakih 50.000 km zbog šper diferencijala)"
+        },
+        "service_intervals": {
+          "oil_change_km": "10.000 km / 1 god.",
+          "timing_drive_key": "timing_chain",
+          "timing_interval": "Razvodni lanac",
+          "wiper_front": "680 mm / 625 mm",
+          "wiper_rear": "300 mm"
+        }
+      }
+    }
+  ]
+}

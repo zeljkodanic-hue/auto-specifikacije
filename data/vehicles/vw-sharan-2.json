@@ -1,0 +1,186 @@
+{
+  "brand": "Volkswagen",
+  "brand_slug": "vw",
+  "model": "Sharan 2 (7N1 / 7N2)",
+  "model_slug": "sharan-2",
+  "years": "2010–2022",
+  "engines": [
+    {
+      "name": "2.0 TDI & 2.0 TDI 4MOTION (85–135 kW / 115–184 KS)",
+      "slug": "2-0-tdi",
+      "engine_codes": ["CFFE (115 KS)", "CFFA (136 KS)", "CFFB (140 KS)", "CUVC / DLTA (150 KS Euro 6)", "CFGB (170 KS)", "CFGC (177 KS)", "CUWA / DLUB (184 KS Euro 6)"],
+      "fuel": "diesel",
+      "specs": {
+        "oil": {
+          "viscosity": "5W-30 / 0W-30",
+          "oem_spec": "VW 507 00 (obavezno za DPF filter)",
+          "capacity_with_filter": "4.3 L (CFFE / CFFA / CFFB / CFGB / CFGC 2010–2015) | 4.7 L (CUVC / DLTA / CUWA / DLUB 2015–2022)",
+          "drain_plug_torque": "30 Nm (M14x1.5)",
+          "coolant_spec": "VW TL 774-G / J / L (G12++ / G13 ljubičasti | G12evo rozi)",
+          "coolant_capacity": "9.5 L (10.5 L sa zadnjim grijačem kabine)",
+          "ac_gas": "R134a (600 g – 2-zonska | 950 g – 3-zonska Climatronic) | R1234yf (550 g / 850 g – kasniji modeli)"
+        },
+        "filters": {
+          "oil_filter_type": "Uložak filtera (Cartridge)",
+          "air_filter_type": "Panelni filter (345 x 136 x 70 mm – 2010–2015 | 292 x 177 x 70 mm – facelift 2015+)",
+          "cabin_filter_type": "Polen filter sa aktivnim ugljem / alergen filter (286 x 214 x 34 mm)",
+          "fuel_filter_type": "Uložak filtera u kućištu"
+        },
+        "battery": {
+          "type_key": "agm_or_efb",
+          "capacity_ah": "70–80 Ah AGM (BlueMotion Start-Stop – obavezno kodiranje putem VCDS/OBDeleven/ODIS)",
+          "cca_en": "760–800 A",
+          "dimensions_mm": "278 x 175 x 190 mm | 315 x 175 x 190 mm",
+          "polarity_key": "right_plus"
+        },
+        "bulbs": {
+          "headlight_type_key": "bixenon",
+          "low_beam": "Halogeni: H7 (55W) | Bi-Xenon AFS: D3S (35W)",
+          "high_beam": "Halogeni: H15 (15/55W – dugo + dnevno) | Bi-Xenon AFS: D3S (35W)",
+          "fog_light": "HB4 / 9006 (51W – 2010–2015) | H11 (55W – facelift 2015–2022)",
+          "front_turn": "PY21W (halogen) | PSY24W / LED (Bi-Xenon)",
+          "license_plate": "C5W (36 mm – 2010–2015) | Fabrički LED modul (facelift 2015–2022)"
+        },
+        "wheels": {
+          "bolt_pattern": "5x112",
+          "center_bore": "57.1 mm",
+          "lug_torque": "140 Nm (M14x1.5 – kuglasta glava šarafa R13; Sharan 2 koristi 140 Nm!)",
+          "rim_sizes": ["6.5Jx16 ET33 (svi Sharan 2 modeli imaju 312/314 mm prednje diskove i specifičan ET33!)", "7Jx17 ET39 (Sydney / Jarama)", "7.5Jx18 ET35 (Toulon / Marseille)"],
+          "tire_sizes": ["205/60 R16 (96H XL)", "215/60 R16 (99H XL – standard)", "225/50 R17 (98H XL)", "225/45 R18 (95W XL)"],
+          "tire_pressure_normal": "2.5 bar / 2.5 bar",
+          "tire_pressure_loaded": "2.8 bar / 3.2 bar (7 sjedišta / pun prtljag)"
+        },
+        "ignition_drivetrain": {
+          "glow_or_spark": "4x grijač 4.4V (Bosch 0 250 403 009 – sa senzorom pritiska na 3. cilindru kod Euro 6 motora)",
+          "flywheel_type": "Plivajući zamajac DMF (manuelni 6 brzina 02Q MQ350 i automatik DSG6 DQ250 / DSG7 DQ381)",
+          "transmission_oil": "Manuelni 6 brzina (02Q): 2.3 L (VW G 052 171) | Automatik DSG 6 brzina (mokro kvačilo DQ250 – do 2018.): 5.2–5.5 L (VW G 052 182 – zamjena svakih 60.000 km) | Automatik DSG 7 brzina (mokro kvačilo DQ381 – od 2018.): 6.0 L (VW G 055 529 – zamjena svakih 60.000 km) | Haldex Gen 4 / Gen 5 4MOTION spojnica (140/150 KS 4MOTION): 0.7 L (VW G 055 175 / G 060 175)"
+        },
+        "service_intervals": {
+          "oil_change_km": "15.000 km / 1 god. (LongLife fabrički 30.000 km)",
+          "timing_drive_key": "timing_belt",
+          "timing_interval": "210.000 km bez vremenskog ograničenja fabrički (u praksi preporuka zamjene na 150.000–180.000 km ili 8–10 godina zajedno sa vodenom pumpom)",
+          "wiper_front": "700 mm / 400 mm (Bosch Aerotwin A620S)",
+          "wiper_rear": "330 mm"
+        }
+      }
+    },
+    {
+      "name": "1.4 TSI (110 kW / 150 KS – EA111 & EA211)",
+      "slug": "1-4-tsi",
+      "engine_codes": ["CAVA / CNWB / CTHA (150 KS Twincharger – 2010–2015, EA111 lanac)", "CZDA / DJKA (150 KS Turbo – facelift 2015–2022, EA211 kaiš)"],
+      "fuel": "petrol",
+      "specs": {
+        "oil": {
+          "viscosity": "5W-30 / 0W-30 / 5W-40 (2010–2018) | 0W-20 (noviji DJKA sa GPF filterom čestica od 2019+)",
+          "oem_spec": "VW 504 00 / VW 502 00 (obavezan fiksni interval 8.000–10.000 km kod CAVA/CNWB/CTHA!) | VW 508 00 (0W-20 za DJKA sa GPF-om)",
+          "capacity_with_filter": "3.6 L (CAVA/CNWB/CTHA lanac) | 4.0 L (CZDA/DJKA kaiš)",
+          "drain_plug_torque": "30 Nm (M14x1.5)",
+          "coolant_spec": "VW TL 774-G / J / L (G12++ / G13 ljubičasti | G12evo rozi)",
+          "coolant_capacity": "8.8 L",
+          "ac_gas": "R134a (600 g | 950 g) | R1234yf (550 g / 850 g)"
+        },
+        "filters": {
+          "oil_filter_type": "Navojni filter (Spin-on)",
+          "air_filter_type": "Panelni filter",
+          "cabin_filter_type": "Polen filter sa aktivnim ugljem (286 x 214 x 34 mm)",
+          "fuel_filter_type": "Integrisan u rezervoaru (doživotni)"
+        },
+        "battery": {
+          "type_key": "agm_or_efb",
+          "capacity_ah": "68–70 Ah AGM (Start-Stop – obavezno kodiranje)",
+          "cca_en": "680–760 A",
+          "dimensions_mm": "278 x 175 x 190 mm",
+          "polarity_key": "right_plus"
+        },
+        "bulbs": {
+          "headlight_type_key": "halogen",
+          "low_beam": "Halogeni: H7 (55W) | Bi-Xenon AFS: D3S (35W)",
+          "high_beam": "Halogeni: H15 (15/55W) | Bi-Xenon AFS: D3S (35W)",
+          "fog_light": "HB4 / 9006 (51W – 2010–2015) | H11 (55W – facelift 2015+)",
+          "front_turn": "PY21W | PSY24W / LED",
+          "license_plate": "C5W | Fabrički LED modul (facelift)"
+        },
+        "wheels": {
+          "bolt_pattern": "5x112",
+          "center_bore": "57.1 mm",
+          "lug_torque": "140 Nm (M14x1.5)",
+          "rim_sizes": ["6.5Jx16 ET33 (minimum 16\" – 312/314 mm prednji diskovi)", "7Jx17 ET39", "7.5Jx18 ET35"],
+          "tire_sizes": ["205/60 R16 (96H XL)", "215/60 R16 (99H XL)", "225/50 R17 (98H XL)", "225/45 R18 (95W XL)"],
+          "tire_pressure_normal": "2.5 bar / 2.5 bar",
+          "tire_pressure_loaded": "2.8 bar / 3.2 bar (7 sjedišta)"
+        },
+        "ignition_drivetrain": {
+          "glow_or_spark": "4x iridijumska NGK SIZFR6B8EG (CAVA/CTHA Twincharger – stroga zamjena na 30.000–40.000 km!) | NGK PZKER7A8EGS / ILKER7A8EGS (CZDA/DJKA – 60.000 km)",
+          "flywheel_type": "Plivajući zamajac DMF (manuelni 6 brzina MQ250 / automatik DSG6 DQ250 za teška vozila!)",
+          "transmission_oil": "Manuelni 6 brzina (MQ250): 2.1 L (VW G 052 512) | Automatik DSG 6 brzina (mokro kvačilo DQ250 – Sharan koristi ojačani DQ250 umjesto suhog DQ200!): 5.5 L (VW G 052 182 – zamjena svakih 60.000 km)"
+        },
+        "service_intervals": {
+          "oil_change_km": "8.000–10.000 km / 1 god. (obavezna upotreba 98/100 oktana goriva kod CAVA/CNWB/CTHA Twincharger motora!)",
+          "timing_drive_key": "timing_chain",
+          "timing_interval": "Razvodni lanac EA111 – fabrički bez fiksnog intervala zamjene (CAVA/CNWB/CTHA 2010–2015) | Suhi zupčasti kaiš 210.000 km bez vremenskog ograničenja fabrički / u praksi preporuka zamjene na 150.000–180.000 km ili 10 godina (CZDA/DJKA 2015–2022)",
+          "wiper_front": "700 mm / 400 mm",
+          "wiper_rear": "330 mm"
+        }
+      }
+    },
+    {
+      "name": "2.0 TSI (147 kW / 200 KS & 162 kW / 220 KS)",
+      "slug": "2-0-tsi",
+      "engine_codes": ["CCZA (200 KS – 2010–2015, EA888 Gen 2)", "DEDA (220 KS – facelift 2015–2020, EA888 Gen 3)"],
+      "fuel": "petrol",
+      "specs": {
+        "oil": {
+          "viscosity": "5W-40 / 0W-40 / 5W-30 (CCZA) | 5W-30 / 0W-30 (DEDA)",
+          "oem_spec": "VW 502 00 (fiksni interval 8.000–10.000 km za CCZA) | VW 504 00 (0W-30 / 5W-30 za DEDA)",
+          "capacity_with_filter": "4.6 L (CCZA) | 5.7 L (DEDA)",
+          "drain_plug_torque": "30 Nm (M14x1.5 – plastični karter na DEDA: novi plastični čep na svakoj zamjeni!)",
+          "coolant_spec": "VW TL 774-G / J (G12++ / G13 ljubičasti)",
+          "coolant_capacity": "9.2 L",
+          "ac_gas": "R134a (600 g | 950 g) | R1234yf (550 g / 850 g)"
+        },
+        "filters": {
+          "oil_filter_type": "Navojni filter (CCZA) | Uložak filtera Cartridge (DEDA)",
+          "air_filter_type": "Panelni filter",
+          "cabin_filter_type": "Polen filter sa aktivnim ugljem (286 x 214 x 34 mm)",
+          "fuel_filter_type": "Integrisan u rezervoaru"
+        },
+        "battery": {
+          "type_key": "agm_or_efb",
+          "capacity_ah": "70–75 Ah AGM (Start-Stop – obavezno kodiranje)",
+          "cca_en": "720–760 A",
+          "dimensions_mm": "278 x 175 x 190 mm",
+          "polarity_key": "right_plus"
+        },
+        "bulbs": {
+          "headlight_type_key": "bixenon",
+          "low_beam": "Bi-Xenon AFS: D3S (35W) | Halogeni: H7 (55W)",
+          "high_beam": "Bi-Xenon AFS: D3S (35W) | Halogeni: H15 (15/55W)",
+          "fog_light": "HB4 / 9006 (51W) | H11 (55W – facelift)",
+          "front_turn": "PSY24W / LED | PY21W",
+          "license_plate": "Fabrički LED modul | C5W"
+        },
+        "wheels": {
+          "bolt_pattern": "5x112",
+          "center_bore": "57.1 mm",
+          "lug_torque": "140 Nm (M14x1.5)",
+          "rim_sizes": ["6.5Jx16 ET33 (minimum 16\" – 314 mm prednji diskovi)", "7Jx17 ET39", "7.5Jx18 ET35"],
+          "tire_sizes": ["215/60 R16 (99H XL)", "225/50 R17 (98H XL)", "225/45 R18 (95W XL)"],
+          "tire_pressure_normal": "2.5 bar / 2.5 bar",
+          "tire_pressure_loaded": "2.8 bar / 3.2 bar (7 sjedišta)"
+        },
+        "ignition_drivetrain": {
+          "glow_or_spark": "4x iridijumska svjećica NGK PFR7S8EG (CCZA) / NGK PLFER7A8EG (DEDA) – zamjena na 40.000–60.000 km",
+          "flywheel_type": "Plivajući zamajac DMF (automatik DSG6 DQ250)",
+          "transmission_oil": "Automatik DSG 6 brzina (mokro kvačilo DQ250): 5.2–5.5 L (VW G 052 182 – zamjena svakih 60.000 km)"
+        },
+        "service_intervals": {
+          "oil_change_km": "8.000–10.000 km / 1 god.",
+          "timing_drive_key": "timing_chain",
+          "timing_interval": "Razvodni lanac EA888 Gen 2 / Gen 3 – fabrički bez fiksnog intervala zamjene (lifetime; na CCZA 2010–2012 obavezna provjera revizije zatezača lanca)",
+          "wiper_front": "700 mm / 400 mm",
+          "wiper_rear": "330 mm"
+        }
+      }
+    }
+  ]
+}

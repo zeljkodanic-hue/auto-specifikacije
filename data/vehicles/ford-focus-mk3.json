@@ -1,0 +1,304 @@
+{
+  "brand": "Ford",
+  "brand_slug": "ford",
+  "model": "Focus Mk3 (DYB)",
+  "model_slug": "focus-mk3",
+  "years": "2011–2018",
+  "engines": [
+    {
+      "name": "1.5 TDCi & 1.6 TDCi (70–88 kW / 95–120 KS)",
+      "slug": "1-5-1-6-tdci",
+      "engine_codes": ["T3DA", "T3DB", "T1DA", "T1DB", "NGDA", "XXDA", "XXDB", "XWDA", "XWDB"],
+      "fuel": "diesel",
+      "specs": {
+        "oil": {
+          "viscosity": "5W-30 (1.6 TDCi) | 0W-30 (1.5 TDCi Euro 6)",
+          "oem_spec": "Ford WSS-M2C913-C / WSS-M2C913-D (1.6 TDCi) | Ford WSS-M2C950-A (1.5 TDCi)",
+          "capacity_with_filter": "3.85 L",
+          "drain_plug_torque": "25 Nm (M10x1.25)",
+          "coolant_spec": "Ford WSS-M97B44-D (Narandžasti / crveni OAT)",
+          "coolant_capacity": "7.3 L",
+          "ac_gas": "R134a (530 g – 2011–2016) | R1234yf (500 g – 2017–2018)"
+        },
+        "filters": {
+          "oil_filter_type": "Uložak filtera (Cartridge)",
+          "air_filter_type": "Cilindrični uložak (160 x 210 mm)",
+          "cabin_filter_type": "Polen filter sa aktivnim ugljem (260 x 202 x 35 mm)",
+          "fuel_filter_type": "Uložak filtera u kućištu sa grijačem (1.6 TDCi) | Kompletni filter (1.5 TDCi)"
+        },
+        "battery": {
+          "type_key": "agm_or_efb",
+          "capacity_ah": "70–75 Ah EFB (Start-Stop modeli — nisko kućište visine 175 mm!)",
+          "cca_en": "680–730 A",
+          "dimensions_mm": "278 x 175 x 175 mm (strogo visina 175 mm zbog poklopca kutije akumulatora)",
+          "polarity_key": "right_plus"
+        },
+        "bulbs": {
+          "headlight_type_key": "halogen",
+          "low_beam": "Halogeni farovi: H7 (55W) | Bi-Xenon: D3S (35W) | Facelift (2015–2018) Halogeni: H7 (55W)",
+          "high_beam": "Halogeni: H1 (55W – pre-facelift) / H15 (15/55W – facelift) | Bi-Xenon: D3S + H1",
+          "fog_light": "H11 (55W) – 2011–2014 | H8 (35W) – facelift 2015–2018",
+          "front_turn": "PY21W (pre-facelift) | WY21W / PY21W (facelift)",
+          "license_plate": "W5W"
+        },
+        "wheels": {
+          "bolt_pattern": "5x108",
+          "center_bore": "63.4 mm",
+          "lug_torque": "135 Nm (M12x1.5)",
+          "rim_sizes": ["6.5Jx16 ET50", "7Jx16 ET50", "7Jx17 ET50", "8Jx18 ET55"],
+          "tire_sizes": ["205/55 R16", "215/55 R16", "215/50 R17", "235/40 R18"],
+          "tire_pressure_normal": "2.3 bar / 2.1 bar",
+          "tire_pressure_loaded": "2.6 bar / 2.8 bar"
+        },
+        "ignition_drivetrain": {
+          "glow_or_spark": "4x grijač 4.4V (Beru GE121A / Bosch 0 250 404 001)",
+          "flywheel_type": "Plivajući zamajac DMF (manuelni 6 brzina B6 / automatik PowerShift 6DCT450 kod 1.5 TDCi)",
+          "transmission_oil": "Manuelni 6 brzina (B6): 1.75 L (Ford WSS-M2C200-D2 75W FE) | Automatik PowerShift (6DCT450): 6.5–7.0 L (Ford WSS-M2C936-A)"
+        },
+        "service_intervals": {
+          "oil_change_km": "15.000 km / 1 god. (fabrički 20.000 km)",
+          "timing_drive_key": "timing_belt",
+          "timing_interval": "180.000 km ili 10 godina (preporuka 140.000–160.000 km)",
+          "wiper_front": "700 mm / 700 mm (suprotni rad brisača – Bosch Aerotwin A640S)",
+          "wiper_rear": "300 mm (Hatchback) | 350 mm (Turnier karavan)"
+        }
+      }
+    },
+    {
+      "name": "2.0 TDCi & 2.0 TDCi ST (85–136 kW / 115–185 KS)",
+      "slug": "2-0-tdci",
+      "engine_codes": ["TYDA", "UFDB", "UKDB", "T7DB", "T8DA (ST 185 KS)"],
+      "fuel": "diesel",
+      "specs": {
+        "oil": {
+          "viscosity": "5W-30 (Euro 5) | 0W-30 (Euro 6 150/185 KS)",
+          "oem_spec": "Ford WSS-M2C913-C / D (115/140/163 KS) | Ford WSS-M2C950-A (150/185 KS)",
+          "capacity_with_filter": "5.5 L (Euro 5) | 6.1 L (Euro 6 150/185 KS)",
+          "drain_plug_torque": "34 Nm (M14x1.25)",
+          "coolant_spec": "Ford WSS-M97B44-D (Narandžasti / crveni OAT)",
+          "coolant_capacity": "8.5 L",
+          "ac_gas": "R134a (530 g) | R1234yf (500 g – 2017+)"
+        },
+        "filters": {
+          "oil_filter_type": "Uložak filtera (Cartridge)",
+          "air_filter_type": "Cilindrični uložak (160 x 210 mm)",
+          "cabin_filter_type": "Polen filter sa aktivnim ugljem (260 x 202 x 35 mm)",
+          "fuel_filter_type": "Uložak filtera u kućištu"
+        },
+        "battery": {
+          "type_key": "agm_or_efb",
+          "capacity_ah": "75–80 Ah EFB / AGM (nisko kućište visine 175 mm!)",
+          "cca_en": "730–800 A",
+          "dimensions_mm": "315 x 175 x 175 mm (strogo visina 175 mm)",
+          "polarity_key": "right_plus"
+        },
+        "bulbs": {
+          "headlight_type_key": "bixenon",
+          "low_beam": "Halogeni: H7 (55W) | Bi-Xenon: D3S (35W)",
+          "high_beam": "Halogeni: H1 (55W) / H15 (facelift) | Bi-Xenon: D3S + H1",
+          "fog_light": "H11 (55W) – 2011–2014 | H8 (35W) – facelift 2015–2018",
+          "front_turn": "PY21W | WY21W",
+          "license_plate": "W5W"
+        },
+        "wheels": {
+          "bolt_pattern": "5x108",
+          "center_bore": "63.4 mm",
+          "lug_torque": "135 Nm (M12x1.5)",
+          "rim_sizes": ["6.5Jx16 ET50 (obični 2.0 TDCi)", "7Jx17 ET50 (minimum za 2.0 TDCi ST – 320/335 mm diskovi)", "8Jx18 ET55", "8Jx19 ET55"],
+          "tire_sizes": ["205/55 R16", "215/55 R16", "215/50 R17", "235/40 R18", "235/35 R19"],
+          "tire_pressure_normal": "2.4 bar / 2.2 bar",
+          "tire_pressure_loaded": "2.7 bar / 2.8 bar"
+        },
+        "ignition_drivetrain": {
+          "glow_or_spark": "4x grijač 4.4V",
+          "flywheel_type": "Plivajući zamajac DMF (manuelni 6 brzina MMT6 i automatik PowerShift 6DCT450)",
+          "transmission_oil": "Manuelni 6 brzina (MMT6): 1.75 L (WSS-M2C200-D2) | Automatik PowerShift (6DCT450 sa mokrim kvačilom): 6.5–7.0 L (WSS-M2C936-A – obavezna zamjena ulja i filtera svakih 60.000 km)"
+        },
+        "service_intervals": {
+          "oil_change_km": "15.000 km / 1 god. (fabrički 20.000–30.000 km)",
+          "timing_drive_key": "timing_belt",
+          "timing_interval": "180.000–200.000 km ili 10 godina",
+          "wiper_front": "700 mm / 700 mm",
+          "wiper_rear": "300 mm (Hatchback) | 350 mm (Turnier karavan)"
+        }
+      }
+    },
+    {
+      "name": "1.0 EcoBoost (74 kW / 100 KS & 92 kW / 125 KS)",
+      "slug": "1-0-ecoboost",
+      "engine_codes": ["M2DA", "M2DB", "M2DC", "M1DA", "M1DD"],
+      "fuel": "petrol",
+      "specs": {
+        "oil": {
+          "viscosity": "5W-20 (ISKLJUČIVO!)",
+          "oem_spec": "Ford WSS-M2C948-B (kritično – zupčasti kaiš radi u ulju, pogrešno ulje razgrađuje kaiš!)",
+          "capacity_with_filter": "4.1 L (sa zamjenom filtera) | 4.6 L (suho punjenje)",
+          "drain_plug_torque": "28 Nm (M12x1.75)",
+          "coolant_spec": "Ford WSS-M97B44-D (Narandžasti / crveni OAT)",
+          "coolant_capacity": "5.8 L",
+          "ac_gas": "R134a (530 g) | R1234yf (500 g – 2017+)"
+        },
+        "filters": {
+          "oil_filter_type": "Navojni filter (Spin-on)",
+          "air_filter_type": "Cilindrični uložak (160 x 210 mm)",
+          "cabin_filter_type": "Polen filter sa aktivnim ugljem (260 x 202 x 35 mm)",
+          "fuel_filter_type": "Integrisan u rezervoaru"
+        },
+        "battery": {
+          "type_key": "agm_or_efb",
+          "capacity_ah": "60–65 Ah EFB (Start-Stop — nisko kućište visine 175 mm!)",
+          "cca_en": "590–650 A",
+          "dimensions_mm": "242 x 175 x 175 mm | 278 x 175 x 175 mm (strogo visina 175 mm)",
+          "polarity_key": "right_plus"
+        },
+        "bulbs": {
+          "headlight_type_key": "halogen",
+          "low_beam": "Halogeni: H7 (55W) | Bi-Xenon: D3S (35W)",
+          "high_beam": "Halogeni: H1 (55W) / H15 (facelift) | Bi-Xenon: D3S + H1",
+          "fog_light": "H11 (55W) – 2012–2014 | H8 (35W) – facelift 2015–2018",
+          "front_turn": "PY21W | WY21W",
+          "license_plate": "W5W"
+        },
+        "wheels": {
+          "bolt_pattern": "5x108",
+          "center_bore": "63.4 mm",
+          "lug_torque": "135 Nm (M12x1.5)",
+          "rim_sizes": ["6.5Jx16 ET50", "7Jx16 ET50", "7Jx17 ET50", "8Jx18 ET55"],
+          "tire_sizes": ["205/55 R16", "215/55 R16", "215/50 R17", "235/40 R18"],
+          "tire_pressure_normal": "2.2 bar / 2.1 bar",
+          "tire_pressure_loaded": "2.5 bar / 2.7 bar"
+        },
+        "ignition_drivetrain": {
+          "glow_or_spark": "3x iridijumska svjećica NGK SILZNAR8C7H (zamjena na 40.000–60.000 km)",
+          "flywheel_type": "Plivajući zamajac DMF (manuelni 6 brzina B6) | Fiksni zamajac (manuelni 5 brzina IB5 kod 100 KS)",
+          "transmission_oil": "Manuelni 5 brzina (IB5): 2.1 L | Manuelni 6 brzina (B6): 1.75 L (Ford WSS-M2C200-D2)"
+        },
+        "service_intervals": {
+          "oil_change_km": "10.000–12.000 km / 1 god. (strogo poštovati interval zbog mokrog zupčastog kaiša)",
+          "timing_drive_key": "timing_belt",
+          "timing_interval": "200.000–240.000 km ili 10 godina fabrički (u praksi obavezna kontrola/zamjena na 120.000–150.000 km + čišćenje sita uljne pumpe)",
+          "wiper_front": "700 mm / 700 mm",
+          "wiper_rear": "300 mm (Hatchback) | 350 mm (Turnier karavan)"
+        }
+      }
+    },
+    {
+      "name": "1.6 Ti-VCT, 1.6 EcoBoost & 1.5 EcoBoost (63–134 kW / 85–182 KS)",
+      "slug": "1-6-ti-vct-1-5-1-6-ecoboost",
+      "engine_codes": ["XTDA", "IQDA", "IQDB", "PNDA", "JQDA", "JTDA", "M8DA (1.5 EB)", "M9DA (1.5 EB)"],
+      "fuel": "petrol",
+      "specs": {
+        "oil": {
+          "viscosity": "5W-30 (preporuka) | 5W-20 (EcoBoost)",
+          "oem_spec": "Ford WSS-M2C913-C / D (5W-30) | Ford WSS-M2C948-B (5W-20)",
+          "capacity_with_filter": "4.05 L (1.6 Ti-VCT i 1.5/1.6 EcoBoost)",
+          "drain_plug_torque": "28 Nm (M12x1.75)",
+          "coolant_spec": "Ford WSS-M97B44-D (Narandžasti / crveni OAT)",
+          "coolant_capacity": "6.3 L",
+          "ac_gas": "R134a (530 g) | R1234yf (500 g – 2017+)"
+        },
+        "filters": {
+          "oil_filter_type": "Navojni filter (Spin-on)",
+          "air_filter_type": "Cilindrični uložak (160 x 210 mm)",
+          "cabin_filter_type": "Polen filter sa aktivnim ugljem (260 x 202 x 35 mm)",
+          "fuel_filter_type": "Integrisan u rezervoaru"
+        },
+        "battery": {
+          "type_key": "standard_lead",
+          "capacity_ah": "50–60 Ah (65 Ah EFB kod Start-Stop — nisko kućište visine 175 mm!)",
+          "cca_en": "500–650 A",
+          "dimensions_mm": "242 x 175 x 175 mm | 278 x 175 x 175 mm (strogo visina 175 mm)",
+          "polarity_key": "right_plus"
+        },
+        "bulbs": {
+          "headlight_type_key": "halogen",
+          "low_beam": "Halogeni: H7 (55W) | Bi-Xenon: D3S (35W)",
+          "high_beam": "Halogeni: H1 (55W) / H15 (facelift) | Bi-Xenon: D3S + H1",
+          "fog_light": "H11 (55W) – 2011–2014 | H8 (35W) – facelift 2015–2018",
+          "front_turn": "PY21W | WY21W",
+          "license_plate": "W5W"
+        },
+        "wheels": {
+          "bolt_pattern": "5x108",
+          "center_bore": "63.4 mm",
+          "lug_torque": "135 Nm (M12x1.5)",
+          "rim_sizes": ["6.5Jx16 ET50", "7Jx16 ET50", "7Jx17 ET50", "8Jx18 ET55"],
+          "tire_sizes": ["205/55 R16", "215/55 R16", "215/50 R17", "235/40 R18"],
+          "tire_pressure_normal": "2.2 bar / 2.1 bar",
+          "tire_pressure_loaded": "2.5 bar / 2.7 bar"
+        },
+        "ignition_drivetrain": {
+          "glow_or_spark": "4x bakarna/platinasta svjećica (1.6 Ti-VCT – 40.000 km) | 4x iridijumska svjećica NGK ILZTR6A8G (1.5/1.6 EcoBoost – 60.000 km)",
+          "flywheel_type": "Fiksni zamajac (1.6 Ti-VCT manuelni 5 brzina) | Plivajući zamajac DMF (1.5/1.6 EcoBoost manuelni 6 brzina)",
+          "transmission_oil": "Manuelni 5 brzina (IB5): 2.1 L | Manuelni 6 brzina (B6): 1.75 L | Automatik PowerShift (6DCT250 suho kvačilo kod 1.6 Ti-VCT): 1.7 L | Automatik 6F35 (1.5 EcoBoost): ~8.5 L Mercon LV"
+        },
+        "service_intervals": {
+          "oil_change_km": "15.000 km / 1 god. (1.6 Ti-VCT) | 10.000–15.000 km / 1 god. (EcoBoost)",
+          "timing_drive_key": "timing_belt",
+          "timing_interval": "160.000–200.000 km ili 8–10 godina (suhi zupčasti kaiš)",
+          "wiper_front": "700 mm / 700 mm",
+          "wiper_rear": "300 mm (Hatchback) | 350 mm (Turnier karavan)"
+        }
+      }
+    },
+    {
+      "name": "2.0 EcoBoost ST & 2.3 EcoBoost RS (184 kW / 250 KS & 257 kW / 350 KS)",
+      "slug": "2-0-st-2-3-rs",
+      "engine_codes": ["R9DA (ST 250 KS)", "YVDA (RS 350 KS)"],
+      "fuel": "petrol",
+      "specs": {
+        "oil": {
+          "viscosity": "5W-30 (ST 250 KS) | 0W-40 (RS 350 KS – ISKLJUČIVO!)",
+          "oem_spec": "Ford WSS-M2C913-C / D (ST) | Ford WSS-M2C937-A (RS)",
+          "capacity_with_filter": "5.4 L (ST) | 5.4 L (RS)",
+          "drain_plug_torque": "28 Nm (M12x1.75)",
+          "coolant_spec": "Ford WSS-M97B44-D (Narandžasti / crveni OAT)",
+          "coolant_capacity": "7.5–8.5 L",
+          "ac_gas": "R134a (530 g) | R1234yf (500 g)"
+        },
+        "filters": {
+          "oil_filter_type": "Navojni filter (Spin-on)",
+          "air_filter_type": "Sportski cilindrični filter",
+          "cabin_filter_type": "Polen filter sa aktivnim ugljem (260 x 202 x 35 mm)",
+          "fuel_filter_type": "Integrisan u rezervoaru"
+        },
+        "battery": {
+          "type_key": "agm_or_efb",
+          "capacity_ah": "65–75 Ah EFB / AGM (visina 175 mm)",
+          "cca_en": "650–730 A",
+          "dimensions_mm": "278 x 175 x 175 mm",
+          "polarity_key": "right_plus"
+        },
+        "bulbs": {
+          "headlight_type_key": "bixenon",
+          "low_beam": "Bi-Xenon: D3S (35W) | Halogeni (osnovni ST): H7 (55W)",
+          "high_beam": "Bi-Xenon: D3S + H1 | Halogeni: H1 / H15",
+          "fog_light": "H11 (55W) – pre-facelift | H8 (35W) – facelift",
+          "front_turn": "PY21W | WY21W",
+          "license_plate": "W5W / LED"
+        },
+        "wheels": {
+          "bolt_pattern": "5x108",
+          "center_bore": "63.4 mm",
+          "lug_torque": "135 Nm (M12x1.5)",
+          "rim_sizes": ["7Jx17 ET50 (minimum za ST – 320/335 mm diskovi)", "8Jx18 ET55 (minimum za RS – 350 mm Brembo diskovi)", "8Jx19 ET55 (ST) / 8Jx19 ET50 (RS)"],
+          "tire_sizes": ["215/50 R17 (zimski set ST)", "235/40 R18", "235/35 R19"],
+          "tire_pressure_normal": "2.4 bar / 2.2 bar (ST) | 2.8 bar / 2.6 bar (RS)",
+          "tire_pressure_loaded": "2.7 bar / 2.8 bar (ST) | 3.0 bar / 2.8 bar (RS)"
+        },
+        "ignition_drivetrain": {
+          "glow_or_spark": "4x iridijumska svjećica NGK LTR6AI-9 / ILTR6G8G (zamjena na 40.000–50.000 km)",
+          "flywheel_type": "Plivajući zamajac DMF (manuelni 6 brzina MMT6)",
+          "transmission_oil": "Manuelni 6 brzina (MMT6): 1.75 L (WSS-M2C200-D2) | Zadnji diferencijal / RDU (RS AWD): 0.7 L (WSS-M2C942-A) + PTU 0.5 L"
+        },
+        "service_intervals": {
+          "oil_change_km": "10.000 km / 1 god.",
+          "timing_drive_key": "timing_chain",
+          "timing_interval": "Razvodni lanac",
+          "wiper_front": "700 mm / 700 mm",
+          "wiper_rear": "300 mm (Hatchback) | 350 mm (Turnier karavan)"
+        }
+      }
+    }
+  ]
+}

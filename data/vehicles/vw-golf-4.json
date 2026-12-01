@@ -1,0 +1,422 @@
+{
+  "brand": "Volkswagen",
+  "brand_slug": "vw",
+  "model": "Golf 4 (1J1 / 1J5)",
+  "model_slug": "golf-4",
+  "years": "1997–2006",
+  "engines": [
+    {
+      "name": "1.9 SDI (50 kW / 68 KS)",
+      "slug": "1-9-sdi",
+      "engine_codes": ["AGP", "AQM"],
+      "fuel": "diesel",
+      "specs": {
+        "oil": {
+          "viscosity": "10W-40 / 5W-40",
+          "oem_spec": "VW 505 00",
+          "capacity_with_filter": "4.5 L",
+          "drain_plug_torque": "30 Nm (M14x1.5)",
+          "coolant_spec": "VW TL 774-D / F (G12 / G12+ crveno-rozi)",
+          "coolant_capacity": "6.0 L",
+          "ac_gas": "R134a (750–800 g)"
+        },
+        "filters": {
+          "oil_filter_type": "Uložak filtera (Cartridge)",
+          "air_filter_type": "Panelni filter (364 x 185 x 50 mm)",
+          "cabin_filter_type": "Polen filter (280 x 206 x 30 mm)",
+          "fuel_filter_type": "Metalni navojni/uložak filter sa nepovratnim ventilom"
+        },
+        "battery": {
+          "type_key": "standard_lead",
+          "capacity_ah": "70–74 Ah",
+          "cca_en": "640–680 A",
+          "dimensions_mm": "278 x 175 x 190 mm",
+          "polarity_key": "right_plus"
+        },
+        "bulbs": {
+          "headlight_type_key": "halogen",
+          "low_beam": "H7 (55W)",
+          "high_beam": "H1 (55W)",
+          "fog_light": "H3 (55W – integrisana u glavnom faru)",
+          "front_turn": "PY21W (ili H21W kod modela sa integrisanom maglenkom)",
+          "license_plate": "C5W (36 mm)"
+        },
+        "wheels": {
+          "bolt_pattern": "5x100 (PAŽNJA: Golf 4 ima 5x100, za razliku od Golfa 5/6/7 koji imaju 5x112!)",
+          "center_bore": "57.1 mm",
+          "lug_torque": "120 Nm (M14x1.5 – kuglasta glava šarafa R13)",
+          "rim_sizes": ["6Jx14 ET38", "6Jx15 ET38", "6.5Jx16 ET42", "7Jx17 ET38"],
+          "tire_sizes": ["175/80 R14", "195/65 R15", "205/55 R16", "225/45 R17"],
+          "tire_pressure_normal": "2.0 bar / 1.9 bar",
+          "tire_pressure_loaded": "2.4 bar / 2.6 bar"
+        },
+        "ignition_drivetrain": {
+          "glow_or_spark": "4x grijač 11V (Bosch 0 250 202 022 / Beru GN855)",
+          "flywheel_type": "Fiksni zamajac SMF (manuelni 5 brzina 02K DUU/DUW)",
+          "transmission_oil": "Manuelni 5 brzina (02K): 1.9 L (75W-90 GL-4 – VW G 060 726)"
+        },
+        "service_intervals": {
+          "oil_change_km": "10.000–15.000 km / 1 god.",
+          "timing_drive_key": "timing_belt",
+          "timing_interval": "90.000–120.000 km ili 6 godina (sa vodenom pumpom)",
+          "wiper_front": "530 mm / 475 mm",
+          "wiper_rear": "330 mm (Hatchback) | 380 mm (Variant)"
+        }
+      }
+    },
+    {
+      "name": "1.9 TDI VP37 (66 kW / 90 KS & 81 kW / 110 KS)",
+      "slug": "1-9-tdi-vp",
+      "engine_codes": ["AGR", "ALH (90 KS)", "AHF", "ASV (110 KS)"],
+      "fuel": "diesel",
+      "specs": {
+        "oil": {
+          "viscosity": "5W-40 / 10W-40",
+          "oem_spec": "VW 505 00 (obični turbo dizel sa rotacionom pumpom)",
+          "capacity_with_filter": "4.5 L",
+          "drain_plug_torque": "30 Nm (M14x1.5)",
+          "coolant_spec": "VW TL 774-D / F (G12 / G12+ crveno-rozi)",
+          "coolant_capacity": "6.0 L",
+          "ac_gas": "R134a (750–800 g)"
+        },
+        "filters": {
+          "oil_filter_type": "Uložak filtera (Cartridge)",
+          "air_filter_type": "Panelni filter (364 x 185 x 50 mm)",
+          "cabin_filter_type": "Polen filter (280 x 206 x 30 mm)",
+          "fuel_filter_type": "Metalni filter sa nepovratnim ventilom"
+        },
+        "battery": {
+          "type_key": "standard_lead",
+          "capacity_ah": "70–74 Ah",
+          "cca_en": "640–680 A",
+          "dimensions_mm": "278 x 175 x 190 mm",
+          "polarity_key": "right_plus"
+        },
+        "bulbs": {
+          "headlight_type_key": "halogen",
+          "low_beam": "H7 (55W) | Xenon (opcija): D2S (35W)",
+          "high_beam": "H1 (55W)",
+          "fog_light": "H3 (55W)",
+          "front_turn": "PY21W / H21W",
+          "license_plate": "C5W (36 mm)"
+        },
+        "wheels": {
+          "bolt_pattern": "5x100",
+          "center_bore": "57.1 mm",
+          "lug_torque": "120 Nm (M14x1.5)",
+          "rim_sizes": ["6Jx15 ET38", "6.5Jx16 ET42", "7Jx17 ET38"],
+          "tire_sizes": ["195/65 R15", "205/55 R16", "225/45 R17"],
+          "tire_pressure_normal": "2.1 bar / 2.0 bar",
+          "tire_pressure_loaded": "2.4 bar / 2.7 bar"
+        },
+        "ignition_drivetrain": {
+          "glow_or_spark": "4x grijač 11V (Bosch 0 250 202 022 / Beru GN855)",
+          "flywheel_type": "Plivajući zamajac DMF (manuelni 5 brzina 02J)",
+          "transmission_oil": "Manuelni 5 brzina (02J): 2.0 L (75W-90 GL-4 – VW G 060 726) | Automatik 4 brzine (01M): ~5.3 L (VW G 052 162)"
+        },
+        "service_intervals": {
+          "oil_change_km": "10.000–15.000 km / 1 god.",
+          "timing_drive_key": "timing_belt",
+          "timing_interval": "90.000 km (AGR/AHF) | 120.000 km (ALH/ASV) ili 6 godina (sa vodenom pumpom)",
+          "wiper_front": "530 mm / 475 mm",
+          "wiper_rear": "330 mm (Hatchback) | 380 mm (Variant)"
+        }
+      }
+    },
+    {
+      "name": "1.9 TDI PD Pumpa-Dizna (74–110 kW / 101–150 KS)",
+      "slug": "1-9-tdi-pd",
+      "engine_codes": ["ATD", "AXR (101 KS)", "AJM", "AUY (115 KS)", "ASZ (130 KS)", "ARL (GTI TDI 150 KS)"],
+      "fuel": "diesel",
+      "specs": {
+        "oil": {
+          "viscosity": "5W-40 / 5W-30 (ISKLJUČIVO ulje za Pumpa-Dizna sistem!)",
+          "oem_spec": "VW 505 01 (obavezno – obično VW 505 00 uništava bregastu osovinu i brizgaljke!) | VW 507 00",
+          "capacity_with_filter": "4.3 L (ATD/AXR/AJM/ASZ) | 4.5 L (ARL)",
+          "drain_plug_torque": "30 Nm (M14x1.5)",
+          "coolant_spec": "VW TL 774-D / F (G12 / G12+ crveno-rozi)",
+          "coolant_capacity": "6.0 L",
+          "ac_gas": "R134a (750–800 g)"
+        },
+        "filters": {
+          "oil_filter_type": "Uložak filtera (Cartridge)",
+          "air_filter_type": "Panelni filter (364 x 185 x 50 mm)",
+          "cabin_filter_type": "Polen filter sa aktivnim ugljem (280 x 206 x 30 mm)",
+          "fuel_filter_type": "Metalni filter sa nepovratnim ventilom"
+        },
+        "battery": {
+          "type_key": "standard_lead",
+          "capacity_ah": "74–80 Ah",
+          "cca_en": "680–740 A",
+          "dimensions_mm": "278 x 175 x 190 mm | 315 x 175 x 190 mm",
+          "polarity_key": "right_plus"
+        },
+        "bulbs": {
+          "headlight_type_key": "halogen",
+          "low_beam": "H7 (55W) | Xenon (opcija): D2S (35W)",
+          "high_beam": "H1 (55W)",
+          "fog_light": "H3 (55W)",
+          "front_turn": "PY21W / H21W",
+          "license_plate": "C5W (36 mm)"
+        },
+        "wheels": {
+          "bolt_pattern": "5x100",
+          "center_bore": "57.1 mm",
+          "lug_torque": "120 Nm (M14x1.5)",
+          "rim_sizes": ["6Jx15 ET38 (samo 101/115 KS – 280 mm diskovi)", "6.5Jx16 ET42 (minimum za 130/150 KS – 288 mm diskovi!)", "7Jx17 ET38"],
+          "tire_sizes": ["195/65 R15", "205/55 R16", "225/45 R17"],
+          "tire_pressure_normal": "2.2 bar / 2.0 bar",
+          "tire_pressure_loaded": "2.5 bar / 2.8 bar"
+        },
+        "ignition_drivetrain": {
+          "glow_or_spark": "4x grijač 11V (Bosch 0 250 202 022 / Beru GN855)",
+          "flywheel_type": "Plivajući zamajac DMF (manuelni 5 brzina 02J kod 101 KS / manuelni 6 brzina 02M kod 115/130/150 KS)",
+          "transmission_oil": "Manuelni 5 brzina (02J): 2.0 L (75W-90 GL-4) | Manuelni 6 brzina (02M): 2.3 L (VW G 052 171) | Automatik Tiptronic 5 brzina (09A): ~7.0 L (VW G 052 990) | Haldex 4MOTION spojnica: 0.42 L"
+        },
+        "service_intervals": {
+          "oil_change_km": "10.000–12.000 km / 1 god. (stroga zamjena zbog bregaste osovine PD sistema)",
+          "timing_drive_key": "timing_belt",
+          "timing_interval": "90.000 km (AJM/AUY/ARL) | 120.000 km (ATD/AXR/ASZ) ili 6 godina",
+          "wiper_front": "530 mm / 475 mm",
+          "wiper_rear": "330 mm (Hatchback) | 380 mm (Variant)"
+        }
+      }
+    },
+    {
+      "name": "1.4 16V & 1.6 8V / 16V / FSI (55–81 kW / 75–110 KS)",
+      "slug": "1-4-1-6-benzin",
+      "engine_codes": ["AHW", "AKQ", "APE", "AXP", "BCA (1.4 16V 75 KS)", "AEH", "AKL", "AVU", "BFQ (1.6 8V 101/102 KS)", "AUS", "AZD", "BCB (1.6 16V 105 KS)", "BAD (1.6 FSI 110 KS)"],
+      "fuel": "petrol",
+      "specs": {
+        "oil": {
+          "viscosity": "5W-40 / 10W-40 / 5W-30",
+          "oem_spec": "VW 502 00 (preporuka 5W-40 za starije 1.4/1.6) | VW 504 00 (1.6 FSI)",
+          "capacity_with_filter": "3.2 L (1.4 16V & 1.6 16V) | 4.5 L (1.6 8V AEH/AKL/BFQ) | 3.4 L (1.6 FSI)",
+          "drain_plug_torque": "30 Nm (M14x1.5)",
+          "coolant_spec": "VW TL 774-D / F (G12 / G12+ crveno-rozi)",
+          "coolant_capacity": "5.0–6.0 L",
+          "ac_gas": "R134a (750–800 g)"
+        },
+        "filters": {
+          "oil_filter_type": "Navojni filter (Spin-on)",
+          "air_filter_type": "Panelni filter (u poklopcu motora kod 1.4/1.6 16V ili bočno kućište kod 1.6 8V)",
+          "cabin_filter_type": "Polen filter (280 x 206 x 30 mm)",
+          "fuel_filter_type": "Linijski metalni filter ispod podnice kod zadnjeg desnog točka"
+        },
+        "battery": {
+          "type_key": "standard_lead",
+          "capacity_ah": "44–60 Ah",
+          "cca_en": "420–540 A",
+          "dimensions_mm": "207 x 175 x 190 mm | 242 x 175 x 190 mm",
+          "polarity_key": "right_plus"
+        },
+        "bulbs": {
+          "headlight_type_key": "halogen",
+          "low_beam": "H7 (55W)",
+          "high_beam": "H1 (55W)",
+          "fog_light": "H3 (55W)",
+          "front_turn": "PY21W / H21W",
+          "license_plate": "C5W (36 mm)"
+        },
+        "wheels": {
+          "bolt_pattern": "5x100",
+          "center_bore": "57.1 mm",
+          "lug_torque": "120 Nm (M14x1.5)",
+          "rim_sizes": ["6Jx14 ET38", "6Jx15 ET38", "6.5Jx16 ET42", "7Jx17 ET38"],
+          "tire_sizes": ["175/80 R14", "195/65 R15", "205/55 R16", "225/45 R17"],
+          "tire_pressure_normal": "2.0 bar / 1.9 bar",
+          "tire_pressure_loaded": "2.3 bar / 2.6 bar"
+        },
+        "ignition_drivetrain": {
+          "glow_or_spark": "4x svjećica NGK BKUR6ET-10 (1.4 16V / 1.6 8V – 60.000 km) | NGK PZFR6J-11 (1.6 16V BCB/AZD)",
+          "flywheel_type": "Fiksni zamajac SMF (manuelni 5 brzina 02K DUU/DUW/ERT)",
+          "transmission_oil": "Manuelni 5 brzina (02K): 1.9 L (75W-90 GL-4 – VW G 060 726; preporučeno provjeriti nivo i nitne diferencijala na 02K mjenjaču!) | Automatik 4 brzine (01M): ~5.3 L (VW G 052 162)"
+        },
+        "service_intervals": {
+          "oil_change_km": "10.000–15.000 km / 1 god.",
+          "timing_drive_key": "timing_belt",
+          "timing_interval": "90.000 km ili 6 godina (1.4/1.6 16V ima 2 zupčasta kaiša – glavni i mali kaiš između bregastih!)",
+          "wiper_front": "530 mm / 475 mm",
+          "wiper_rear": "330 mm (Hatchback) | 380 mm (Variant)"
+        }
+      }
+    },
+    {
+      "name": "1.8 20V & 2.0 8V Atmosferski (85 kW / 115 KS & 92 kW / 125 KS)",
+      "slug": "1-8-2-0-benzin",
+      "engine_codes": ["AGN (1.8 20V 125 KS)", "AQY", "APK", "AZH", "AZJ (2.0 8V 115 KS)"],
+      "fuel": "petrol",
+      "specs": {
+        "oil": {
+          "viscosity": "5W-40 / 10W-40 / 5W-30",
+          "oem_spec": "VW 502 00",
+          "capacity_with_filter": "4.5 L (1.8 20V) | 4.0 L (2.0 8V)",
+          "drain_plug_torque": "30 Nm (M14x1.5)",
+          "coolant_spec": "VW TL 774-D / F (G12 / G12+ crveno-rozi)",
+          "coolant_capacity": "6.0 L",
+          "ac_gas": "R134a (750–800 g)"
+        },
+        "filters": {
+          "oil_filter_type": "Navojni filter (Spin-on)",
+          "air_filter_type": "Panelni filter (364 x 185 x 50 mm)",
+          "cabin_filter_type": "Polen filter (280 x 206 x 30 mm)",
+          "fuel_filter_type": "Linijski metalni filter ispod podnice"
+        },
+        "battery": {
+          "type_key": "standard_lead",
+          "capacity_ah": "60–64 Ah",
+          "cca_en": "540–600 A",
+          "dimensions_mm": "242 x 175 x 190 mm",
+          "polarity_key": "right_plus"
+        },
+        "bulbs": {
+          "headlight_type_key": "halogen",
+          "low_beam": "H7 (55W)",
+          "high_beam": "H1 (55W)",
+          "fog_light": "H3 (55W)",
+          "front_turn": "PY21W / H21W",
+          "license_plate": "C5W (36 mm)"
+        },
+        "wheels": {
+          "bolt_pattern": "5x100",
+          "center_bore": "57.1 mm",
+          "lug_torque": "120 Nm (M14x1.5)",
+          "rim_sizes": ["6Jx15 ET38", "6.5Jx16 ET42", "7Jx17 ET38"],
+          "tire_sizes": ["195/65 R15", "205/55 R16", "225/45 R17"],
+          "tire_pressure_normal": "2.1 bar / 2.0 bar",
+          "tire_pressure_loaded": "2.4 bar / 2.7 bar"
+        },
+        "ignition_drivetrain": {
+          "glow_or_spark": "4x svjećica NGK BKUR6ET-10 (zamjena na 60.000 km)",
+          "flywheel_type": "Plivajući zamajac DMF (manuelni 5 brzina 02J)",
+          "transmission_oil": "Manuelni 5 brzina (02J): 2.0 L (75W-90 GL-4 – VW G 060 726) | Automatik 4 brzine (01M): ~5.3 L (VW G 052 162)"
+        },
+        "service_intervals": {
+          "oil_change_km": "10.000–15.000 km / 1 god.",
+          "timing_drive_key": "timing_belt",
+          "timing_interval": "120.000 km ili 6 godina (sa vodenom pumpom)",
+          "wiper_front": "530 mm / 475 mm",
+          "wiper_rear": "330 mm (Hatchback) | 380 mm (Variant)"
+        }
+      }
+    },
+    {
+      "name": "1.8 T GTI 20V Turbo (110 kW / 150 KS & 132 kW / 180 KS)",
+      "slug": "1-8-t-gti",
+      "engine_codes": ["AGU", "ARZ", "AUM (150 KS)", "AUQ (180 KS – 25 Jahre GTI)"],
+      "fuel": "petrol",
+      "specs": {
+        "oil": {
+          "viscosity": "5W-40 / 0W-40 (ISKLJUČIVO puna sintetika!)",
+          "oem_spec": "VW 502 00",
+          "capacity_with_filter": "4.5 L",
+          "drain_plug_torque": "30 Nm (M14x1.5)",
+          "coolant_spec": "VW TL 774-D / F (G12 / G12+ crveno-rozi)",
+          "coolant_capacity": "6.0 L",
+          "ac_gas": "R134a (750–800 g)"
+        },
+        "filters": {
+          "oil_filter_type": "Navojni filter (Spin-on – preporuka veći filter 06A 115 561 B zbog hlađenja ulja)",
+          "air_filter_type": "Panelni filter (364 x 185 x 50 mm)",
+          "cabin_filter_type": "Polen filter sa aktivnim ugljem (280 x 206 x 30 mm)",
+          "fuel_filter_type": "Linijski metalni filter ispod podnice"
+        },
+        "battery": {
+          "type_key": "standard_lead",
+          "capacity_ah": "60–70 Ah",
+          "cca_en": "540–640 A",
+          "dimensions_mm": "242 x 175 x 190 mm | 278 x 175 x 190 mm",
+          "polarity_key": "right_plus"
+        },
+        "bulbs": {
+          "headlight_type_key": "halogen",
+          "low_beam": "H7 (55W) | Xenon (opcija): D2S (35W)",
+          "high_beam": "H1 (55W)",
+          "fog_light": "H3 (55W)",
+          "front_turn": "PY21W / H21W",
+          "license_plate": "C5W (36 mm)"
+        },
+        "wheels": {
+          "bolt_pattern": "5x100",
+          "center_bore": "57.1 mm",
+          "lug_torque": "120 Nm (M14x1.5)",
+          "rim_sizes": ["6.5Jx16 ET42 (minimum za 150/180 KS – 288 mm ili 312 mm diskovi!)", "7Jx17 ET38", "7.5Jx18 ET38 (25 Jahre GTI)"],
+          "tire_sizes": ["205/55 R16", "225/45 R17", "225/40 R18"],
+          "tire_pressure_normal": "2.2 bar / 2.0 bar",
+          "tire_pressure_loaded": "2.5 bar / 2.8 bar"
+        },
+        "ignition_drivetrain": {
+          "glow_or_spark": "4x platinasta svjećica NGK PFR6Q (zamjena na 40.000–50.000 km)",
+          "flywheel_type": "Plivajući zamajac DMF (manuelni 5 brzina 02J kod 150 KS / manuelni 6 brzina 02M kod 180 KS)",
+          "transmission_oil": "Manuelni 5 brzina (02J): 2.0 L (75W-90 GL-4) | Manuelni 6 brzina (02M): 2.3 L (VW G 052 171) | Automatik Tiptronic 5 brzina (09A): ~7.0 L"
+        },
+        "service_intervals": {
+          "oil_change_km": "8.000–10.000 km / 1 god. (1.8T je osjetljiv na stvaranje mulja i začepljenje sita uljne pumpe kod dugih intervala)",
+          "timing_drive_key": "timing_belt",
+          "timing_interval": "120.000 km ili 6 godina (preporuka 90.000 km sa metalnom vodenom pumpom)",
+          "wiper_front": "530 mm / 475 mm",
+          "wiper_rear": "330 mm (Hatchback) | 380 mm (Variant)"
+        }
+      }
+    },
+    {
+      "name": "2.3 V5 & 2.8 V6 / 3.2 R32 VR6 4MOTION (110–177 kW / 150–241 KS)",
+      "slug": "2-3-v5-2-8-v6-r32",
+      "engine_codes": ["AGZ (2.3 V5 150 KS)", "AQN (2.3 V5 20V 170 KS)", "AQP / AUE / BDE (2.8 V6 204 KS)", "BFH / BML (3.2 R32 241 KS)"],
+      "fuel": "petrol",
+      "specs": {
+        "oil": {
+          "viscosity": "5W-40 / 0W-40 (5W-30 za novije LongLife)",
+          "oem_spec": "VW 502 00 | VW 504 00",
+          "capacity_with_filter": "4.6 L (2.3 V5) | 5.5 L (2.8 V6 & 3.2 R32)",
+          "drain_plug_torque": "30 Nm (M14x1.5)",
+          "coolant_spec": "VW TL 774-D / F (G12 / G12+ crveno-rozi)",
+          "coolant_capacity": "8.0–9.0 L",
+          "ac_gas": "R134a (750–800 g)"
+        },
+        "filters": {
+          "oil_filter_type": "Uložak filtera (Cartridge)",
+          "air_filter_type": "Panelni filter (364 x 185 x 50 mm)",
+          "cabin_filter_type": "Polen filter sa aktivnim ugljem (280 x 206 x 30 mm)",
+          "fuel_filter_type": "Linijski metalni filter ispod podnice"
+        },
+        "battery": {
+          "type_key": "standard_lead",
+          "capacity_ah": "70–74 Ah",
+          "cca_en": "640–680 A",
+          "dimensions_mm": "278 x 175 x 190 mm",
+          "polarity_key": "right_plus"
+        },
+        "bulbs": {
+          "headlight_type_key": "bixenon",
+          "low_beam": "Xenon (standard na R32 / opcija na V6): D2S (35W) | Halogeni (V5): H7 (55W)",
+          "high_beam": "H1 (55W)",
+          "fog_light": "H3 (55W – V5/V6) | R32 branik nema maglenke u faru/braniku",
+          "front_turn": "PY21W / H21W",
+          "license_plate": "C5W (36 mm)"
+        },
+        "wheels": {
+          "bolt_pattern": "5x100",
+          "center_bore": "57.1 mm",
+          "lug_torque": "120 Nm (M14x1.5)",
+          "rim_sizes": ["6.5Jx16 ET42 (minimum za 2.3 V5 / 2.8 V6 – 312 mm diskovi)", "7Jx17 ET38 (apsolutni minimum za 3.2 R32 – 334 mm dvoklipni diskovi!)", "7.5Jx18 ET38 (R32 OZ Aristo)"],
+          "tire_sizes": ["205/55 R16", "225/45 R17", "225/40 R18"],
+          "tire_pressure_normal": "2.3 bar / 2.1 bar (R32: 2.5 / 2.3 bar)",
+          "tire_pressure_loaded": "2.6 bar / 2.9 bar"
+        },
+        "ignition_drivetrain": {
+          "glow_or_spark": "5x / 6x platinasta svjećica NGK BKR5EKUP (V5) / IZKR7B (2.8 V6 & 3.2 R32 – zamjena na 60.000 km)",
+          "flywheel_type": "Plivajući zamajac DMF (manuelni 5 brzina 02J kod V5 / manuelni 6 brzina 02M kod V6 i R32 / prvi DSG6 DQ250 kod R32)",
+          "transmission_oil": "Manuelni 6 brzina (02M): 2.6 L (VW G 052 171) | DSG 6 brzina R32 (DQ250): 5.5 L (VW G 052 182) | Haldex Gen 1 4MOTION spojnica: 0.42 L (VW G 052 175 – zamjena svakih 30.000 km + filter na 60.000 km)"
+        },
+        "service_intervals": {
+          "oil_change_km": "10.000–12.000 km / 1 god.",
+          "timing_drive_key": "timing_chain",
+          "timing_interval": "Dvostruki razvodni lanac VR5 / VR6 (sa strane mjenjača – kontrola istegnutosti lanca dijagnostikom u blokovima 208/209 oko 180.000 km)",
+          "wiper_front": "530 mm / 475 mm",
+          "wiper_rear": "330 mm (Hatchback) | 380 mm (Variant)"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,422 @@
+{
+  "brand": "Citroën",
+  "brand_slug": "citroen",
+  "model": "C5 (X7)",
+  "model_slug": "c5-x7",
+  "years": "2008–2017",
+  "engines": [
+    {
+      "name": "1.6 HDi / e-HDi (80 kW / 109 KS, 82 kW / 112 KS & 84 kW / 114 KS)",
+      "slug": "1-6-hdi",
+      "engine_codes": ["9HZ (DV6TED4)", "9HL (DV6C)", "9HR (DV6C)"],
+      "fuel": "diesel",
+      "specs": {
+        "oil": {
+          "viscosity": "5W-30 / 0W-30",
+          "oem_spec": "PSA B71 2290 (5W-30) | PSA B71 2312 (0W-30)",
+          "capacity_with_filter": "3.75 L (9HZ 16V) | 3.85 L (9HR / 9HL 8V)",
+          "drain_plug_torque": "25 Nm (M10x1.25)",
+          "coolant_spec": "PSA B71 5110 (Plavo-zeleni G33)",
+          "coolant_capacity": "7.5 L",
+          "ac_gas": "R134a (625 g)"
+        },
+        "filters": {
+          "oil_filter_type": "Uložak filtera (Cartridge)",
+          "air_filter_type": "Panelni filter (324 x 154 x 66 mm)",
+          "cabin_filter_type": "Polen filter sa aktivnim ugljem (287 x 215 x 34 mm)",
+          "fuel_filter_type": "Kompletni uložak sa kućištem (9HZ) | Uložak sa grijačem (9HR / 9HL)"
+        },
+        "battery": {
+          "type_key": "agm_or_efb",
+          "capacity_ah": "70–75 Ah standardni (bez Start-Stop) | 70 Ah AGM (e-HDi Start-Stop)",
+          "cca_en": "680–760 A",
+          "dimensions_mm": "278 x 175 x 190 mm",
+          "polarity_key": "right_plus"
+        },
+        "bulbs": {
+          "headlight_type_key": "halogen",
+          "low_beam": "Halogeni farovi: H7 (55W) | Bi-Xenon (Exclusive): D1S (35W)",
+          "high_beam": "Halogeni: H1 (55W) | Bi-Xenon: D1S + H1 (pomoćno dugo)",
+          "fog_light": "H8 (35W) | Statika osvjetljenja krivine u faru: HP19W / H7",
+          "front_turn": "HP24W (dnevno svjetlo) + PY21W (žmigavac)",
+          "license_plate": "W5W"
+        },
+        "wheels": {
+          "bolt_pattern": "5x108",
+          "center_bore": "65.1 mm",
+          "lug_torque": "100 Nm (M12x1.25)",
+          "rim_sizes": ["7Jx16 ET32", "7Jx17 ET32", "8Jx18 ET33"],
+          "tire_sizes": ["225/60 R16", "225/55 R17", "245/45 R18"],
+          "tire_pressure_normal": "2.4 bar / 2.2 bar",
+          "tire_pressure_loaded": "2.7 bar / 2.8 bar"
+        },
+        "ignition_drivetrain": {
+          "glow_or_spark": "4x grijač 11V (stariji 9HZ 16V) | 4x grijač 4.4V (noviji 9HR/9HL 8V)",
+          "flywheel_type": "Plivajući zamajac DMF (standardno) | Set za konverziju na fiksni zamajac dostupan na tržištu",
+          "transmission_oil": "Manuelni 5 brzina (BE4R): 1.9 L | Robotizovani 6 brzina EGS6 (MCP): 2.1 L (75W-80 GL-4)"
+        },
+        "service_intervals": {
+          "oil_change_km": "15.000 km / 1 god. (fabrički 20.000 km)",
+          "timing_drive_key": "timing_belt",
+          "timing_interval": "180.000 km ili 10 godina (preporuka 140.000–160.000 km)",
+          "wiper_front": "700 mm / 550 mm (suprotni rad brisača)",
+          "wiper_rear": "300 mm (Tourer karavan)"
+        }
+      }
+    },
+    {
+      "name": "2.0 HDi / BlueHDi (100 kW / 136 KS, 103 kW / 140 KS, 110 kW / 150 KS, 120 kW / 163 KS & 133 kW / 180 KS)",
+      "slug": "2-0-hdi",
+      "engine_codes": ["RHR (DW10BTED4)", "RHF (DW10BTED4)", "RHH (DW10CTED4)", "AHX (DW10FD)", "AHW (DW10FC)"],
+      "fuel": "diesel",
+      "specs": {
+        "oil": {
+          "viscosity": "5W-30 (Euro 4/5) | 0W-30 (Euro 5/6 BlueHDi)",
+          "oem_spec": "PSA B71 2290 (RHR/RHF/RHH) | PSA B71 2312 (BlueHDi AHX/AHW)",
+          "capacity_with_filter": "5.25 L (RHR/RHF) | 5.5 L (RHH 163 KS) | 6.1 L (BlueHDi 150/180 KS)",
+          "drain_plug_torque": "34 Nm (M14x1.25)",
+          "coolant_spec": "PSA B71 5110 (Plavo-zeleni G33)",
+          "coolant_capacity": "8.5 L",
+          "ac_gas": "R134a (625 g)"
+        },
+        "filters": {
+          "oil_filter_type": "Uložak filtera (Cartridge)",
+          "air_filter_type": "Panelni filter",
+          "cabin_filter_type": "Polen filter sa aktivnim ugljem (287 x 215 x 34 mm)",
+          "fuel_filter_type": "Uložak filtera u kućištu"
+        },
+        "battery": {
+          "type_key": "agm_or_efb",
+          "capacity_ah": "75–80 Ah (bez Start-Stop) | 80 Ah AGM (sa Start-Stop)",
+          "cca_en": "760–800 A",
+          "dimensions_mm": "315 x 175 x 190 mm",
+          "polarity_key": "right_plus"
+        },
+        "bulbs": {
+          "headlight_type_key": "bixenon",
+          "low_beam": "Halogeni farovi: H7 (55W) | Bi-Xenon (Exclusive): D1S (35W)",
+          "high_beam": "Halogeni: H1 (55W) | Bi-Xenon: D1S + H1",
+          "fog_light": "H8 (35W) | Osvjetljenje krivine u faru: HP19W / H7",
+          "front_turn": "HP24W (dnevno svjetlo) + PY21W (žmigavac)",
+          "license_plate": "W5W"
+        },
+        "wheels": {
+          "bolt_pattern": "5x108",
+          "center_bore": "65.1 mm",
+          "lug_torque": "100 Nm (M12x1.25)",
+          "rim_sizes": ["7Jx16 ET32 (samo 136/140 KS – 304 mm disk)", "7Jx17 ET32 (minimum za 150/163/180 KS – 330 mm disk)", "8Jx18 ET33", "8Jx19 ET33"],
+          "tire_sizes": ["225/60 R16", "225/55 R17", "245/45 R18", "245/40 R19"],
+          "tire_pressure_normal": "2.4 bar / 2.2 bar",
+          "tire_pressure_loaded": "2.7 bar / 2.9 bar"
+        },
+        "ignition_drivetrain": {
+          "glow_or_spark": "4x grijač 11V (RHR/RHF) | 4x grijač 4.4V (RHH / BlueHDi)",
+          "flywheel_type": "Plivajući zamajac DMF (manuelni 6 brzina) | Konverter obrtnog momenta (Aisin AM6 6-brzinski automatik)",
+          "transmission_oil": "Manuelni 6 brzina (ML6C): 1.9–2.2 L (75W-80) | Automatik Aisin AM6: ~7.0 L (JWS 3309 za Euro 4 / AW-1 za Euro 5 i 6)"
+        },
+        "service_intervals": {
+          "oil_change_km": "15.000 km / 1 god. (fabrički 30.000 km)",
+          "timing_drive_key": "timing_belt",
+          "timing_interval": "180.000 km ili 10 godina (RHH / BlueHDi: do 180.000–240.000 km – preporuka 160.000 km)",
+          "wiper_front": "700 mm / 550 mm",
+          "wiper_rear": "300 mm (Tourer karavan)"
+        }
+      }
+    },
+    {
+      "name": "2.2 HDi Bi-Turbo (125 kW / 170 KS & 150 kW / 204 KS)",
+      "slug": "2-2-hdi",
+      "engine_codes": ["4HT (DW12BTED4)", "4HL (DW12C)"],
+      "fuel": "diesel",
+      "specs": {
+        "oil": {
+          "viscosity": "5W-30 / 0W-30",
+          "oem_spec": "PSA B71 2290 | PSA B71 2312",
+          "capacity_with_filter": "5.25 L (4HT 170 KS) | 5.75 L (4HL 204 KS)",
+          "drain_plug_torque": "34 Nm (M14x1.25)",
+          "coolant_spec": "PSA B71 5110 (Plavo-zeleni G33)",
+          "coolant_capacity": "9.5 L",
+          "ac_gas": "R134a (625 g)"
+        },
+        "filters": {
+          "oil_filter_type": "Uložak filtera (Cartridge)",
+          "air_filter_type": "Panelni filter",
+          "cabin_filter_type": "Polen filter sa aktivnim ugljem (287 x 215 x 34 mm)",
+          "fuel_filter_type": "Uložak filtera u kućištu"
+        },
+        "battery": {
+          "type_key": "agm_or_efb",
+          "capacity_ah": "80–85 Ah (AGM kod novijih godišta)",
+          "cca_en": "800 A",
+          "dimensions_mm": "315 x 175 x 190 mm",
+          "polarity_key": "right_plus"
+        },
+        "bulbs": {
+          "headlight_type_key": "bixenon",
+          "low_beam": "Bi-Xenon (Exclusive): D1S (35W) | Halogeni: H7 (55W)",
+          "high_beam": "Bi-Xenon: D1S + H1 | Halogeni: H1 (55W)",
+          "fog_light": "H8 (35W) | Osvjetljenje krivine u faru: HP19W / H7",
+          "front_turn": "HP24W (dnevno) + PY21W (žmigavac)",
+          "license_plate": "W5W"
+        },
+        "wheels": {
+          "bolt_pattern": "5x108",
+          "center_bore": "65.1 mm",
+          "lug_torque": "100 Nm (M12x1.25)",
+          "rim_sizes": ["7Jx17 ET32 (minimum – 330/340 mm kočioni diskovi)", "8Jx18 ET33", "8Jx19 ET33"],
+          "tire_sizes": ["225/55 R17", "245/45 R18", "245/40 R19"],
+          "tire_pressure_normal": "2.5 bar / 2.2 bar",
+          "tire_pressure_loaded": "2.8 bar / 2.9 bar"
+        },
+        "ignition_drivetrain": {
+          "glow_or_spark": "4x grijač 11V (4HT) | 4x grijač 4.4V (4HL)",
+          "flywheel_type": "Plivajući zamajac DMF (manuelni 6 brzina – 170 KS) | Konverter obrtnog momenta (Aisin AM6 automatik – 204 KS)",
+          "transmission_oil": "Manuelni 6 brzina (ML6C): 2.2 L (75W-80) | Automatik Aisin AM6: ~7.0 L (JWS 3309 / AW-1)"
+        },
+        "service_intervals": {
+          "oil_change_km": "15.000 km / 1 god. (fabrički 30.000 km)",
+          "timing_drive_key": "timing_belt",
+          "timing_interval": "180.000 km ili 10 godina (preporuka 150.000 km)",
+          "wiper_front": "700 mm / 550 mm",
+          "wiper_rear": "300 mm (Tourer karavan)"
+        }
+      }
+    },
+    {
+      "name": "2.7 HDi V6 & 3.0 HDi V6 (150 kW / 204 KS & 177 kW / 241 KS)",
+      "slug": "2-7-3-0-hdi-v6",
+      "engine_codes": ["UHZ (DT17TED4)", "X8Z (DT20C)"],
+      "fuel": "diesel",
+      "specs": {
+        "oil": {
+          "viscosity": "5W-30 / 0W-30",
+          "oem_spec": "PSA B71 2290",
+          "capacity_with_filter": "5.75 L (2.7 V6) | 5.6 L (3.0 V6)",
+          "drain_plug_torque": "34 Nm",
+          "coolant_spec": "PSA B71 5110 (Plavo-zeleni G33)",
+          "coolant_capacity": "11.5 L",
+          "ac_gas": "R134a (625 g)"
+        },
+        "filters": {
+          "oil_filter_type": "Uložak filtera (Cartridge)",
+          "air_filter_type": "Panelni filter (veće kućište za V6)",
+          "cabin_filter_type": "Polen filter sa aktivnim ugljem (287 x 215 x 34 mm)",
+          "fuel_filter_type": "Uložak filtera u kućištu"
+        },
+        "battery": {
+          "type_key": "agm_or_efb",
+          "capacity_ah": "95 Ah (smješten u prtljažniku sa lijeve strane)",
+          "cca_en": "850 A",
+          "dimensions_mm": "353 x 175 x 190 mm",
+          "polarity_key": "right_plus"
+        },
+        "bulbs": {
+          "headlight_type_key": "bixenon",
+          "low_beam": "Bi-Xenon AFS (Exclusive): D1S (35W)",
+          "high_beam": "Bi-Xenon: D1S + H1",
+          "fog_light": "H8 (35W) | Osvjetljenje krivine: HP19W / H7",
+          "front_turn": "HP24W + PY21W",
+          "license_plate": "W5W"
+        },
+        "wheels": {
+          "bolt_pattern": "5x108",
+          "center_bore": "65.1 mm",
+          "lug_torque": "100 Nm (M12x1.25)",
+          "rim_sizes": ["7Jx17 ET32 (minimum – 340 mm prednji diskovi)", "8Jx18 ET33", "8Jx19 ET33"],
+          "tire_sizes": ["225/55 R17", "245/45 R18", "245/40 R19"],
+          "tire_pressure_normal": "2.6 bar / 2.2 bar",
+          "tire_pressure_loaded": "2.9 bar / 2.9 bar"
+        },
+        "ignition_drivetrain": {
+          "glow_or_spark": "6x grijač 11V (2.7 V6) | 6x grijač 7V (3.0 V6)",
+          "flywheel_type": "Konverter obrtnog momenta (isključivo Aisin AM6 6-brzinski automatik)",
+          "transmission_oil": "Automatik Aisin AM6: ~7.0 L ukupno (djelimična zamjena ~3.5–4.0 L, JWS 3309 / AW-1)"
+        },
+        "service_intervals": {
+          "oil_change_km": "10.000–15.000 km / 1 god. (strogo skratiti interval zbog podmazivanja radilice na V6)",
+          "timing_drive_key": "timing_belt",
+          "timing_interval": "180.000–240.000 km ili 10 godina (zupčasti kaiš naprijed + kaiš pumpe visokog pritiska nazad)",
+          "wiper_front": "700 mm / 550 mm",
+          "wiper_rear": "300 mm (Tourer karavan)"
+        }
+      }
+    },
+    {
+      "name": "1.6 VTi & 1.6 THP (88 kW / 120 KS & 115 kW / 156 KS)",
+      "slug": "1-6-vti-thp",
+      "engine_codes": ["5FS (EP6C – VTi)", "5FV (EP6CDT – THP)"],
+      "fuel": "petrol",
+      "specs": {
+        "oil": {
+          "viscosity": "0W-30 / 5W-30",
+          "oem_spec": "PSA B71 2312 (0W-30) | PSA B71 2290 (5W-30)",
+          "capacity_with_filter": "4.25 L",
+          "drain_plug_torque": "30 Nm",
+          "coolant_spec": "PSA B71 5110 (Plavo-zeleni G33)",
+          "coolant_capacity": "6.5 L",
+          "ac_gas": "R134a (625 g)"
+        },
+        "filters": {
+          "oil_filter_type": "Uložak filtera (Cartridge)",
+          "air_filter_type": "Panelni filter",
+          "cabin_filter_type": "Polen filter sa aktivnim ugljem (287 x 215 x 34 mm)",
+          "fuel_filter_type": "Integrisan u pumpi goriva (doživotni)"
+        },
+        "battery": {
+          "type_key": "standard_lead",
+          "capacity_ah": "60–65 Ah (70 Ah EFB kod e-VTi Start-Stop)",
+          "cca_en": "600–680 A",
+          "dimensions_mm": "242 x 175 x 190 mm | 278 x 175 x 190 mm",
+          "polarity_key": "right_plus"
+        },
+        "bulbs": {
+          "headlight_type_key": "halogen",
+          "low_beam": "Halogeni: H7 (55W) | Bi-Xenon: D1S (35W)",
+          "high_beam": "Halogeni: H1 (55W) | Bi-Xenon: D1S + H1",
+          "fog_light": "H8 (35W)",
+          "front_turn": "HP24W + PY21W",
+          "license_plate": "W5W"
+        },
+        "wheels": {
+          "bolt_pattern": "5x108",
+          "center_bore": "65.1 mm",
+          "lug_torque": "100 Nm (M12x1.25)",
+          "rim_sizes": ["7Jx16 ET32", "7Jx17 ET32", "8Jx18 ET33"],
+          "tire_sizes": ["225/60 R16", "225/55 R17", "245/45 R18"],
+          "tire_pressure_normal": "2.3 bar / 2.2 bar",
+          "tire_pressure_loaded": "2.6 bar / 2.8 bar"
+        },
+        "ignition_drivetrain": {
+          "glow_or_spark": "4x iridijumska svjećica NGK PLZKBR7B8DG (THP) / LZKAR7A (VTi) – zamjena na 40.000–60.000 km",
+          "flywheel_type": "Fiksni zamajac (1.6 VTi) | Plivajući zamajac DMF (1.6 THP manuelni 6 brzina)",
+          "transmission_oil": "Manuelni 5/6 brzina: 1.9–2.1 L (75W-80) | Robotizovani EGS6 (VTi): 2.1 L | Automatik AM6 (THP): ~7.0 L"
+        },
+        "service_intervals": {
+          "oil_change_km": "10.000–15.000 km / 1 god. (THP motor osjetljiv na kvalitet ulja i razvodni lanac)",
+          "timing_drive_key": "timing_chain",
+          "timing_interval": "Razvodni lanac (preporučena kontrola zatezača i istegnutosti lanca svakih 80.000–100.000 km kod THP)",
+          "wiper_front": "700 mm / 550 mm",
+          "wiper_rear": "300 mm (Tourer karavan)"
+        }
+      }
+    },
+    {
+      "name": "1.8 16V & 2.0 16V (92 kW / 125 KS & 103 kW / 140 KS)",
+      "slug": "1-8-2-0-16v",
+      "engine_codes": ["6FY (EW7A)", "RFJ (EW10A)"],
+      "fuel": "petrol",
+      "specs": {
+        "oil": {
+          "viscosity": "5W-40 / 5W-30",
+          "oem_spec": "PSA B71 2296 (5W-40) | PSA B71 2290 (5W-30)",
+          "capacity_with_filter": "4.25 L (1.8 16V) | 5.0 L (2.0 16V)",
+          "drain_plug_torque": "34 Nm",
+          "coolant_spec": "PSA B71 5110 (Plavo-zeleni G33)",
+          "coolant_capacity": "7.5 L",
+          "ac_gas": "R134a (625 g)"
+        },
+        "filters": {
+          "oil_filter_type": "Uložak filtera (Cartridge)",
+          "air_filter_type": "Panelni filter",
+          "cabin_filter_type": "Polen filter sa aktivnim ugljem (287 x 215 x 34 mm)",
+          "fuel_filter_type": "Integrisan u pumpi goriva"
+        },
+        "battery": {
+          "type_key": "standard_lead",
+          "capacity_ah": "60–65 Ah",
+          "cca_en": "540–640 A",
+          "dimensions_mm": "242 x 175 x 190 mm",
+          "polarity_key": "right_plus"
+        },
+        "bulbs": {
+          "headlight_type_key": "halogen",
+          "low_beam": "Halogeni: H7 (55W) | Bi-Xenon: D1S (35W)",
+          "high_beam": "Halogeni: H1 (55W) | Bi-Xenon: D1S + H1",
+          "fog_light": "H8 (35W)",
+          "front_turn": "HP24W + PY21W",
+          "license_plate": "W5W"
+        },
+        "wheels": {
+          "bolt_pattern": "5x108",
+          "center_bore": "65.1 mm",
+          "lug_torque": "100 Nm (M12x1.25)",
+          "rim_sizes": ["7Jx16 ET32", "7Jx17 ET32", "8Jx18 ET33"],
+          "tire_sizes": ["225/60 R16", "225/55 R17", "245/45 R18"],
+          "tire_pressure_normal": "2.3 bar / 2.2 bar",
+          "tire_pressure_loaded": "2.6 bar / 2.8 bar"
+        },
+        "ignition_drivetrain": {
+          "glow_or_spark": "4x svjećica Bosch FR8SE0 / NGK LFR5B (zamjena na 60.000 km)",
+          "flywheel_type": "Fiksni zamajac SMF (manuelni 5 brzina) | Konverter obrtnog momenta (AL4 4-brzinski automatik)",
+          "transmission_oil": "Manuelni 5 brzina (BE4R): 1.9 L (75W-80) | Automatik AL4: ~6.0 L (djelimična zamjena ~3.0 L, Esso LT 71141)"
+        },
+        "service_intervals": {
+          "oil_change_km": "15.000 km / 1 god.",
+          "timing_drive_key": "timing_belt",
+          "timing_interval": "120.000–150.000 km ili 10 godina",
+          "wiper_front": "700 mm / 550 mm",
+          "wiper_rear": "300 mm (Tourer karavan)"
+        }
+      }
+    },
+    {
+      "name": "3.0 V6 24V (155 kW / 211 KS)",
+      "slug": "3-0-v6-24v",
+      "engine_codes": ["XFU (ES9A)"],
+      "fuel": "petrol",
+      "specs": {
+        "oil": {
+          "viscosity": "5W-40 / 0W-40",
+          "oem_spec": "PSA B71 2296",
+          "capacity_with_filter": "5.25 L",
+          "drain_plug_torque": "34 Nm",
+          "coolant_spec": "PSA B71 5110 (Plavo-zeleni G33)",
+          "coolant_capacity": "10.5 L",
+          "ac_gas": "R134a (625 g)"
+        },
+        "filters": {
+          "oil_filter_type": "Navojni filter (Spin-on)",
+          "air_filter_type": "Panelni filter",
+          "cabin_filter_type": "Polen filter sa aktivnim ugljem (287 x 215 x 34 mm)",
+          "fuel_filter_type": "Integrisan u pumpi goriva"
+        },
+        "battery": {
+          "type_key": "standard_lead",
+          "capacity_ah": "75–80 Ah (u prtljažniku)",
+          "cca_en": "720–760 A",
+          "dimensions_mm": "315 x 175 x 190 mm",
+          "polarity_key": "right_plus"
+        },
+        "bulbs": {
+          "headlight_type_key": "bixenon",
+          "low_beam": "Bi-Xenon AFS: D1S (35W)",
+          "high_beam": "Bi-Xenon: D1S + H1",
+          "fog_light": "H8 (35W)",
+          "front_turn": "HP24W + PY21W",
+          "license_plate": "W5W"
+        },
+        "wheels": {
+          "bolt_pattern": "5x108",
+          "center_bore": "65.1 mm",
+          "lug_torque": "100 Nm (M12x1.25)",
+          "rim_sizes": ["7Jx17 ET32 (minimum – 330 mm diskovi)", "8Jx18 ET33", "8Jx19 ET33"],
+          "tire_sizes": ["225/55 R17", "245/45 R18", "245/40 R19"],
+          "tire_pressure_normal": "2.5 bar / 2.2 bar",
+          "tire_pressure_loaded": "2.8 bar / 2.9 bar"
+        },
+        "ignition_drivetrain": {
+          "glow_or_spark": "6x platinasta svjećica Bosch FR8SPP332 (zamjena na 60.000–90.000 km)",
+          "flywheel_type": "Konverter obrtnog momenta (isključivo Aisin AM6 6-brzinski automatik)",
+          "transmission_oil": "Automatik Aisin AM6: ~7.0 L (JWS 3309)"
+        },
+        "service_intervals": {
+          "oil_change_km": "15.000 km / 1 god.",
+          "timing_drive_key": "timing_belt",
+          "timing_interval": "120.000 km ili 10 godina",
+          "wiper_front": "700 mm / 550 mm",
+          "wiper_rear": "300 mm (Tourer karavan)"
+        }
+      }
+    }
+  ]
+}

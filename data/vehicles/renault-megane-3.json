@@ -1,0 +1,363 @@
+{
+  "brand": "Renault",
+  "brand_slug": "renault",
+  "model": "Mégane III (BZ / KZ)",
+  "model_slug": "megane-3",
+  "years": "2008–2016",
+  "engines": [
+    {
+      "name": "1.5 dCi (63–81 kW / 86–110 KS)",
+      "slug": "1-5-dci",
+      "engine_codes": ["K9K 830 / 832 (bez DPF – RN0710)", "K9K 834 / 836 / 837 / 846 / 636 (sa DPF – RN0720)"],
+      "fuel": "diesel",
+      "specs": {
+        "oil": {
+          "viscosity": "5W-30 (sa DPF) | 5W-40 (stariji 86/106 KS bez DPF)",
+          "oem_spec": "Renault RN0720 (Low SAPS za DPF) | Renault RN0710 (bez DPF)",
+          "capacity_with_filter": "4.4 L (K9K 830/832/836) | 4.8 L (Energy K9K 636 Start-Stop)",
+          "drain_plug_torque": "20 Nm (M16x1.5 – četvrtasti ključ 8 mm)",
+          "coolant_spec": "Renault Glaceol RX Type D (Fluorescentno žuto-zeleni)",
+          "coolant_capacity": "6.2 L",
+          "ac_gas": "R134a (480 g)"
+        },
+        "filters": {
+          "oil_filter_type": "Navojni filter (Spin-on)",
+          "air_filter_type": "Panelni filter (244 x 191 x 57 mm)",
+          "cabin_filter_type": "Polen filter sa aktivnim ugljem (262 x 182 x 35 mm)",
+          "fuel_filter_type": "Kompletni filter u kućištu (sa ili bez grijača i senzora vode)"
+        },
+        "battery": {
+          "type_key": "agm_or_efb",
+          "capacity_ah": "70 Ah standardni (bez Start-Stop) | 70 Ah EFB / AGM (Energy Start-Stop)",
+          "cca_en": "640–760 A",
+          "dimensions_mm": "278 x 175 x 190 mm",
+          "polarity_key": "right_plus"
+        },
+        "bulbs": {
+          "headlight_type_key": "halogen",
+          "low_beam": "Halogeni farovi: H7 (55W) | Bi-Xenon: D1S (35W)",
+          "high_beam": "Halogeni: H7 (55W) | Bi-Xenon: D1S (35W)",
+          "fog_light": "H11 (55W)",
+          "front_turn": "PY21W (žmigavac) + P21W (dnevno svjetlo u faru kod Phase 1)",
+          "license_plate": "W5W"
+        },
+        "wheels": {
+          "bolt_pattern": "5x114.3",
+          "center_bore": "66.1 mm",
+          "lug_torque": "110 Nm (M12x1.5)",
+          "rim_sizes": ["6.5Jx15 ET43 (samo 86/90/95 KS – 280 mm prednji diskovi)", "6.5Jx16 ET47", "7Jx17 ET49", "7.5Jx18 ET49"],
+          "tire_sizes": ["195/65 R15", "205/55 R16", "205/50 R17", "225/45 R17", "225/40 R18"],
+          "tire_pressure_normal": "2.3 bar / 2.1 bar",
+          "tire_pressure_loaded": "2.6 bar / 2.4 bar"
+        },
+        "ignition_drivetrain": {
+          "glow_or_spark": "4x grijač 4.4V (Beru GE110 – noviji 90/95/110 KS) | 4x grijač 11V (stariji 86/106 KS)",
+          "flywheel_type": "Fiksni zamajac (86/90/95 KS manuelni 5 brzina JR5) | Plivajući zamajac DMF (106/110 KS manuelni 6 brzina TL4 i automatik EDC DC4)",
+          "transmission_oil": "Manuelni 5 brzina (JR5): 2.5 L | Manuelni 6 brzina (TL4): 2.1 L (Elf Tranself NFJ 75W-80) | Automatik EDC 6 brzina (suho dvostruko kvačilo DC4): 1.7–1.8 L (Renault DW5)"
+        },
+        "service_intervals": {
+          "oil_change_km": "12.000–15.000 km / 1 god. (fabrički 30.000 km – skratiti zbog letećih ležajeva radilice na ranijim K9K)",
+          "timing_drive_key": "timing_belt",
+          "timing_interval": "150.000–160.000 km ili 6 godina (preporuka 120.000 km)",
+          "wiper_front": "600 mm / 400 mm (Bosch Aerotwin A115S)",
+          "wiper_rear": "350 mm (Hatchback) | 300 mm (Grandtour karavan)"
+        }
+      }
+    },
+    {
+      "name": "1.6 dCi Energy (96 kW / 130 KS)",
+      "slug": "1-6-dci",
+      "engine_codes": ["R9M 402", "R9M 404"],
+      "fuel": "diesel",
+      "specs": {
+        "oil": {
+          "viscosity": "5W-30 / 0W-30",
+          "oem_spec": "Renault RN0720 (Low SAPS za DPF)",
+          "capacity_with_filter": "5.5 L",
+          "drain_plug_torque": "20 Nm (M16x1.5)",
+          "coolant_spec": "Renault Glaceol RX Type D (Žuto-zeleni)",
+          "coolant_capacity": "7.2 L",
+          "ac_gas": "R134a (480 g)"
+        },
+        "filters": {
+          "oil_filter_type": "Uložak filtera (Cartridge)",
+          "air_filter_type": "Panelni filter (244 x 191 x 57 mm)",
+          "cabin_filter_type": "Polen filter sa aktivnim ugljem (262 x 182 x 35 mm)",
+          "fuel_filter_type": "Uložak filtera u kućištu"
+        },
+        "battery": {
+          "type_key": "agm_or_efb",
+          "capacity_ah": "70–80 Ah EFB / AGM (Start-Stop)",
+          "cca_en": "720–800 A",
+          "dimensions_mm": "278 x 175 x 190 mm | 315 x 175 x 190 mm",
+          "polarity_key": "right_plus"
+        },
+        "bulbs": {
+          "headlight_type_key": "halogen",
+          "low_beam": "Halogeni: H7 (55W) | Bi-Xenon: D1S (35W)",
+          "high_beam": "Halogeni: H7 (55W) | Bi-Xenon: D1S (35W)",
+          "fog_light": "H11 (55W)",
+          "front_turn": "PY21W",
+          "license_plate": "W5W"
+        },
+        "wheels": {
+          "bolt_pattern": "5x114.3",
+          "center_bore": "66.1 mm",
+          "lug_torque": "110 Nm (M12x1.5)",
+          "rim_sizes": ["6.5Jx16 ET47", "7Jx17 ET49", "7.5Jx18 ET49"],
+          "tire_sizes": ["205/55 R16", "205/50 R17", "225/45 R17", "225/40 R18"],
+          "tire_pressure_normal": "2.4 bar / 2.1 bar",
+          "tire_pressure_loaded": "2.7 bar / 2.4 bar"
+        },
+        "ignition_drivetrain": {
+          "glow_or_spark": "4x keramički grijač 4.4V (NGK CZ301)",
+          "flywheel_type": "Plivajući zamajac DMF (manuelni 6 brzina ND4)",
+          "transmission_oil": "Manuelni 6 brzina (ND4): 1.9 L (Elf Tranself NFJ 75W-80)"
+        },
+        "service_intervals": {
+          "oil_change_km": "15.000 km / 1 god. (fabrički 30.000 km)",
+          "timing_drive_key": "timing_chain",
+          "timing_interval": "Razvodni lanac",
+          "wiper_front": "600 mm / 400 mm",
+          "wiper_rear": "350 mm (Hatchback) | 300 mm (Grandtour karavan)"
+        }
+      }
+    },
+    {
+      "name": "1.9 dCi & 2.0 dCi / GT (96–121 kW / 130–165 KS)",
+      "slug": "1-9-2-0-dci",
+      "engine_codes": ["F9Q 870 / 872 (1.9 dCi 130 KS)", "M9R 610 / 615 (2.0 dCi 150/160/165 KS)"],
+      "fuel": "diesel",
+      "specs": {
+        "oil": {
+          "viscosity": "5W-30 / 0W-30",
+          "oem_spec": "Renault RN0720 (Low SAPS za DPF)",
+          "capacity_with_filter": "4.6 L (1.9 dCi) | 7.4 L (2.0 dCi M9R)",
+          "drain_plug_torque": "20 Nm (M16x1.5)",
+          "coolant_spec": "Renault Glaceol RX Type D (Žuto-zeleni)",
+          "coolant_capacity": "7.5 L (1.9 dCi) | 8.2 L (2.0 dCi)",
+          "ac_gas": "R134a (480 g)"
+        },
+        "filters": {
+          "oil_filter_type": "Navojni filter (1.9 dCi) | Uložak filtera (2.0 dCi)",
+          "air_filter_type": "Panelni filter (244 x 191 x 57 mm)",
+          "cabin_filter_type": "Polen filter sa aktivnim ugljem (262 x 182 x 35 mm)",
+          "fuel_filter_type": "Uložak filtera (1.9 dCi) | Metalni filter sa senzorom vode (2.0 dCi)"
+        },
+        "battery": {
+          "type_key": "agm_or_efb",
+          "capacity_ah": "75–85 Ah",
+          "cca_en": "720–800 A",
+          "dimensions_mm": "278 x 175 x 190 mm | 315 x 175 x 190 mm",
+          "polarity_key": "right_plus"
+        },
+        "bulbs": {
+          "headlight_type_key": "bixenon",
+          "low_beam": "Halogeni: H7 (55W) | Bi-Xenon: D1S (35W)",
+          "high_beam": "Halogeni: H7 (55W) | Bi-Xenon: D1S (35W)",
+          "fog_light": "H11 (55W)",
+          "front_turn": "PY21W",
+          "license_plate": "W5W"
+        },
+        "wheels": {
+          "bolt_pattern": "5x114.3",
+          "center_bore": "66.1 mm",
+          "lug_torque": "110 Nm (M12x1.5)",
+          "rim_sizes": ["6.5Jx16 ET47 (1.9 dCi i obični 2.0 dCi)", "7Jx17 ET49 (minimum za 2.0 dCi GT – 320 mm diskovi!)", "7.5Jx18 ET49"],
+          "tire_sizes": ["205/55 R16", "205/50 R17", "225/45 R17", "225/40 R18"],
+          "tire_pressure_normal": "2.4 bar / 2.1 bar",
+          "tire_pressure_loaded": "2.7 bar / 2.4 bar"
+        },
+        "ignition_drivetrain": {
+          "glow_or_spark": "4x grijač 11V (1.9 dCi) | 4x keramički grijač 7V (2.0 dCi M9R)",
+          "flywheel_type": "Plivajući zamajac DMF (manuelni 6 brzina ND0 / PK4) | Konverter obrtnog momenta (automatik AJ0 kod 2.0 dCi 150 KS)",
+          "transmission_oil": "Manuelni 6 brzina (ND0 / PK4): 2.1–2.4 L (Elf Tranself NFP 75W-80) | Automatik 6 brzina (Jatco AJ0): ~7.5 L (Nissan Matic J / S)"
+        },
+        "service_intervals": {
+          "oil_change_km": "15.000 km / 1 god.",
+          "timing_drive_key": "timing_belt",
+          "timing_interval": "Zupčasti kaiš 120.000–150.000 km / 6 god. (1.9 dCi) | Razvodni lanac (2.0 dCi M9R)",
+          "wiper_front": "600 mm / 400 mm",
+          "wiper_rear": "350 mm (Hatchback) | 300 mm (Grandtour karavan)"
+        }
+      }
+    },
+    {
+      "name": "1.6 16V & 2.0 16V Atmosferski benzin / LPG (74–103 kW / 100–140 KS)",
+      "slug": "1-6-2-0-16v",
+      "engine_codes": ["K4M 848 (100 KS)", "K4M 858 (110 KS)", "K4M 866 (fabrički LPG / E85)", "M4R 711 / 713 (2.0 16V 140 KS)"],
+      "fuel": "petrol",
+      "specs": {
+        "oil": {
+          "viscosity": "5W-40 / 5W-30 / 0W-40",
+          "oem_spec": "Renault RN0710 | Renault RN0700",
+          "capacity_with_filter": "4.8 L (1.6 16V K4M) | 4.4 L (2.0 16V M4R)",
+          "drain_plug_torque": "20 Nm (M16x1.5)",
+          "coolant_spec": "Renault Glaceol RX Type D (Žuto-zeleni)",
+          "coolant_capacity": "6.0 L (1.6) | 7.2 L (2.0)",
+          "ac_gas": "R134a (480 g)"
+        },
+        "filters": {
+          "oil_filter_type": "Navojni filter (Spin-on)",
+          "air_filter_type": "Panelni filter (244 x 191 x 57 mm)",
+          "cabin_filter_type": "Polen filter sa aktivnim ugljem (262 x 182 x 35 mm)",
+          "fuel_filter_type": "Integrisan u pumpi goriva u rezervoaru"
+        },
+        "battery": {
+          "type_key": "standard_lead",
+          "capacity_ah": "50–60 Ah",
+          "cca_en": "480–540 A",
+          "dimensions_mm": "207 x 175 x 190 mm | 242 x 175 x 190 mm",
+          "polarity_key": "right_plus"
+        },
+        "bulbs": {
+          "headlight_type_key": "halogen",
+          "low_beam": "Halogeni: H7 (55W) | Bi-Xenon: D1S (35W)",
+          "high_beam": "Halogeni: H7 (55W) | Bi-Xenon: D1S (35W)",
+          "fog_light": "H11 (55W)",
+          "front_turn": "PY21W",
+          "license_plate": "W5W"
+        },
+        "wheels": {
+          "bolt_pattern": "5x114.3",
+          "center_bore": "66.1 mm",
+          "lug_torque": "110 Nm (M12x1.5)",
+          "rim_sizes": ["6.5Jx15 ET43", "6.5Jx16 ET47", "7Jx17 ET49", "7.5Jx18 ET49"],
+          "tire_sizes": ["195/65 R15", "205/55 R16", "205/50 R17", "225/45 R17", "225/40 R18"],
+          "tire_pressure_normal": "2.2 bar / 2.0 bar",
+          "tire_pressure_loaded": "2.5 bar / 2.3 bar"
+        },
+        "ignition_drivetrain": {
+          "glow_or_spark": "4x svjećica NGK BKR6EZ / Eyquem RFN58LZ (1.6 16V – 60.000 km; LPG 30.000 km) | 4x platinasta svjećica NGK PLZKAR6A-11 (2.0 M4R – 90.000 km)",
+          "flywheel_type": "Fiksni zamajac SMF (1.6 16V manuelni 5/6 brzina) | Plivajući zamajac DMF (2.0 16V manuelni 6 brzina)",
+          "transmission_oil": "Manuelni 5/6 brzina (JH3 / JR5 / TL4): 2.1–2.8 L (Elf Tranself NFJ 75W-80) | Automatik CVT (2.0 M4R): ~7.5 L (Nissan NS-2)"
+        },
+        "service_intervals": {
+          "oil_change_km": "15.000 km / 1 god.",
+          "timing_drive_key": "timing_belt",
+          "timing_interval": "Zupčasti kaiš 120.000 km / 6 god. (1.6 16V K4M) | Razvodni lanac (2.0 16V M4R)",
+          "wiper_front": "600 mm / 400 mm",
+          "wiper_rear": "350 mm (Hatchback) | 300 mm (Grandtour karavan)"
+        }
+      }
+    },
+    {
+      "name": "1.2 TCe & 1.4 TCe (85–97 kW / 115–132 KS)",
+      "slug": "1-2-1-4-tce",
+      "engine_codes": ["H5Ft 400 / 404 / 405 (1.2 TCe 115/130/132 KS)", "H4Jt 700 (1.4 TCe 130 KS)"],
+      "fuel": "petrol",
+      "specs": {
+        "oil": {
+          "viscosity": "5W-40 / 0W-40 / 5W-30",
+          "oem_spec": "Renault RN0710 (preporučeno 5W-40 za H5Ft zbog razrjeđivanja ulja benzinom)",
+          "capacity_with_filter": "4.6 L (1.2 TCe H5Ft) | 4.9 L (1.4 TCe H4Jt)",
+          "drain_plug_torque": "20 Nm (M16x1.5)",
+          "coolant_spec": "Renault Glaceol RX Type D (Žuto-zeleni)",
+          "coolant_capacity": "6.5 L",
+          "ac_gas": "R134a (480 g)"
+        },
+        "filters": {
+          "oil_filter_type": "Uložak filtera (1.2 TCe) | Navojni filter (1.4 TCe)",
+          "air_filter_type": "Panelni filter (244 x 191 x 57 mm)",
+          "cabin_filter_type": "Polen filter sa aktivnim ugljem (262 x 182 x 35 mm)",
+          "fuel_filter_type": "Integrisan u pumpi goriva u rezervoaru"
+        },
+        "battery": {
+          "type_key": "agm_or_efb",
+          "capacity_ah": "60–70 Ah EFB / AGM (1.2 TCe Start-Stop) | 60 Ah standardni (1.4 TCe)",
+          "cca_en": "600–720 A",
+          "dimensions_mm": "242 x 175 x 190 mm | 278 x 175 x 190 mm",
+          "polarity_key": "right_plus"
+        },
+        "bulbs": {
+          "headlight_type_key": "halogen",
+          "low_beam": "Halogeni: H7 (55W) | Bi-Xenon: D1S (35W)",
+          "high_beam": "Halogeni: H7 (55W) | Bi-Xenon: D1S (35W)",
+          "fog_light": "H11 (55W)",
+          "front_turn": "PY21W",
+          "license_plate": "W5W"
+        },
+        "wheels": {
+          "bolt_pattern": "5x114.3",
+          "center_bore": "66.1 mm",
+          "lug_torque": "110 Nm (M12x1.5)",
+          "rim_sizes": ["6.5Jx16 ET47", "7Jx17 ET49", "7.5Jx18 ET49"],
+          "tire_sizes": ["205/55 R16", "205/50 R17", "225/45 R17", "225/40 R18"],
+          "tire_pressure_normal": "2.2 bar / 2.0 bar",
+          "tire_pressure_loaded": "2.5 bar / 2.3 bar"
+        },
+        "ignition_drivetrain": {
+          "glow_or_spark": "4x iridijumska svjećica NGK ILKAR7J7G (1.2 TCe – 40.000–60.000 km) | NGK ILKAR7A7 (1.4 TCe)",
+          "flywheel_type": "Plivajući zamajac DMF (manuelni 6 brzina TL4 / automatik EDC DC4)",
+          "transmission_oil": "Manuelni 6 brzina (TL4): 2.1 L (Elf Tranself NFJ 75W-80) | Automatik EDC 6 brzina (DC4): 1.7–1.8 L (Renault DW5)"
+        },
+        "service_intervals": {
+          "oil_change_km": "10.000 km / 1 god. (1.2 TCe H5Ft zahtijeva strogo redovnu zamjenu ulja i kontrolu nivoa zbog lanca)",
+          "timing_drive_key": "timing_chain",
+          "timing_interval": "Razvodni lanac (preporučena kontrola zatezača lanca na 100.000–120.000 km kod 1.2 TCe H5Ft)",
+          "wiper_front": "600 mm / 400 mm",
+          "wiper_rear": "350 mm (Hatchback) | 300 mm (Grandtour karavan)"
+        }
+      }
+    },
+    {
+      "name": "2.0 TCe & 2.0 Turbo R.S. (132–202 kW / 180–275 KS)",
+      "slug": "2-0-tce-rs",
+      "engine_codes": ["F4Rt 870 / 872 (180/190 KS)", "F4Rt 800 (GT 220 KS)", "F4Rt 874 (R.S. 250 / 265 / 275 Trophy)"],
+      "fuel": "petrol",
+      "specs": {
+        "oil": {
+          "viscosity": "5W-40 / 0W-40 (ISKLJUČIVO!)",
+          "oem_spec": "Renault RN0710 (npr. Elf Evolution 900 SXR 5W-40)",
+          "capacity_with_filter": "5.4 L",
+          "drain_plug_torque": "20 Nm (M16x1.5)",
+          "coolant_spec": "Renault Glaceol RX Type D (Žuto-zeleni)",
+          "coolant_capacity": "7.5 L",
+          "ac_gas": "R134a (480 g)"
+        },
+        "filters": {
+          "oil_filter_type": "Navojni filter (Spin-on)",
+          "air_filter_type": "Panelni filter (sportski)",
+          "cabin_filter_type": "Polen filter sa aktivnim ugljem (262 x 182 x 35 mm)",
+          "fuel_filter_type": "Integrisan u pumpi goriva u rezervoaru"
+        },
+        "battery": {
+          "type_key": "standard_lead",
+          "capacity_ah": "60–70 Ah",
+          "cca_en": "600–720 A",
+          "dimensions_mm": "242 x 175 x 190 mm | 278 x 175 x 190 mm",
+          "polarity_key": "right_plus"
+        },
+        "bulbs": {
+          "headlight_type_key": "bixenon",
+          "low_beam": "Bi-Xenon: D1S (35W) | Halogeni: H7 (55W)",
+          "high_beam": "Bi-Xenon: D1S (35W) | Halogeni: H7 (55W)",
+          "fog_light": "H11 (55W – 180/220 KS) | LED dnevna svjetla (R.S. bez maglenki)",
+          "front_turn": "PY21W",
+          "license_plate": "W5W"
+        },
+        "wheels": {
+          "bolt_pattern": "5x114.3",
+          "center_bore": "66.1 mm",
+          "lug_torque": "130 Nm (R.S. koristi jači moment pritezanja M12x1.5!)",
+          "rim_sizes": ["7Jx17 ET49 (samo TCe 180/190/GT 220 – 320 mm diskovi)", "8.25Jx18 ET65 (apsolutni minimum za R.S. 250/265/275 – 340 mm Brembo diskovi!)", "8.25Jx19 ET65"],
+          "tire_sizes": ["205/50 R17", "225/45 R17", "225/40 R18", "235/40 R18 (R.S.)", "235/35 R19 (R.S.)"],
+          "tire_pressure_normal": "2.4 bar / 2.1 bar (R.S.: 2.3 / 2.1 bar)",
+          "tire_pressure_loaded": "2.7 bar / 2.4 bar"
+        },
+        "ignition_drivetrain": {
+          "glow_or_spark": "4x iridijumska svjećica NGK PFR7Z-TG (zamjena na 40.000–60.000 km)",
+          "flywheel_type": "Plivajući zamajac DMF (manuelni 6 brzina PK4; R.S. Cup verzija ima mehanički GKN šper diferencijal LSD)",
+          "transmission_oil": "Manuelni 6 brzina (PK4): 2.4 L (Elf Tranself NFP 75W-80 – na R.S. Cup sa LSD zamjena svakih 40.000 km)"
+        },
+        "service_intervals": {
+          "oil_change_km": "10.000 km / 1 god.",
+          "timing_drive_key": "timing_belt",
+          "timing_interval": "120.000 km ili 6 godina (preporuka 90.000–100.000 km za R.S.)",
+          "wiper_front": "600 mm / 400 mm",
+          "wiper_rear": "350 mm (Hatchback) | 300 mm (Grandtour karavan)"
+        }
+      }
+    }
+  ]
+}

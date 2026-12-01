@@ -1,0 +1,304 @@
+{
+  "brand": "BMW",
+  "brand_slug": "bmw",
+  "model": "Serija 3 (F30 / F31)",
+  "model_slug": "3-f30",
+  "years": "2011–2019",
+  "engines": [
+    {
+      "name": "316d / 318d / 320d / 325d (85–165 kW / 116–224 KS)",
+      "slug": "316d-318d-320d-325d",
+      "engine_codes": ["N47D20", "B47D20"],
+      "fuel": "diesel",
+      "specs": {
+        "oil": {
+          "viscosity": "5W-30 / 0W-30",
+          "oem_spec": "BMW Longlife-04 (LL-04)",
+          "capacity_with_filter": "5.2 L (N47) | 5.0 L (B47)",
+          "drain_plug_torque": "25 Nm (M12x1.5)",
+          "coolant_spec": "BMW LC-87 (Plavo-zeleni G48)",
+          "coolant_capacity": "7.5–8.2 L",
+          "ac_gas": "R134a (550 g – 2011–2016) | R1234yf (520 g – 2017–2019)"
+        },
+        "filters": {
+          "oil_filter_type": "Uložak filtera (Cartridge)",
+          "air_filter_type": "Panelni filter",
+          "cabin_filter_type": "Polen filter sa aktivnim ugljem (ispod pretinca suvozača)",
+          "fuel_filter_type": "Linijski metalni filter ispod podnice"
+        },
+        "battery": {
+          "type_key": "agm_or_efb",
+          "capacity_ah": "90–95 Ah AGM (u prtljažniku – obavezna registracija akumulatora dijagnostikom)",
+          "cca_en": "850–900 A",
+          "dimensions_mm": "353 x 175 x 190 mm",
+          "polarity_key": "right_plus"
+        },
+        "bulbs": {
+          "headlight_type_key": "bixenon",
+          "low_beam": "Halogeni: H7 (55W) | Bi-Xenon: D1S (35W) | LCI Full LED (2015–2019): integrisani LED modul",
+          "high_beam": "Halogeni: H7 (55W) | Bi-Xenon: D1S (35W) | LCI LED: integrisani LED",
+          "fog_light": "H8 (35W) | Fabrički LED (LCI)",
+          "front_turn": "PY21W (halogen) | PSY24W (Xenon) | LED (LCI)",
+          "license_plate": "Fabrički LED modul"
+        },
+        "wheels": {
+          "bolt_pattern": "5x120",
+          "center_bore": "72.6 mm",
+          "lug_torque": "140 Nm (M14x1.25)",
+          "rim_sizes": ["7Jx16 ET31 (samo 316d/318d/320d – 300/312 mm diskovi)", "7.5Jx17 ET37 (minimum za 325d i M-Sport kočnice)", "8Jx18 ET34", "8Jx19 ET36 (naprijed) / 8.5Jx19 ET47 (nazad)"],
+          "tire_sizes": ["205/60 R16", "225/55 R16", "225/50 R17", "225/45 R18", "225/40 R19 (naprijed) / 255/35 R19 (nazad)"],
+          "tire_pressure_normal": "2.2 bar / 2.2 bar",
+          "tire_pressure_loaded": "2.6 bar / 2.9 bar"
+        },
+        "ignition_drivetrain": {
+          "glow_or_spark": "4x keramički grijač 7V (Beru GE102 za N47 / GE126 za B47)",
+          "flywheel_type": "Plivajući zamajac DMF (manuelni 6 brzina) | Flexplate (ZF 8HP automatik)",
+          "transmission_oil": "Manuelni 6 brzina (GS6): 1.3–1.6 L (MTF-LT-3 / LT-5) | Automatik ZF 8HP45/8HP50: ~8.5 L ukupno (servisna zamjena sa karter-filterom 5.5–6.0 L, ZF LifeguardFluid 8)"
+        },
+        "service_intervals": {
+          "oil_change_km": "15.000 km / 1 god. (CBS fabrički do 30.000 km)",
+          "timing_drive_key": "timing_chain",
+          "timing_interval": "Razvodni lanac (sa zadnje strane motora – preporuka kontrole na 180.000–200.000 km kod N47)",
+          "wiper_front": "600 mm / 475 mm (Bosch Aerotwin A929S)",
+          "wiper_rear": "300 mm (F31 Touring karavan)"
+        }
+      }
+    },
+    {
+      "name": "330d / 335d xDrive (190 kW / 258 KS & 230 kW / 313 KS)",
+      "slug": "330d-335d",
+      "engine_codes": ["N57D30O1", "N57D30T1"],
+      "fuel": "diesel",
+      "specs": {
+        "oil": {
+          "viscosity": "5W-30 / 0W-30",
+          "oem_spec": "BMW Longlife-04 (LL-04)",
+          "capacity_with_filter": "6.5 L (stražnji pogon RWD) | 7.2 L (xDrive 4x4)",
+          "drain_plug_torque": "25 Nm (M12x1.5)",
+          "coolant_spec": "BMW LC-87 (Plavo-zeleni G48)",
+          "coolant_capacity": "9.5 L",
+          "ac_gas": "R134a (550 g) | R1234yf (520 g – 2017+)"
+        },
+        "filters": {
+          "oil_filter_type": "Uložak filtera (Cartridge)",
+          "air_filter_type": "Panelni filter",
+          "cabin_filter_type": "Polen filter sa aktivnim ugljem",
+          "fuel_filter_type": "Linijski metalni filter ispod podnice"
+        },
+        "battery": {
+          "type_key": "agm_or_efb",
+          "capacity_ah": "95–105 Ah AGM (u prtljažniku – obavezna registracija dijagnostikom)",
+          "cca_en": "850–950 A",
+          "dimensions_mm": "353 x 175 x 190 mm | 393 x 175 x 190 mm",
+          "polarity_key": "right_plus"
+        },
+        "bulbs": {
+          "headlight_type_key": "bixenon",
+          "low_beam": "Bi-Xenon: D1S (35W) | LCI Full LED: integrisani LED modul",
+          "high_beam": "Bi-Xenon: D1S (35W) | LCI Full LED: integrisani LED",
+          "fog_light": "H8 (35W) | Fabrički LED (LCI)",
+          "front_turn": "PSY24W (Xenon) | LED (LCI)",
+          "license_plate": "Fabrički LED modul"
+        },
+        "wheels": {
+          "bolt_pattern": "5x120",
+          "center_bore": "72.6 mm",
+          "lug_torque": "140 Nm (M14x1.25)",
+          "rim_sizes": ["7.5Jx17 ET37 (minimum – 330/340 mm prednji diskovi)", "8Jx18 ET34", "8Jx19 ET36 (naprijed) / 8.5Jx19 ET47 (nazad)"],
+          "tire_sizes": ["225/50 R17", "225/45 R18", "225/40 R19 (naprijed) / 255/35 R19 (nazad)"],
+          "tire_pressure_normal": "2.4 bar / 2.3 bar",
+          "tire_pressure_loaded": "2.8 bar / 3.0 bar"
+        },
+        "ignition_drivetrain": {
+          "glow_or_spark": "6x keramički grijač 7V (Beru GE102)",
+          "flywheel_type": "Flexplate (isključivo automatski mjenjač ZF 8HP70)",
+          "transmission_oil": "Automatik ZF 8HP70: ~8.5–9.0 L ukupno (servisna zamjena sa karterom 6.0 L, ZF LifeguardFluid 8) | Razvodni reduktor xDrive (ATC35L): 0.6 L DTF 1"
+        },
+        "service_intervals": {
+          "oil_change_km": "12.000–15.000 km / 1 god.",
+          "timing_drive_key": "timing_chain",
+          "timing_interval": "Razvodni lanac (sa zadnje strane motora)",
+          "wiper_front": "600 mm / 475 mm",
+          "wiper_rear": "300 mm (F31 Touring karavan)"
+        }
+      }
+    },
+    {
+      "name": "316i / 318i / 320i ED (100 kW / 136 KS & 125 kW / 170 KS)",
+      "slug": "316i-318i-320i-ed",
+      "engine_codes": ["N13B16 (4 cil. 1.6 Turbo)", "B38B15 (3 cil. 1.5 Turbo – LCI)"],
+      "fuel": "petrol",
+      "specs": {
+        "oil": {
+          "viscosity": "5W-30 / 0W-30 / 0W-20 (B38)",
+          "oem_spec": "BMW Longlife-01 (LL-01) | BMW Longlife-04 (LL-04) | BMW LL-14 FE+ (B38)",
+          "capacity_with_filter": "4.25 L (N13) | 4.25 L (B38)",
+          "drain_plug_torque": "25 Nm",
+          "coolant_spec": "BMW LC-87 (Plavo-zeleni G48)",
+          "coolant_capacity": "7.2 L",
+          "ac_gas": "R134a (550 g) | R1234yf (520 g – 2017+)"
+        },
+        "filters": {
+          "oil_filter_type": "Uložak filtera (Cartridge)",
+          "air_filter_type": "Panelni filter",
+          "cabin_filter_type": "Polen filter sa aktivnim ugljem",
+          "fuel_filter_type": "Integrisan u rezervoaru"
+        },
+        "battery": {
+          "type_key": "agm_or_efb",
+          "capacity_ah": "70–80 Ah AGM (u prtljažniku – obavezna registracija)",
+          "cca_en": "760–800 A",
+          "dimensions_mm": "278 x 175 x 190 mm | 315 x 175 x 190 mm",
+          "polarity_key": "right_plus"
+        },
+        "bulbs": {
+          "headlight_type_key": "halogen",
+          "low_beam": "Halogeni: H7 (55W) | Bi-Xenon: D1S (35W) | LCI LED: integrisani LED",
+          "high_beam": "Halogeni: H7 (55W) | Bi-Xenon: D1S (35W) | LCI LED: integrisani LED",
+          "fog_light": "H8 (35W) | LED (LCI)",
+          "front_turn": "PY21W (halogen) | PSY24W (Xenon) | LED (LCI)",
+          "license_plate": "Fabrički LED modul"
+        },
+        "wheels": {
+          "bolt_pattern": "5x120",
+          "center_bore": "72.6 mm",
+          "lug_torque": "140 Nm (M14x1.25)",
+          "rim_sizes": ["7Jx16 ET31", "7.5Jx17 ET37", "8Jx18 ET34"],
+          "tire_sizes": ["205/60 R16", "225/55 R16", "225/50 R17", "225/45 R18"],
+          "tire_pressure_normal": "2.2 bar / 2.2 bar",
+          "tire_pressure_loaded": "2.5 bar / 2.8 bar"
+        },
+        "ignition_drivetrain": {
+          "glow_or_spark": "4x iridijumska svjećica NGK PLZKBR7B8G (N13) | 3x svjećica NGK SILZKGR8B8S (B38) – zamjena na 50.000–60.000 km",
+          "flywheel_type": "Plivajući zamajac DMF (manuelni 6 brzina) | Flexplate (ZF 8HP automatik)",
+          "transmission_oil": "Manuelni 6 brzina: 1.3 L | Automatik ZF 8HP45/8HP50: ~8.5 L (servisno 5.5–6.0 L, ZF LifeguardFluid 8)"
+        },
+        "service_intervals": {
+          "oil_change_km": "10.000–12.000 km / 1 god. (N13 motor osjetljiv na interval zamjene ulja i razvodni lanac)",
+          "timing_drive_key": "timing_chain",
+          "timing_interval": "Razvodni lanac (preporučena kontrola zatezača i vodilica na 100.000–120.000 km kod N13)",
+          "wiper_front": "600 mm / 475 mm",
+          "wiper_rear": "300 mm (F31 Touring karavan)"
+        }
+      }
+    },
+    {
+      "name": "320i / 328i / 330i (135 kW / 184 KS, 180 kW / 245 KS & 185 kW / 252 KS)",
+      "slug": "320i-328i-330i",
+      "engine_codes": ["N20B20", "N26B20", "B48B20"],
+      "fuel": "petrol",
+      "specs": {
+        "oil": {
+          "viscosity": "5W-30 / 0W-30 / 0W-20 (B48)",
+          "oem_spec": "BMW Longlife-01 (LL-01) | BMW Longlife-04 (LL-04) | BMW LL-14 FE+ / LL-17 FE+ (B48)",
+          "capacity_with_filter": "5.0 L (N20 RWD) | 5.5 L (N20 xDrive) | 5.25 L (B48)",
+          "drain_plug_torque": "25 Nm",
+          "coolant_spec": "BMW LC-87 (Plavo-zeleni G48)",
+          "coolant_capacity": "8.5 L",
+          "ac_gas": "R134a (550 g) | R1234yf (520 g – 2017+)"
+        },
+        "filters": {
+          "oil_filter_type": "Uložak filtera (Cartridge)",
+          "air_filter_type": "Panelni filter",
+          "cabin_filter_type": "Polen filter sa aktivnim ugljem",
+          "fuel_filter_type": "Integrisan u rezervoaru"
+        },
+        "battery": {
+          "type_key": "agm_or_efb",
+          "capacity_ah": "80–90 Ah AGM (u prtljažniku – obavezna registracija)",
+          "cca_en": "800–900 A",
+          "dimensions_mm": "315 x 175 x 190 mm | 353 x 175 x 190 mm",
+          "polarity_key": "right_plus"
+        },
+        "bulbs": {
+          "headlight_type_key": "bixenon",
+          "low_beam": "Halogeni: H7 (55W) | Bi-Xenon: D1S (35W) | LCI Full LED: integrisani LED",
+          "high_beam": "Halogeni: H7 (55W) | Bi-Xenon: D1S (35W) | LCI Full LED: integrisani LED",
+          "fog_light": "H8 (35W) | LED (LCI)",
+          "front_turn": "PY21W (halogen) | PSY24W (Xenon) | LED (LCI)",
+          "license_plate": "Fabrički LED modul"
+        },
+        "wheels": {
+          "bolt_pattern": "5x120",
+          "center_bore": "72.6 mm",
+          "lug_torque": "140 Nm (M14x1.25)",
+          "rim_sizes": ["7Jx16 ET31 (samo 320i bez M-kočnica)", "7.5Jx17 ET37 (minimum za 328i/330i – 330 mm diskovi)", "8Jx18 ET34", "8Jx19 ET36 / 8.5Jx19 ET47"],
+          "tire_sizes": ["205/60 R16", "225/50 R17", "225/45 R18", "225/40 R19 (naprijed) / 255/35 R19 (nazad)"],
+          "tire_pressure_normal": "2.2 bar / 2.2 bar",
+          "tire_pressure_loaded": "2.6 bar / 2.9 bar"
+        },
+        "ignition_drivetrain": {
+          "glow_or_spark": "4x iridijumska svjećica NGK SILZKBR8D8S (N20) / SILZKGR8B8S (B48) – zamjena na 60.000 km",
+          "flywheel_type": "Plivajući zamajac DMF (manuelni 6 brzina) | Flexplate (ZF 8HP automatik)",
+          "transmission_oil": "Manuelni 6 brzina: 1.3–1.6 L | Automatik ZF 8HP45/8HP50: ~8.5 L (servisno 5.5–6.0 L, ZF LifeguardFluid 8)"
+        },
+        "service_intervals": {
+          "oil_change_km": "10.000–12.000 km / 1 god.",
+          "timing_drive_key": "timing_chain",
+          "timing_interval": "Razvodni lanac (kod N20 do 03/2015 obratiti pažnju na plastične vodilice lanca i lanca uljne pumpe oko 120.000–150.000 km)",
+          "wiper_front": "600 mm / 475 mm",
+          "wiper_rear": "300 mm (F31 Touring karavan)"
+        }
+      }
+    },
+    {
+      "name": "335i / 340i (225 kW / 306 KS & 240 kW / 326 KS)",
+      "slug": "335i-340i",
+      "engine_codes": ["N55B30", "B58B30"],
+      "fuel": "petrol",
+      "specs": {
+        "oil": {
+          "viscosity": "5W-30 / 0W-30 / 0W-40",
+          "oem_spec": "BMW Longlife-01 (LL-01) | BMW Longlife-04 (LL-04)",
+          "capacity_with_filter": "6.5 L (N55 i B58)",
+          "drain_plug_torque": "25 Nm",
+          "coolant_spec": "BMW LC-87 (Plavo-zeleni G48)",
+          "coolant_capacity": "9.5–10.5 L",
+          "ac_gas": "R134a (550 g) | R1234yf (520 g – 2017+)"
+        },
+        "filters": {
+          "oil_filter_type": "Uložak filtera (Cartridge)",
+          "air_filter_type": "Panelni filter",
+          "cabin_filter_type": "Polen filter sa aktivnim ugljem",
+          "fuel_filter_type": "Integrisan u rezervoaru"
+        },
+        "battery": {
+          "type_key": "agm_or_efb",
+          "capacity_ah": "90–95 Ah AGM (u prtljažniku – obavezna registracija)",
+          "cca_en": "850–900 A",
+          "dimensions_mm": "353 x 175 x 190 mm",
+          "polarity_key": "right_plus"
+        },
+        "bulbs": {
+          "headlight_type_key": "bixenon",
+          "low_beam": "Bi-Xenon: D1S (35W) | LCI Full LED: integrisani LED modul",
+          "high_beam": "Bi-Xenon: D1S (35W) | LCI Full LED: integrisani LED",
+          "fog_light": "H8 (35W) | LED (LCI)",
+          "front_turn": "PSY24W (Xenon) | LED (LCI)",
+          "license_plate": "Fabrički LED modul"
+        },
+        "wheels": {
+          "bolt_pattern": "5x120",
+          "center_bore": "72.6 mm",
+          "lug_torque": "140 Nm (M14x1.25)",
+          "rim_sizes": ["7.5Jx17 ET37 (minimum – 340 mm prednji diskovi; sa M-Sport 370 mm kočnicama minimum 18\")", "8Jx18 ET34", "8Jx19 ET36 / 8.5Jx19 ET47"],
+          "tire_sizes": ["225/50 R17", "225/45 R18", "225/40 R19 (naprijed) / 255/35 R19 (nazad)"],
+          "tire_pressure_normal": "2.4 bar / 2.3 bar",
+          "tire_pressure_loaded": "2.8 bar / 3.0 bar"
+        },
+        "ignition_drivetrain": {
+          "glow_or_spark": "6x iridijumska svjećica NGK SILZKBR8D8S (N55) / SILZKGR8B8S (B58) – zamjena na 50.000–60.000 km",
+          "flywheel_type": "Plivajući zamajac DMF (manuelni 6 brzina) | Flexplate (ZF 8HP automatik)",
+          "transmission_oil": "Manuelni 6 brzina (GS6-45BZ): 1.6 L | Automatik ZF 8HP45/8HP50: ~8.5 L (servisno 5.5–6.0 L, ZF LifeguardFluid 8)"
+        },
+        "service_intervals": {
+          "oil_change_km": "10.000 km / 1 god.",
+          "timing_drive_key": "timing_chain",
+          "timing_interval": "Razvodni lanac (naprijed kod N55 / sa zadnje strane kod B58)",
+          "wiper_front": "600 mm / 475 mm",
+          "wiper_rear": "300 mm (F31 Touring karavan)"
+        }
+      }
+    }
+  ]
+}

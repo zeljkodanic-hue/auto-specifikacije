@@ -1,0 +1,173 @@
+import json
+import shutil
+from pathlib import Path
+from jinja2 import Environment, FileSystemLoader
+
+SITE_URL = "https://tvojadomena.com"  # Kasnije zamijeni svojom pravom domenom
+DEFAULT_LANG = "bs"
+
+ROOT = Path(__file__).parent
+DATA_DIR = ROOT / "data"
+TEMPLATES_DIR = ROOT / "templates"
+STATIC_DIR = ROOT / "static"
+DIST_DIR = ROOT / "dist"
+
+
+def load_json(path: Path):
+    with open(path, "r", encoding="utf-8") as f:
+        return json.load(f)
+
+
+def write_html(path: Path, content: str):
+    path.parent.mkdir(parents=True, exist_ok=True)
+    with open(path, "w", encoding="utf-8") as f:
+        f.write(content)
+
+
+def build():
+    if DIST_DIR.exists():
+        shutil.rmtree(DIST_DIR)
+    DIST_DIR.mkdir(parents=True)
+
+    shutil.copytree(STATIC_DIR, DIST_DIR / "static")
+
+    locales = {}
+    for file in sorted((DATA_DIR / "locales").glob("*.json")):
+        lang = file.stem
+        locales[lang] = load_json(file)
+
+    all_langs = list(locales.keys())
+
+    vehicles = []
+    for file in sorted((DATA_DIR / "vehicles").glob("*.json")):
+        vehicles.append(load_json(file))
+
+    env = Environment(loader=FileSystemLoader(str(TEMPLATES_DIR)), autoescape=True)
+    index_tpl = env.get_template("index.html")
+    vehicle_tpl = env.get_template("vehicle.html")
+    compare_tpl = env.get_template("compare.html")
+
+    # Katalog za pretragu i poređenje
+    catalog = []
+    full_vehicles = []
+    for v in vehicles:
+        # Automatski izvuci year_from i year_to iz "2012–2020" ako nisu eksplicitno upisani
+        parts = [int(p.strip()) for p in v["years"].replace("-", "–").split("–") if p.strip().isdigit()]
+        y_from = v.get("year_from", parts[0] if len(parts) >= 1 else 2000)
+        y_to = v.get("year_to", parts[1] if len(parts) >= 2 else 2026)
+
+        for e in v["engines"]:
+            vid = f"{v['brand_slug']}-{v['model_slug']}-{e['slug']}"
+            codes_str = ", ".join(e.get("engine_codes", []))
+            catalog.append({
+                "id": vid,
+                "brand": v["brand"],
+                "brand_slug": v["brand_slug"],
+                "model": v["model"],
+                "model_slug": v["model_slug"],
+                "years": v["years"],
+                "year_from": y_from,
+                "year_to": y_to,
+                "engine": e["name"],
+                "codes": codes_str,
+                "url": f"{v['brand_slug']}/{v['model_slug']}/{e['slug']}/"
+            })
+            full_vehicles.append({
+                "id": vid,
+                "brand": v["brand"],
+                "model": v["model"],
+                "years": v["years"],
+                "engine": e["name"],
+                "specs": e["specs"]
+            })
+
+    sitemap_urls = []
+
+    for lang, t in locales.items():
+        alt_home = {l: f"{SITE_URL}/{l}/" for l in all_langs}
+        rel_home = {l: f"/{l}/" for l in all_langs}
+
+        home_html = index_tpl.render(
+            t=t,
+            all_langs=all_langs,
+            page_title=f"{t['site_name']} – {t['site_tagline']}",
+            page_desc=t["home_subtitle"],
+            canonical_url=f"{SITE_URL}/{lang}/",
+            alt_urls=alt_home,
+            rel_urls=rel_home,
+            catalog=catalog,
+            catalog_json=json.dumps(catalog, ensure_ascii=False),
+        )
+        write_html(DIST_DIR / lang / "index.html", home_html)
+        sitemap_urls.append(f"{SITE_URL}/{lang}/")
+
+        # Stranica za poređenje vozila (/bs/uporedi/, /en/compare/, /de/vergleich/)
+        comp_slug = t["compare_slug"]
+        alt_comp = {l: f"{SITE_URL}/{l}/{locales[l]['compare_slug']}/" for l in all_langs}
+        rel_comp = {l: f"/{l}/{locales[l]['compare_slug']}/" for l in all_langs}
+
+        comp_html = compare_tpl.render(
+            t=t,
+            all_langs=all_langs,
+            page_title=f"{t['compare_title']} – {t['site_name']}",
+            page_desc=t["compare_subtitle"],
+            canonical_url=f"{SITE_URL}/{lang}/{comp_slug}/",
+            alt_urls=alt_comp,
+            rel_urls=rel_comp,
+            full_vehicles_json=json.dumps(full_vehicles, ensure_ascii=False),
+            labels_json=json.dumps(t["labels"], ensure_ascii=False),
+            values_json=json.dumps(t["values"], ensure_ascii=False),
+        )
+        write_html(DIST_DIR / lang / comp_slug / "index.html", comp_html)
+        sitemap_urls.append(f"{SITE_URL}/{lang}/{comp_slug}/")
+
+        if lang == DEFAULT_LANG:
+            redirect_html = f'<meta http-equiv="refresh" content="0; url=/{DEFAULT_LANG}/">'
+            write_html(DIST_DIR / "index.html", redirect_html)
+
+        # Stranice vozila i motora
+        for v in vehicles:
+            for e in v["engines"]:
+                vid = f"{v['brand_slug']}-{v['model_slug']}-{e['slug']}"
+                rel_path = f"{v['brand_slug']}/{v['model_slug']}/{e['slug']}/"
+                alt_vehicle = {l: f"{SITE_URL}/{l}/{rel_path}" for l in all_langs}
+                rel_vehicle = {l: f"/{l}/{rel_path}" for l in all_langs}
+
+                title = t["seo"]["vehicle_title"].format(
+                    brand=v["brand"], model=v["model"], engine=e["name"]
+                )
+                desc = t["seo"]["vehicle_desc"].format(
+                    brand=v["brand"], model=v["model"], engine=e["name"]
+                )
+
+                v_html = vehicle_tpl.render(
+                    t=t,
+                    all_langs=all_langs,
+                    page_title=title,
+                    page_desc=desc,
+                    canonical_url=f"{SITE_URL}/{lang}/{rel_path}",
+                    alt_urls=alt_vehicle,
+                    rel_urls=rel_vehicle,
+                    vehicle=v,
+                    engine=e,
+                    vehicle_id=vid,
+                )
+                write_html(DIST_DIR / lang / rel_path / "index.html", v_html)
+                sitemap_urls.append(f"{SITE_URL}/{lang}/{rel_path}")
+
+    sitemap_xml = (
+        '<?xml version="1.0" encoding="UTF-8"?>\n'
+        '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
+        + "\n".join(f"  <url><loc>{url}</loc></url>" for url in sitemap_urls)
+        + "\n</urlset>\n"
+    )
+    write_html(DIST_DIR / "sitemap.xml", sitemap_xml)
+
+    robots_txt = f"User-agent: *\nAllow: /\nSitemap: {SITE_URL}/sitemap.xml\n"
+    write_html(DIST_DIR / "robots.txt", robots_txt)
+
+    print(f"Build završen! Generisano ukupno {len(sitemap_urls)} stranica u folderu 'dist/'.")
+
+
+if __name__ == "__main__":
+    build()

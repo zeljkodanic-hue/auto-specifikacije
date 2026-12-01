@@ -1,0 +1,245 @@
+{
+  "brand": "Volkswagen",
+  "brand_slug": "vw",
+  "model": "Touareg 3 (CR7)",
+  "model_slug": "touareg-3",
+  "years": "2018–2026",
+  "engines": [
+    {
+      "name": "3.0 V6 TDI 4MOTION (170 kW / 231 KS & 210 kW / 286 KS)",
+      "slug": "3-0-v6-tdi",
+      "engine_codes": ["DEND (231 KS)", "DENA (286 KS – EA897 evo2 / evo3 sa AdBlue SCR)"],
+      "fuel": "diesel",
+      "specs": {
+        "oil": {
+          "viscosity": "0W-30 / 5W-30",
+          "oem_spec": "VW 507 00 (obavezno za DPF filter)",
+          "capacity_with_filter": "6.1 L",
+          "drain_plug_torque": "30 Nm (M14x1.5)",
+          "coolant_spec": "VW TL 774-J / L (G13 ljubičasti 2018–2019 | G12evo rozi od 2020.)",
+          "coolant_capacity": "13.0 L",
+          "ac_gas": "R1234yf (600 g – 2-zonska | 850 g – 4-zonska klima)"
+        },
+        "filters": {
+          "oil_filter_type": "Uložak filtera (Cartridge – na vrhu motora)",
+          "air_filter_type": "Panelni filter (348 x 162 x 70 mm)",
+          "cabin_filter_type": "Polen filter sa aktivnim ugljem i alergen slojem (293 x 238 x 30 mm)",
+          "fuel_filter_type": "Linijski / uložak filtera ispod podnice"
+        },
+        "battery": {
+          "type_key": "agm_or_efb",
+          "capacity_ah": "95–105 Ah AGM (Start-Stop – nalazi se ispod suvozačevog poda / ispod sjedišta; obavezno kodiranje putem ODIS/VCDS/OBDeleven)",
+          "cca_en": "850–950 A",
+          "dimensions_mm": "353 x 175 x 190 mm | 393 x 175 x 190 mm",
+          "polarity_key": "right_plus"
+        },
+        "bulbs": {
+          "headlight_type_key": "led",
+          "low_beam": "Full LED / IQ.LIGHT Matrix / HD Matrix LED (facelift 2023+): integrisani LED modul (nema zamjenjivih sijalica)",
+          "high_beam": "Full LED / IQ.LIGHT Matrix / HD Matrix LED: integrisani LED modul",
+          "fog_light": "Integrisana funkcija lošeg vremena u glavnim LED farovima (nema zasebnih maglenki)",
+          "front_turn": "Integrisani LED (dinamički kod IQ.LIGHT)",
+          "license_plate": "Fabrički LED modul"
+        },
+        "wheels": {
+          "bolt_pattern": "5x112 (PAŽNJA: Touareg 3 prelazi na MLB Evo platformu sa 5x112 i centralnom rupom 66.6 mm kao Audi Q7/Q8 – za razliku od Golfa/Passata koji imaju 57.1 mm i Touarega 2 koji ima 5x130!)",
+          "center_bore": "66.6 mm",
+          "lug_torque": "160 Nm (M14x1.5 – kuglasta glava šarafa R14 sa pokretnom podloškom)",
+          "rim_sizes": ["8Jx18 ET25 (Cascade / Concordia – minimum za 350 mm prednje diskove; 375 mm diskovi traže minimum 19\"!)", "8.5Jx19 ET28 (Tirano / Osorno)", "9Jx20 ET33 (Braga / Nevada)", "9.5Jx21 ET31 (Suzuka / Leeds)"],
+          "tire_sizes": ["235/65 R18", "255/60 R18", "255/55 R19", "285/45 R20", "285/40 R21"],
+          "tire_pressure_normal": "2.4 bar / 2.5 bar",
+          "tire_pressure_loaded": "2.7 bar / 3.0 bar"
+        },
+        "ignition_drivetrain": {
+          "glow_or_spark": "6x grijač 4.4V (sa senzorom pritiska na 3. cilindru)",
+          "flywheel_type": "Konverter obrtnog momenta (automatik 8 brzina Tiptronic ZF 8HP65A + stalni 4MOTION Torsen pogon)",
+          "transmission_oil": "Automatik 8 brzina (ZF 8HP65A): ~9.0 L total / ~5.5–6.0 L pri zamjeni (VW G 060 162 / ZF LifeguardFluid 8 – preporuka zamjene svakih 60.000–80.000 km) | Centralni Torsen razvodnik: 0.9 L (VW G 055 145) | Prednji & zadnji diferencijal: 1.0 L + 1.0 L (75W-90 GL-5)"
+        },
+        "service_intervals": {
+          "oil_change_km": "15.000 km / 1 god. (LongLife fabrički 30.000 km)",
+          "timing_drive_key": "timing_chain",
+          "timing_interval": "Razvodni lanac V6 TDI (fabrički bez fiksnog intervala; servisna preporuka kontrole/zamjene na 200.000–250.000 km ili ako zvecka pri hladnom startu; PK kaiš i vodena pumpa na 150.000 km / 8 god.)",
+          "wiper_front": "650 mm / 530 mm (Bosch Aerotwin A244S)",
+          "wiper_rear": "380 mm"
+        }
+      }
+    },
+    {
+      "name": "4.0 V8 TDI 4MOTION (310 kW / 421 KS)",
+      "slug": "4-0-v8-tdi",
+      "engine_codes": ["DMVB (EA898 biturbo + 48V električni kompresor – 2019–2021)"],
+      "fuel": "diesel",
+      "specs": {
+        "oil": {
+          "viscosity": "0W-30 / 5W-30",
+          "oem_spec": "VW 507 00 (obavezno za DPF filter)",
+          "capacity_with_filter": "9.5 L",
+          "drain_plug_torque": "30 Nm (M14x1.5)",
+          "coolant_spec": "VW TL 774-J / L (G13 ljubičasti | G12evo rozi)",
+          "coolant_capacity": "15.5 L",
+          "ac_gas": "R1234yf (600 g | 850 g – 4-zonska klima)"
+        },
+        "filters": {
+          "oil_filter_type": "Uložak filtera (Cartridge)",
+          "air_filter_type": "Panelni filter (sportski)",
+          "cabin_filter_type": "Polen filter sa aktivnim ugljem i alergen slojem (293 x 238 x 30 mm)",
+          "fuel_filter_type": "Linijski filter ispod podnice"
+        },
+        "battery": {
+          "type_key": "agm_or_efb",
+          "capacity_ah": "105 Ah AGM (12V akumulator + 48V litijum-jonska baterija za električni kompresor i aktivne stabilizatore)",
+          "cca_en": "950 A",
+          "dimensions_mm": "393 x 175 x 190 mm",
+          "polarity_key": "right_plus"
+        },
+        "bulbs": {
+          "headlight_type_key": "led",
+          "low_beam": "IQ.LIGHT Matrix LED: integrisani LED modul",
+          "high_beam": "IQ.LIGHT Matrix LED: integrisani LED modul",
+          "fog_light": "Integrisano u glavnim LED farovima",
+          "front_turn": "Dinamički LED (IQ.LIGHT)",
+          "license_plate": "Fabrički LED modul"
+        },
+        "wheels": {
+          "bolt_pattern": "5x112",
+          "center_bore": "66.6 mm",
+          "lug_torque": "160 Nm (M14x1.5 – R14)",
+          "rim_sizes": ["8.5Jx19 ET28 (apsolutni minimum za 4.0 V8 TDI – 375 mm prednji diskovi sa 6-klipnim čeljustima!)", "9Jx20 ET33", "9.5Jx21 ET31"],
+          "tire_sizes": ["255/55 R19 (zimski)", "285/45 R20", "285/40 R21"],
+          "tire_pressure_normal": "2.6 bar / 2.7 bar",
+          "tire_pressure_loaded": "2.8 bar / 3.1 bar"
+        },
+        "ignition_drivetrain": {
+          "glow_or_spark": "8x grijač 4.4V (sa senzorima pritiska)",
+          "flywheel_type": "Konverter obrtnog momenta (ojačani automatik 8 brzina Tiptronic ZF 8HP95A + stalni 4MOTION Torsen)",
+          "transmission_oil": "Automatik 8 brzina (ZF 8HP95A): ~9.5 L total / ~6.0 L pri zamjeni (VW G 060 162 / ZF LifeguardFluid 8 – zamjena svakih 60.000 km) | Centralni Torsen razvodnik: 0.9 L (VW G 055 145) | Prednji & zadnji diferencijal: 1.0 L + 1.0 L"
+        },
+        "service_intervals": {
+          "oil_change_km": "10.000–15.000 km / 1 god.",
+          "timing_drive_key": "timing_chain",
+          "timing_interval": "Razvodni lanac V8 TDI (fabrički bez fiksnog intervala; servisna preporuka kontrole na 200.000–250.000 km; PK kaiš i vodena pumpa na 150.000 km / 8 god.)",
+          "wiper_front": "650 mm / 530 mm",
+          "wiper_rear": "380 mm"
+        }
+      }
+    },
+    {
+      "name": "2.0 TSI & 3.0 V6 TSI 4MOTION (183–250 kW / 249–340 KS)",
+      "slug": "2-0-3-0-tsi",
+      "engine_codes": ["CYRC / DMFA (2.0 TSI 249/252 KS)", "DCBE (3.0 V6 TSI 340 KS – EA839)"],
+      "fuel": "petrol",
+      "specs": {
+        "oil": {
+          "viscosity": "0W-20 (VW 508 00 za motore sa GPF-om) | 0W-30 / 5W-30 (VW 504 00)",
+          "oem_spec": "VW 508 00 (0W-20) | VW 504 00 (0W-30 / 5W-30 – kompatibilno sa GPF filterom)",
+          "capacity_with_filter": "5.2 L (2.0 TSI) | 7.6 L (3.0 V6 TSI EA839)",
+          "drain_plug_torque": "30 Nm (M14x1.5)",
+          "coolant_spec": "VW TL 774-J / L (G13 ljubičasti | G12evo rozi)",
+          "coolant_capacity": "12.5 L",
+          "ac_gas": "R1234yf (600 g | 850 g – 4-zonska klima)"
+        },
+        "filters": {
+          "oil_filter_type": "Uložak filtera (Cartridge)",
+          "air_filter_type": "Panelni filter",
+          "cabin_filter_type": "Polen filter sa aktivnim ugljem i alergen slojem (293 x 238 x 30 mm)",
+          "fuel_filter_type": "Integrisan u rezervoaru"
+        },
+        "battery": {
+          "type_key": "agm_or_efb",
+          "capacity_ah": "95 Ah AGM (Start-Stop – obavezno kodiranje)",
+          "cca_en": "850 A",
+          "dimensions_mm": "353 x 175 x 190 mm",
+          "polarity_key": "right_plus"
+        },
+        "bulbs": {
+          "headlight_type_key": "led",
+          "low_beam": "Full LED / IQ.LIGHT Matrix / HD Matrix LED: integrisani LED modul",
+          "high_beam": "Full LED / IQ.LIGHT Matrix / HD Matrix LED: integrisani LED modul",
+          "fog_light": "Integrisano u glavnim LED farovima",
+          "front_turn": "Dinamički LED (IQ.LIGHT)",
+          "license_plate": "Fabrički LED modul"
+        },
+        "wheels": {
+          "bolt_pattern": "5x112",
+          "center_bore": "66.6 mm",
+          "lug_torque": "160 Nm (M14x1.5 – R14)",
+          "rim_sizes": ["8Jx18 ET25 (samo 2.0 TSI / 3.0 V6 TSI sa 350 mm diskovima; 375 mm diskovi traže minimum 19\"!)", "8.5Jx19 ET28", "9Jx20 ET33", "9.5Jx21 ET31"],
+          "tire_sizes": ["235/65 R18", "255/60 R18", "255/55 R19", "285/45 R20", "285/40 R21"],
+          "tire_pressure_normal": "2.4 bar / 2.5 bar",
+          "tire_pressure_loaded": "2.7 bar / 3.0 bar"
+        },
+        "ignition_drivetrain": {
+          "glow_or_spark": "4x NGK PLFER7A8EG (2.0 TSI) | 6x iridijumska NGK SILKGR9A7ES (3.0 V6 TSI EA839 – zamjena na 60.000 km)",
+          "flywheel_type": "Konverter obrtnog momenta (automatik 8 brzina Tiptronic ZF 8HP65A + stalni 4MOTION Torsen)",
+          "transmission_oil": "Automatik 8 brzina (ZF 8HP65A): ~9.0 L total / ~5.5–6.0 L pri zamjeni (VW G 060 162 / ZF LifeguardFluid 8 – zamjena svakih 60.000 km) | Centralni Torsen razvodnik: 0.9 L (VW G 055 145) | Prednji & zadnji diferencijal: 1.0 L + 1.0 L"
+        },
+        "service_intervals": {
+          "oil_change_km": "10.000 km / 1 god.",
+          "timing_drive_key": "timing_chain",
+          "timing_interval": "Razvodni lanac (fabrički bez fiksnog intervala; servisna preporuka kontrole/zamjene na 160.000–200.000 km; PK kaiš i vodena pumpa na 120.000–150.000 km)",
+          "wiper_front": "650 mm / 530 mm",
+          "wiper_rear": "380 mm"
+        }
+      }
+    },
+    {
+      "name": "3.0 V6 eHybrid & 3.0 V6 R eHybrid Plug-in Hybrid (280–340 kW / 381–462 KS)",
+      "slug": "3-0-v6-ehybrid-r",
+      "engine_codes": ["DCBE + elektromotor (381 KS eHybrid / 462 KS Touareg R – 17.9 kWh baterija)"],
+      "fuel": "petrol",
+      "specs": {
+        "oil": {
+          "viscosity": "0W-20 (ISKLJUČIVO!)",
+          "oem_spec": "VW 508 00 (0W-20 – prilagođeno čestim hladnim startovima hibridnog sistema i GPF filteru)",
+          "capacity_with_filter": "7.6 L",
+          "drain_plug_torque": "30 Nm (M14x1.5)",
+          "coolant_spec": "VW TL 774-L (G12evo rozi – poseban rashladni krug za visokonaponsku bateriju 17.9 kWh i punjač)",
+          "coolant_capacity": "15.0 L",
+          "ac_gas": "R1234yf (650 g | 900 g – električni kompresor klime sa POE uljem)"
+        },
+        "filters": {
+          "oil_filter_type": "Uložak filtera (Cartridge)",
+          "air_filter_type": "Panelni filter",
+          "cabin_filter_type": "Polen filter sa aktivnim ugljem i alergen slojem (293 x 238 x 30 mm)",
+          "fuel_filter_type": "Integrisan u rezervoaru pod pritiskom (zatvoreni PHEV sistem)"
+        },
+        "battery": {
+          "type_key": "agm_or_efb",
+          "capacity_ah": "95 Ah AGM (12V pomoćni akumulator + 17.9 kWh litijum-jonska baterija ispod prtljažnika)",
+          "cca_en": "850 A",
+          "dimensions_mm": "353 x 175 x 190 mm",
+          "polarity_key": "right_plus"
+        },
+        "bulbs": {
+          "headlight_type_key": "led",
+          "low_beam": "IQ.LIGHT Matrix / HD Matrix LED: integrisani LED modul",
+          "high_beam": "IQ.LIGHT Matrix / HD Matrix LED: integrisani LED modul",
+          "fog_light": "Integrisano u glavnim LED farovima",
+          "front_turn": "Dinamički LED (IQ.LIGHT)",
+          "license_plate": "Fabrički LED modul (sa crvenim osvijetljenim VW logotipom na faceliftu 2023+)"
+        },
+        "wheels": {
+          "bolt_pattern": "5x112",
+          "center_bore": "66.6 mm",
+          "lug_torque": "160 Nm (M14x1.5 – R14)",
+          "rim_sizes": ["8.5Jx19 ET28 (apsolutni minimum za eHybrid / Touareg R – 375 mm ili 400 mm prednji diskovi zbog mase od 2.5 tone!)", "9Jx20 ET33 (Braga)", "9.5Jx21 ET31 (Suzuka)", "9.5Jx22 ET31 (Estoril 22 – Touareg R)"],
+          "tire_sizes": ["255/55 R19 (zimski)", "285/45 R20", "285/40 R21", "285/35 R22 (Touareg R)"],
+          "tire_pressure_normal": "2.6 bar / 2.8 bar",
+          "tire_pressure_loaded": "2.8 bar / 3.2 bar"
+        },
+        "ignition_drivetrain": {
+          "glow_or_spark": "6x iridijumska svjećica NGK SILKGR9A7ES (zamjena na 60.000 km)",
+          "flywheel_type": "Integrisani elektromotor i kvačilo za razdvajanje (automatik 8 brzina Tiptronic ZF 8HP65A + stalni 4MOTION Torsen)",
+          "transmission_oil": "Automatik 8 brzina (ZF 8HP65A Hybrid): ~9.5 L total / ~6.0 L pri zamjeni (VW G 060 162 / ZF LifeguardFluid 8 – zamjena svakih 60.000 km) | Centralni Torsen razvodnik: 0.9 L (VW G 055 145) | Prednji & zadnji diferencijal: 1.0 L + 1.0 L"
+        },
+        "service_intervals": {
+          "oil_change_km": "10.000–15.000 km / 1 god. (obavezna godišnja zamjena ulja zbog kondenzacije kod gradske vožnje na struju)",
+          "timing_drive_key": "timing_chain",
+          "timing_interval": "Razvodni lanac 3.0 V6 TSI (fabrički bez fiksnog intervala; servisna preporuka kontrole na 180.000–200.000 km; PK kaiš na 120.000 km)",
+          "wiper_front": "650 mm / 530 mm",
+          "wiper_rear": "380 mm"
+        }
+      }
+    }
+  ]
+}

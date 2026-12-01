@@ -1,0 +1,245 @@
+{
+  "brand": "Volkswagen",
+  "brand_slug": "vw",
+  "model": "Touareg 2 (7P5 / 7P6)",
+  "model_slug": "touareg-2",
+  "years": "2010–2018",
+  "engines": [
+    {
+      "name": "3.0 V6 TDI BlueMotion / Terrain Tech (150–193 kW / 204–262 KS)",
+      "slug": "3-0-v6-tdi",
+      "engine_codes": ["CASD / CJMA / CRCD / CVWA (204 KS)", "CASA / CNRB (240 KS)", "CJGD / CRCA (245 KS)", "CVVA (262 KS Euro 6 – facelift 2014–2018)"],
+      "fuel": "diesel",
+      "specs": {
+        "oil": {
+          "viscosity": "5W-30 / 0W-30",
+          "oem_spec": "VW 507 00 (obavezno za DPF filter)",
+          "capacity_with_filter": "7.7 L (204/240/245 KS) | 6.4 L (262 KS CVVA – EA897 evo)",
+          "drain_plug_torque": "30 Nm (M14x1.5)",
+          "coolant_spec": "VW TL 774-G / J (G12++ / G13 ljubičasti)",
+          "coolant_capacity": "12.5 L",
+          "ac_gas": "R134a (700 g – 2-zonska | 950 g – 4-zonska klima)"
+        },
+        "filters": {
+          "oil_filter_type": "Uložak filtera (Cartridge – na vrhu motora)",
+          "air_filter_type": "Panelni filter (388 x 186 x 58 mm)",
+          "cabin_filter_type": "Polen filter sa aktivnim ugljem (280 x 215 x 34 mm – ispod kasete suvozača)",
+          "fuel_filter_type": "Uložak filtera u kućištu sa grijačem"
+        },
+        "battery": {
+          "type_key": "agm_or_efb",
+          "capacity_ah": "95–105 Ah AGM (Start-Stop – nalazi se ispod vozačevog sjedišta; obavezno kodiranje putem VCDS/OBDeleven/ODIS!)",
+          "cca_en": "850–950 A",
+          "dimensions_mm": "353 x 175 x 190 mm | 393 x 175 x 190 mm",
+          "polarity_key": "right_plus"
+        },
+        "bulbs": {
+          "headlight_type_key": "bixenon",
+          "low_beam": "Halogeni: H7 (55W) | Bi-Xenon / Dynamic Light Assist (standard na faceliftu 2014+): D3S (35W)",
+          "high_beam": "Halogeni: H15 (15/55W) | Bi-Xenon: D3S (35W)",
+          "fog_light": "H11 (55W) + H7 (statično svjetlo za krivinu u Bi-Xenon faru)",
+          "front_turn": "PY21W (halogen) | PSY24W / LED (Bi-Xenon)",
+          "license_plate": "C5W (36 mm – 2010–2014) | Fabrički LED modul (facelift 2014–2018)"
+        },
+        "wheels": {
+          "bolt_pattern": "5x130 (svi Touareg 2 modeli koriste 5x130 raspon rupa!)",
+          "center_bore": "71.6 mm",
+          "lug_torque": "180 Nm (M14x1.5 – kuglasta glava šarafa R14 sa pokretnom podloškom; 180 Nm!)",
+          "rim_sizes": ["7.5Jx17 ET50 (Sonora – minimum za 330 mm prednje diskove; 360 mm diskovi traže minimum 18\"!)", "8Jx18 ET53 (Karakum / Arica)", "8.5Jx19 ET59 (Everest / Girona)", "9Jx20 ET57 (Pikes Peak / Tarragona)", "9.5Jx21 ET59 (Mallory)"],
+          "tire_sizes": ["235/65 R17", "255/55 R18", "265/50 R19", "275/45 R20", "275/40 R21"],
+          "tire_pressure_normal": "2.4 bar / 2.6 bar",
+          "tire_pressure_loaded": "2.6 bar / 3.0 bar"
+        },
+        "ignition_drivetrain": {
+          "glow_or_spark": "6x grijač 4.4V (Bosch 0 250 403 007 – sa senzorom pritiska na 3. cilindru kod Euro 6 CVVA)",
+          "flywheel_type": "Konverter obrtnog momenta (automatik 8 brzina Aisin TR-80SD / 0C8 + stalni 4MOTION Torsen ili Terrain Tech sa reduktorom)",
+          "transmission_oil": "Automatik 8 brzina (Aisin 0C8): ~9.5 L total / ~6.0 L pri zamjeni (VW G 055 540 / Toyota WS – preporuka zamjene svakih 60.000–80.000 km) | Centralni Torsen / Terrain Tech razvodnik: 0.85 L (VW G 052 536 / G 052 515) | Prednji & zadnji diferencijal: 1.0 L + 1.4 L (75W-90 GL-5)"
+        },
+        "service_intervals": {
+          "oil_change_km": "15.000 km / 1 god. (LongLife fabrički 30.000 km)",
+          "timing_drive_key": "timing_chain",
+          "timing_interval": "Razvodni lanac V6 TDI (sa zadnje strane motora – kontrola zatezača pri hladnom startu oko 200.000–250.000 km)",
+          "wiper_front": "650 mm / 650 mm (Bosch Aerotwin A943S)",
+          "wiper_rear": "350 mm"
+        }
+      }
+    },
+    {
+      "name": "4.2 V8 TDI 4MOTION (250 kW / 340 KS)",
+      "slug": "4-2-v8-tdi",
+      "engine_codes": ["CKDA"],
+      "fuel": "diesel",
+      "specs": {
+        "oil": {
+          "viscosity": "5W-30 / 0W-30",
+          "oem_spec": "VW 507 00 (obavezno za DPF filtere)",
+          "capacity_with_filter": "9.4 L",
+          "drain_plug_torque": "30 Nm (M14x1.5)",
+          "coolant_spec": "VW TL 774-G / J (G12++ / G13 ljubičasti)",
+          "coolant_capacity": "15.0 L",
+          "ac_gas": "R134a (700 g | 950 g – 4-zonska klima)"
+        },
+        "filters": {
+          "oil_filter_type": "Uložak filtera (Cartridge)",
+          "air_filter_type": "2x panelni filter zraka (lijeva i desna strana motora)",
+          "cabin_filter_type": "Polen filter sa aktivnim ugljem (280 x 215 x 34 mm)",
+          "fuel_filter_type": "Uložak filtera u kućištu sa grijačem"
+        },
+        "battery": {
+          "type_key": "agm_or_efb",
+          "capacity_ah": "105 Ah AGM (ispod vozačevog sjedišta – obavezno kodiranje)",
+          "cca_en": "950 A",
+          "dimensions_mm": "393 x 175 x 190 mm",
+          "polarity_key": "right_plus"
+        },
+        "bulbs": {
+          "headlight_type_key": "bixenon",
+          "low_beam": "Bi-Xenon Dynamic Light Assist (standard na V8 TDI): D3S (35W)",
+          "high_beam": "Bi-Xenon: D3S (35W)",
+          "fog_light": "H11 (55W) + H7 (svjetlo za krivinu u faru)",
+          "front_turn": "PSY24W / LED",
+          "license_plate": "Fabrički LED modul | C5W"
+        },
+        "wheels": {
+          "bolt_pattern": "5x130",
+          "center_bore": "71.6 mm",
+          "lug_torque": "180 Nm (M14x1.5 – R14)",
+          "rim_sizes": ["8Jx18 ET53 (apsolutni minimum za 4.2 V8 TDI – 360 mm prednji diskovi sa 6-klipnim Brembo čeljustima!)", "8.5Jx19 ET59", "9Jx20 ET57", "9.5Jx21 ET59"],
+          "tire_sizes": ["255/55 R18 (zimski)", "265/50 R19", "275/45 R20", "275/40 R21"],
+          "tire_pressure_normal": "2.6 bar / 2.8 bar",
+          "tire_pressure_loaded": "2.8 bar / 3.2 bar"
+        },
+        "ignition_drivetrain": {
+          "glow_or_spark": "8x grijač 4.4V (Bosch 0 250 403 007)",
+          "flywheel_type": "Konverter obrtnog momenta (ojačani automatik 8 brzina Aisin TR-80SD / 0C8 + stalni 4MOTION Torsen)",
+          "transmission_oil": "Automatik 8 brzina (Aisin 0C8): ~9.5 L total / ~6.0 L pri zamjeni (VW G 055 540 / Toyota WS – zamjena svakih 60.000 km) | Centralni Torsen razvodnik: 0.85 L (VW G 052 536) | Prednji & zadnji diferencijal: 1.0 L + 1.4 L (75W-90 GL-5)"
+        },
+        "service_intervals": {
+          "oil_change_km": "10.000–15.000 km / 1 god.",
+          "timing_drive_key": "timing_chain",
+          "timing_interval": "Razvodni lanac V8 TDI (sa zadnje strane motora)",
+          "wiper_front": "650 mm / 650 mm",
+          "wiper_rear": "350 mm"
+        }
+      }
+    },
+    {
+      "name": "3.6 V6 FSI & 4.2 V8 FSI 4MOTION (183–265 kW / 249–360 KS)",
+      "slug": "3-6-v6-4-2-v8-fsi",
+      "engine_codes": ["CMTA / CGRA (3.6 V6 FSI 249/280 KS)", "CGNA (4.2 V8 FSI 360 KS)"],
+      "fuel": "petrol",
+      "specs": {
+        "oil": {
+          "viscosity": "5W-40 / 0W-40 / 5W-30 (preporuka 5W-40 puna sintetika)",
+          "oem_spec": "VW 502 00 (fiksni interval 10.000–15.000 km) | VW 504 00",
+          "capacity_with_filter": "6.7 L (3.6 V6 FSI) | 8.8 L (4.2 V8 FSI)",
+          "drain_plug_torque": "30 Nm (M14x1.5)",
+          "coolant_spec": "VW TL 774-G / J (G12++ / G13 ljubičasti)",
+          "coolant_capacity": "12.5 L (V6) | 14.5 L (V8)",
+          "ac_gas": "R134a (700 g | 950 g – 4-zonska klima)"
+        },
+        "filters": {
+          "oil_filter_type": "Uložak filtera (Cartridge)",
+          "air_filter_type": "Panelni filter (388 x 186 x 58 mm)",
+          "cabin_filter_type": "Polen filter sa aktivnim ugljem (280 x 215 x 34 mm)",
+          "fuel_filter_type": "Integrisan u rezervoaru"
+        },
+        "battery": {
+          "type_key": "agm_or_efb",
+          "capacity_ah": "95–105 Ah AGM (ispod vozačevog sjedišta – obavezno kodiranje)",
+          "cca_en": "850–950 A",
+          "dimensions_mm": "353 x 175 x 190 mm | 393 x 175 x 190 mm",
+          "polarity_key": "right_plus"
+        },
+        "bulbs": {
+          "headlight_type_key": "bixenon",
+          "low_beam": "Bi-Xenon AFS: D3S (35W) | Halogeni: H7 (55W)",
+          "high_beam": "Bi-Xenon AFS: D3S (35W) | Halogeni: H15 (15/55W)",
+          "fog_light": "H11 (55W)",
+          "front_turn": "PSY24W / LED | PY21W",
+          "license_plate": "Fabrički LED modul | C5W"
+        },
+        "wheels": {
+          "bolt_pattern": "5x130",
+          "center_bore": "71.6 mm",
+          "lug_torque": "180 Nm (M14x1.5 – R14)",
+          "rim_sizes": ["7.5Jx17 ET50 (samo 3.6 V6 FSI – 330 mm diskovi; 4.2 V8 FSI ima 360 mm diskove i traži minimum 18\"!)", "8Jx18 ET53", "8.5Jx19 ET59", "9Jx20 ET57", "9.5Jx21 ET59"],
+          "tire_sizes": ["235/65 R17", "255/55 R18", "265/50 R19", "275/45 R20", "275/40 R21"],
+          "tire_pressure_normal": "2.4 bar / 2.6 bar",
+          "tire_pressure_loaded": "2.6 bar / 3.0 bar"
+        },
+        "ignition_drivetrain": {
+          "glow_or_spark": "6x iridijumska NGK ILZKR7A (3.6 V6 FSI) | 8x NGK PFR7S8EG (4.2 V8 FSI) – zamjena na 60.000 km",
+          "flywheel_type": "Konverter obrtnog momenta (automatik 8 brzina Aisin TR-80SD / 0C8 + stalni 4MOTION Torsen)",
+          "transmission_oil": "Automatik 8 brzina (Aisin 0C8): ~9.5 L total / ~6.0 L pri zamjeni (VW G 055 540 / Toyota WS) | Centralni Torsen razvodnik: 0.85 L (VW G 052 536) | Prednji & zadnji diferencijal: 1.0 L + 1.4 L (75W-90 GL-5)"
+        },
+        "service_intervals": {
+          "oil_change_km": "10.000–15.000 km / 1 god.",
+          "timing_drive_key": "timing_chain",
+          "timing_interval": "Razvodni lanac (3.6 VR6 FSI & 4.2 V8 FSI)",
+          "wiper_front": "650 mm / 650 mm",
+          "wiper_rear": "350 mm"
+        }
+      }
+    },
+    {
+      "name": "3.0 V6 TSI Hybrid 4MOTION (279 kW / 380 KS sistemski)",
+      "slug": "3-0-v6-tsi-hybrid",
+      "engine_codes": ["CGEA", "CGFA (3.0 V6 Kompresor 333 KS + elektromotor 46 KS)"],
+      "fuel": "petrol",
+      "specs": {
+        "oil": {
+          "viscosity": "5W-40 / 0W-40 / 5W-30",
+          "oem_spec": "VW 502 00 (fiksni interval 10.000 km) | VW 504 00",
+          "capacity_with_filter": "6.8 L",
+          "drain_plug_torque": "30 Nm (M14x1.5)",
+          "coolant_spec": "VW TL 774-G / J (G12++ / G13 ljubičasti – odvojen rashladni krug za hibridnu elektroniku i kompresor)",
+          "coolant_capacity": "14.5 L",
+          "ac_gas": "R134a (750 g | 1000 g – električni kompresor klime sa POE uljem)"
+        },
+        "filters": {
+          "oil_filter_type": "Uložak filtera (Cartridge)",
+          "air_filter_type": "Panelni filter (388 x 186 x 58 mm)",
+          "cabin_filter_type": "Polen filter sa aktivnim ugljem (280 x 215 x 34 mm)",
+          "fuel_filter_type": "Integrisan u rezervoaru"
+        },
+        "battery": {
+          "type_key": "agm_or_efb",
+          "capacity_ah": "95–105 Ah AGM (12V startni akumulator ispod vozačevog sjedišta + 288V NiMH visokonaponska baterija u podnici prtljažnika)",
+          "cca_en": "850–950 A",
+          "dimensions_mm": "353 x 175 x 190 mm",
+          "polarity_key": "right_plus"
+        },
+        "bulbs": {
+          "headlight_type_key": "bixenon",
+          "low_beam": "Bi-Xenon Dynamic Light Assist (standard na Hybridu): D3S (35W)",
+          "high_beam": "Bi-Xenon: D3S (35W)",
+          "fog_light": "H11 (55W)",
+          "front_turn": "PSY24W / LED",
+          "license_plate": "Fabrički LED modul"
+        },
+        "wheels": {
+          "bolt_pattern": "5x130",
+          "center_bore": "71.6 mm",
+          "lug_torque": "180 Nm (M14x1.5 – R14)",
+          "rim_sizes": ["8Jx18 ET53 (minimum za Hybrid – 360 mm prednji diskovi zbog mase od 2.3 tone!)", "8.5Jx19 ET59", "9Jx20 ET57"],
+          "tire_sizes": ["255/55 R18", "265/50 R19", "275/45 R20"],
+          "tire_pressure_normal": "2.6 bar / 2.8 bar",
+          "tire_pressure_loaded": "2.8 bar / 3.2 bar"
+        },
+        "ignition_drivetrain": {
+          "glow_or_spark": "6x iridijumska svjećica NGK PFR7S8EG / Bosch FR6KPP332S (zamjena na 60.000 km)",
+          "flywheel_type": "Integrisani elektromotor i kvačilo za razdvajanje (automatik 8 brzina Aisin 0C8 + stalni 4MOTION Torsen)",
+          "transmission_oil": "Automatik 8 brzina (Aisin 0C8 Hybrid): ~9.5 L total / ~6.0 L pri zamjeni (VW G 055 540 – zamjena svakih 60.000 km) | Centralni Torsen razvodnik: 0.85 L (VW G 052 536) | Prednji & zadnji diferencijal: 1.0 L + 1.4 L"
+        },
+        "service_intervals": {
+          "oil_change_km": "10.000 km / 1 god.",
+          "timing_drive_key": "timing_chain",
+          "timing_interval": "Razvodni lanac 3.0 V6 TFSI (sa zadnje strane motora)",
+          "wiper_front": "650 mm / 650 mm",
+          "wiper_rear": "350 mm"
+        }
+      }
+    }
+  ]
+}

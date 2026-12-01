@@ -1,0 +1,245 @@
+{
+  "brand": "Volkswagen",
+  "brand_slug": "vw",
+  "model": "Caddy 4 (SA)",
+  "model_slug": "caddy-4",
+  "years": "2015–2020",
+  "engines": [
+    {
+      "name": "2.0 TDI & 2.0 TDI 4MOTION AdBlue (55–110 kW / 75–150 KS)",
+      "slug": "2-0-tdi",
+      "engine_codes": ["DFSC / DFSF (75 KS)", "DFSD (102 KS)", "DFSE (122 KS 4MOTION)", "DFSB (150 KS – EA288 sa AdBlue / SCR sistemom)"],
+      "fuel": "diesel",
+      "specs": {
+        "oil": {
+          "viscosity": "5W-30 / 0W-30",
+          "oem_spec": "VW 507 00 (obavezno za DPF filter)",
+          "capacity_with_filter": "4.7 L",
+          "drain_plug_torque": "30 Nm (M14x1.5)",
+          "coolant_spec": "VW TL 774-J / L (G13 ljubičasti | G12evo rozi)",
+          "coolant_capacity": "8.6 L",
+          "ac_gas": "R1234yf (525 g) | R134a (525 g – rani 2015–2016)"
+        },
+        "filters": {
+          "oil_filter_type": "Uložak filtera (Cartridge)",
+          "air_filter_type": "Panelni filter (292 x 177 x 70 mm)",
+          "cabin_filter_type": "Polen filter sa aktivnim ugljem / alergen filter (286 x 214 x 34 mm)",
+          "fuel_filter_type": "Uložak filtera u kućištu"
+        },
+        "battery": {
+          "type_key": "agm_or_efb",
+          "capacity_ah": "70–80 Ah AGM (BlueMotion Start-Stop – obavezno kodiranje putem VCDS/OBDeleven/ODIS)",
+          "cca_en": "760–800 A",
+          "dimensions_mm": "278 x 175 x 190 mm | 315 x 175 x 190 mm",
+          "polarity_key": "right_plus"
+        },
+        "bulbs": {
+          "headlight_type_key": "bixenon",
+          "low_beam": "Osnovni far (jedan reflektor): H4 (60/55W) | Dupli far (Comfortline / Highline / Alltrack): H7 (55W) | Bi-Xenon: D3S (35W)",
+          "high_beam": "Osnovni far: H4 | Dupli far: H15 (15/55W – dugo + dnevno) | Bi-Xenon: D3S (35W)",
+          "fog_light": "H8 (35W)",
+          "front_turn": "PY21W (halogen) | PSY24W / LED (Bi-Xenon)",
+          "license_plate": "C5W (36 mm) | Fabrički LED modul (viši paketi opreme)"
+        },
+        "wheels": {
+          "bolt_pattern": "5x112",
+          "center_bore": "57.1 mm",
+          "lug_torque": "120 Nm (M14x1.5 – kuglasta glava šarafa R13)",
+          "rim_sizes": ["6Jx15 ET47 (samo 75/102 KS – 288 mm prednji diskovi)", "6Jx16 ET50 (minimum za 122/150 KS i 4MOTION – 312 mm prednji diskovi!)", "6Jx17 ET47 (Canyon / Madrid – Alltrack)"],
+          "tire_sizes": ["195/65 R15 (obavezan XL / C indeks nosivosti 95T kod teretnog i Maxi!)", "205/55 R16 (94V XL)", "205/50 R17 (93W XL)"],
+          "tire_pressure_normal": "2.5 bar / 2.5 bar",
+          "tire_pressure_loaded": "2.9 bar / 3.4 bar (Maxi / pun teret)"
+        },
+        "ignition_drivetrain": {
+          "glow_or_spark": "4x grijač 4.4V (sa senzorom pritiska na 3. cilindru)",
+          "flywheel_type": "Plivajući zamajac DMF (manuelni 5 brzina MQ250 kod 75/102 KS / manuelni 6 brzina MQ350 kod 122/150 KS / automatik DSG6 DQ250)",
+          "transmission_oil": "Manuelni 5/6 brzina (MQ250 / MQ350): 2.1–2.3 L (VW G 052 512 / G 052 171) | Automatik DSG 6 brzina (mokro kvačilo DQ250): 5.2–5.5 L (VW G 052 182 – zamjena svakih 60.000 km) | Haldex Gen 5 4MOTION spojnica (122/150 KS 4MOTION): 0.7 L (VW G 060 175)"
+        },
+        "service_intervals": {
+          "oil_change_km": "15.000 km / 1 god. (LongLife fabrički 30.000 km)",
+          "timing_drive_key": "timing_belt",
+          "timing_interval": "210.000 km bez vremenskog ograničenja fabrički (u praksi preporuka zamjene na 150.000–180.000 km ili 8–10 godina zajedno sa vodenom pumpom)",
+          "wiper_front": "600 mm / 475 mm (Bosch Aerotwin A937S)",
+          "wiper_rear": "400 mm (podizna vrata) | 400 mm / 350 mm (dvokrilna teretna vrata)"
+        }
+      }
+    },
+    {
+      "name": "1.6 TDI Common-Rail Euro 5 (55 kW / 75 KS & 75 kW / 102 KS – rani 2015–2016)",
+      "slug": "1-6-tdi",
+      "engine_codes": ["CAYE (75 KS)", "CAYD (102 KS – za tržišta van EU / rani modeli)"],
+      "fuel": "diesel",
+      "specs": {
+        "oil": {
+          "viscosity": "5W-30 / 0W-30",
+          "oem_spec": "VW 507 00 (obavezno za DPF filter)",
+          "capacity_with_filter": "4.3 L",
+          "drain_plug_torque": "30 Nm (M14x1.5)",
+          "coolant_spec": "VW TL 774-J (G13 ljubičasti)",
+          "coolant_capacity": "8.4 L",
+          "ac_gas": "R134a (525 g)"
+        },
+        "filters": {
+          "oil_filter_type": "Uložak filtera (Cartridge)",
+          "air_filter_type": "Panelni filter (345 x 136 x 70 mm)",
+          "cabin_filter_type": "Polen filter sa aktivnim ugljem (286 x 214 x 34 mm)",
+          "fuel_filter_type": "Uložak filtera u metalnom kućištu"
+        },
+        "battery": {
+          "type_key": "agm_or_efb",
+          "capacity_ah": "70 Ah AGM (Start-Stop – obavezno kodiranje)",
+          "cca_en": "760 A",
+          "dimensions_mm": "278 x 175 x 190 mm",
+          "polarity_key": "right_plus"
+        },
+        "bulbs": {
+          "headlight_type_key": "halogen",
+          "low_beam": "Osnovni far: H4 (60/55W) | Dupli far: H7 (55W)",
+          "high_beam": "Osnovni far: H4 | Dupli far: H15 (15/55W)",
+          "fog_light": "H8 (35W)",
+          "front_turn": "PY21W",
+          "license_plate": "C5W (36 mm)"
+        },
+        "wheels": {
+          "bolt_pattern": "5x112",
+          "center_bore": "57.1 mm",
+          "lug_torque": "120 Nm (M14x1.5)",
+          "rim_sizes": ["6Jx15 ET47", "6Jx16 ET50", "6Jx17 ET47"],
+          "tire_sizes": ["195/65 R15 (95T XL)", "205/55 R16 (94V XL)", "205/50 R17"],
+          "tire_pressure_normal": "2.4 bar / 2.4 bar",
+          "tire_pressure_loaded": "2.8 bar / 3.4 bar (Maxi / pun teret)"
+        },
+        "ignition_drivetrain": {
+          "glow_or_spark": "4x grijač 4.4V (Bosch 0 250 403 009)",
+          "flywheel_type": "Plivajući zamajac DMF (manuelni 5 brzina 0A4 i automatik DSG7 DQ200)",
+          "transmission_oil": "Manuelni 5 brzina (0A4): 1.9 L (VW G 052 512) | Automatik DSG 7 brzina (suho dvostruko kvačilo DQ200): 1.7–1.9 L + 1.0 L mehatronika"
+        },
+        "service_intervals": {
+          "oil_change_km": "15.000 km / 1 god. (LongLife fabrički 30.000 km)",
+          "timing_drive_key": "timing_belt",
+          "timing_interval": "210.000 km bez vremenskog ograničenja fabrički (u praksi preporuka zamjene na 150.000–180.000 km ili 8–10 godina zajedno sa vodenom pumpom)",
+          "wiper_front": "600 mm / 475 mm",
+          "wiper_rear": "400 mm"
+        }
+      }
+    },
+    {
+      "name": "1.0 TSI 3-cilindra & 1.2 TSI 4-cilindra (62–75 kW / 84–102 KS)",
+      "slug": "1-0-1-2-tsi",
+      "engine_codes": ["CYVC (1.2 TSI 84 KS – 2015–2018)", "DKRE (1.0 TSI 84 KS)", "CHZG (1.0 TSI 102 KS – EA211)"],
+      "fuel": "petrol",
+      "specs": {
+        "oil": {
+          "viscosity": "5W-30 / 0W-30 (2015–2018) | 0W-20 (noviji 1.0 TSI sa GPF filterom čestica od 2018+)",
+          "oem_spec": "VW 504 00 (CYVC / CHZG bez GPF) | VW 508 00 (0W-20 za verzije sa GPF filterom čestica)",
+          "capacity_with_filter": "4.0 L",
+          "drain_plug_torque": "30 Nm (M14x1.5)",
+          "coolant_spec": "VW TL 774-J / L (G13 ljubičasti | G12evo rozi)",
+          "coolant_capacity": "7.5 L",
+          "ac_gas": "R1234yf (525 g) | R134a (525 g)"
+        },
+        "filters": {
+          "oil_filter_type": "Navojni filter (Spin-on)",
+          "air_filter_type": "Panelni filter",
+          "cabin_filter_type": "Polen filter sa aktivnim ugljem (286 x 214 x 34 mm)",
+          "fuel_filter_type": "Integrisan u rezervoaru (doživotni)"
+        },
+        "battery": {
+          "type_key": "agm_or_efb",
+          "capacity_ah": "60–70 Ah EFB / AGM (Start-Stop – obavezno kodiranje)",
+          "cca_en": "640–720 A",
+          "dimensions_mm": "242 x 175 x 190 mm | 278 x 175 x 190 mm",
+          "polarity_key": "right_plus"
+        },
+        "bulbs": {
+          "headlight_type_key": "halogen",
+          "low_beam": "Osnovni far: H4 (60/55W) | Dupli far: H7 (55W) | Bi-Xenon: D3S (35W)",
+          "high_beam": "Osnovni far: H4 | Dupli far: H15 (15/55W) | Bi-Xenon: D3S",
+          "fog_light": "H8 (35W)",
+          "front_turn": "PY21W",
+          "license_plate": "C5W (36 mm) | LED"
+        },
+        "wheels": {
+          "bolt_pattern": "5x112",
+          "center_bore": "57.1 mm",
+          "lug_torque": "120 Nm (M14x1.5)",
+          "rim_sizes": ["6Jx15 ET47", "6Jx16 ET50", "6Jx17 ET47"],
+          "tire_sizes": ["195/65 R15 (95T XL)", "205/55 R16 (94V XL)", "205/50 R17"],
+          "tire_pressure_normal": "2.4 bar / 2.4 bar",
+          "tire_pressure_loaded": "2.8 bar / 3.3 bar"
+        },
+        "ignition_drivetrain": {
+          "glow_or_spark": "3x NGK PZKER7A8EGS (1.0 TSI) | 4x NGK PZKER7A8EGS (1.2 TSI) – zamjena na 60.000 km",
+          "flywheel_type": "Plivajući zamajac DMF (manuelni 5 brzina MQ200 / manuelni 6 brzina)",
+          "transmission_oil": "Manuelni 5/6 brzina (MQ200): 1.9–2.1 L (VW G 052 512)"
+        },
+        "service_intervals": {
+          "oil_change_km": "10.000–15.000 km / 1 god.",
+          "timing_drive_key": "timing_belt",
+          "timing_interval": "210.000 km bez vremenskog ograničenja fabrički (EA211 koristi suhi zupčasti kaiš; u praksi preporuka zamjene na 150.000–180.000 km ili 10 godina)",
+          "wiper_front": "600 mm / 475 mm",
+          "wiper_rear": "400 mm"
+        }
+      }
+    },
+    {
+      "name": "1.4 TSI & 1.4 TGI BlueMotion CNG Metan (81–96 kW / 110–131 KS)",
+      "slug": "1-4-tsi-tgi",
+      "engine_codes": ["CPWA (1.4 TGI CNG metan 110 KS)", "CZCB (1.4 TSI 125 KS)", "DJKD (1.4 TSI 131 KS – od 2018.)"],
+      "fuel": "petrol",
+      "specs": {
+        "oil": {
+          "viscosity": "5W-30 / 0W-30 (CZCB / CPWA) | 0W-20 (DJKD sa GPF filterom čestica od 2018+)",
+          "oem_spec": "VW 504 00 (CZCB / CPWA) | VW 508 00 (0W-20 za DJKD sa GPF-om)",
+          "capacity_with_filter": "4.0 L",
+          "drain_plug_torque": "30 Nm (M14x1.5)",
+          "coolant_spec": "VW TL 774-J / L (G13 ljubičasti | G12evo rozi)",
+          "coolant_capacity": "8.0 L",
+          "ac_gas": "R1234yf (525 g) | R134a (525 g)"
+        },
+        "filters": {
+          "oil_filter_type": "Navojni filter (Spin-on)",
+          "air_filter_type": "Panelni filter",
+          "cabin_filter_type": "Polen filter sa aktivnim ugljem (286 x 214 x 34 mm)",
+          "fuel_filter_type": "Integrisan u rezervoaru (+ filter visokog pritiska na CNG reduktoru kod 1.4 TGI)"
+        },
+        "battery": {
+          "type_key": "agm_or_efb",
+          "capacity_ah": "60–70 Ah EFB / AGM (Start-Stop – obavezno kodiranje)",
+          "cca_en": "640–720 A",
+          "dimensions_mm": "242 x 175 x 190 mm | 278 x 175 x 190 mm",
+          "polarity_key": "right_plus"
+        },
+        "bulbs": {
+          "headlight_type_key": "bixenon",
+          "low_beam": "Osnovni far: H4 (60/55W) | Dupli far: H7 (55W) | Bi-Xenon: D3S (35W)",
+          "high_beam": "Osnovni far: H4 | Dupli far: H15 (15/55W) | Bi-Xenon: D3S",
+          "fog_light": "H8 (35W)",
+          "front_turn": "PY21W | PSY24W / LED",
+          "license_plate": "C5W | Fabrički LED modul"
+        },
+        "wheels": {
+          "bolt_pattern": "5x112",
+          "center_bore": "57.1 mm",
+          "lug_torque": "120 Nm (M14x1.5)",
+          "rim_sizes": ["6Jx15 ET47", "6Jx16 ET50", "6Jx17 ET47"],
+          "tire_sizes": ["195/65 R15 (95T XL)", "205/55 R16 (94V XL)", "205/50 R17"],
+          "tire_pressure_normal": "2.5 bar / 2.5 bar (1.4 TGI CNG: 2.6 / 2.8 bar zbog boca metana)",
+          "tire_pressure_loaded": "2.9 bar / 3.4 bar (Maxi / pun teret)"
+        },
+        "ignition_drivetrain": {
+          "glow_or_spark": "4x iridijumska svjećica NGK PZKER7A8EGS (zamjena na 60.000 km; na 1.4 TGI CNG verziji zamjena na 30.000–45.000 km)",
+          "flywheel_type": "Plivajući zamajac DMF (manuelni 6 brzina MQ250 / automatik DSG6 DQ250 za TGI i teška vozila ili DSG7 DQ200)",
+          "transmission_oil": "Manuelni 6 brzina (MQ250): 2.1 L (VW G 052 512) | Automatik DSG 6 brzina (mokro kvačilo DQ250 – Caddy 1.4 TGI): 5.5 L (VW G 052 182 – zamjena svakih 60.000 km) | Automatik DSG 7 brzina (suho kvačilo DQ200): 1.7–1.9 L + 1.0 L mehatronika"
+        },
+        "service_intervals": {
+          "oil_change_km": "10.000–15.000 km / 1 god.",
+          "timing_drive_key": "timing_belt",
+          "timing_interval": "210.000 km bez vremenskog ograničenja fabrički (EA211 koristi suhi zupčasti kaiš; u praksi preporuka zamjene na 150.000–180.000 km ili 10 godina)",
+          "wiper_front": "600 mm / 475 mm",
+          "wiper_rear": "400 mm"
+        }
+      }
+    }
+  ]
+}

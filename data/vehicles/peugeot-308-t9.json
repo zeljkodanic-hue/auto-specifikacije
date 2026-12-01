@@ -1,0 +1,363 @@
+{
+  "brand": "Peugeot",
+  "brand_slug": "peugeot",
+  "model": "308 (T9)",
+  "model_slug": "308-t9",
+  "years": "2013–2021",
+  "engines": [
+    {
+      "name": "1.5 BlueHDi (75 kW / 102 KS & 96 kW / 130 KS)",
+      "slug": "1-5-bluehdi",
+      "engine_codes": ["YHY (DV5RD)", "YHZ (DV5RC – od 2017.)"],
+      "fuel": "diesel",
+      "specs": {
+        "oil": {
+          "viscosity": "0W-30 (2017–2021) | 5W-30 (revidirana PSA preporuka za 1.5 BlueHDi)",
+          "oem_spec": "PSA B71 2312 (0W-30) | PSA B71 2290 / Stellantis FPW9.55535/03 (5W-30 – preporučeno zbog zaštite lanca bregastih)",
+          "capacity_with_filter": "4.0 L",
+          "drain_plug_torque": "25 Nm (M10x1.25)",
+          "coolant_spec": "PSA B71 5110 (Plavo-zeleni G33)",
+          "coolant_capacity": "6.5 L",
+          "ac_gas": "R1234yf (450 g)"
+        },
+        "filters": {
+          "oil_filter_type": "Uložak filtera (Cartridge)",
+          "air_filter_type": "Panelni filter",
+          "cabin_filter_type": "Polen filter sa aktivnim ugljem (2 komada u setu)",
+          "fuel_filter_type": "Uložak filtera u kućištu"
+        },
+        "battery": {
+          "type_key": "agm_or_efb",
+          "capacity_ah": "70 Ah EFB / AGM (Start-Stop)",
+          "cca_en": "720–760 A",
+          "dimensions_mm": "278 x 175 x 190 mm",
+          "polarity_key": "right_plus"
+        },
+        "bulbs": {
+          "headlight_type_key": "halogen",
+          "low_beam": "Halogeni farovi: H7 (55W) | Full LED (Allure / GT Line): integrisani LED modul",
+          "high_beam": "Halogeni: H7 (55W – facelift) / HB3 (2013–2017) | Full LED: integrisani LED",
+          "fog_light": "H11 (55W) | LED (GT Line)",
+          "front_turn": "PY21W (halogen) | LED (Full LED farovi)",
+          "license_plate": "W5W / LED"
+        },
+        "wheels": {
+          "bolt_pattern": "5x108",
+          "center_bore": "65.1 mm",
+          "lug_torque": "100 Nm (M12x1.25)",
+          "rim_sizes": ["6.5Jx15 ET42 (samo osnovni 102 KS)", "7Jx16 ET44", "7.5Jx17 ET44", "8Jx18 ET48"],
+          "tire_sizes": ["195/65 R15", "205/55 R16", "225/45 R17", "225/40 R18"],
+          "tire_pressure_normal": "2.3 bar / 2.2 bar",
+          "tire_pressure_loaded": "2.6 bar / 2.8 bar"
+        },
+        "ignition_drivetrain": {
+          "glow_or_spark": "4x grijač 4.4V",
+          "flywheel_type": "Plivajući zamajac DMF (manuelni 6 brzina / automatik EAT8)",
+          "transmission_oil": "Manuelni 6 brzina (ML6C / MB6): 1.9–2.1 L (75W-80 GL-4) | Automatik EAT8 (Aisin AWF8F35): ~7.0 L (Toyota WS / AW-1)"
+        },
+        "service_intervals": {
+          "oil_change_km": "10.000–15.000 km / 1 god. (fabrički 30.000 km)",
+          "timing_drive_key": "timing_belt",
+          "timing_interval": "160.000–180.000 km ili 10 godina (zupčasti kaiš + mali lanac između bregastih 7 mm / 8 mm – obavezna kontrola!)",
+          "wiper_front": "650 mm / 450 mm (Bosch Aerotwin A863S)",
+          "wiper_rear": "250 mm (Hatchback) | 280 mm (SW karavan)"
+        }
+      }
+    },
+    {
+      "name": "1.6 HDi / e-HDi / BlueHDi (68–88 kW / 92–120 KS)",
+      "slug": "1-6-hdi-bluehdi",
+      "engine_codes": ["9HP (DV6DTED – 92 KS)", "9HC (DV6C – 115 KS)", "BHY (DV6FD – 100 KS)", "BHZ (DV6FC – 120 KS)"],
+      "fuel": "diesel",
+      "specs": {
+        "oil": {
+          "viscosity": "0W-30 / 5W-30",
+          "oem_spec": "PSA B71 2312 (0W-30 – BlueHDi) | PSA B71 2290 (5W-30 – e-HDi)",
+          "capacity_with_filter": "3.75 L",
+          "drain_plug_torque": "25 Nm (M10x1.25)",
+          "coolant_spec": "PSA B71 5110 (Plavo-zeleni G33)",
+          "coolant_capacity": "6.5 L",
+          "ac_gas": "R134a (450 g – 2013–2016) | R1234yf (450 g – 2017+)"
+        },
+        "filters": {
+          "oil_filter_type": "Uložak filtera (Cartridge)",
+          "air_filter_type": "Panelni filter (324 x 154 x 66 mm)",
+          "cabin_filter_type": "Polen filter sa aktivnim ugljem (2 komada u setu)",
+          "fuel_filter_type": "Uložak filtera sa grijačem"
+        },
+        "battery": {
+          "type_key": "agm_or_efb",
+          "capacity_ah": "70 Ah AGM (e-HDi / BlueHDi Start-Stop)",
+          "cca_en": "760 A",
+          "dimensions_mm": "278 x 175 x 190 mm",
+          "polarity_key": "right_plus"
+        },
+        "bulbs": {
+          "headlight_type_key": "halogen",
+          "low_beam": "Halogeni: H7 (55W) | Full LED: integrisani LED modul",
+          "high_beam": "Halogeni: HB3 (2013–2017) / H7 (facelift) | Full LED: integrisani LED",
+          "fog_light": "H11 (55W) | LED",
+          "front_turn": "PY21W (halogen) | LED",
+          "license_plate": "W5W / LED"
+        },
+        "wheels": {
+          "bolt_pattern": "5x108",
+          "center_bore": "65.1 mm",
+          "lug_torque": "100 Nm (M12x1.25)",
+          "rim_sizes": ["6.5Jx15 ET42", "7Jx16 ET44", "7.5Jx17 ET44", "8Jx18 ET48"],
+          "tire_sizes": ["195/65 R15", "205/55 R16", "225/45 R17", "225/40 R18"],
+          "tire_pressure_normal": "2.3 bar / 2.2 bar",
+          "tire_pressure_loaded": "2.6 bar / 2.8 bar"
+        },
+        "ignition_drivetrain": {
+          "glow_or_spark": "4x grijač 4.4V",
+          "flywheel_type": "Fiksni zamajac (stariji 92 KS manuelni 5 brzina) | Plivajući zamajac DMF (100/115/120 KS – manuelni 5/6 brzina i automatik EAT6)",
+          "transmission_oil": "Manuelni 5/6 brzina: 1.9–2.1 L (75W-80 GL-4) | Automatik EAT6 (Aisin AT6 III): ~7.0 L (Toyota WS / AW-1)"
+        },
+        "service_intervals": {
+          "oil_change_km": "15.000 km / 1 god. (fabrički 25.000–30.000 km)",
+          "timing_drive_key": "timing_belt",
+          "timing_interval": "180.000 km ili 10 godina (preporuka 140.000–160.000 km)",
+          "wiper_front": "650 mm / 450 mm",
+          "wiper_rear": "250 mm (Hatchback) | 280 mm (SW karavan)"
+        }
+      }
+    },
+    {
+      "name": "2.0 BlueHDi & 2.0 BlueHDi GT (110 kW / 150 KS & 130–133 kW / 177–180 KS)",
+      "slug": "2-0-bluehdi-gt",
+      "engine_codes": ["AHX (DW10FD – 150 KS)", "AHW (DW10FC – GT 180 KS)", "EHZ (DW10FC – GT 177 KS)"],
+      "fuel": "diesel",
+      "specs": {
+        "oil": {
+          "viscosity": "0W-30",
+          "oem_spec": "PSA B71 2312 (0W-30 – ISKLJUČIVO za Euro 6 BlueHDi!)",
+          "capacity_with_filter": "6.1 L",
+          "drain_plug_torque": "34 Nm (M14x1.25)",
+          "coolant_spec": "PSA B71 5110 (Plavo-zeleni G33)",
+          "coolant_capacity": "8.0 L",
+          "ac_gas": "R134a (450 g) | R1234yf (450 g)"
+        },
+        "filters": {
+          "oil_filter_type": "Uložak filtera (Cartridge)",
+          "air_filter_type": "Panelni filter",
+          "cabin_filter_type": "Polen filter sa aktivnim ugljem (2 komada u setu)",
+          "fuel_filter_type": "Uložak filtera u kućištu"
+        },
+        "battery": {
+          "type_key": "agm_or_efb",
+          "capacity_ah": "75–80 Ah AGM (Start-Stop)",
+          "cca_en": "760–800 A",
+          "dimensions_mm": "315 x 175 x 190 mm",
+          "polarity_key": "right_plus"
+        },
+        "bulbs": {
+          "headlight_type_key": "led",
+          "low_beam": "Full LED (standard na GT / opcija na Allure): integrisani LED modul | Halogeni (150 KS): H7 (55W)",
+          "high_beam": "Full LED: integrisani LED | Halogeni: HB3 / H7",
+          "fog_light": "LED (GT) | H11 (55W)",
+          "front_turn": "Sekvencijalni LED (GT) | PY21W (halogen)",
+          "license_plate": "Fabrički LED"
+        },
+        "wheels": {
+          "bolt_pattern": "5x108",
+          "center_bore": "65.1 mm",
+          "lug_torque": "100 Nm (M12x1.25)",
+          "rim_sizes": ["7Jx16 ET44 (samo 150 KS – 304 mm diskovi)", "7.5Jx17 ET44 (minimum za GT 180 KS – 330 mm diskovi!)", "8Jx18 ET48"],
+          "tire_sizes": ["205/55 R16", "225/45 R17", "225/40 R18"],
+          "tire_pressure_normal": "2.4 bar / 2.2 bar",
+          "tire_pressure_loaded": "2.7 bar / 2.9 bar"
+        },
+        "ignition_drivetrain": {
+          "glow_or_spark": "4x grijač 4.4V",
+          "flywheel_type": "Plivajući zamajac DMF (manuelni 6 brzina ML6C – 150 KS) | Konverter obrtnog momenta (Aisin EAT6 / EAT8 automatik)",
+          "transmission_oil": "Manuelni 6 brzina (ML6C): 2.1 L (75W-80) | Automatik EAT6 / EAT8 (Aisin AM6 III / AWF8F45): ~7.0 L (Toyota WS / AW-1)"
+        },
+        "service_intervals": {
+          "oil_change_km": "15.000 km / 1 god. (fabrički 30.000 km)",
+          "timing_drive_key": "timing_belt",
+          "timing_interval": "180.000 km ili 10 godina (preporuka 150.000 km)",
+          "wiper_front": "650 mm / 450 mm",
+          "wiper_rear": "250 mm (Hatchback) | 280 mm (SW karavan)"
+        }
+      }
+    },
+    {
+      "name": "1.2 VTi & 1.2 PureTech Turbo (60 kW / 82 KS, 81 kW / 110 KS & 96 kW / 130 KS)",
+      "slug": "1-2-vti-puretech",
+      "engine_codes": ["HMZ (EB2 – 82 KS)", "HNZ (EB2DT – 110 KS)", "HNY (EB2DTS – 130 KS)", "HNS (EB2ADTS – 130 KS)"],
+      "fuel": "petrol",
+      "specs": {
+        "oil": {
+          "viscosity": "0W-30 (2013–2018) | 0W-20 (noviji Euro 6.2/6.3 od 2018.) | 5W-30 (revidirana Stellantis norma)",
+          "oem_spec": "PSA B71 2312 (0W-30) | PSA B71 2010 (0W-20) | Stellantis FPW9.55535/03 (5W-30 – kritično: mokri zupčasti kaiš radi u ulju!)",
+          "capacity_with_filter": "3.25 L (82 KS) | 3.5 L (110/130 KS Turbo)",
+          "drain_plug_torque": "25 Nm (M10x1.25)",
+          "coolant_spec": "PSA B71 5110 (Plavo-zeleni G33)",
+          "coolant_capacity": "5.8 L",
+          "ac_gas": "R134a (450 g) | R1234yf (450 g)"
+        },
+        "filters": {
+          "oil_filter_type": "Navojni filter (Spin-on)",
+          "air_filter_type": "Panelni filter",
+          "cabin_filter_type": "Polen filter sa aktivnim ugljem (2 komada u setu)",
+          "fuel_filter_type": "Integrisan u pumpi goriva u rezervoaru"
+        },
+        "battery": {
+          "type_key": "agm_or_efb",
+          "capacity_ah": "60 Ah EFB (82 KS) | 70 Ah EFB / AGM (110/130 KS Start-Stop)",
+          "cca_en": "640–760 A",
+          "dimensions_mm": "242 x 175 x 190 mm | 278 x 175 x 190 mm",
+          "polarity_key": "right_plus"
+        },
+        "bulbs": {
+          "headlight_type_key": "halogen",
+          "low_beam": "Halogeni: H7 (55W) | Full LED: integrisani LED modul",
+          "high_beam": "Halogeni: HB3 / H7 | Full LED: integrisani LED",
+          "fog_light": "H11 (55W) | LED",
+          "front_turn": "PY21W (halogen) | LED",
+          "license_plate": "W5W / LED"
+        },
+        "wheels": {
+          "bolt_pattern": "5x108",
+          "center_bore": "65.1 mm",
+          "lug_torque": "100 Nm (M12x1.25)",
+          "rim_sizes": ["6.5Jx15 ET42", "7Jx16 ET44", "7.5Jx17 ET44", "8Jx18 ET48"],
+          "tire_sizes": ["195/65 R15", "205/55 R16", "225/45 R17", "225/40 R18"],
+          "tire_pressure_normal": "2.2 bar / 2.2 bar",
+          "tire_pressure_loaded": "2.5 bar / 2.8 bar"
+        },
+        "ignition_drivetrain": {
+          "glow_or_spark": "3x iridijumska svjećica NGK ILZKGR7B8G / Bosch ZR6SPP3320 (stroga zamjena na 30.000–40.000 km zbog zaštite od LSPI!)",
+          "flywheel_type": "Fiksni zamajac (1.2 VTi 82 KS) | Plivajući zamajac DMF (1.2 PureTech 110/130 KS manuelni 5/6 brzina)",
+          "transmission_oil": "Manuelni 5/6 brzina (MA5 / BE4R / MB6): 1.9–2.1 L (75W-80 GL-4) | Automatik EAT6 / EAT8: ~7.0 L (Toyota WS / AW-1)"
+        },
+        "service_intervals": {
+          "oil_change_km": "10.000 km / 1 god. (kritično zbog ljuštenja mokrog zupčastog kaiša i začepljenja sita uljne pumpe!)",
+          "timing_drive_key": "timing_belt",
+          "timing_interval": "100.000 km ili 6 godina (revidirani Stellantis interval za mokri kaiš – provjera širine kaiša alatom na svakom servisu!)",
+          "wiper_front": "650 mm / 450 mm",
+          "wiper_rear": "250 mm (Hatchback) | 280 mm (SW karavan)"
+        }
+      }
+    },
+    {
+      "name": "1.6 THP & 1.6 PureTech GT (92–165 kW / 125–225 KS)",
+      "slug": "1-6-thp-puretech-gt",
+      "engine_codes": ["5FA (125 KS)", "5FV (156 KS)", "5GZ (EP6FDT – 165 KS)", "5GT (GT 205 KS)", "5GG (EG2 – GT 225 KS)"],
+      "fuel": "petrol",
+      "specs": {
+        "oil": {
+          "viscosity": "0W-30 / 5W-30",
+          "oem_spec": "PSA B71 2312 (0W-30) | PSA B71 2290 (5W-30)",
+          "capacity_with_filter": "4.25 L",
+          "drain_plug_torque": "30 Nm (M16x1.5)",
+          "coolant_spec": "PSA B71 5110 (Plavo-zeleni G33)",
+          "coolant_capacity": "6.5 L",
+          "ac_gas": "R134a (450 g) | R1234yf (450 g)"
+        },
+        "filters": {
+          "oil_filter_type": "Uložak filtera (Cartridge)",
+          "air_filter_type": "Panelni filter",
+          "cabin_filter_type": "Polen filter sa aktivnim ugljem (2 komada u setu)",
+          "fuel_filter_type": "Integrisan u pumpi goriva u rezervoaru"
+        },
+        "battery": {
+          "type_key": "agm_or_efb",
+          "capacity_ah": "70 Ah EFB / AGM",
+          "cca_en": "720–760 A",
+          "dimensions_mm": "278 x 175 x 190 mm",
+          "polarity_key": "right_plus"
+        },
+        "bulbs": {
+          "headlight_type_key": "led",
+          "low_beam": "Full LED (GT / GT Line): integrisani LED modul | Halogeni (125/156 KS): H7 (55W)",
+          "high_beam": "Full LED: integrisani LED | Halogeni: HB3 / H7",
+          "fog_light": "LED (GT) | H11 (55W)",
+          "front_turn": "Sekvencijalni LED (GT) | PY21W",
+          "license_plate": "Fabrički LED"
+        },
+        "wheels": {
+          "bolt_pattern": "5x108",
+          "center_bore": "65.1 mm",
+          "lug_torque": "100 Nm (M12x1.25)",
+          "rim_sizes": ["7Jx16 ET44 (samo 125/156 KS)", "7.5Jx17 ET44 (minimum za GT 205/225 KS – 330 mm diskovi!)", "8Jx18 ET48"],
+          "tire_sizes": ["205/55 R16", "225/45 R17", "225/40 R18"],
+          "tire_pressure_normal": "2.4 bar / 2.2 bar",
+          "tire_pressure_loaded": "2.7 bar / 2.8 bar"
+        },
+        "ignition_drivetrain": {
+          "glow_or_spark": "4x iridijumska svjećica NGK PLZKBR7B8G / ILZKBR7B8G (zamjena na 40.000 km)",
+          "flywheel_type": "Plivajući zamajac DMF (manuelni 6 brzina MCM) | Konverter obrtnog momenta (EAT6 / EAT8 automatik)",
+          "transmission_oil": "Manuelni 6 brzina (MCM): 2.1 L (75W-80) | Automatik EAT6 / EAT8: ~7.0 L (Toyota WS / AW-1)"
+        },
+        "service_intervals": {
+          "oil_change_km": "10.000 km / 1 god.",
+          "timing_drive_key": "timing_chain",
+          "timing_interval": "Razvodni lanac (preporučena kontrola zatezača lanca na 100.000 km)",
+          "wiper_front": "650 mm / 450 mm",
+          "wiper_rear": "250 mm (Hatchback) | 280 mm (SW karavan)"
+        }
+      }
+    },
+    {
+      "name": "1.6 THP GTi by Peugeot Sport (184–200 kW / 250–272 KS)",
+      "slug": "1-6-thp-gti",
+      "engine_codes": ["5GN (EP6FDTR – 250/272 KS)", "5GP (263 KS – GPF)"],
+      "fuel": "petrol",
+      "specs": {
+        "oil": {
+          "viscosity": "0W-30 / 5W-30",
+          "oem_spec": "PSA B71 2312 (0W-30) | PSA B71 2290 (5W-30)",
+          "capacity_with_filter": "4.25 L",
+          "drain_plug_torque": "30 Nm (M16x1.5)",
+          "coolant_spec": "PSA B71 5110 (Plavo-zeleni G33)",
+          "coolant_capacity": "6.8 L",
+          "ac_gas": "R134a (450 g) | R1234yf (450 g)"
+        },
+        "filters": {
+          "oil_filter_type": "Uložak filtera (Cartridge)",
+          "air_filter_type": "Sportski panelni filter",
+          "cabin_filter_type": "Polen filter sa aktivnim ugljem (2 komada u setu)",
+          "fuel_filter_type": "Integrisan u pumpi goriva u rezervoaru"
+        },
+        "battery": {
+          "type_key": "agm_or_efb",
+          "capacity_ah": "70 Ah AGM",
+          "cca_en": "760 A",
+          "dimensions_mm": "278 x 175 x 190 mm",
+          "polarity_key": "right_plus"
+        },
+        "bulbs": {
+          "headlight_type_key": "led",
+          "low_beam": "Full LED: integrisani LED modul",
+          "high_beam": "Full LED: integrisani LED modul",
+          "fog_light": "Bez maglenki (usisnici za hlađenje kočnica kod GTi 272 KS)",
+          "front_turn": "Sekvencijalni LED",
+          "license_plate": "Fabrički LED"
+        },
+        "wheels": {
+          "bolt_pattern": "5x108",
+          "center_bore": "65.1 mm",
+          "lug_torque": "100 Nm (M12x1.25)",
+          "rim_sizes": ["8Jx18 ET48 (samo GTi 250 KS – 330 mm diskovi)", "8Jx19 ET42 (apsolutni minimum za GTi 272 KS – 380 mm Alcon diskovi sa 4-klipnim čeljustima!)"],
+          "tire_sizes": ["225/40 R18 (250 KS)", "235/35 R19 (272 KS)"],
+          "tire_pressure_normal": "2.5 bar / 2.3 bar",
+          "tire_pressure_loaded": "2.8 bar / 2.8 bar"
+        },
+        "ignition_drivetrain": {
+          "glow_or_spark": "4x iridijumska svjećica NGK ILZKBR7B8G / Bosch ZR5TPP33 (zamjena na 30.000 km)",
+          "flywheel_type": "Plivajući zamajac DMF (manuelni 6 brzina MCM sa Torsen mehaničkim šper diferencijalom LSD kod 272 KS)",
+          "transmission_oil": "Manuelni 6 brzina (MCM Torsen LSD): 2.1 L (75W-80 GL-4 – zamjena svakih 40.000–50.000 km)"
+        },
+        "service_intervals": {
+          "oil_change_km": "8.000–10.000 km / 1 god.",
+          "timing_drive_key": "timing_chain",
+          "timing_interval": "Razvodni lanac (kontrola zatezača na 80.000–100.000 km)",
+          "wiper_front": "650 mm / 450 mm",
+          "wiper_rear": "250 mm"
+        }
+      }
+    }
+  ]
+}

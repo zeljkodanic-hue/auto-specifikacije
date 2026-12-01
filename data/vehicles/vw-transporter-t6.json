@@ -1,0 +1,186 @@
+{
+  "brand": "Volkswagen",
+  "brand_slug": "vw",
+  "model": "Transporter T6 / T6.1 / Multivan (SG / SH)",
+  "model_slug": "transporter-t6",
+  "years": "2015–2024",
+  "engines": [
+    {
+      "name": "2.0 TDI & 2.0 TDI 4MOTION Single-Turbo (62–110 kW / 84–150 KS)",
+      "slug": "2-0-tdi",
+      "engine_codes": ["CXGA (84 KS)", "CXGD (90 KS – T6.1)", "CXGB (102 KS)", "DNAC (110 KS – T6.1)", "CXHB (114 KS)", "CXHA (150 KS – T6)", "DNAA (150 KS – T6.1 Twin-Dosing SCR)"],
+      "fuel": "diesel",
+      "specs": {
+        "oil": {
+          "viscosity": "5W-30 / 0W-30 (T6 CXGA/CXGB/CXHB/CXHA) | 0W-30 / 0W-20 (T6.1 CXGD/DNAC/DNAA)",
+          "oem_spec": "VW 507 00 (obavezno za DPF filter)",
+          "capacity_with_filter": "7.4 L (uvećani karter za kombi vozila!)",
+          "drain_plug_torque": "30 Nm (M14x1.5)",
+          "coolant_spec": "VW TL 774-J / L (G13 ljubičasti – T6 2015–2019 | G12evo rozi – T6.1 2019–2024)",
+          "coolant_capacity": "10.0 L (12.0 L sa zadnjim grijačem kabine)",
+          "ac_gas": "R134a (600–650 g | 950–1000 g – T6) | R1234yf (550 g | 850 g – T6.1)"
+        },
+        "filters": {
+          "oil_filter_type": "Uložak filtera (Cartridge)",
+          "air_filter_type": "Panelni filter (323 x 252 x 58 mm)",
+          "cabin_filter_type": "Polen filter sa aktivnim ugljem / alergen filter (280 x 215 x 34 mm)",
+          "fuel_filter_type": "Metalni filter sa grijačem (2 priključka – 7E0 127 401 B)"
+        },
+        "battery": {
+          "type_key": "agm_or_efb",
+          "capacity_ah": "75–95 Ah AGM (BlueMotion Start-Stop – obavezno kodiranje putem ODIS/VCDS/OBDeleven; Multivan / California imaju i drugi pomoćni AGM akumulator ispod vozačevog sjedišta)",
+          "cca_en": "760–850 A",
+          "dimensions_mm": "315 x 175 x 190 mm | 353 x 175 x 190 mm",
+          "polarity_key": "right_plus"
+        },
+        "bulbs": {
+          "headlight_type_key": "led",
+          "low_beam": "T6 osnovni far (jedan reflektor, 2015–2019): H4 (60/55W) | T6 dupli far (Multivan / Caravelle) i svi T6.1 halogeni farovi (2019–2024): H7 (55W) | Full LED (T6 / T6.1): integrisani LED modul",
+          "high_beam": "T6 osnovni far (samo T6 2015–2019): H4 | T6 dupli far i svi T6.1 halogeni farovi (2019–2024): H15 (15/55W – dugo + dnevno) | Full LED (T6 / T6.1): integrisani LED modul",
+          "fog_light": "H11 (55W – T6) | H8 (35W – T6.1)",
+          "front_turn": "PY21W (halogen) | Integrisani LED (Full LED farovi)",
+          "license_plate": "C5W (36 mm) | Fabrički LED modul (Multivan / Highline / T6.1)"
+        },
+        "wheels": {
+          "bolt_pattern": "5x120 (svi Transporter T5 / T6 / T6.1 modeli koriste teretni raspon rupa 5x120!)",
+          "center_bore": "65.1 mm",
+          "lug_torque": "180 Nm (M14x1.5 – kuglasta glava šarafa R14 sa pokretnom podloškom; T6 / T6.1 koristi 180 Nm!)",
+          "rim_sizes": ["6.5Jx16 ET51 (čelične ili Clayton aluminijske – 308 mm prednji diskovi; verzije od 3.2t imaju 340 mm diskove – minimum 17\"!)", "7Jx17 ET55 (Devonport / Cascavel / Aracaju)", "8Jx18 ET50 (Springfield / Palmerston / Teresina)"],
+          "tire_sizes": ["205/65 R16C (107/105T)", "215/65 R16C (109/107T – standard)", "215/60 R17C (109/107T)", "235/55 R17 (103W XL – Multivan)", "255/45 R18 (103H XL)"],
+          "tire_pressure_normal": "3.0 bar / 2.8 bar (Multivan XL) | 3.4 bar / 3.2 bar (C gume)",
+          "tire_pressure_loaded": "3.6 bar / 4.0 bar (C gume pod punim opterećenjem)"
+        },
+        "ignition_drivetrain": {
+          "glow_or_spark": "4x grijač 4.4V (sa senzorom pritiska na 3. cilindru)",
+          "flywheel_type": "Plivajući zamajac DMF (manuelni 5 brzina 02Z kod 84–110 KS / manuelni 6 brzina 0A5 kod 114/150 KS / automatik DSG7 DQ500 sa mokrim kvačilima!)",
+          "transmission_oil": "Manuelni 5/6 brzina (02Z / 0A5): 2.0–2.7 L (VW G 052 512 / G 052 171) | Automatik DSG 7 brzina (ojačano mokro kvačilo DQ500): 6.0 L (VW G 052 182 – zamjena svakih 60.000 km) | Haldex Gen 5 4MOTION spojnica (150 KS 4MOTION): 0.7 L (VW G 060 175) + zadnji diferencijal 1.0 L"
+        },
+        "service_intervals": {
+          "oil_change_km": "15.000 km / 1 god. (LongLife fabrički 30.000–40.000 km)",
+          "timing_drive_key": "timing_belt",
+          "timing_interval": "210.000 km bez vremenskog ograničenja fabrički (u praksi preporuka zamjene na 150.000–180.000 km ili 8–10 godina zajedno sa vodenom pumpom)",
+          "wiper_front": "600 mm / 600 mm (Bosch Aerotwin A948S)",
+          "wiper_rear": "400 mm (podizna vrata) | 400 mm / 400 mm (dvokrilna teretna vrata)"
+        }
+      }
+    },
+    {
+      "name": "2.0 BiTDI & 2.0 BiTDI 4MOTION Biturbo (146 kW / 199 KS & 150 kW / 204 KS)",
+      "slug": "2-0-bitdi",
+      "engine_codes": ["CXEB (204 KS – T6 2015–2018)", "CXEC (199 KS – T6 / T6.1 2018–2021)", "DMZA (204 KS – T6.1 Twin-Dosing SCR 2021–2024)"],
+      "fuel": "diesel",
+      "specs": {
+        "oil": {
+          "viscosity": "5W-30 / 0W-30",
+          "oem_spec": "VW 507 00 (obavezno za DPF filter)",
+          "capacity_with_filter": "7.4 L",
+          "drain_plug_torque": "30 Nm (M14x1.5)",
+          "coolant_spec": "VW TL 774-J / L (G13 ljubičasti – T6 | G12evo rozi – T6.1)",
+          "coolant_capacity": "11.5 L (13.0 L sa zadnjim grijačem kabine)",
+          "ac_gas": "R134a (600–650 g | 950–1000 g – T6) | R1234yf (550 g | 850 g – T6.1)"
+        },
+        "filters": {
+          "oil_filter_type": "Uložak filtera (Cartridge)",
+          "air_filter_type": "Panelni filter (323 x 252 x 58 mm)",
+          "cabin_filter_type": "Polen filter sa aktivnim ugljem / alergen filter (280 x 215 x 34 mm)",
+          "fuel_filter_type": "Metalni filter sa grijačem (2 priključka)"
+        },
+        "battery": {
+          "type_key": "agm_or_efb",
+          "capacity_ah": "80–95 Ah AGM (Start-Stop – obavezno kodiranje)",
+          "cca_en": "800–850 A",
+          "dimensions_mm": "315 x 175 x 190 mm | 353 x 175 x 190 mm",
+          "polarity_key": "right_plus"
+        },
+        "bulbs": {
+          "headlight_type_key": "led",
+          "low_beam": "Full LED (T6 / T6.1): integrisani LED modul | Dupli halogeni far (T6 / T6.1): H7 (55W)",
+          "high_beam": "Full LED (T6 / T6.1): integrisani LED modul | Dupli halogeni far (T6 / T6.1): H15 (15/55W)",
+          "fog_light": "H11 (55W – T6) | H8 (35W – T6.1)",
+          "front_turn": "Integrisani LED | PY21W",
+          "license_plate": "Fabrički LED modul | C5W"
+        },
+        "wheels": {
+          "bolt_pattern": "5x120",
+          "center_bore": "65.1 mm",
+          "lug_torque": "180 Nm (M14x1.5 – R14)",
+          "rim_sizes": ["7Jx17 ET55 (apsolutni minimum za 2.0 BiTDI 199/204 KS – 340 mm prednji diskovi sa dvoklipnim čeljustima!)", "8Jx18 ET50 (Springfield / Palmerston / Valdivia)"],
+          "tire_sizes": ["215/60 R17C (109/107T)", "235/55 R17 (103W XL – Multivan)", "255/45 R18 (103H XL)"],
+          "tire_pressure_normal": "3.0 bar / 2.8 bar (Multivan XL) | 3.4 bar / 3.2 bar (C gume)",
+          "tire_pressure_loaded": "3.6 bar / 4.0 bar"
+        },
+        "ignition_drivetrain": {
+          "glow_or_spark": "4x grijač 4.4V (sa senzorom pritiska na 3. cilindru)",
+          "flywheel_type": "Plivajući zamajac DMF (manuelni 6 brzina 0A5 / automatik DSG7 DQ500 + stalni 4MOTION pogon)",
+          "transmission_oil": "Manuelni 6 brzina (0A5): 2.7 L (VW G 052 171) | Automatik DSG 7 brzina (ojačano mokro kvačilo DQ500): 6.0 L (VW G 052 182 – zamjena svakih 60.000 km) | Haldex Gen 5 4MOTION spojnica (4MOTION): 0.7 L (VW G 060 175 – zamjena svakih 45.000 km) + zadnji diferencijal 1.0 L"
+        },
+        "service_intervals": {
+          "oil_change_km": "10.000–15.000 km / 1 god.",
+          "timing_drive_key": "timing_belt",
+          "timing_interval": "210.000 km bez vremenskog ograničenja fabrički (u praksi preporuka zamjene na 150.000–180.000 km ili 8–10 godina zajedno sa vodenom pumpom)",
+          "wiper_front": "600 mm / 600 mm",
+          "wiper_rear": "400 mm"
+        }
+      }
+    },
+    {
+      "name": "2.0 TSI & 2.0 TSI 4MOTION (110 kW / 150 KS & 150 kW / 204 KS – T6 2015–2018)",
+      "slug": "2-0-tsi",
+      "engine_codes": ["CJKB (150 KS)", "CJKA (204 KS – EA888 Gen 2 / 3)"],
+      "fuel": "petrol",
+      "specs": {
+        "oil": {
+          "viscosity": "5W-40 / 0W-40 / 5W-30",
+          "oem_spec": "VW 502 00 (fiksni interval 10.000 km) | VW 504 00",
+          "capacity_with_filter": "5.7 L",
+          "drain_plug_torque": "30 Nm (M14x1.5)",
+          "coolant_spec": "VW TL 774-J (G13 ljubičasti)",
+          "coolant_capacity": "10.0 L",
+          "ac_gas": "R134a (600–650 g | 950–1000 g – dupla klima)"
+        },
+        "filters": {
+          "oil_filter_type": "Navojni filter (Spin-on)",
+          "air_filter_type": "Panelni filter (323 x 252 x 58 mm)",
+          "cabin_filter_type": "Polen filter sa aktivnim ugljem (280 x 215 x 34 mm)",
+          "fuel_filter_type": "Integrisan u rezervoaru"
+        },
+        "battery": {
+          "type_key": "agm_or_efb",
+          "capacity_ah": "75–85 Ah AGM (Start-Stop – obavezno kodiranje)",
+          "cca_en": "760–800 A",
+          "dimensions_mm": "315 x 175 x 190 mm",
+          "polarity_key": "right_plus"
+        },
+        "bulbs": {
+          "headlight_type_key": "led",
+          "low_beam": "T6 osnovni far (samo T6 2015–2018): H4 (60/55W) | T6 dupli far (Multivan / Caravelle): H7 (55W) | Full LED: integrisani LED modul",
+          "high_beam": "T6 osnovni far (samo T6 2015–2018): H4 | T6 dupli far (Multivan / Caravelle): H15 (15/55W) | Full LED: integrisani LED modul",
+          "fog_light": "H11 (55W)",
+          "front_turn": "Integrisani LED | PY21W",
+          "license_plate": "Fabrički LED modul | C5W"
+        },
+        "wheels": {
+          "bolt_pattern": "5x120",
+          "center_bore": "65.1 mm",
+          "lug_torque": "180 Nm (M14x1.5 – R14)",
+          "rim_sizes": ["6.5Jx16 ET51 (samo 150 KS – 308 mm diskovi)", "7Jx17 ET55 (minimum za 204 KS – 340 mm prednji diskovi!)", "8Jx18 ET50"],
+          "tire_sizes": ["215/65 R16C", "235/55 R17 (103W XL)", "255/45 R18 (103H XL)"],
+          "tire_pressure_normal": "3.0 bar / 2.8 bar",
+          "tire_pressure_loaded": "3.5 bar / 3.8 bar"
+        },
+        "ignition_drivetrain": {
+          "glow_or_spark": "4x iridijumska svjećica NGK PFR7S8EG (zamjena na 40.000 km)",
+          "flywheel_type": "Plivajući zamajac DMF (manuelni 6 brzina 0A5 / automatik DSG7 DQ500 + opcija 4MOTION)",
+          "transmission_oil": "Manuelni 6 brzina (0A5): 2.7 L (VW G 052 171) | Automatik DSG 7 brzina (mokro kvačilo DQ500): 6.0 L (VW G 052 182 – zamjena svakih 60.000 km) | Haldex Gen 5 4MOTION spojnica (4MOTION): 0.7 L (VW G 060 175) + zadnji diferencijal 1.0 L"
+        },
+        "service_intervals": {
+          "oil_change_km": "10.000 km / 1 god.",
+          "timing_drive_key": "timing_chain",
+          "timing_interval": "Razvodni lanac EA888 – fabrički bez fiksnog intervala zamjene (lifetime)",
+          "wiper_front": "600 mm / 600 mm",
+          "wiper_rear": "400 mm"
+        }
+      }
+    }
+  ]
+}
