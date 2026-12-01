@@ -1,0 +1,186 @@
+{
+  "brand": "Volkswagen",
+  "brand_slug": "vw",
+  "model": "Amarok (2H)",
+  "model_slug": "amarok-1",
+  "years": "2010–2022",
+  "engines": [
+    {
+      "name": "2.0 TDI & 2.0 BiTDI 4-cilindra (103–132 kW / 140–180 KS – 2010–2016)",
+      "slug": "2-0-tdi",
+      "engine_codes": ["CDCA (140 KS)", "CNEA (163 KS BiTDI)", "CSHA (180 KS BiTDI)"],
+      "fuel": "diesel",
+      "specs": {
+        "oil": {
+          "viscosity": "5W-30 / 0W-30",
+          "oem_spec": "VW 507 00 (obavezno za DPF filter)",
+          "capacity_with_filter": "7.0 L",
+          "drain_plug_torque": "30 Nm (M14x1.5)",
+          "coolant_spec": "VW TL 774-G / J (G12++ / G13 ljubičasti)",
+          "coolant_capacity": "9.5 L",
+          "ac_gas": "R134a (550–600 g)"
+        },
+        "filters": {
+          "oil_filter_type": "Uložak filtera (Cartridge)",
+          "air_filter_type": "Panelni filter",
+          "cabin_filter_type": "Polen filter sa aktivnim ugljem (280 x 215 x 34 mm)",
+          "fuel_filter_type": "Metalni filter sa grijačem (2 priključka)"
+        },
+        "battery": {
+          "type_key": "agm_or_efb",
+          "capacity_ah": "80–95 Ah AGM (BlueMotion Start-Stop – obavezno kodiranje putem VCDS/OBDeleven/ODIS)",
+          "cca_en": "800–850 A",
+          "dimensions_mm": "315 x 175 x 190 mm | 353 x 175 x 190 mm",
+          "polarity_key": "right_plus"
+        },
+        "bulbs": {
+          "headlight_type_key": "bixenon",
+          "low_beam": "Halogeni (jedan reflektor): H4 (60/55W) | Dupli far: H7 (55W) | Bi-Xenon (2012–2016): D3S (35W)",
+          "high_beam": "Halogeni: H4 | Dupli far: H1 / H15 | Bi-Xenon: D3S (35W)",
+          "fog_light": "HB4 / 9006 (51W – 2010–2016)",
+          "front_turn": "PY21W | PSY24W / LED (Bi-Xenon)",
+          "license_plate": "C5W (36 mm) | Fabrički LED modul"
+        },
+        "wheels": {
+          "bolt_pattern": "5x120",
+          "center_bore": "65.1 mm",
+          "lug_torque": "180 Nm (M14x1.5 – kuglasta glava šarafa R14)",
+          "rim_sizes": ["6.5Jx16 ET62 (čelične ili Posadas – 303 mm prednji diskovi)", "7Jx17 ET45 (Aldo / Rawson)", "8Jx18 ET43 (Durban / Manaus)", "8Jx19 ET43 (Milford / Aragon)"],
+          "tire_sizes": ["205/70 R16 (97T)", "245/70 R16 (111T)", "245/65 R17 (111T)", "255/60 R18 (112T)", "255/55 R19 (111T)"],
+          "tire_pressure_normal": "2.4 bar / 2.6 bar (2.6 / 2.8 bar kod 245/65 R17)",
+          "tire_pressure_loaded": "2.8 bar / 3.5 bar (pun tovar na zadnjoj osovini)"
+        },
+        "ignition_drivetrain": {
+          "glow_or_spark": "4x grijač 4.4V (Bosch 0 250 403 009)",
+          "flywheel_type": "Plivajući zamajac DMF (manuelni 6 brzina 0C6 / automatik ZF 8HP55A 8 brzina)",
+          "transmission_oil": "Manuelni 6 brzina (0C6): ~2.5 L (VW G 052 171) | Automatik 8 brzina (ZF 8HP55A): ~8.7 L total (ZF LifeguardFluid 8 / VW G 060 162 – zamjena svakih 60.000–80.000 km) | Prednji diferencijal: ~0.9 L | Zadnji diferencijal: ~2.3 L (sa blokadom diferencijala)"
+        },
+        "service_intervals": {
+          "oil_change_km": "15.000 km / 1 god. (LongLife fabrički 30.000 km)",
+          "timing_drive_key": "timing_belt",
+          "timing_interval": "210.000 km bez vremenskog ograničenja fabrički (u praksi preporuka zamjene na 150.000–180.000 km ili 8–10 godina zajedno sa vodenom pumpom)",
+          "wiper_front": "600 mm / 550 mm",
+          "wiper_rear": "Nema zadnji brisač (pickup)"
+        }
+      }
+    },
+    {
+      "name": "3.0 V6 TDI 4MOTION (120–190 kW / 163–258 KS – Facelift 2016–2022)",
+      "slug": "3-0-v6-tdi",
+      "engine_codes": ["DDVE (163 KS)", "DDVC (204 KS)", "DDVB (224 KS)", "DDFA (258 KS – 272 KS sa overboostom, SCR AdBlue)"],
+      "fuel": "diesel",
+      "specs": {
+        "oil": {
+          "viscosity": "5W-30 / 0W-30",
+          "oem_spec": "VW 507 00 (obavezno za DPF i SCR sistem)",
+          "capacity_with_filter": "7.1 L",
+          "drain_plug_torque": "30 Nm (M14x1.5)",
+          "coolant_spec": "VW TL 774-J / L (G13 ljubičasti | G12evo rozi)",
+          "coolant_capacity": "12.5 L",
+          "ac_gas": "R134a (550–600 g – 2016–2018) | R1234yf (520–560 g – 2018–2022)"
+        },
+        "filters": {
+          "oil_filter_type": "Uložak filtera (Cartridge)",
+          "air_filter_type": "Panelni filter",
+          "cabin_filter_type": "Polen filter sa aktivnim ugljem / alergen filter (280 x 215 x 34 mm)",
+          "fuel_filter_type": "Metalni filter sa grijačem"
+        },
+        "battery": {
+          "type_key": "agm_or_efb",
+          "capacity_ah": "92–95 Ah AGM (Start-Stop – obavezno kodiranje putem ODIS/VCDS/OBDeleven)",
+          "cca_en": "850 A",
+          "dimensions_mm": "353 x 175 x 190 mm",
+          "polarity_key": "right_plus"
+        },
+        "bulbs": {
+          "headlight_type_key": "bixenon",
+          "low_beam": "Bi-Xenon sa LED dnevnim svjetlom: D3S (35W) | Halogeni (osnovni): H7 (55W)",
+          "high_beam": "Bi-Xenon: D3S (35W) | Halogeni: H15 (15/55W)",
+          "fog_light": "H11 (55W – 2016–2022)",
+          "front_turn": "LED / PSY24W | PY21W",
+          "license_plate": "Fabrički LED modul"
+        },
+        "wheels": {
+          "bolt_pattern": "5x120",
+          "center_bore": "65.1 mm",
+          "lug_torque": "180 Nm (M14x1.5 – R14)",
+          "rim_sizes": ["7Jx17 ET45 (minimum za 3.0 V6 TDI – 332 mm prednji diskovi sa dvoklipnim čeljustima!)", "8Jx18 ET43 (Durban / Manaus / Talca)", "8Jx19 ET43 (Aragon / Milford)", "8Jx20 ET43 (Mendoza – Aventura)"],
+          "tire_sizes": ["245/65 R17 (111T)", "255/60 R18 (112T)", "255/55 R19 (111T)", "255/50 R20 (109V)"],
+          "tire_pressure_normal": "2.5 bar / 2.6 bar (255/60 R18)",
+          "tire_pressure_loaded": "2.9 bar / 3.5 bar"
+        },
+        "ignition_drivetrain": {
+          "glow_or_spark": "6x grijač 4.4V (sa senzorom pritiska na 3. cilindru)",
+          "flywheel_type": "Plivajući zamajac DMF (manuelni 6 brzina 0C6 kod 163/204 KS ili automatik ZF 8HP55A 8 brzina sa stalnim 4MOTION Torsen pogonom)",
+          "transmission_oil": "Manuelni 6 brzina (0C6): ~2.5 L (VW G 052 171) | Automatik 8 brzina (ZF 8HP55A): ~8.7 L total (ZF LifeguardFluid 8 / VW G 060 162 – zamjena svakih 60.000–80.000 km) | Prednji diferencijal: ~0.9 L | Zadnji diferencijal: ~2.3 L"
+        },
+        "service_intervals": {
+          "oil_change_km": "15.000 km / 1 god. (LongLife fabrički 30.000 km)",
+          "timing_drive_key": "timing_chain",
+          "timing_interval": "Razvodni lanac 3.0 V6 TDI – fabrički bez fiksnog intervala zamjene (lifetime; obratiti pažnju na zveckanje lanca pri hladnom startu na većim kilometražama i kontrolu zaptivki u V-prostoru)",
+          "wiper_front": "600 mm / 550 mm",
+          "wiper_rear": "Nema zadnji brisač (pickup)"
+        }
+      }
+    },
+    {
+      "name": "2.0 TSI (118 kW / 160 KS – 2010–2016)",
+      "slug": "2-0-tsi",
+      "engine_codes": ["CFPA (160 KS – EA888 Gen 2, pojedina tržišta)"],
+      "fuel": "petrol",
+      "specs": {
+        "oil": {
+          "viscosity": "5W-40 / 0W-40 / 5W-30",
+          "oem_spec": "VW 502 00 (fiksni interval 10.000 km) | VW 504 00",
+          "capacity_with_filter": "4.6 L",
+          "drain_plug_torque": "30 Nm (M14x1.5)",
+          "coolant_spec": "VW TL 774-G / J (G12++ / G13 ljubičasti)",
+          "coolant_capacity": "9.0 L",
+          "ac_gas": "R134a (550–600 g)"
+        },
+        "filters": {
+          "oil_filter_type": "Navojni filter (Spin-on)",
+          "air_filter_type": "Panelni filter",
+          "cabin_filter_type": "Polen filter sa aktivnim ugljem (280 x 215 x 34 mm)",
+          "fuel_filter_type": "Linijski filter"
+        },
+        "battery": {
+          "type_key": "standard_lead",
+          "capacity_ah": "72–80 Ah",
+          "cca_en": "680–760 A",
+          "dimensions_mm": "278 x 175 x 190 mm | 315 x 175 x 190 mm",
+          "polarity_key": "right_plus"
+        },
+        "bulbs": {
+          "headlight_type_key": "halogen",
+          "low_beam": "H4 (60/55W) | H7 (55W) | Bi-Xenon: D3S (35W)",
+          "high_beam": "H4 | H1 / H15 | Bi-Xenon: D3S",
+          "fog_light": "HB4 / 9006 (51W)",
+          "front_turn": "PY21W",
+          "license_plate": "C5W (36 mm)"
+        },
+        "wheels": {
+          "bolt_pattern": "5x120",
+          "center_bore": "65.1 mm",
+          "lug_torque": "180 Nm (M14x1.5 – R14)",
+          "rim_sizes": ["6.5Jx16 ET62", "7Jx17 ET45", "8Jx18 ET43"],
+          "tire_sizes": ["205/70 R16 (97T)", "245/70 R16 (111T)", "245/65 R17 (111T)", "255/60 R18 (112T)"],
+          "tire_pressure_normal": "2.4 bar / 2.6 bar",
+          "tire_pressure_loaded": "2.8 bar / 3.5 bar"
+        },
+        "ignition_drivetrain": {
+          "glow_or_spark": "4x iridijumska svjećica NGK PFR7S8EG (zamjena na 40.000 km)",
+          "flywheel_type": "Plivajući zamajac DMF (manuelni 6 brzina 0C6 / automatik ZF 8HP55A)",
+          "transmission_oil": "Manuelni 6 brzina (0C6): ~2.5 L (VW G 052 171) | Automatik 8 brzina (ZF 8HP55A): ~8.7 L total (ZF LifeguardFluid 8 / VW G 060 162)"
+        },
+        "service_intervals": {
+          "oil_change_km": "10.000 km / 1 god.",
+          "timing_drive_key": "timing_chain",
+          "timing_interval": "Razvodni lanac EA888 Gen 2 – fabrički bez fiksnog intervala zamjene (lifetime; na ranim motorima kontrola zatezača lanca)",
+          "wiper_front": "600 mm / 550 mm",
+          "wiper_rear": "Nema zadnji brisač (pickup)"
+        }
+      }
+    }
+  ]
+}
