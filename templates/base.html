@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="{{ t.lang_code }}">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>{{ page_title }}</title>
+  <meta name="description" content="{{ page_desc }}">
+  <link rel="canonical" href="{{ canonical_url }}">
+  {% for lang, url in alt_urls.items() %}
+  <link rel="alternate" hreflang="{{ lang }}" href="{{ url }}">
+  {% endfor %}
+  <link rel="alternate" hreflang="x-default" href="{{ alt_urls['en'] }}">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🚗</text></svg>">
+  <link rel="stylesheet" href="/static/style.css">
+  {% block extra_head %}{% endblock %}
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="header-left">
+        <a href="/{{ t.lang_code }}/" class="logo">
+          <span class="logo-icon">⚙️</span>
+          <strong>{{ t.site_name }}</strong>
+        </a>
+        <nav class="main-nav">
+          <a href="/{{ t.lang_code }}/{{ t.compare_slug }}/" class="nav-link">{{ t.nav_compare }}</a>
+        </nav>
+      </div>
+
+      <nav class="lang-switcher">
+        <select aria-label="Language" onchange="if(this.value) window.location.href=this.value;">
+          {% for lang in all_langs %}
+          <option value="{{ rel_urls[lang] }}" {% if lang == t.lang_code %}selected{% endif %}>
+            {{ lang | upper }}
+          </option>
+          {% endfor %}
+        </select>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- AD_SLOT_TOP: Ovdje kasnije lijepiš AdSense banner -->
+    {% block content %}{% endblock %}
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="disclaimer-box">
+        <p>{{ t.disclaimer }}</p>
+        <p class="contact-line">
+          📩 {{ t.contact_prompt }}
+          <a href="mailto:{{ t.contact_email }}" class="contact-link">{{ t.contact_email }}</a>
+        </p>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 {{ t.site_name }}</span>
+        <div class="footer-links">
+          <a href="/{{ t.lang_code }}/">{{ t.site_name }}</a>
+          <span>•</span>
+          <a href="/{{ t.lang_code }}/{{ t.compare_slug }}/">{{ t.nav_compare }}</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

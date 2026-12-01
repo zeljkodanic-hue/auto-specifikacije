@@ -1,0 +1,81 @@
+{% extends "base.html" %}
+
+{% block content %}
+{% set section_icons = {
+  "oil": "🛢️",
+  "filters": "🔍",
+  "battery": "🔋",
+  "bulbs": "💡",
+  "wheels": "🛞",
+  "ignition_drivetrain": "⚙️",
+  "service_intervals": "🔧"
+} %}
+
+<nav class="breadcrumbs">
+  <a href="/{{ t.lang_code }}/">{{ t.nav_home }}</a> &rsaquo;
+  <span>{{ vehicle.brand }}</span> &rsaquo;
+  <span>{{ vehicle.model }}</span> &rsaquo;
+  <strong>{{ engine.name }}</strong>
+</nav>
+
+<article class="vehicle-page">
+  <div class="vehicle-header">
+    <div>
+      <span class="badge">{{ vehicle.years }}</span>
+      {% if engine.engine_codes %}
+      <span class="badge code">{{ engine.engine_codes | join(", ") }}</span>
+      {% endif %}
+      <h1>{{ vehicle.brand }} {{ vehicle.model }} – {{ engine.name }}</h1>
+    </div>
+    <a href="/{{ t.lang_code }}/{{ t.compare_slug }}/?v1={{ vehicle_id }}" class="btn-outline">
+      {{ t.btn_compare_this }}
+    </a>
+  </div>
+
+  {% for section_key, section_data in engine.specs.items() %}
+  <section class="spec-card">
+    <h2>{{ section_icons.get(section_key, "📋") }} {{ t['sections'].get(section_key, section_key) }}</h2>
+    <table class="spec-table">
+      <tbody>
+        {% for field_key, raw_val in section_data.items() %}
+        <tr>
+          <td>{{ t['labels'].get(field_key, field_key) }}</td>
+          <td>
+            {% if raw_val is iterable and raw_val is not string %}
+              {{ raw_val | join(", ") }}
+            {% elif field_key.endswith("_key") %}
+              {{ t['values'].get(raw_val, raw_val) }}
+            {% elif " | " in (raw_val | string) %}
+            {% for part in (raw_val | string).split(" | ") %}
+              <div class="spec-line">{{ part }}</div>
+            {% endfor %}
+          {% else %}
+            {{ raw_val }}
+          {% endif %}
+          </td>
+        </tr>
+        {% endfor %}
+      </tbody>
+    </table>
+  </section>
+  {% if loop.index == 2 %}
+  <!-- AD_SLOT_MID: Ovdje kasnije lijepiš srednji AdSense oglas -->
+  {% endif %}
+  {% endfor %}
+
+  {% if vehicle.engines | length > 1 %}
+  <section class="related-engines">
+    <h3>{{ t.other_engines }} ({{ vehicle.brand }} {{ vehicle.model }})</h3>
+    <div class="related-links">
+      {% for other in vehicle.engines %}
+        {% if other.slug != engine.slug %}
+        <a href="/{{ t.lang_code }}/{{ vehicle.brand_slug }}/{{ vehicle.model_slug }}/{{ other.slug }}/" class="pill-link">
+          {{ other.name }}
+        </a>
+        {% endif %}
+      {% endfor %}
+    </div>
+  </section>
+  {% endif %}
+</article>
+{% endblock %}

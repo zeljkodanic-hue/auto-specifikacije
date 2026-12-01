@@ -1,0 +1,239 @@
+
+{% extends "base.html" %}
+
+{% block content %}
+<section class="hero">
+  <h1>{{ t.compare_title }}</h1>
+  <p class="subtitle">{{ t.compare_subtitle }}</p>
+
+  <div class="compare-selectors">
+    <div class="compare-box">
+      <label for="search1"><strong>{{ t.car_1 }}</strong></label>
+      <div class="instant-search-wrap">
+        <input type="text" id="search1" class="compare-search" placeholder="{{ t.search_placeholder }}" autocomplete="off">
+        <div id="results1" class="search-results hidden"></div>
+      </div>
+      <select id="car1Select"></select>
+    </div>
+    <div class="compare-box">
+      <label for="search2"><strong>{{ t.car_2 }}</strong></label>
+      <div class="instant-search-wrap">
+        <input type="text" id="search2" class="compare-search" placeholder="{{ t.search_placeholder }}" autocomplete="off">
+        <div id="results2" class="search-results hidden"></div>
+      </div>
+      <select id="car2Select"></select>
+    </div>
+  </div>
+</section>
+
+<section id="compatBox" class="compat-card hidden">
+  <h2>{{ t.compat_title }}</h2>
+  <ul id="compatList" class="compat-list"></ul>
+</section>
+
+<section class="spec-card">
+  <div class="table-responsive">
+    <table class="spec-table compare-table">
+      <thead>
+        <tr>
+          <th>Specifikacija</th>
+          <th id="thCar1">-</th>
+          <th id="thCar2">-</th>
+        </tr>
+      </thead>
+      <tbody id="compareBody"></tbody>
+    </table>
+  </div>
+</section>
+
+<script id="pageData" type="application/json">
+{
+  "fullData": {{ full_vehicles_json | safe }},
+  "labels": {{ labels_json | safe }},
+  "values": {{ values_json | safe }},
+  "msg": {
+    "wheel_exact": {{ t.wheel_exact | tojson }},
+    "wheel_rings": {{ t.wheel_rings | tojson }},
+    "wheel_smaller": {{ t.wheel_smaller | tojson }},
+    "wheel_no": {{ t.wheel_no | tojson }},
+    "battery_match": {{ t.battery_match | tojson }},
+    "battery_diff": {{ t.battery_diff | tojson }},
+    "bulb_match": {{ t.bulb_match | tojson }},
+    "bulb_diff": {{ t.bulb_diff | tojson }},
+    "oil_match": {{ t.oil_match | tojson }},
+    "oil_diff": {{ t.oil_diff | tojson }}
+  }
+}
+</script>
+
+<script>
+  const PAGE_DATA = JSON.parse(document.getElementById("pageData").textContent);
+  const FULL_DATA = PAGE_DATA.fullData;
+  const LABELS = PAGE_DATA.labels;
+  const VALUES = PAGE_DATA.values;
+  const MSG = PAGE_DATA.msg;
+
+  const sel1 = document.getElementById("car1Select");
+  const sel2 = document.getElementById("car2Select");
+
+  FULL_DATA.forEach((car, idx) => {
+    const label = `${car.brand} ${car.model} – ${car.engine}`;
+    sel1.add(new Option(label, car.id));
+    sel2.add(new Option(label, car.id));
+  });
+
+  // Učitaj iz URL parametra ako postoji (?v1=...&v2=...)
+  const params = new URLSearchParams(window.location.search);
+  if (params.get("v1")) sel1.value = params.get("v1");
+  if (params.get("v2")) sel2.value = params.get("v2");
+  else if (FULL_DATA.length > 1) sel2.selectedIndex = 1;
+
+  function formatVal(key, val) {
+    if (val === undefined || val === null) return "—";
+    if (Array.isArray(val)) return val.join(", ");
+    if (key.endsWith("_key")) return VALUES[val] || val;
+    return val;
+  }
+
+  function renderCompare() {
+    const c1 = FULL_DATA.find(x => x.id === sel1.value) || FULL_DATA[0];
+    const c2 = FULL_DATA.find(x => x.id === sel2.value) || FULL_DATA[0];
+    if (!c1 || !c2) return;
+
+    document.getElementById("thCar1").textContent = `${c1.brand} ${c1.model} (${c1.engine})`;
+    document.getElementById("thCar2").textContent = `${c2.brand} ${c2.model} (${c2.engine})`;
+
+    // 1. Provjera kompatibilnosti
+    const compatList = document.getElementById("compatList");
+    const items = [];
+
+    const w1 = c1.specs.wheels || {};
+    const w2 = c2.specs.wheels || {};
+    if (w1.bolt_pattern && w2.bolt_pattern) {
+      if (w1.bolt_pattern !== w2.bolt_pattern) {
+        items.push(`<li class="status-no">${MSG.wheel_no} (${w1.bolt_pattern} vs ${w2.bolt_pattern})</li>`);
+      } else {
+        const cb1 = parseFloat(w1.center_bore);
+        const cb2 = parseFloat(w2.center_bore);
+        if (cb1 === cb2) {
+          items.push(`<li class="status-ok">${MSG.wheel_exact} (${w1.bolt_pattern}, ${w1.center_bore})</li>`);
+        } else if (cb2 > cb1) {
+          items.push(`<li class="status-warn">${MSG.wheel_rings} (${w1.center_bore} &larr; ${w2.center_bore})</li>`);
+        } else {
+          items.push(`<li class="status-no">${MSG.wheel_smaller} (${w1.center_bore} vs ${w2.center_bore})</li>`);
+        }
+      }
+    }
+
+    const b1 = c1.specs.battery || {};
+    const b2 = c2.specs.battery || {};
+    if (b1.dimensions_mm && b2.dimensions_mm) {
+      const sameBat = b1.dimensions_mm === b2.dimensions_mm && b1.type_key === b2.type_key;
+      items.push(`<li class="${sameBat ? 'status-ok' : 'status-info'}">${sameBat ? MSG.battery_match : MSG.battery_diff}</li>`);
+    }
+
+    const l1 = c1.specs.bulbs || {};
+    const l2 = c2.specs.bulbs || {};
+    if (l1.low_beam && l2.low_beam) {
+      const sameBulb = l1.low_beam === l2.low_beam;
+      items.push(`<li class="${sameBulb ? 'status-ok' : 'status-info'}">${sameBulb ? MSG.bulb_match : MSG.bulb_diff} (${l1.low_beam} vs ${l2.low_beam})</li>`);
+    }
+
+    const o1 = c1.specs.oil || {};
+    const o2 = c2.specs.oil || {};
+    if (o1.oem_spec && o2.oem_spec) {
+      const sameOil = o1.oem_spec === o2.oem_spec;
+      items.push(`<li class="${sameOil ? 'status-ok' : 'status-info'}">${sameOil ? MSG.oil_match : MSG.oil_diff}</li>`);
+    }
+
+    compatList.innerHTML = items.join("");
+    document.getElementById("compatBox").classList.remove("hidden");
+
+    // 2. Redovi poređenja ključnih polja
+    const compareFields = [
+      ["wheels", "bolt_pattern"],
+      ["wheels", "center_bore"],
+      ["wheels", "rim_sizes"],
+      ["wheels", "tire_sizes"],
+      ["wheels", "lug_torque"],
+      ["battery", "type_key"],
+      ["battery", "capacity_ah"],
+      ["battery", "dimensions_mm"],
+      ["bulbs", "low_beam"],
+      ["bulbs", "high_beam"],
+      ["oil", "viscosity"],
+      ["oil", "oem_spec"],
+      ["oil", "capacity_with_filter"],
+      ["oil", "ac_gas"],
+      ["service_intervals", "wiper_front"]
+    ];
+
+    const tbody = document.getElementById("compareBody");
+    tbody.innerHTML = compareFields.map(([sec, key]) => {
+      const v1 = formatVal(key, (c1.specs[sec] || {})[key]);
+      const v2 = formatVal(key, (c2.specs[sec] || {})[key]);
+      const matchClass = (v1 !== "—" && v1 === v2) ? "cell-match" : "";
+      return `
+        <tr>
+          <td>${LABELS[key] || key}</td>
+          <td class="${matchClass}">${v1}</td>
+          <td class="${matchClass}">${v2}</td>
+        </tr>
+      `;
+    }).join("");
+  }
+
+  sel1.addEventListener("change", renderCompare);
+  sel2.addEventListener("change", renderCompare);
+  renderCompare();
+function setupCompareSearch(inputId, resultsId, selectEl) {
+    const input = document.getElementById(inputId);
+    const box = document.getElementById(resultsId);
+
+    input.addEventListener("input", () => {
+      const q = input.value.trim().toLowerCase();
+      if (q.length < 2) {
+        box.classList.add("hidden");
+        box.innerHTML = "";
+        return;
+      }
+
+      const terms = q.split(/\s+/);
+      const matches = FULL_DATA.filter(v => {
+        const hay = `${v.brand} ${v.model} ${v.engine} ${v.years}`.toLowerCase();
+        return terms.every(term => hay.includes(term));
+      }).slice(0, 8);
+
+      if (matches.length === 0) {
+        box.classList.add("hidden");
+        return;
+      }
+
+      box.innerHTML = matches.map(m => `
+        <div class="search-result-item" data-id="${m.id}" style="cursor:pointer;">
+          <strong>${m.brand} ${m.model}</strong> (${m.years}) — ${m.engine}
+        </div>
+      `).join("");
+      box.classList.remove("hidden");
+    });
+
+    box.addEventListener("click", (e) => {
+      const item = e.target.closest(".search-result-item");
+      if (!item) return;
+      selectEl.value = item.dataset.id;
+      input.value = "";
+      box.classList.add("hidden");
+      renderCompare();
+    });
+
+    document.addEventListener("click", (e) => {
+      if (!e.target.closest(".instant-search-wrap")) {
+        box.classList.add("hidden");
+      }
+    });
+  }
+
+  setupCompareSearch("search1", "results1", sel1);
+  setupCompareSearch("search2", "results2", sel2);
+</script>
+{% endblock %}

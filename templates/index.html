@@ -1,0 +1,181 @@
+{% extends "base.html" %}
+
+{% block content %}
+<section class="hero">
+  <h1>{{ t.home_title }}</h1>
+  <p class="subtitle">{{ t.home_subtitle }}</p>
+
+  <div class="search-card">
+    <div class="instant-search-wrap">
+      <input type="text" id="instantSearch" placeholder="{{ t.search_placeholder }}" autocomplete="off">
+      <div id="searchResults" class="search-results hidden"></div>
+    </div>
+
+    <div class="divider-text"><span>{{ t.or_select }}</span></div>
+
+    <div class="selector-grid">
+      <select id="brandSelect">
+        <option value="">{{ t.select_brand }}</option>
+      </select>
+      <select id="yearSelect" disabled>
+        <option value="">{{ t.select_year }}</option>
+      </select>
+      <select id="modelSelect" disabled>
+        <option value="">{{ t.select_model }}</option>
+      </select>
+      <select id="engineSelect" disabled>
+        <option value="">{{ t.select_engine }}</option>
+      </select>
+      <button id="goBtn" disabled>{{ t.show_specs }}</button>
+    </div>
+  </div>
+</section>
+
+<section>
+  <h2>{{ t.popular_vehicles }}</h2>
+  <div class="popular-grid">
+    {% for item in catalog[:12] %}
+    <a class="car-card" href="/{{ t.lang_code }}/{{ item.url }}">
+      <div>
+        <span class="badge">{{ item.years }}</span>
+        {% if item.codes %}
+        <span class="badge code">{{ item.codes.split(", ")[0] }}</span>
+        {% endif %}
+      </div>
+      <h3>{{ item.brand }} {{ item.model }}</h3>
+      <p>{{ item.engine }}</p>
+    </a>
+    {% endfor %}
+  </div>
+</section>
+
+<script id="catalogData" type="application/json">{{ catalog_json | safe }}</script>
+<script>
+  const CATALOG = JSON.parse(document.getElementById("catalogData").textContent);
+  const LANG = "{{ t.lang_code }}";
+
+  // 1. Instant Search (prepoznaje marku, model, motor, kod motora I godinu npr. 2015)
+  const searchInput = document.getElementById("instantSearch");
+  const resultsBox = document.getElementById("searchResults");
+
+  searchInput.addEventListener("input", () => {
+    const q = searchInput.value.trim().toLowerCase();
+    if (q.length < 2) {
+      resultsBox.classList.add("hidden");
+      resultsBox.innerHTML = "";
+      return;
+    }
+
+    const terms = q.split(/\s+/);
+    const matches = CATALOG.filter(item => {
+      const hay = `${item.brand} ${item.model} ${item.engine} ${item.codes} ${item.years}`.toLowerCase();
+      return terms.every(term => {
+        if (/^(19|20)\d{2}$/.test(term)) {
+          const yr = parseInt(term, 10);
+          return yr >= item.year_from && yr <= item.year_to;
+        }
+        return hay.includes(term);
+      });
+    }).slice(0, 8);
+
+    if (matches.length === 0) {
+      resultsBox.classList.add("hidden");
+      return;
+    }
+
+    resultsBox.innerHTML = matches.map(m => `
+      <a class="search-result-item" href="/${LANG}/${m.url}">
+        <strong>${m.brand} ${m.model}</strong> (${m.years}) — ${m.engine}
+        ${m.codes ? `<span class="code-tag">${m.codes}</span>` : ""}
+      </a>
+    `).join("");
+    resultsBox.classList.remove("hidden");
+  });
+
+  document.addEventListener("click", (e) => {
+    if (!e.target.closest(".instant-search-wrap")) {
+      resultsBox.classList.add("hidden");
+    }
+  });
+
+  // 2. Padajući meni (Marka -> Godište -> Model -> Motor)
+  const brandSel = document.getElementById("brandSelect");
+  const yearSel = document.getElementById("yearSelect");
+  const modelSel = document.getElementById("modelSelect");
+  const engineSel = document.getElementById("engineSelect");
+  const goBtn = document.getElementById("goBtn");
+
+  const brands = [...new Map(CATALOG.map(i => [i.brand_slug, i.brand])).entries()]
+    .sort((a, b) => a[1].localeCompare(b[1]));
+  brands.forEach(([slug, name]) => brandSel.add(new Option(name, slug)));
+
+  function populateModels() {
+    modelSel.length = 1;
+    engineSel.length = 1;
+    engineSel.disabled = true;
+    goBtn.disabled = true;
+
+    const selectedYear = yearSel.value ? parseInt(yearSel.value, 10) : null;
+    const filtered = CATALOG.filter(i => {
+      if (i.brand_slug !== brandSel.value) return false;
+      if (selectedYear && (selectedYear < i.year_from || selectedYear > i.year_to)) return false;
+      return true;
+    });
+
+    const models = [...new Map(filtered.map(i => [i.model_slug, `${i.model} (${i.years})`])).entries()];
+    models.forEach(([slug, name]) => modelSel.add(new Option(name, slug)));
+    modelSel.disabled = false;
+  }
+
+  brandSel.addEventListener("change", () => {
+    yearSel.length = 1;
+    modelSel.length = 1;
+    engineSel.length = 1;
+    modelSel.disabled = true;
+    engineSel.disabled = true;
+    goBtn.disabled = true;
+
+    if (!brandSel.value) {
+      yearSel.disabled = true;
+      return;
+    }
+
+    const brandItems = CATALOG.filter(i => i.brand_slug === brandSel.value);
+    const minY = Math.min(...brandItems.map(i => i.year_from));
+    const maxY = Math.max(...brandItems.map(i => i.year_to));
+    for (let y = maxY; y >= minY; y--) {
+      yearSel.add(new Option(y, y));
+    }
+    yearSel.disabled = false;
+    populateModels();
+  });
+
+  yearSel.addEventListener("change", populateModels);
+
+  modelSel.addEventListener("change", () => {
+    engineSel.length = 1;
+    goBtn.disabled = true;
+
+    if (!modelSel.value) {
+      engineSel.disabled = true;
+      return;
+    }
+
+    const engines = CATALOG.filter(
+      i => i.brand_slug === brandSel.value && i.model_slug === modelSel.value
+    );
+    engines.forEach(e => engineSel.add(new Option(e.engine, e.url)));
+    engineSel.disabled = false;
+  });
+
+  engineSel.addEventListener("change", () => {
+    goBtn.disabled = !engineSel.value;
+  });
+
+  goBtn.addEventListener("click", () => {
+    if (engineSel.value) {
+      window.location.href = `/${LANG}/${engineSel.value}`;
+    }
+  });
+</script>
+{% endblock %}
