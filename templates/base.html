@@ -27,15 +27,15 @@
         </nav>
       </div>
 
-      <nav class="lang-switcher">
+     <nav class="lang-switcher">
         <select aria-label="Language" onchange="if(this.value) window.location.href=this.value;">
           {% for lang in all_langs %}
           <option value="{{ rel_urls[lang] }}" {% if lang == t.lang_code %}selected{% endif %}>
-            {{ lang | upper }}
+            {{ "S/H/B" if lang == "bs" else (lang | upper) }}
           </option>
           {% endfor %}
         </select>
-      </nav>
+      </nav> 
     </div>
   </header>
 

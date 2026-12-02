@@ -645,4 +645,45 @@ section > h2 {
   .compare-table td:nth-child(3) {
     width: 36%;
   }
+.header-inner,
+.header-left {
+  display: flex;
+  align-items: center;
+  flex-wrap: nowrap;
+}
+
+.logo,
+.nav-link {
+  white-space: nowrap;
+}
+
+@media (max-width: 640px) {
+  .header-inner {
+    gap: 6px;
+  }
+
+  .header-left {
+    gap: 8px;
+    min-width: 0;
+  }
+
+  .logo {
+    font-size: 1rem;
+    gap: 4px;
+  }
+
+  .nav-link {
+    font-size: 0.78rem;
+    padding: 5px 8px;
+  }
+
+  .lang-switcher {
+    flex-shrink: 0;
+  }
+
+  .lang-switcher select {
+    font-size: 0.78rem;
+    padding: 5px 6px;
+  }
+}
 }
