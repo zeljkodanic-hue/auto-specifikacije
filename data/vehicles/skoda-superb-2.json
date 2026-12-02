@@ -1,0 +1,359 @@
+{
+  "brand": "Škoda",
+  "brand_slug": "skoda",
+  "model": "Superb 2 (3T)",
+  "model_slug": "superb-2",
+  "years": "2008–2015",
+  "engines": [
+    {
+      "name": "1.6 TDI Common-Rail (77 kW / 105 KS – 2010–2015)",
+      "slug": "1-6-tdi",
+      "engine_codes": [
+        "CAYC (105 KS)"
+      ],
+      "fuel": "diesel",
+      "specs": {
+        "oil": {
+          "viscosity": "5W-30 / 0W-30",
+          "oem_spec": "VW 507 00 (obavezno za DPF filter)",
+          "capacity_with_filter": "4.3 L",
+          "drain_plug_torque": "30 Nm (M14x1.5)",
+          "coolant_spec": "VW TL 774-G / J (G12++ / G13 ljubičasti)",
+          "coolant_capacity": "8.4 L",
+          "ac_gas": "R134a (500–550 g)"
+        },
+        "filters": {
+          "oil_filter_type": "Uložak filtera (Cartridge)",
+          "air_filter_type": "Panelni filter (345 x 136 x 70 mm)",
+          "cabin_filter_type": "Polen filter sa aktivnim ugljem (286 x 214 x 34 mm)",
+          "fuel_filter_type": "Uložak filtera u metalnom kućištu (UFI ili Mann – paziti na oblik poklopca kućišta)"
+        },
+        "battery": {
+          "type_key": "agm_or_efb",
+          "capacity_ah": "70 Ah AGM (GreenLine Start-Stop – obavezno kodiranje putem VCDS/OBDeleven) | 70–74 Ah standardni",
+          "cca_en": "640–760 A",
+          "dimensions_mm": "278 x 175 x 190 mm",
+          "polarity_key": "right_plus"
+        },
+        "bulbs": {
+          "headlight_type_key": "halogen",
+          "low_beam": "Halogeni projektor: H7 (55W) | Bi-Xenon AFS: D1S (35W)",
+          "high_beam": "Halogeni: H7 (55W) | Bi-Xenon AFS: D1S + H7 (55W)",
+          "fog_light": "H8 (35W) + P21W / DRL (dnevno svjetlo u braniku)",
+          "front_turn": "PY21W (halogen) | PWY24W / LED (Bi-Xenon)",
+          "license_plate": "C5W (36 mm – 2 komada) | Fabrički LED modul (facelift 2013–2015)"
+        },
+        "wheels": {
+          "bolt_pattern": "5x112",
+          "center_bore": "57.1 mm",
+          "lug_torque": "120 Nm (M14x1.5 – kuglasta glava šarafa R13)",
+          "rim_sizes": [
+            "6.5Jx16 ET45 (čelične / Spectrum / Moon)",
+            "7Jx17 ET54 (Trifid / Helix / Annapurna)",
+            "7.5Jx18 ET46 (Themisto / Luxon / Twister)"
+          ],
+          "tire_sizes": [
+            "205/55 R16",
+            "225/45 R17",
+            "225/40 R18"
+          ],
+          "tire_pressure_normal": "2.2 bar / 2.1 bar (GreenLine: 2.5 / 2.3 bar)",
+          "tire_pressure_loaded": "2.5 bar / 2.9 bar"
+        },
+        "ignition_drivetrain": {
+          "glow_or_spark": "4x grijač 4.4V (Bosch 0 250 403 009)",
+          "flywheel_type": "Plivajući zamajac DMF (manuelni 5 brzina 0A4 / automatik DSG7 DQ200)",
+          "transmission_oil": "Manuelni 5 brzina (0A4): 1.9 L (VW G 052 512) | Automatik DSG 7 brzina (suho dvostruko kvačilo DQ200): 1.7–1.9 L (mehanički dio) + 1.0 L (mehatronika)"
+        },
+        "service_intervals": {
+          "oil_change_km": "15.000 km / 1 god. (LongLife fabrički 30.000 km)",
+          "timing_drive_key": "timing_belt",
+          "timing_interval": "210.000 km fabrički (preporuka zamjene na 150.000–180.000 km ili 8–10 godina zajedno sa vodenom pumpom)",
+          "wiper_front": "600 mm / 475 mm (Bosch Aerotwin A936S)",
+          "wiper_rear": "400 mm (Combi karavan; Twindoor limuzina nema zadnji brisač)"
+        }
+      }
+    },
+    {
+      "name": "1.9 TDI PD (77 kW / 105 KS – 2008–2010)",
+      "slug": "1-9-tdi",
+      "engine_codes": [
+        "BLS (105 KS sa DPF)"
+      ],
+      "fuel": "diesel",
+      "specs": {
+        "oil": {
+          "viscosity": "5W-30 / 0W-30",
+          "oem_spec": "VW 507 00 (obavezno za BLS sa DPF-om i PD bregastu osovinu)",
+          "capacity_with_filter": "4.3 L",
+          "drain_plug_torque": "30 Nm (M14x1.5)",
+          "coolant_spec": "VW TL 774-F / G (G12+ / G12++ crveno-ljubičasti)",
+          "coolant_capacity": "8.4 L",
+          "ac_gas": "R134a (500–550 g)"
+        },
+        "filters": {
+          "oil_filter_type": "Uložak filtera (Cartridge)",
+          "air_filter_type": "Panelni filter (345 x 136 x 70 mm)",
+          "cabin_filter_type": "Polen filter sa aktivnim ugljem (286 x 214 x 34 mm)",
+          "fuel_filter_type": "Uložak filtera u metalnom kućištu"
+        },
+        "battery": {
+          "type_key": "standard_lead",
+          "capacity_ah": "70–74 Ah",
+          "cca_en": "680–740 A",
+          "dimensions_mm": "278 x 175 x 190 mm",
+          "polarity_key": "right_plus"
+        },
+        "bulbs": {
+          "headlight_type_key": "halogen",
+          "low_beam": "Halogeni projektor: H7 (55W) | Bi-Xenon AFS: D1S (35W)",
+          "high_beam": "Halogeni: H7 (55W) | Bi-Xenon AFS: D1S + H7 (55W)",
+          "fog_light": "H8 (35W)",
+          "front_turn": "PY21W",
+          "license_plate": "C5W (36 mm – 2 komada)"
+        },
+        "wheels": {
+          "bolt_pattern": "5x112",
+          "center_bore": "57.1 mm",
+          "lug_torque": "120 Nm (M14x1.5)",
+          "rim_sizes": [
+            "6.5Jx16 ET45 (čelične / Spectrum)",
+            "7Jx17 ET54 (Trifid / Helix)",
+            "7.5Jx18 ET46 (Themisto)"
+          ],
+          "tire_sizes": [
+            "205/55 R16",
+            "225/45 R17",
+            "225/40 R18"
+          ],
+          "tire_pressure_normal": "2.2 bar / 2.1 bar",
+          "tire_pressure_loaded": "2.5 bar / 2.9 bar"
+        },
+        "ignition_drivetrain": {
+          "glow_or_spark": "4x grijač 7V (Beru GE100)",
+          "flywheel_type": "Plivajući zamajac DMF (manuelni 5 brzina 0A4)",
+          "transmission_oil": "Manuelni 5 brzina (0A4): 1.9 L (VW G 052 512)"
+        },
+        "service_intervals": {
+          "oil_change_km": "10.000–15.000 km / 1 god.",
+          "timing_drive_key": "timing_belt",
+          "timing_interval": "150.000 km ili 6–8 godina (sa vodenom pumpom)",
+          "wiper_front": "600 mm / 475 mm (Bosch Aerotwin A936S)",
+          "wiper_rear": "400 mm (Combi karavan)"
+        }
+      }
+    },
+    {
+      "name": "2.0 TDI PD & 2.0 TDI Common-Rail / 4x4 (103–125 kW / 140–170 KS)",
+      "slug": "2-0-tdi",
+      "engine_codes": [
+        "BMP (8V 140 KS PD sa DPF – 2008–2010)",
+        "CFFB (16V 140 KS CR – i 4x4 / Outdoor)",
+        "CFGB (16V 170 KS CR – i 4x4 / Outdoor)"
+      ],
+      "fuel": "diesel",
+      "specs": {
+        "oil": {
+          "viscosity": "5W-30 / 0W-30",
+          "oem_spec": "VW 507 00 (obavezno za DPF filter)",
+          "capacity_with_filter": "3.8 L (BMP PD) | 4.3 L (CFFB / CFGB CR)",
+          "drain_plug_torque": "30 Nm (M14x1.5)",
+          "coolant_spec": "VW TL 774-G / J (G12++ / G13 ljubičasti)",
+          "coolant_capacity": "8.5 L",
+          "ac_gas": "R134a (500–550 g)"
+        },
+        "filters": {
+          "oil_filter_type": "Uložak filtera (Cartridge)",
+          "air_filter_type": "Panelni filter (345 x 136 x 70 mm)",
+          "cabin_filter_type": "Polen filter sa aktivnim ugljem (286 x 214 x 34 mm)",
+          "fuel_filter_type": "Uložak filtera u metalnom kućištu (UFI ili Mann – paziti na oblik poklopca kućišta)"
+        },
+        "battery": {
+          "type_key": "agm_or_efb",
+          "capacity_ah": "70–80 Ah (70–75 Ah AGM kod Start-Stop modela)",
+          "cca_en": "680–760 A",
+          "dimensions_mm": "278 x 175 x 190 mm | 315 x 175 x 190 mm",
+          "polarity_key": "right_plus"
+        },
+        "bulbs": {
+          "headlight_type_key": "xenon",
+          "low_beam": "Bi-Xenon AFS (česta oprema / standard kod viših paketa): D1S (35W) | Halogeni projektor: H7 (55W)",
+          "high_beam": "Bi-Xenon AFS: D1S + H7 (55W) | Halogeni: H7 (55W)",
+          "fog_light": "H8 (35W) + dnevno svjetlo (P21W / LED)",
+          "front_turn": "PY21W (halogen) | PWY24W / LED (Bi-Xenon)",
+          "license_plate": "C5W (36 mm – 2 komada) | Fabrički LED modul (facelift 2013–2015)"
+        },
+        "wheels": {
+          "bolt_pattern": "5x112",
+          "center_bore": "57.1 mm",
+          "lug_torque": "120 Nm (M14x1.5)",
+          "rim_sizes": [
+            "6.5Jx16 ET45 (čelične / Spectrum – minimum za 140 KS sa 288/312 mm diskovima)",
+            "7Jx17 ET54 (Trifid / Helix / Annapurna – minimum za 170 KS sa 312 mm diskovima)",
+            "7.5Jx18 ET46 (Themisto / Luxon / Twister / Sirius)"
+          ],
+          "tire_sizes": [
+            "205/55 R16",
+            "225/45 R17",
+            "225/40 R18"
+          ],
+          "tire_pressure_normal": "2.3 bar / 2.2 bar",
+          "tire_pressure_loaded": "2.6 bar / 3.0 bar"
+        },
+        "ignition_drivetrain": {
+          "glow_or_spark": "4x grijač 7V (BMP: Beru GE100) | 4x grijač 4.4V (CFFB / CFGB CR: Bosch 0 250 403 009)",
+          "flywheel_type": "Plivajući zamajac DMF (manuelni 6 brzina 02Q MQ350 i automatik DSG6 DQ250)",
+          "transmission_oil": "Manuelni 6 brzina (02Q): 2.3 L (VW G 052 171) | Automatik DSG 6 brzina (mokro kvačilo DQ250): 5.2–5.5 L (VW G 052 182 – zamjena svakih 60.000 km) | Haldex Gen 4 4x4 spojnica (4x4 / Outdoor): 0.7 L (VW G 055 175 – zamjena svakih 45.000–60.000 km)"
+        },
+        "service_intervals": {
+          "oil_change_km": "10.000–15.000 km / 1 god.",
+          "timing_drive_key": "timing_belt",
+          "timing_interval": "150.000 km (BMP PD) | 210.000 km fabrički / preporuka 150.000–180.000 km ili 8–10 godina (CFFB / CFGB CR zajedno sa vodenom pumpom)",
+          "wiper_front": "600 mm / 475 mm (Bosch Aerotwin A936S)",
+          "wiper_rear": "400 mm (Combi karavan; Twindoor limuzina nema zadnji brisač)"
+        }
+      }
+    },
+    {
+      "name": "1.4 TSI & 1.8 TSI Turbo (92 kW / 125 KS & 112–118 kW / 152–160 KS)",
+      "slug": "1-4-1-8-tsi",
+      "engine_codes": [
+        "CAXC (1.4 TSI 125 KS – EA111 lanac)",
+        "BZB / CDAA (1.8 TSI 160 KS – i 4x4 / DSG7 DQ200)",
+        "CDAB (1.8 TSI 152 KS – facelift)"
+      ],
+      "fuel": "petrol",
+      "specs": {
+        "oil": {
+          "viscosity": "5W-40 / 5W-30 / 0W-30 (preporuka 5W-40 puna sintetika zbog lanca i potrošnje ulja na CDAA/CDAB)",
+          "oem_spec": "VW 504 00 / VW 502 00 (obavezan fiksni interval 10.000 km!)",
+          "capacity_with_filter": "3.6 L (1.4 TSI CAXC) | 4.6 L (1.8 TSI CDAA/CDAB)",
+          "drain_plug_torque": "30 Nm (M14x1.5)",
+          "coolant_spec": "VW TL 774-G / J (G12++ / G13 ljubičasti)",
+          "coolant_capacity": "8.0 L",
+          "ac_gas": "R134a (500–550 g)"
+        },
+        "filters": {
+          "oil_filter_type": "Navojni filter (Spin-on – gore na motoru)",
+          "air_filter_type": "Panelni filter (269 x 190 x 58 mm kod 1.4 TSI | bočno kućište kod 1.8 TSI)",
+          "cabin_filter_type": "Polen filter sa aktivnim ugljem (286 x 214 x 34 mm)",
+          "fuel_filter_type": "Linijski filter ispod podnice (4.0 bar kod 1.4 TSI | 6.4 bar kod 1.8 TSI)"
+        },
+        "battery": {
+          "type_key": "agm_or_efb",
+          "capacity_ah": "60–70 Ah (70 Ah AGM kod Start-Stop modela)",
+          "cca_en": "540–680 A",
+          "dimensions_mm": "242 x 175 x 190 mm | 278 x 175 x 190 mm",
+          "polarity_key": "right_plus"
+        },
+        "bulbs": {
+          "headlight_type_key": "xenon",
+          "low_beam": "Halogeni projektor: H7 (55W) | Bi-Xenon AFS: D1S (35W)",
+          "high_beam": "Halogeni: H7 (55W) | Bi-Xenon AFS: D1S + H7 (55W)",
+          "fog_light": "H8 (35W)",
+          "front_turn": "PY21W (halogen) | PWY24W / LED (Bi-Xenon)",
+          "license_plate": "C5W (36 mm – 2 komada) | Fabrički LED modul (facelift 2013–2015)"
+        },
+        "wheels": {
+          "bolt_pattern": "5x112",
+          "center_bore": "57.1 mm",
+          "lug_torque": "120 Nm (M14x1.5)",
+          "rim_sizes": [
+            "6.5Jx16 ET45 (Spectrum / Moon)",
+            "7Jx17 ET54 (Trifid / Helix)",
+            "7.5Jx18 ET46 (Themisto / Luxon)"
+          ],
+          "tire_sizes": [
+            "205/55 R16",
+            "225/45 R17",
+            "225/40 R18"
+          ],
+          "tire_pressure_normal": "2.3 bar / 2.2 bar",
+          "tire_pressure_loaded": "2.6 bar / 3.0 bar"
+        },
+        "ignition_drivetrain": {
+          "glow_or_spark": "4x iridijumska svjećica NGK PZFR6R (1.4 TSI CAXC – 40.000 km) | NGK PFR7S8EG (1.8 TSI – 40.000 km)",
+          "flywheel_type": "Plivajući zamajac DMF (manuelni 6 brzina MQ250 / MQ350 i automatik DSG7 DQ200)",
+          "transmission_oil": "Manuelni 6 brzina (MQ250 / MQ350): 2.1–2.3 L (VW G 052 512 / G 052 171) | Automatik DSG 7 brzina (suho dvostruko kvačilo DQ200): 1.7–1.9 L (mehanički dio) + 1.0 L (mehatronika) | Haldex Gen 4 4x4 spojnica (1.8 TSI 4x4): 0.7 L (VW G 055 175)"
+        },
+        "service_intervals": {
+          "oil_change_km": "8.000–10.000 km / 1 god. (obavezan fiksni interval i redovna kontrola nivoa ulja zbog EA111 lanca i EA888 uljnih karika)",
+          "timing_drive_key": "timing_chain",
+          "timing_interval": "Razvodni lanac (1.4 TSI CAXC & 1.8 TSI CDAA/CDAB – obavezna provjera istegnutosti lanca i zatezača na 100.000–120.000 km)",
+          "wiper_front": "600 mm / 475 mm (Bosch Aerotwin A936S)",
+          "wiper_rear": "400 mm (Combi karavan)"
+        }
+      }
+    },
+    {
+      "name": "2.0 TSI & 3.6 V6 FSI 4x4 (147 kW / 200 KS & 191 kW / 260 KS)",
+      "slug": "2-0-tsi-3-6-v6",
+      "engine_codes": [
+        "CCZA (2.0 TSI 200 KS – EA888 lanac)",
+        "CDVA (3.6 V6 FSI 260 KS 4x4 – DSG6 DQ250)"
+      ],
+      "fuel": "petrol",
+      "specs": {
+        "oil": {
+          "viscosity": "5W-40 / 0W-40 / 5W-30 (preporuka 5W-40 puna sintetika)",
+          "oem_spec": "VW 502 00 (fiksni interval 8.000–10.000 km) | VW 504 00",
+          "capacity_with_filter": "4.6 L (2.0 TSI CCZA) | 5.5 L (3.6 V6 FSI CDVA)",
+          "drain_plug_torque": "30 Nm (M14x1.5)",
+          "coolant_spec": "VW TL 774-G / J (G12++ / G13 ljubičasti)",
+          "coolant_capacity": "8.5 L (2.0 TSI) | 9.5 L (3.6 V6 FSI)",
+          "ac_gas": "R134a (500–550 g)"
+        },
+        "filters": {
+          "oil_filter_type": "Navojni filter (2.0 TSI CCZA) | Uložak filtera (3.6 V6 FSI CDVA)",
+          "air_filter_type": "Panelni filter",
+          "cabin_filter_type": "Polen filter sa aktivnim ugljem (286 x 214 x 34 mm)",
+          "fuel_filter_type": "Linijski filter ispod podnice (6.4 bar)"
+        },
+        "battery": {
+          "type_key": "standard_lead",
+          "capacity_ah": "70–80 Ah",
+          "cca_en": "680–760 A",
+          "dimensions_mm": "278 x 175 x 190 mm | 315 x 175 x 190 mm",
+          "polarity_key": "right_plus"
+        },
+        "bulbs": {
+          "headlight_type_key": "xenon",
+          "low_beam": "Bi-Xenon AFS: D1S (35W)",
+          "high_beam": "Bi-Xenon AFS: D1S + H7 (55W)",
+          "fog_light": "H8 (35W) + dnevno svjetlo",
+          "front_turn": "PY21W / PWY24W / LED",
+          "license_plate": "C5W (36 mm – 2 komada) | Fabrički LED modul (facelift 2013–2015)"
+        },
+        "wheels": {
+          "bolt_pattern": "5x112",
+          "center_bore": "57.1 mm",
+          "lug_torque": "120 Nm (M14x1.5)",
+          "rim_sizes": [
+            "7Jx17 ET54 (minimum za 3.6 V6 FSI sa 345 mm prednjim diskovima! | 16\" na 2.0 TSI)",
+            "7.5Jx18 ET46 (Themisto / Luxon / Twister)",
+            "8Jx19 ET45 (Sirius / Trinity)"
+          ],
+          "tire_sizes": [
+            "225/45 R17",
+            "225/40 R18",
+            "235/35 R19"
+          ],
+          "tire_pressure_normal": "2.4 bar / 2.2 bar (V6: 2.5 / 2.4 bar)",
+          "tire_pressure_loaded": "2.7 bar / 3.0 bar"
+        },
+        "ignition_drivetrain": {
+          "glow_or_spark": "4x iridijumska svjećica NGK PFR7S8EG (2.0 TSI – 40.000 km) | 6x iridijumska svjećica NGK IFR7L / PZFR6R (3.6 V6 FSI – 60.000 km)",
+          "flywheel_type": "Plivajući zamajac DMF (automatik DSG6 DQ250 na oba motora)",
+          "transmission_oil": "Automatik DSG 6 brzina (mokro kvačilo DQ250): 5.2–5.5 L (VW G 052 182 – zamjena svakih 60.000 km) | Haldex Gen 4 4x4 spojnica + zadnji diferencijal (3.6 V6): 0.7 L Haldex (VW G 055 175) + ~1.0 L diferencijal"
+        },
+        "service_intervals": {
+          "oil_change_km": "8.000–10.000 km / 1 god.",
+          "timing_drive_key": "timing_chain",
+          "timing_interval": "Razvodni lanac (EA888 2.0 TSI i VR6 3.6 FSI – provjera zatezača/lanaca na 120.000 km)",
+          "wiper_front": "600 mm / 475 mm (Bosch Aerotwin A936S)",
+          "wiper_rear": "400 mm (Combi karavan)"
+        }
+      }
+    }
+  ]
+}

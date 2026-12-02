@@ -1,0 +1,148 @@
+{
+  "brand": "Škoda",
+  "brand_slug": "skoda",
+  "model": "Citigo (NF)",
+  "model_slug": "citigo",
+  "years": "2011–2020",
+  "engines": [
+    {
+      "name": "1.0 MPI 3-cilindra Atmosferski (44 kW / 60 KS & 55 kW / 75 KS)",
+      "slug": "1-0-mpi",
+      "engine_codes": [
+        "CHYA (60 KS)",
+        "CHYB (75 KS)"
+      ],
+      "fuel": "petrol",
+      "specs": {
+        "oil": {
+          "viscosity": "5W-30 / 0W-30 / 5W-40",
+          "oem_spec": "VW 504 00 / VW 502 00",
+          "capacity_with_filter": "3.4 L",
+          "drain_plug_torque": "30 Nm (M14x1.5)",
+          "coolant_spec": "VW TL 774-G / J (G12++ / G13 ljubičasti)",
+          "coolant_capacity": "5.5 L",
+          "ac_gas": "R134a (380 g – 2011–2016) | R1234yf (360 g – 2017–2019)"
+        },
+        "filters": {
+          "oil_filter_type": "Navojni filter (Spin-on)",
+          "air_filter_type": "Panelni filter (u poklopcu motora)",
+          "cabin_filter_type": "Polen filter sa aktivnim ugljem (252 x 216 x 32 mm)",
+          "fuel_filter_type": "Integrisan u rezervoaru (doživotni)"
+        },
+        "battery": {
+          "type_key": "agm_or_efb",
+          "capacity_ah": "59–60 Ah EFB / AGM (GreenTec Start-Stop) | 44–50 Ah standardni (bez Start-Stop)",
+          "cca_en": "360–640 A",
+          "dimensions_mm": "207 x 175 x 190 mm | 242 x 175 x 190 mm",
+          "polarity_key": "right_plus"
+        },
+        "bulbs": {
+          "headlight_type_key": "halogen",
+          "low_beam": "H4 (60/55W – jedan zajednički reflektor na svim Citigo modelima)",
+          "high_beam": "H4 (60/55W)",
+          "fog_light": "HB4 / 9006 (51W – 2011–2017) | H11 (55W – facelift 2017–2020)",
+          "front_turn": "PY21W",
+          "license_plate": "W5W (T10 – 1 komad u sredini zadnjeg branika)"
+        },
+        "wheels": {
+          "bolt_pattern": "4x100 (Citigo kao brat VW up!-a koristi 4 rupe 4x100!)",
+          "center_bore": "57.1 mm",
+          "lug_torque": "110 Nm (M12x1.5 – kuglasta glava šarafa R12; paziti, nije 120 Nm!)",
+          "rim_sizes": [
+            "5Jx14 ET35 (čelične / Apus)",
+            "5.5Jx15 ET41 (Auriga / Crux)",
+            "6Jx16 ET43 (Serpens – Monte Carlo)"
+          ],
+          "tire_sizes": [
+            "165/70 R14",
+            "175/65 R14",
+            "185/55 R15",
+            "185/50 R16"
+          ],
+          "tire_pressure_normal": "2.0 bar / 1.8 bar (GreenTec: 2.3 / 2.1 bar)",
+          "tire_pressure_loaded": "2.3 bar / 2.5 bar"
+        },
+        "ignition_drivetrain": {
+          "glow_or_spark": "3x svjećica NGK ZKER6A-10EG (zamjena na 60.000 km)",
+          "flywheel_type": "Fiksni zamajac SMF (manuelni 5 brzina MQ100 / robotizovani ASG 5 brzina)",
+          "transmission_oil": "Manuelni 5 brzina (MQ100) / ASG: 1.2 L (VW G 052 512)"
+        },
+        "service_intervals": {
+          "oil_change_km": "15.000 km / 1 god. (LongLife fabrički 30.000 km)",
+          "timing_drive_key": "timing_belt",
+          "timing_interval": "210.000 km fabrički (suhi zupčasti kaiš; preporuka zamjene na 150.000–180.000 km ili 10 godina)",
+          "wiper_front": "600 mm / 400 mm (Bosch Aerotwin A556S)",
+          "wiper_rear": "250 mm (Bosch Rear H250)"
+        }
+      }
+    },
+    {
+      "name": "1.0 G-TEC CNG Metan 3-cilindra (50 kW / 68 KS – 2012–2019)",
+      "slug": "1-0-g-tec-cng",
+      "engine_codes": [
+        "CPGA (68 KS – fabrički pogon na prirodni gas CNG + 10 L benzinski rezervoar)"
+      ],
+      "fuel": "petrol",
+      "specs": {
+        "oil": {
+          "viscosity": "5W-30 / 0W-30 / 5W-40",
+          "oem_spec": "VW 502 00 / VW 504 00 (obavezan fiksni interval 15.000 km za CNG vozila!)",
+          "capacity_with_filter": "3.4 L",
+          "drain_plug_torque": "30 Nm (M14x1.5)",
+          "coolant_spec": "VW TL 774-G / J (G12++ / G13 ljubičasti)",
+          "coolant_capacity": "5.5 L",
+          "ac_gas": "R134a (380 g – 2012–2016) | R1234yf (360 g – 2017–2019)"
+        },
+        "filters": {
+          "oil_filter_type": "Navojni filter (Spin-on)",
+          "air_filter_type": "Panelni filter (u poklopcu motora)",
+          "cabin_filter_type": "Polen filter sa aktivnim ugljem (252 x 216 x 32 mm)",
+          "fuel_filter_type": "Integrisan u benzinskom rezervoaru + filter visokog pritiska CNG regulatora"
+        },
+        "battery": {
+          "type_key": "agm_or_efb",
+          "capacity_ah": "59–60 Ah EFB / AGM (Start-Stop – obavezno kodiranje)",
+          "cca_en": "540–640 A",
+          "dimensions_mm": "242 x 175 x 190 mm",
+          "polarity_key": "right_plus"
+        },
+        "bulbs": {
+          "headlight_type_key": "halogen",
+          "low_beam": "H4 (60/55W)",
+          "high_beam": "H4 (60/55W)",
+          "fog_light": "HB4 / 9006 (51W – 2012–2017) | H11 (55W – facelift)",
+          "front_turn": "PY21W",
+          "license_plate": "W5W (T10 – 1 komad)"
+        },
+        "wheels": {
+          "bolt_pattern": "4x100",
+          "center_bore": "57.1 mm",
+          "lug_torque": "110 Nm (M12x1.5)",
+          "rim_sizes": [
+            "5Jx14 ET35 (čelične / Apus)",
+            "5.5Jx15 ET41 (Auriga / Crux)"
+          ],
+          "tire_sizes": [
+            "165/70 R14",
+            "175/65 R14",
+            "185/55 R15"
+          ],
+          "tire_pressure_normal": "2.3 bar / 2.2 bar",
+          "tire_pressure_loaded": "2.5 bar / 2.6 bar"
+        },
+        "ignition_drivetrain": {
+          "glow_or_spark": "3x svjećica NGK ZKER6A-10EG (stroga zamjena na 30.000–45.000 km kod CNG pogona!)",
+          "flywheel_type": "Fiksni zamajac SMF (manuelni 5 brzina MQ100)",
+          "transmission_oil": "Manuelni 5 brzina (MQ100): 1.2 L (VW G 052 512)"
+        },
+        "service_intervals": {
+          "oil_change_km": "15.000 km / 1 god. (fabrički fiksni interval 15.000 km za G-TEC CNG modele!)",
+          "timing_drive_key": "timing_belt",
+          "timing_interval": "210.000 km fabrički (suhi zupčasti kaiš; preporuka zamjene na 150.000–180.000 km ili 10 godina)",
+          "wiper_front": "600 mm / 400 mm (Bosch Aerotwin A556S)",
+          "wiper_rear": "250 mm (Bosch Rear H250)"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,363 @@
+{
+  "brand": "Škoda",
+  "brand_slug": "skoda",
+  "model": "Octavia 4 / A8 (NX)",
+  "model_slug": "octavia-a8",
+  "years": "2020–2026",
+  "engines": [
+    {
+      "name": "2.0 TDI & 2.0 TDI 4x4 / RS Twin-Dosing (85–147 kW / 115–200 KS)",
+      "slug": "2-0-tdi-rs",
+      "engine_codes": [
+        "DTRB / DTRD (115 KS – EA288 evo)",
+        "DTSB / DTTC / DXPA (150 KS – FWD / 4x4)",
+        "DTUA (200 KS – Scout 4x4 & Octavia RS TDI)"
+      ],
+      "fuel": "diesel",
+      "specs": {
+        "oil": {
+          "viscosity": "0W-20 (ISKLJUČIVO fabrička preporuka za EA288 evo!) | 0W-30 (dozvoljena alternativa)",
+          "oem_spec": "VW 509 00 (0W-20 – obavezno zbog twin-dosing SCR/DPF sistema i niske frikcije) | VW 507 00 (0W-30)",
+          "capacity_with_filter": "5.5 L (EA288 evo)",
+          "drain_plug_torque": "30 Nm (M14x1.5)",
+          "coolant_spec": "VW TL 774-L (G12evo – rozi, fabrički bez silikatne kesice)",
+          "coolant_capacity": "9.0 L",
+          "ac_gas": "R1234yf (460 g)"
+        },
+        "filters": {
+          "oil_filter_type": "Uložak filtera (Cartridge)",
+          "air_filter_type": "Panelni filter (292 x 177 x 70 mm)",
+          "cabin_filter_type": "Polen filter sa aktivnim ugljem / alergen filter (254 x 235 x 32 mm)",
+          "fuel_filter_type": "Uložak filtera u kućištu"
+        },
+        "battery": {
+          "type_key": "agm_or_efb",
+          "capacity_ah": "70–80 Ah AGM (Start-Stop – obavezno kodiranje putem ODIS/VCDS/OBDeleven)",
+          "cca_en": "760–800 A",
+          "dimensions_mm": "278 x 175 x 190 mm | 315 x 175 x 190 mm",
+          "polarity_key": "right_plus"
+        },
+        "bulbs": {
+          "headlight_type_key": "led",
+          "low_beam": "Basic LED / Full LED Matrix (Crystal Lighting): integrisani LED modul (nema zamjenjivih sijalica)",
+          "high_beam": "Basic LED / Full LED Matrix: integrisani LED modul",
+          "fog_light": "Fabrički LED modul u braniku (ili integrisano u LED Matrix farovima na faceliftu 2024+)",
+          "front_turn": "Integrisani LED (dinamički kod LED Matrix farova)",
+          "license_plate": "Fabrički LED modul"
+        },
+        "wheels": {
+          "bolt_pattern": "5x112",
+          "center_bore": "57.1 mm",
+          "lug_torque": "120 Nm (M14x1.5 – kuglasta glava šarafa R13)",
+          "rim_sizes": [
+            "6.5Jx16 ET46 (Twister Aero / Velorum – samo 115/150 KS sa 288/312 mm diskovima)",
+            "7Jx17 ET46 (Rotare Aero / Mensa)",
+            "7.5Jx18 ET48 (Perseus / Vega / Comet – minimum za RS TDI 200 KS sa 340 mm diskovima!)",
+            "7.5Jx19 ET48 (Becrux / Altair RS)"
+          ],
+          "tire_sizes": [
+            "205/60 R16",
+            "205/55 R17",
+            "225/45 R18",
+            "225/40 R19"
+          ],
+          "tire_pressure_normal": "2.4 bar / 2.3 bar (RS: 2.6 / 2.4 bar)",
+          "tire_pressure_loaded": "2.7 bar / 3.1 bar"
+        },
+        "ignition_drivetrain": {
+          "glow_or_spark": "4x grijač 4.4V (sa senzorom pritiska na 3. cilindru)",
+          "flywheel_type": "Plivajući zamajac DMF (manuelni 6 brzina MQ281 / MQ350 i automatik DSG7 DQ381)",
+          "transmission_oil": "Manuelni 6 brzina (MQ281 / MQ350): 2.1–2.3 L (VW G 052 512 / G 052 171) | Automatik DSG 7 brzina (mokro kvačilo DQ381): 6.0 L (VW G 055 529 – zamjena svakih 60.000–120.000 km) | Haldex Gen 6 4x4 spojnica (150/200 KS 4x4): 0.7 L (VW G 060 175)"
+        },
+        "service_intervals": {
+          "oil_change_km": "15.000 km / 1 god. (LongLife fabrički 30.000 km)",
+          "timing_drive_key": "timing_belt",
+          "timing_interval": "210.000 km bez vremenskog ograničenja fabrički (u praksi preporuka zamjene na 150.000–180.000 km ili 8–10 godina zajedno sa vodenom pumpom)",
+          "wiper_front": "650 mm / 450 mm (Bosch Aerotwin A863S)",
+          "wiper_rear": "400 mm (Liftback i Combi)"
+        }
+      }
+    },
+    {
+      "name": "1.0 TSI & 1.0 TSI e-TEC Mild-Hybrid 48V (81 kW / 110 KS – 2020–2024)",
+      "slug": "1-0-tsi-etec",
+      "engine_codes": [
+        "DLAA (110 KS – EA211 evo, manuelni ili e-TEC DSG)"
+      ],
+      "fuel": "petrol",
+      "specs": {
+        "oil": {
+          "viscosity": "0W-20 (ISKLJUČIVO!)",
+          "oem_spec": "VW 508 00 (0W-20 – obavezno zbog GPF filtera čestica i VTG turbine na EA211 evo)",
+          "capacity_with_filter": "4.0 L",
+          "drain_plug_torque": "30 Nm (M14x1.5)",
+          "coolant_spec": "VW TL 774-L (G12evo – rozi)",
+          "coolant_capacity": "7.8 L",
+          "ac_gas": "R1234yf (460 g)"
+        },
+        "filters": {
+          "oil_filter_type": "Navojni filter (Spin-on)",
+          "air_filter_type": "Panelni filter",
+          "cabin_filter_type": "Polen filter sa aktivnim ugljem / alergen filter (254 x 235 x 32 mm)",
+          "fuel_filter_type": "Integrisan u rezervoaru (doživotni)"
+        },
+        "battery": {
+          "type_key": "agm_or_efb",
+          "capacity_ah": "60–70 Ah EFB / AGM (12V akumulator + 48V litijum-jonska baterija ispod suvozačevog sjedišta kod e-TEC)",
+          "cca_en": "640–680 A",
+          "dimensions_mm": "242 x 175 x 190 mm",
+          "polarity_key": "right_plus"
+        },
+        "bulbs": {
+          "headlight_type_key": "led",
+          "low_beam": "Basic LED / Full LED Matrix: integrisani LED modul",
+          "high_beam": "Basic LED / Full LED Matrix: integrisani LED modul",
+          "fog_light": "Fabrički LED modul u braniku",
+          "front_turn": "Integrisani LED",
+          "license_plate": "Fabrički LED modul"
+        },
+        "wheels": {
+          "bolt_pattern": "5x112",
+          "center_bore": "57.1 mm",
+          "lug_torque": "120 Nm (M14x1.5)",
+          "rim_sizes": [
+            "6.5Jx16 ET46 (Twister Aero / Velorum)",
+            "7Jx17 ET46 (Rotare Aero)",
+            "7.5Jx18 ET48 (Perseus)"
+          ],
+          "tire_sizes": [
+            "205/60 R16",
+            "205/55 R17",
+            "225/45 R18"
+          ],
+          "tire_pressure_normal": "2.3 bar / 2.2 bar",
+          "tire_pressure_loaded": "2.6 bar / 3.0 bar"
+        },
+        "ignition_drivetrain": {
+          "glow_or_spark": "3x iridijumska svjećica NGK ILKER7A8EGS (zamjena na 60.000 km)",
+          "flywheel_type": "Plivajući zamajac DMF (manuelni 6 brzina MQ200 i automatik DSG7 DQ200 kod e-TEC)",
+          "transmission_oil": "Manuelni 6 brzina (MQ200): 2.1 L (VW G 052 512) | Automatik DSG 7 brzina (suho dvostruko kvačilo DQ200): 1.7–1.9 L (mehanički dio) + 1.0 L (mehatronika)"
+        },
+        "service_intervals": {
+          "oil_change_km": "15.000 km / 1 god. (LongLife fabrički 30.000 km)",
+          "timing_drive_key": "timing_belt",
+          "timing_interval": "210.000 km fabrički (EA211 evo koristi suhi zupčasti kaiš; preporuka zamjene na 150.000–180.000 km ili 10 godina)",
+          "wiper_front": "650 mm / 450 mm (Bosch Aerotwin A863S)",
+          "wiper_rear": "400 mm (Liftback i Combi)"
+        }
+      }
+    },
+    {
+      "name": "1.5 TSI & 1.5 TSI e-TEC Mild-Hybrid 48V (85 kW / 116 KS & 110 kW / 150 KS)",
+      "slug": "1-5-tsi-etec",
+      "engine_codes": [
+        "DPCA (150 KS – EA211 evo, manuelni ili e-TEC DSG)",
+        "DXDB (116 KS – EA211 evo2 facelift 2024+)",
+        "DXDE (150 KS – EA211 evo2 facelift 2024+)"
+      ],
+      "fuel": "petrol",
+      "specs": {
+        "oil": {
+          "viscosity": "0W-20 (ISKLJUČIVO!)",
+          "oem_spec": "VW 508 00 (0W-20 – obavezno za ACTplus deaktivaciju cilindara, Miller ciklus i GPF filter čestica)",
+          "capacity_with_filter": "4.3 L",
+          "drain_plug_torque": "30 Nm (M14x1.5)",
+          "coolant_spec": "VW TL 774-L (G12evo – rozi)",
+          "coolant_capacity": "8.2 L",
+          "ac_gas": "R1234yf (460 g)"
+        },
+        "filters": {
+          "oil_filter_type": "Navojni filter (Spin-on)",
+          "air_filter_type": "Panelni filter",
+          "cabin_filter_type": "Polen filter sa aktivnim ugljem / alergen filter (254 x 235 x 32 mm)",
+          "fuel_filter_type": "Integrisan u rezervoaru (doživotni)"
+        },
+        "battery": {
+          "type_key": "agm_or_efb",
+          "capacity_ah": "60–70 Ah EFB / AGM (12V akumulator + 48V litijum-jonska baterija ispod suvozačevog sjedišta kod e-TEC)",
+          "cca_en": "640–720 A",
+          "dimensions_mm": "242 x 175 x 190 mm | 278 x 175 x 190 mm",
+          "polarity_key": "right_plus"
+        },
+        "bulbs": {
+          "headlight_type_key": "led",
+          "low_beam": "Basic LED / Full LED Matrix: integrisani LED modul",
+          "high_beam": "Basic LED / Full LED Matrix: integrisani LED modul",
+          "fog_light": "Fabrički LED modul u braniku (ili integrisano u LED Matrix farovima od 2024+)",
+          "front_turn": "Integrisani LED",
+          "license_plate": "Fabrički LED modul"
+        },
+        "wheels": {
+          "bolt_pattern": "5x112",
+          "center_bore": "57.1 mm",
+          "lug_torque": "120 Nm (M14x1.5)",
+          "rim_sizes": [
+            "6.5Jx16 ET46 (Twister Aero / Velorum)",
+            "7Jx17 ET46 (Rotare Aero / Mensa)",
+            "7.5Jx18 ET48 (Perseus / Vega)"
+          ],
+          "tire_sizes": [
+            "205/60 R16",
+            "205/55 R17",
+            "225/45 R18"
+          ],
+          "tire_pressure_normal": "2.3 bar / 2.2 bar",
+          "tire_pressure_loaded": "2.6 bar / 3.0 bar"
+        },
+        "ignition_drivetrain": {
+          "glow_or_spark": "4x iridijumska svjećica NGK ILKER7A8EGS (zamjena na 60.000 km)",
+          "flywheel_type": "Plivajući zamajac DMF (manuelni 6 brzina MQ250 / MQ281 i automatik DSG7 DQ200 kod e-TEC)",
+          "transmission_oil": "Manuelni 6 brzina (MQ250 / MQ281): 2.1 L (VW G 052 512) | Automatik DSG 7 brzina (suho dvostruko kvačilo DQ200): 1.7–1.9 L (mehanički dio) + 1.0 L (mehatronika)"
+        },
+        "service_intervals": {
+          "oil_change_km": "10.000–15.000 km / 1 god.",
+          "timing_drive_key": "timing_belt",
+          "timing_interval": "210.000 km fabrički (EA211 evo / evo2 koristi suhi zupčasti kaiš; preporuka zamjene na 150.000–180.000 km ili 10 godina)",
+          "wiper_front": "650 mm / 450 mm (Bosch Aerotwin A863S)",
+          "wiper_rear": "400 mm (Liftback i Combi)"
+        }
+      }
+    },
+    {
+      "name": "1.4 TSI iV & 1.4 TSI RS iV Plug-in Hybrid (150 kW / 204 KS & 180 kW / 245 KS – 2020–2024)",
+      "slug": "1-4-tsi-iv-rs",
+      "engine_codes": [
+        "DGEA (1.4 TSI iV 204 KS – 13 kWh baterija)",
+        "DGEB (1.4 TSI RS iV 245 KS – 13 kWh baterija)"
+      ],
+      "fuel": "petrol",
+      "specs": {
+        "oil": {
+          "viscosity": "0W-20 (ISKLJUČIVO!)",
+          "oem_spec": "VW 508 00 (0W-20 – prilagođeno čestim hladnim startovima hibridnog pogona i GPF filteru)",
+          "capacity_with_filter": "4.0 L",
+          "drain_plug_torque": "30 Nm (M14x1.5)",
+          "coolant_spec": "VW TL 774-L (G12evo rozi – poseban rashladni krug za visokonaponsku bateriju 13 kWh)",
+          "coolant_capacity": "10.5 L",
+          "ac_gas": "R1234yf (520 g – električni kompresor klime sa POE uljem)"
+        },
+        "filters": {
+          "oil_filter_type": "Navojni filter (Spin-on)",
+          "air_filter_type": "Panelni filter",
+          "cabin_filter_type": "Polen filter sa aktivnim ugljem / alergen filter (254 x 235 x 32 mm)",
+          "fuel_filter_type": "Integrisan u rezervoaru pod pritiskom (zatvoreni PHEV sistem)"
+        },
+        "battery": {
+          "type_key": "agm_or_efb",
+          "capacity_ah": "60–70 Ah AGM (12V pomoćni akumulator u prtljažniku – obavezno kodiranje)",
+          "cca_en": "640–720 A",
+          "dimensions_mm": "242 x 175 x 190 mm | 278 x 175 x 190 mm",
+          "polarity_key": "right_plus"
+        },
+        "bulbs": {
+          "headlight_type_key": "led",
+          "low_beam": "Full LED / Full LED Matrix: integrisani LED modul",
+          "high_beam": "Full LED / Full LED Matrix: integrisani LED modul",
+          "fog_light": "Fabrički LED modul u braniku",
+          "front_turn": "Dinamički LED",
+          "license_plate": "Fabrički LED modul"
+        },
+        "wheels": {
+          "bolt_pattern": "5x112",
+          "center_bore": "57.1 mm",
+          "lug_torque": "120 Nm (M14x1.5)",
+          "rim_sizes": [
+            "7Jx17 ET46 (minimum za 1.4 iV 204 KS – 312 mm prednji diskovi)",
+            "7.5Jx18 ET48 (Comet – minimum za RS iV 245 KS sa 340 mm diskovima!)",
+            "7.5Jx19 ET48 (Altair RS)"
+          ],
+          "tire_sizes": [
+            "205/55 R17",
+            "225/45 R18",
+            "225/40 R19"
+          ],
+          "tire_pressure_normal": "2.6 bar / 2.5 bar",
+          "tire_pressure_loaded": "2.8 bar / 3.1 bar"
+        },
+        "ignition_drivetrain": {
+          "glow_or_spark": "4x iridijumska svjećica NGK PZKER7A8EGS (zamjena na 60.000 km)",
+          "flywheel_type": "Plivajući zamajac DMF + integrisani elektromotor (automatik DSG6 DQ400E)",
+          "transmission_oil": "Automatik DSG 6 brzina za hibride (mokro kvačilo DQ400E): 6.5 L (VW G 052 182 – stroga zamjena svakih 60.000 km!)"
+        },
+        "service_intervals": {
+          "oil_change_km": "10.000–15.000 km / 1 god. (obavezna godišnja zamjena ulja zbog kondenzacije kod gradske vožnje na struju)",
+          "timing_drive_key": "timing_belt",
+          "timing_interval": "210.000 km fabrički (suhi zupčasti kaiš; preporuka zamjene na 150.000–180.000 km ili 10 godina)",
+          "wiper_front": "650 mm / 450 mm (Bosch Aerotwin A863S)",
+          "wiper_rear": "400 mm (Liftback i Combi)"
+        }
+      }
+    },
+    {
+      "name": "2.0 TSI 4x4 & 2.0 TSI RS (140–195 kW / 190–265 KS)",
+      "slug": "2-0-tsi-rs",
+      "engine_codes": [
+        "CZPB / DNNA (190 KS 4x4 / Scout)",
+        "DNPA (RS 245 KS – 2020–2024)",
+        "DNFD (RS 265 KS – EA888 evo4 facelift 2024+)"
+      ],
+      "fuel": "petrol",
+      "specs": {
+        "oil": {
+          "viscosity": "0W-20 (fabrička norma VW 508 00 za EA888 Gen 3B / evo4) | 0W-30 / 5W-30 (VW 504 00 za oštriju vožnju)",
+          "oem_spec": "VW 508 00 (0W-20) | VW 504 00 (0W-30 / 5W-30 – kompatibilno sa GPF filterom)",
+          "capacity_with_filter": "5.7 L",
+          "drain_plug_torque": "30 Nm (plastični karter – novi plastični čep na svakoj zamjeni!)",
+          "coolant_spec": "VW TL 774-L (G12evo – rozi)",
+          "coolant_capacity": "9.2 L",
+          "ac_gas": "R1234yf (460 g)"
+        },
+        "filters": {
+          "oil_filter_type": "Uložak filtera (Cartridge)",
+          "air_filter_type": "Panelni filter (sportski)",
+          "cabin_filter_type": "Polen filter sa aktivnim ugljem / alergen filter (254 x 235 x 32 mm)",
+          "fuel_filter_type": "Integrisan u rezervoaru"
+        },
+        "battery": {
+          "type_key": "agm_or_efb",
+          "capacity_ah": "70–75 Ah AGM (Start-Stop – obavezno kodiranje putem ODIS/VCDS/OBDeleven)",
+          "cca_en": "720–760 A",
+          "dimensions_mm": "278 x 175 x 190 mm",
+          "polarity_key": "right_plus"
+        },
+        "bulbs": {
+          "headlight_type_key": "led",
+          "low_beam": "Full LED Matrix (standard na RS / opcija na 4x4): integrisani LED modul",
+          "high_beam": "Full LED Matrix: integrisani LED modul",
+          "fog_light": "Fabrički LED modul u braniku (ili integrisano u LED Matrix farovima od 2024+)",
+          "front_turn": "Dinamički LED",
+          "license_plate": "Fabrički LED modul"
+        },
+        "wheels": {
+          "bolt_pattern": "5x112",
+          "center_bore": "57.1 mm",
+          "lug_torque": "120 Nm (M14x1.5)",
+          "rim_sizes": [
+            "7Jx17 ET46 (samo 190 KS 4x4 / Scout – 312 mm diskovi)",
+            "7.5Jx18 ET48 (Comet – apsolutni minimum za RS 245/265 KS sa 340 mm prednjim diskovima!)",
+            "7.5Jx19 ET48 (Altair / Elias RS)"
+          ],
+          "tire_sizes": [
+            "205/55 R17",
+            "225/45 R18",
+            "225/40 R19"
+          ],
+          "tire_pressure_normal": "2.4 bar / 2.3 bar (RS: 2.6 / 2.4 bar)",
+          "tire_pressure_loaded": "2.7 bar / 3.0 bar"
+        },
+        "ignition_drivetrain": {
+          "glow_or_spark": "4x iridijumska svjećica NGK PLFER7A8EG (zamjena na 40.000–60.000 km)",
+          "flywheel_type": "Plivajući zamajac DMF (manuelni 6 brzina MQ350 i automatik DSG7 DQ381 + elektronski VAQ šper diferencijal na RS)",
+          "transmission_oil": "Manuelni 6 brzina (MQ350): 2.3 L (VW G 052 171) | Automatik DSG 7 brzina (mokro kvačilo DQ381): 6.0 L (VW G 055 529 – zamjena svakih 60.000 km) | VAQ diferencijal (RS) / Haldex Gen 6 (4x4): 0.7–0.8 L (VW G 060 175 – zamjena svakih 45.000 km)"
+        },
+        "service_intervals": {
+          "oil_change_km": "8.000–10.000 km / 1 god.",
+          "timing_drive_key": "timing_chain",
+          "timing_interval": "Razvodni lanac (EA888 Gen 3B / evo4)",
+          "wiper_front": "650 mm / 450 mm (Bosch Aerotwin A863S)",
+          "wiper_rear": "400 mm (Liftback i Combi)"
+        }
+      }
+    }
+  ]
+}
