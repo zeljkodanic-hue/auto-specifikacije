@@ -1,0 +1,224 @@
+{
+  "brand": "Audi",
+  "brand_slug": "audi",
+  "model": "Q7 (4L)",
+  "model_slug": "q7-4l",
+  "years": "2005–2015",
+  "engines": [
+    {
+      "name": "3.0 TDI V6 Common-Rail quattro (150–180 kW / 204–245 KS)",
+      "slug": "3-0-tdi-v6",
+      "engine_codes": [
+        "BUG / BUN (3.0 TDI V6 233 KS quattro – 2006–2008)",
+        "CASA / CCMA / CJGA / CNRB (3.0 TDI V6 240 / 245 KS quattro – 2007–2015)",
+        "CJGC / CJGD (3.0 TDI V6 204 KS quattro – 2010–2015)"
+      ],
+      "fuel": "diesel",
+      "specs": {
+        "oil": {
+          "viscosity": "5W-30 / 0W-30",
+          "oem_spec": "VW 507 00 (obavezno za DPF filter i V6 razvodni lanac)",
+          "capacity_with_filter": "8.2 L (BUG/BUN/CASA 2006–2009) | 6.8 L (CCMA/CJGA/CJGC/CJGD/CNRB 2009–2015)",
+          "drain_plug_torque": "30 Nm (M14x1.5)",
+          "coolant_spec": "VW TL 774-F / G / J (G12+ / G12++ / G13 crveno-ljubičasti)",
+          "coolant_capacity": "12.5 L",
+          "ac_gas": "R134a (600–650 g – 2-zonska klima | 850–900 g – 4-zonska klima)"
+        },
+        "filters": {
+          "oil_filter_type": "Uložak filtera (Cartridge – gore u sredini V-bloka)",
+          "air_filter_type": "Panelni filter (u kućištu na prednjem veznom limu)",
+          "cabin_filter_type": "Polen filter sa aktivnim ugljem (280 x 240 x 35 mm – ispod suvozačeve kasete)",
+          "fuel_filter_type": "Linijski metalni filter ispod podnice vozila (7L0 127 434 C – obavezna odzračna procedura dijagnostikom nakon zamjene!)"
+        },
+        "battery": {
+          "type_key": "agm_or_efb",
+          "capacity_ah": "110 Ah AGM (smješten ispod vozačevog sjedišta – obavezno BEM kodiranje putem VCDS/OBDeleven/ODIS!)",
+          "cca_en": "920–950 A",
+          "dimensions_mm": "393 x 175 x 190 mm",
+          "polarity_key": "right_plus"
+        },
+        "bulbs": {
+          "headlight_type_key": "xenon",
+          "low_beam": "Bi-Xenon / Xenon Plus LED DRL: D1S (35W – 2005–2009) / D3S (35W – facelift 2009–2015) | Halogeni projektor: H7 (55W)",
+          "high_beam": "Bi-Xenon / Xenon Plus: D1S / D3S + H7 (55W) | Halogeni: H7 (55W)",
+          "fog_light": "H7 (55W – 2005–2009) | PSX24W / H11 (facelift 2009–2015)",
+          "front_turn": "PY21W / PSY24W / LED DRL",
+          "license_plate": "C5W (36 mm – 2 komada) | Fabrički LED modul (facelift 2009–2015)"
+        },
+        "wheels": {
+          "bolt_pattern": "5x130 (Q7 4L koristi Porsche/Touareg/Q7 raspon 5x130 – tek Q7 4M od 2015. prelazi na 5x112!)",
+          "center_bore": "71.6 mm (centralna rupa 71.6 mm na Q7 4L)",
+          "lug_torque": "160 Nm (M14x1.5 – kuglasta glava šarafa R14)",
+          "rim_sizes": [
+            "7.5Jx18 ET53 (serijske na baznim verzijama)",
+            "8Jx18 ET53 / 8.5Jx19 ET62",
+            "9Jx20 ET60 (S-line / Audi Sport)",
+            "10Jx21 ET44 (Audi Sport)"
+          ],
+          "tire_sizes": [
+            "235/60 R18",
+            "255/55 R18",
+            "265/50 R19",
+            "275/45 R20 / 295/35 R21"
+          ],
+          "tire_pressure_normal": "2.4 bar / 2.4 bar",
+          "tire_pressure_loaded": "2.7 bar / 2.9 bar"
+        },
+        "ignition_drivetrain": {
+          "glow_or_spark": "6x grijač 5V / 4.4V (Bosch 0 250 402 005 / 0 250 403 009)",
+          "flywheel_type": "Konverter obrtnog momenta (automatik Tiptronic 6 brzina Aisin TR-60SN 09D na 2005–2010 i automatik Tiptronic 8 brzina ZF 8HP70A na 2010–2015 + stalni quattro pogon)",
+          "transmission_oil": "Automatik Tiptronic 6 brzina (Aisin TR-60SN / 09D – 2005–2010): ~7.0–8.5 L ATF (VW G 055 025 / JWS 3309 – preporuka zamjene svakih 60.000 km) | Automatik Tiptronic 8 brzina (ZF 8HP70A – 2010–2015): ~9.0 L (ZF LifeguardFluid 8 – preporuka zamjene na 60.000–80.000 km) + prednji diferencijal (~1.1 L) + razvodnik pogona/transfer case (~0.85 L) + zadnji diferencijal (~1.5 L)"
+        },
+        "service_intervals": {
+          "oil_change_km": "10.000–15.000 km / 1 god. (redovna zamjena ulja čuva zatezače razvodnog lanca i balans osovinu V6 motora)",
+          "timing_drive_key": "timing_chain",
+          "timing_interval": "Razvodni lanac sa zadnje strane motora (do mjenjača)",
+          "wiper_front": "650 mm / 650 mm (Bosch Aerotwin A653S – oba brisača su 650 mm)",
+          "wiper_rear": "400 mm (Bosch Rear A400H)"
+        }
+      }
+    },
+    {
+      "name": "4.2 TDI V8 & V12 6.0 TDI quattro (240–368 kW / 326–500 KS)",
+      "slug": "4-2-v12-tdi",
+      "engine_codes": [
+        "BTR (4.2 TDI V8 326 KS quattro – 2007–2009)",
+        "CCFA / CCFC (4.2 TDI V8 340 KS quattro – 2009–2015)",
+        "CCGA (V12 6.0 TDI Bi-Turbo 500 KS quattro – 2008–2012)"
+      ],
+      "fuel": "diesel",
+      "specs": {
+        "oil": {
+          "viscosity": "5W-30 / 0W-30",
+          "oem_spec": "VW 507 00 (obavezno za DPF filter)",
+          "capacity_with_filter": "9.5 L (4.2 TDI V8 BTR/CCFA/CCFC) | 12.5 L (V12 6.0 TDI CCGA)",
+          "drain_plug_torque": "30 Nm (M14x1.5)",
+          "coolant_spec": "VW TL 774-F / G / J (G12+ / G12++ / G13 crveno-ljubičasti)",
+          "coolant_capacity": "15.5 L (4.2 V8) | 18.0 L (V12 6.0 TDI)",
+          "ac_gas": "R134a (600–650 g | 850–900 g – 4-zonska klima)"
+        },
+        "filters": {
+          "oil_filter_type": "Uložak filtera (Cartridge – dvostruki/centralni uložak zavisno od varijante)",
+          "air_filter_type": "Dvostruki panelni filter (lijeva i desna strana)",
+          "cabin_filter_type": "Polen filter sa aktivnim ugljem (280 x 240 x 35 mm)",
+          "fuel_filter_type": "Linijski metalni filter ispod podnice vozila (7L0 127 434 C – obavezna odzračna procedura dijagnostikom)"
+        },
+        "battery": {
+          "type_key": "agm_or_efb",
+          "capacity_ah": "110 Ah AGM (smješten ispod vozačevog sjedišta – obavezno BEM kodiranje putem VCDS/OBDeleven/ODIS)",
+          "cca_en": "920–950 A",
+          "dimensions_mm": "393 x 175 x 190 mm",
+          "polarity_key": "right_plus"
+        },
+        "bulbs": {
+          "headlight_type_key": "xenon",
+          "low_beam": "Bi-Xenon / Xenon Plus LED DRL: D1S (2007–2009) / D3S (2009–2015)",
+          "high_beam": "Bi-Xenon / Xenon Plus: D1S / D3S + H7 (55W)",
+          "fog_light": "H7 / PSX24W / H11 (LED DRL u braniku na V12 TDI)",
+          "front_turn": "PY21W / PSY24W / LED",
+          "license_plate": "C5W (36 mm) | Fabrički LED modul (facelift / V12)"
+        },
+        "wheels": {
+          "bolt_pattern": "5x130",
+          "center_bore": "71.6 mm",
+          "lug_torque": "160 Nm (M14x1.5 – kuglasta glava šarafa R14)",
+          "rim_sizes": [
+            "8Jx18 ET53 / 8.5Jx19 ET62 (minimum za 4.2 TDI V8 zbog 365/380 mm kočionih diskova)",
+            "9Jx20 ET60 (S-line / Audi Sport)",
+            "10Jx21 ET44 (serijske 21\" na V12 TDI zbog 420 mm keramičkih diskova)"
+          ],
+          "tire_sizes": [
+            "255/55 R18 (4.2 TDI)",
+            "265/50 R19 (4.2 TDI)",
+            "275/45 R20 / 295/35 R21 (4.2 TDI / V12 TDI)"
+          ],
+          "tire_pressure_normal": "2.6 bar / 2.5 bar (V12 TDI: 2.8 / 2.7 bar)",
+          "tire_pressure_loaded": "2.9 bar / 3.1 bar"
+        },
+        "ignition_drivetrain": {
+          "glow_or_spark": "8x grijač 4.4V (4.2 TDI V8) | 12x grijač 4.4V (V12 6.0 TDI)",
+          "flywheel_type": "Konverter obrtnog momenta (automatik Tiptronic 6 brzina ZF 6HP26A/6HP32A kod ranih V8/V12 i automatik Tiptronic 8 brzina ZF 8HP70A/8HP90A kod novijih 4.2 TDI V8 + stalni quattro pogon)",
+          "transmission_oil": "Automatik Tiptronic 6 brzina (ZF 6HP26A/6HP32A): ~9.5 L (ZF LifeguardFluid 6 – preporuka zamjene na 60.000 km) | Automatik Tiptronic 8 brzina (ZF 8HP70A/8HP90A): ~9.5 L (ZF LifeguardFluid 8 – preporuka zamjene na 60.000–80.000 km) + prednji, centralni i zadnji diferencijal"
+        },
+        "service_intervals": {
+          "oil_change_km": "10.000–15.000 km / 1 god.",
+          "timing_drive_key": "timing_chain",
+          "timing_interval": "Razvodni lanac sa zadnje strane motora",
+          "wiper_front": "650 mm / 650 mm (Bosch Aerotwin A653S)",
+          "wiper_rear": "400 mm (Bosch Rear A400H)"
+        }
+      }
+    },
+    {
+      "name": "3.6 FSI V6, 4.2 FSI V8 & 3.0 TFSI V6 Kompresor quattro (200–257 kW / 272–350 KS)",
+      "slug": "3-6-4-2-3-0-tfsi",
+      "engine_codes": [
+        "BHK (3.6 FSI V6 280 KS quattro – 2006–2010)",
+        "BAR (4.2 FSI V8 350 KS quattro – 2006–2010)",
+        "CJTB / CJWC / CTWB (3.0 TFSI V6 Kompresor 272 / 280 / 333 KS quattro – 2010–2015)"
+      ],
+      "fuel": "petrol",
+      "specs": {
+        "oil": {
+          "viscosity": "5W-40 / 0W-40 / 5W-30 (preporuka 5W-40 / 0W-40 puna sintetika na fiksnom intervalu 8.000–10.000 km)",
+          "oem_spec": "VW 502 00 (fiksni interval 8.000–10.000 km) | VW 504 00",
+          "capacity_with_filter": "6.8 L (3.6 FSI V6 & 3.0 TFSI V6 Kompresor) | 9.2 L (4.2 FSI V8 BAR)",
+          "drain_plug_torque": "30 Nm (M14x1.5)",
+          "coolant_spec": "VW TL 774-F / G / J (G12+ / G12++ / G13 crveno-ljubičasti)",
+          "coolant_capacity": "13.5 L (V6) | 16.0 L (4.2 V8)",
+          "ac_gas": "R134a (600–650 g | 850–900 g – 4-zonska klima)"
+        },
+        "filters": {
+          "oil_filter_type": "Uložak filtera (Cartridge)",
+          "air_filter_type": "Panelni filter (3.6 V6 / 4.2 V8) | Cilindrični / panelni filter (3.0 TFSI)",
+          "cabin_filter_type": "Polen filter sa aktivnim ugljem (280 x 240 x 35 mm)",
+          "fuel_filter_type": "Integrisan u modulu pumpe goriva u rezervoaru"
+        },
+        "battery": {
+          "type_key": "agm_or_efb",
+          "capacity_ah": "110 Ah AGM (smješten ispod vozačevog sjedišta – obavezno BEM kodiranje putem VCDS/OBDeleven/ODIS)",
+          "cca_en": "920–950 A",
+          "dimensions_mm": "393 x 175 x 190 mm",
+          "polarity_key": "right_plus"
+        },
+        "bulbs": {
+          "headlight_type_key": "xenon",
+          "low_beam": "Bi-Xenon / Xenon Plus: D1S (2006–2009) / D3S (2009–2015) | Halogeni: H7 (55W)",
+          "high_beam": "Bi-Xenon / Xenon Plus: D1S / D3S + H7 (55W) | Halogeni: H7 (55W)",
+          "fog_light": "H7 / PSX24W / H11",
+          "front_turn": "PY21W / PSY24W",
+          "license_plate": "C5W (36 mm) | Fabrički LED modul (facelift)"
+        },
+        "wheels": {
+          "bolt_pattern": "5x130",
+          "center_bore": "71.6 mm",
+          "lug_torque": "160 Nm (M14x1.5 – kuglasta glava šarafa R14)",
+          "rim_sizes": [
+            "7.5Jx18 ET53 / 8Jx18 ET53 (minimum za 3.6 V6 i 3.0 TFSI – 330/350 mm diskovi)",
+            "8Jx18 ET53 / 8.5Jx19 ET62 (minimum za 4.2 V8 zbog 365 mm diskova)",
+            "9Jx20 ET60 / 10Jx21 ET44 (S-line / Audi Sport)"
+          ],
+          "tire_sizes": [
+            "235/60 R18 / 255/55 R18",
+            "265/50 R19",
+            "275/45 R20 / 295/35 R21"
+          ],
+          "tire_pressure_normal": "2.4 bar / 2.4 bar (4.2 V8: 2.6 / 2.5 bar)",
+          "tire_pressure_loaded": "2.7 bar / 3.0 bar"
+        },
+        "ignition_drivetrain": {
+          "glow_or_spark": "6x iridijumska svjećica NGK PFR7S8EG / PFR8S8EG (3.6 V6 & 3.0 TFSI – 40.000–60.000 km) | 8x iridijumska NGK PFR7W-TG (4.2 V8 – 40.000 km)",
+          "flywheel_type": "Konverter obrtnog momenta (automatik Tiptronic 6 brzina Aisin TR-60SN 09D / ZF 6HP26A na 3.6 V6 i 4.2 V8; automatik Tiptronic 8 brzina ZF 8HP70A na 3.0 TFSI + stalni quattro pogon)",
+          "transmission_oil": "Automatik Tiptronic 6 brzina (TR-60SN / ZF 6HP26A): ~7.5–9.5 L ATF (preporuka zamjene svakih 60.000 km) | Automatik Tiptronic 8 brzina (ZF 8HP70A): ~9.0 L (ZF LifeguardFluid 8 – preporuka zamjene na 60.000–80.000 km) + prednji, centralni i zadnji diferencijal"
+        },
+        "service_intervals": {
+          "oil_change_km": "8.000–10.000 km / 1 god.",
+          "timing_drive_key": "timing_chain",
+          "timing_interval": "Razvodni lanac (sa zadnje strane motora na V8 / 3.0 TFSI; na bočnoj strani na 3.6 FSI VR6)",
+          "wiper_front": "650 mm / 650 mm (Bosch Aerotwin A653S)",
+          "wiper_rear": "400 mm (Bosch Rear A400H)"
+        }
+      }
+    }
+  ]
+}

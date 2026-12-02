@@ -1,0 +1,373 @@
+{
+  "brand": "Audi",
+  "brand_slug": "audi",
+  "model": "A6 (C8 / 4K)",
+  "model_slug": "a6-c8",
+  "years": "2018–2025",
+  "engines": [
+    {
+      "name": "35 TDI & 40 TDI / quattro ultra mHEV 12V (120 kW / 163 KS & 150 kW / 204 KS)",
+      "slug": "2-0-tdi",
+      "engine_codes": [
+        "DEZE / DTNB (35 TDI 163 KS – EA288 evo mHEV 12V)",
+        "DFBA (40 TDI 204 KS – EA288 2018–2020)",
+        "DTPA (40 TDI 204 KS – EA288 evo twin-dosing mHEV 12V i quattro ultra 2020–2025)"
+      ],
+      "fuel": "diesel",
+      "specs": {
+        "oil": {
+          "viscosity": "0W-20 (ISKLJUČIVO fabrička norma za sve EA288 evo 35/40 TDI motore!)",
+          "oem_spec": "VW 509 00 (0W-20 – obavezno zbog twin-dosing SCR/DPF sistema i mHEV 12V sklopa)",
+          "capacity_with_filter": "5.5 L (EA288 evo: DEZE/DTNB/DTPA) | 4.7 L (rani DFBA 2018–2020)",
+          "drain_plug_torque": "30 Nm (M14x1.5)",
+          "coolant_spec": "VW TL 774-L (G12evo – rozi, fabrički bez silikatne kesice)",
+          "coolant_capacity": "9.5 L",
+          "ac_gas": "R1234yf (540 g)"
+        },
+        "filters": {
+          "oil_filter_type": "Uložak filtera (Cartridge)",
+          "air_filter_type": "Panelni / cilindrični uložak filtera u desnom kućištu",
+          "cabin_filter_type": "Polen filter sa aktivnim ugljem / alergen filter (254 x 235 x 32 mm – ispod suvozačeve kasete)",
+          "fuel_filter_type": "Linijski metalni filter ispod podnice vozila (8W0 127 434 – obavezna odzračna procedura dijagnostikom nakon zamjene!)"
+        },
+        "battery": {
+          "type_key": "agm_or_efb",
+          "capacity_ah": "92–105 Ah AGM (12V akumulator u prtljažniku ispod rezervnog točka + 12V Li-Ion baterija za mHEV – obavezno BEM kodiranje putem ODIS/VCDS/OBDeleven!)",
+          "cca_en": "850–950 A",
+          "dimensions_mm": "353 x 175 x 190 mm | 393 x 175 x 190 mm",
+          "polarity_key": "right_plus"
+        },
+        "bulbs": {
+          "headlight_type_key": "led",
+          "low_beam": "Full LED / Matrix LED / HD Matrix LED sa Audi Laser Light (svi A6 C8 modeli imaju fabričke LED farove!)",
+          "high_beam": "Full LED / Matrix LED / HD Matrix LED: integrisani LED modul",
+          "fog_light": "Integrisano svjetlo za loše vrijeme u glavnim LED farovima (nema zasebnih maglenki)",
+          "front_turn": "Integrisani LED (dinamički kod Matrix LED farova)",
+          "license_plate": "Fabrički LED modul"
+        },
+        "wheels": {
+          "bolt_pattern": "5x112",
+          "center_bore": "66.6 mm (MLB evo platforma – 66.6 mm centralna rupa)",
+          "lug_torque": "120 Nm (M14x1.5 – kuglasta glava šarafa R13)",
+          "rim_sizes": [
+            "7.5Jx17 ET36 (serijske na A6 C8 – najmanji promjer felge na C8 je 17\" zbog 338 mm prednjih diskova!)",
+            "8Jx18 ET39 (Business / Sport)",
+            "8.5Jx19 ET40 (S-line / Audi Sport)",
+            "8.5Jx20 ET43 / 8.5Jx21 ET43 (Audi Sport)"
+          ],
+          "tire_sizes": [
+            "225/60 R17",
+            "225/55 R18",
+            "245/45 R19",
+            "255/40 R20",
+            "255/35 R21"
+          ],
+          "tire_pressure_normal": "2.4 bar / 2.2 bar",
+          "tire_pressure_loaded": "2.7 bar / 3.0 bar"
+        },
+        "ignition_drivetrain": {
+          "glow_or_spark": "4x grijač 4.4V (sa senzorom pritiska na 3. cilindru)",
+          "flywheel_type": "Plivajući zamajac DMF + 12V remenski starter-generator (isključivo automatik S tronic 7 brzina DL382 0CK / 0CL)",
+          "transmission_oil": "Automatik S tronic 7 brzina (DL382 / 0CK FWD & 0CL quattro ultra): 3.5 L ATF dio kvačila/mehatronike (VW G 055 529 – stroga zamjena svakih 60.000 km!) + 3.8 L MTF mehanički dio mjenjača (VW G 052 549) + 0.8–1.0 L zadnji diferencijal (kod quattro ultra suha spojnica)"
+        },
+        "service_intervals": {
+          "oil_change_km": "15.000 km / 1 god. (LongLife fabrički 30.000 km)",
+          "timing_drive_key": "timing_belt",
+          "timing_interval": "210.000 km fabrički (preporuka zamjene na 150.000–180.000 km ili 8–10 godina zajedno sa vodenom pumpom)",
+          "wiper_front": "650 mm / 530 mm (Bosch Aerotwin A638S)",
+          "wiper_rear": "380 mm (Avant / allroad; Limousine nema zadnji brisač)"
+        }
+      }
+    },
+    {
+      "name": "45 TDI V6, 50 TDI V6 & S6 3.0 TDI V6 quattro mHEV 48V (170–257 kW / 231–349 KS)",
+      "slug": "3-0-tdi-v6-s6",
+      "engine_codes": [
+        "DDVE / DDVF (45 TDI V6 231 KS quattro – mHEV 48V 2018–2020)",
+        "DMGH (45 TDI V6 245 KS quattro – mHEV 48V 2021–2025)",
+        "DDVB (50 TDI V6 286 KS quattro / allroad – mHEV 48V 2018–2020)",
+        "DMGA (50 TDI V6 286 KS quattro / allroad – EA897 evo3 mHEV 48V 2020–2025)",
+        "DEWA / DMKD (S6 3.0 TDI V6 349 / 344 KS quattro – mHEV 48V + EPC električni kompresor 2019–2025)"
+      ],
+      "fuel": "diesel",
+      "specs": {
+        "oil": {
+          "viscosity": "0W-20 / 0W-30 (VW 509 00 / VW 507 00 – noviji Euro 6d-ISC-FCM V6 modeli DMGA/DMGH/DMKD koriste 0W-20 VW 509 00)",
+          "oem_spec": "VW 509 00 (0W-20) | VW 507 00 (0W-30 / 5W-30 – provjeriti naljepnicu pod haubom)",
+          "capacity_with_filter": "6.1 L (EA897 evo2 / evo3)",
+          "drain_plug_torque": "30 Nm (M14x1.5)",
+          "coolant_spec": "VW TL 774-L (G12evo – rozi)",
+          "coolant_capacity": "12.5 L",
+          "ac_gas": "R1234yf (540 g)"
+        },
+        "filters": {
+          "oil_filter_type": "Uložak filtera (Cartridge – gore u sredini V-bloka)",
+          "air_filter_type": "Cilindrični uložak filtera u desnom kućištu",
+          "cabin_filter_type": "Polen filter sa aktivnim ugljem / alergen filter (254 x 235 x 32 mm)",
+          "fuel_filter_type": "Linijski metalni filter ispod podnice vozila (obavezna odzračna procedura dijagnostikom)"
+        },
+        "battery": {
+          "type_key": "agm_or_efb",
+          "capacity_ah": "95–105 Ah AGM (12V akumulator u prtljažniku ispod rezervnog točka + 48V Li-Ion baterija u podnici prtljažnika – obavezno BEM kodiranje putem ODIS/VCDS/OBDeleven)",
+          "cca_en": "850–950 A",
+          "dimensions_mm": "353 x 175 x 190 mm | 393 x 175 x 190 mm",
+          "polarity_key": "right_plus"
+        },
+        "bulbs": {
+          "headlight_type_key": "led",
+          "low_beam": "Full LED / Matrix LED / HD Matrix LED (standard na S6): integrisani LED modul",
+          "high_beam": "Full LED / Matrix LED / HD Matrix LED: integrisani LED modul",
+          "fog_light": "Integrisano u glavnim LED farovima",
+          "front_turn": "Dinamički LED",
+          "license_plate": "Fabrički LED modul"
+        },
+        "wheels": {
+          "bolt_pattern": "5x112",
+          "center_bore": "66.6 mm",
+          "lug_torque": "120 Nm (M14x1.5)",
+          "rim_sizes": [
+            "8Jx18 ET39 (minimum za 45/50 TDI zbog 350 mm prednjih diskova | 8Jx18 ET32 za allroad)",
+            "8.5Jx19 ET40 (minimum za S6 TDI zbog 400 mm prednjih kočionih diskova! | 8.5Jx19 ET32 za allroad)",
+            "8.5Jx20 ET43 (Audi Sport | 8.5Jx20 ET37 za allroad)",
+            "8.5Jx21 ET43 (Audi Sport)"
+          ],
+          "tire_sizes": [
+            "225/55 R18 (225/55 R18 / 235/55 R18 za allroad)",
+            "245/45 R19 (245/45 R19 za allroad)",
+            "255/40 R20 (245/40 R20 za allroad)",
+            "255/35 R21"
+          ],
+          "tire_pressure_normal": "2.6 bar / 2.4 bar (S6: 2.8 / 2.6 bar)",
+          "tire_pressure_loaded": "2.9 bar / 3.1 bar"
+        },
+        "ignition_drivetrain": {
+          "glow_or_spark": "6x grijač 4.4V (sa senzorom pritiska)",
+          "flywheel_type": "Konverter obrtnog momenta (svi 45 TDI, 50 TDI i S6 TDI modeli u A6 C8 koriste ojačani automatik Tiptronic ZF 8 brzina 8HP65A + stalni quattro sa Torsen diferencijalom!)",
+          "transmission_oil": "Automatik Tiptronic 8 brzina (ZF 8HP65A): ~9.0 L (ZF LifeguardFluid 8 – preporuka zamjene na 60.000–80.000 km) + 1.0 L prednji diferencijal + 1.0 L centralni Torsen diferencijal + 1.0 L zadnji diferencijal (kod quattro Sport diferencijala na S6 odvojeni ATF i hipoidni krugovi!)"
+        },
+        "service_intervals": {
+          "oil_change_km": "10.000–15.000 km / 1 god. (redovna zamjena ulja čuva gornje zatezače razvodnog lanca V6 motora)",
+          "timing_drive_key": "timing_chain",
+          "timing_interval": "Razvodni lanac sa zadnje strane motora (do mjenjača)",
+          "wiper_front": "650 mm / 530 mm (Bosch Aerotwin A638S)",
+          "wiper_rear": "380 mm (Avant / allroad)"
+        }
+      }
+    },
+    {
+      "name": "40 TFSI & 45 TFSI / quattro mHEV 12V (140–195 kW / 190–265 KS)",
+      "slug": "2-0-tfsi",
+      "engine_codes": [
+        "DLVA (40 TFSI 190 KS – EA888 Gen 3B mHEV 12V)",
+        "DKNA (45 TFSI 245 KS – i quattro ultra mHEV 12V 2018–2020)",
+        "DMTA (45 TFSI 265 KS – i quattro ultra mHEV 12V 2020–2025)"
+      ],
+      "fuel": "petrol",
+      "specs": {
+        "oil": {
+          "viscosity": "0W-20 (ISKLJUČIVO fabrička norma za sve 40 / 45 TFSI motore u A6 C8!)",
+          "oem_spec": "VW 508 00 (0W-20 – obavezno zbog mHEV 12V sistema, Budack ciklusa i GPF filtera čestica)",
+          "capacity_with_filter": "5.2 L",
+          "drain_plug_torque": "30 Nm (plastični karter – novi plastični čep na svakoj zamjeni!)",
+          "coolant_spec": "VW TL 774-L (G12evo – rozi)",
+          "coolant_capacity": "9.5 L",
+          "ac_gas": "R1234yf (540 g)"
+        },
+        "filters": {
+          "oil_filter_type": "Uložak filtera (Cartridge – gore na motoru)",
+          "air_filter_type": "Panelni / cilindrični uložak filtera",
+          "cabin_filter_type": "Polen filter sa aktivnim ugljem / alergen filter (254 x 235 x 32 mm)",
+          "fuel_filter_type": "Integrisan u rezervoaru"
+        },
+        "battery": {
+          "type_key": "agm_or_efb",
+          "capacity_ah": "92–95 Ah AGM (12V akumulator u prtljažniku ispod rezervnog točka + 12V Li-Ion baterija za mHEV – obavezno BEM kodiranje)",
+          "cca_en": "850 A",
+          "dimensions_mm": "353 x 175 x 190 mm",
+          "polarity_key": "right_plus"
+        },
+        "bulbs": {
+          "headlight_type_key": "led",
+          "low_beam": "Full LED / Matrix LED / HD Matrix LED: integrisani LED modul",
+          "high_beam": "Full LED / Matrix LED / HD Matrix LED: integrisani LED modul",
+          "fog_light": "Integrisano u glavnim LED farovima",
+          "front_turn": "Dinamički LED",
+          "license_plate": "Fabrički LED modul"
+        },
+        "wheels": {
+          "bolt_pattern": "5x112",
+          "center_bore": "66.6 mm",
+          "lug_torque": "120 Nm (M14x1.5)",
+          "rim_sizes": [
+            "7.5Jx17 ET36",
+            "8Jx18 ET39 (Business / Sport)",
+            "8.5Jx19 ET40 (S-line)",
+            "8.5Jx20 ET43 (Audi Sport)"
+          ],
+          "tire_sizes": [
+            "225/60 R17",
+            "225/55 R18",
+            "245/45 R19",
+            "255/40 R20"
+          ],
+          "tire_pressure_normal": "2.4 bar / 2.2 bar",
+          "tire_pressure_loaded": "2.7 bar / 3.0 bar"
+        },
+        "ignition_drivetrain": {
+          "glow_or_spark": "4x iridijumska svjećica NGK PLFER7A8EG (zamjena na 40.000–60.000 km)",
+          "flywheel_type": "Plivajući zamajac DMF + 12V remenski starter-generator (isključivo automatik S tronic 7 brzina DL382 0CK / 0CL)",
+          "transmission_oil": "Automatik S tronic 7 brzina (DL382 / 0CK FWD & 0CL quattro ultra): 3.5 L ATF (VW G 055 529 – stroga zamjena svakih 60.000 km!) + 3.8 L MTF (VW G 052 549) + 0.8–1.0 L zadnji diferencijal"
+        },
+        "service_intervals": {
+          "oil_change_km": "8.000–10.000 km / 1 god.",
+          "timing_drive_key": "timing_chain",
+          "timing_interval": "Razvodni lanac (EA888 Gen 3B / evo4)",
+          "wiper_front": "650 mm / 530 mm (Bosch Aerotwin A638S)",
+          "wiper_rear": "380 mm (Avant)"
+        }
+      }
+    },
+    {
+      "name": "50 TFSI e & 55 TFSI e quattro Plug-in Hybrid (220 kW / 299 KS & 270 kW / 367 KS)",
+      "slug": "50-55-tfsi-e",
+      "engine_codes": [
+        "DLGA (50 TFSI e 299 KS & 55 TFSI e 367 KS – 2.0 TFSI + 14.1 kWh baterija 2019–2021)",
+        "DRYA (50 TFSI e 299 KS & 55 TFSI e 367 KS – 2.0 TFSI + 17.9 kWh baterija 2021–2025)"
+      ],
+      "fuel": "petrol",
+      "specs": {
+        "oil": {
+          "viscosity": "0W-20 (ISKLJUČIVO!)",
+          "oem_spec": "VW 508 00 (0W-20 – prilagođeno čestim hladnim startovima hibridnog pogona i GPF filteru čestica)",
+          "capacity_with_filter": "5.2 L",
+          "drain_plug_torque": "30 Nm (plastični karter – novi plastični čep na svakoj zamjeni)",
+          "coolant_spec": "VW TL 774-L (G12evo rozi – poseban rashladni krug za visokonaponsku bateriju 14.1 / 17.9 kWh)",
+          "coolant_capacity": "13.2 L",
+          "ac_gas": "R1234yf (560 g – električni kompresor klime sa POE uljem)"
+        },
+        "filters": {
+          "oil_filter_type": "Uložak filtera (Cartridge – gore na motoru)",
+          "air_filter_type": "Panelni / cilindrični uložak filtera",
+          "cabin_filter_type": "Polen filter sa aktivnim ugljem / alergen filter (254 x 235 x 32 mm)",
+          "fuel_filter_type": "Integrisan u rezervoaru pod pritiskom (zatvoreni PHEV sistem)"
+        },
+        "battery": {
+          "type_key": "agm_or_efb",
+          "capacity_ah": "80–92 Ah AGM (12V pomoćni akumulator u prtljažniku – obavezno BEM kodiranje)",
+          "cca_en": "800–850 A",
+          "dimensions_mm": "315 x 175 x 190 mm | 353 x 175 x 190 mm",
+          "polarity_key": "right_plus"
+        },
+        "bulbs": {
+          "headlight_type_key": "led",
+          "low_beam": "Full LED / Matrix LED / HD Matrix LED: integrisani LED modul",
+          "high_beam": "Full LED / Matrix LED / HD Matrix LED: integrisani LED modul",
+          "fog_light": "Integrisano u glavnim LED farovima",
+          "front_turn": "Dinamički LED",
+          "license_plate": "Fabrički LED modul"
+        },
+        "wheels": {
+          "bolt_pattern": "5x112",
+          "center_bore": "66.6 mm",
+          "lug_torque": "120 Nm (M14x1.5)",
+          "rim_sizes": [
+            "8Jx18 ET39 (minimum za TFSI e zbog veće mase i većih kočionih diskova)",
+            "8.5Jx19 ET40",
+            "8.5Jx20 ET43"
+          ],
+          "tire_sizes": [
+            "225/55 R18",
+            "245/45 R19",
+            "255/40 R20"
+          ],
+          "tire_pressure_normal": "2.7 bar / 2.6 bar",
+          "tire_pressure_loaded": "2.9 bar / 3.2 bar"
+        },
+        "ignition_drivetrain": {
+          "glow_or_spark": "4x iridijumska svjećica NGK PLFER7A8EG (zamjena na 60.000 km)",
+          "flywheel_type": "Plivajući zamajac DMF + integrisani elektromotor 105 kW (automatik S tronic 7 brzina DL382e + quattro ultra)",
+          "transmission_oil": "Automatik S tronic 7 brzina za hibride (DL382e): ~4.5 L ATF (VW G 055 529 – stroga zamjena svakih 60.000 km!) + 3.8 L MTF (VW G 052 549) + 0.8–1.0 L zadnji diferencijal"
+        },
+        "service_intervals": {
+          "oil_change_km": "10.000–15.000 km / 1 god. (obavezna godišnja zamjena ulja zbog kondenzacije kod gradske vožnje na struju)",
+          "timing_drive_key": "timing_chain",
+          "timing_interval": "Razvodni lanac (EA888 Gen 3B)",
+          "wiper_front": "650 mm / 530 mm (Bosch Aerotwin A638S)",
+          "wiper_rear": "380 mm (Avant)"
+        }
+      }
+    },
+    {
+      "name": "55 TFSI V6 & RS6 Avant / RS6 performance 4.0 V8 Bi-Turbo quattro (250–463 kW / 340–630 KS)",
+      "slug": "55-tfsi-rs6-quattro",
+      "engine_codes": [
+        "DLZA (55 TFSI 3.0 V6 Turbo 340 KS quattro – mHEV 48V)",
+        "DJPB (RS6 Avant 4.0 TFSI V8 Bi-Turbo 600 KS quattro – mHEV 48V 2019–2025)",
+        "DYGB (RS6 Avant performance 4.0 TFSI V8 Bi-Turbo 630 KS quattro – mHEV 48V 2023–2025)"
+      ],
+      "fuel": "petrol",
+      "specs": {
+        "oil": {
+          "viscosity": "0W-20 / 0W-30 (55 TFSI V6 DLZA: VW 508 00 / 504 00) | 0W-30 / 5W-30 / 0W-40 (RS6 4.0 V8 DJPB/DYGB: VW 504 00 / VW 511 00 – RS6 koristi noviju Porsche/Audi normu VW 511 00 ili VW 504 00!)",
+          "oem_spec": "VW 511 00 / VW 504 00 (obavezno za RS6 4.0 TFSI V8 sa GPF filterom) | VW 508 00 / VW 504 00 (55 TFSI V6)",
+          "capacity_with_filter": "7.2 L (55 TFSI 3.0 V6) | 9.5 L (RS6 4.0 TFSI V8 Bi-Turbo)",
+          "drain_plug_torque": "30 Nm (M14x1.5)",
+          "coolant_spec": "VW TL 774-L (G12evo – rozi)",
+          "coolant_capacity": "12.8 L (V6) | 15.2 L (RS6 V8)",
+          "ac_gas": "R1234yf (540 g)"
+        },
+        "filters": {
+          "oil_filter_type": "Uložak filtera (Cartridge – gore na motoru)",
+          "air_filter_type": "Cilindrični uložak filtera (55 TFSI) | Dvostruki sportski panelni/cilindrični filter (RS6 V8)",
+          "cabin_filter_type": "Polen filter sa aktivnim ugljem / alergen filter (254 x 235 x 32 mm)",
+          "fuel_filter_type": "Integrisan u modulu pumpe goriva u rezervoaru"
+        },
+        "battery": {
+          "type_key": "agm_or_efb",
+          "capacity_ah": "95–105 Ah AGM (12V akumulator u prtljažniku + 48V Li-Ion baterija u podnici prtljažnika – obavezno BEM kodiranje putem ODIS)",
+          "cca_en": "850–950 A",
+          "dimensions_mm": "353 x 175 x 190 mm | 393 x 175 x 190 mm",
+          "polarity_key": "right_plus"
+        },
+        "bulbs": {
+          "headlight_type_key": "led",
+          "low_beam": "Full LED / Matrix LED / HD Matrix LED sa Audi Laser Light (RS6): integrisani LED modul",
+          "high_beam": "Full LED / Matrix LED / HD Matrix LED: integrisani LED modul",
+          "fog_light": "Integrisano u glavnim LED farovima (RS6 nema klasične maglenke)",
+          "front_turn": "Dinamički LED",
+          "license_plate": "Fabrički LED modul"
+        },
+        "wheels": {
+          "bolt_pattern": "5x112",
+          "center_bore": "66.6 mm",
+          "lug_torque": "120 Nm (M14x1.5 – A6 55 TFSI) | 160 Nm (M14x1.5 – RS6 C8 koristi pojačan moment pritezanja od 160 Nm!)",
+          "rim_sizes": [
+            "8Jx18 ET39 (minimum za A6 55 TFSI – 350 mm prednji diskovi)",
+            "8.5Jx20 ET19 (zimski set – apsolutni minimum za RS6 C8 zbog 420 mm čeličnih ili 440 mm keramičkih kočionih diskova!)",
+            "10.5Jx21 ET19 / 10.5Jx22 ET19 (serijske felge za RS6 C8 sa proširenim blatobranima)"
+          ],
+          "tire_sizes": [
+            "225/55 R18 (55 TFSI)",
+            "245/45 R19 (55 TFSI)",
+            "245/40 R21 (zimski za RS6)",
+            "275/35 R21 / 285/30 R22 (serijske za RS6 C8)"
+          ],
+          "tire_pressure_normal": "2.6 bar / 2.4 bar (RS6: 2.9 / 2.7 bar)",
+          "tire_pressure_loaded": "2.9 bar / 3.1 bar"
+        },
+        "ignition_drivetrain": {
+          "glow_or_spark": "6x iridijumska svjećica NGK SILFER8C7ES (55 TFSI – 40.000 km) | 8x iridijumska NGK SILFER8C7ES (RS6 4.0 V8 – 30.000 km)",
+          "flywheel_type": "Plivajući zamajac DMF (S tronic DL382 0CL na 55 TFSI) | Konverter obrtnog momenta (ojačani automatik Tiptronic ZF 8 brzina 8HP90A / 8HP95A na svim RS6 C8 modelima)",
+          "transmission_oil": "Automatik S tronic 7 brzina (DL382 / 0CL – 55 TFSI): 3.5 L ATF (VW G 055 529 – svakih 60.000 km) + 3.8 L MTF | Automatik Tiptronic 8 brzina quattro (ZF 8HP90A / 8HP95A – RS6): ~9.5 L (ZF LifeguardFluid 8 – preporuka zamjene na 60.000 km) + prednji diferencijal + centralni Torsen diferencijal + zadnji quattro Sport diferencijal (odvojeni ATF i hipoidni krugovi!)"
+        },
+        "service_intervals": {
+          "oil_change_km": "7.500–10.000 km / 1 god.",
+          "timing_drive_key": "timing_chain",
+          "timing_interval": "Razvodni lanac sa zadnje strane motora",
+          "wiper_front": "650 mm / 530 mm (Bosch Aerotwin A638S)",
+          "wiper_rear": "380 mm (Avant)"
+        }
+      }
+    }
+  ]
+}

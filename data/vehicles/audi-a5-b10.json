@@ -1,0 +1,289 @@
+{
+  "brand": "Audi",
+  "brand_slug": "audi",
+  "model": "A5 B10 (FU)",
+  "model_slug": "a5-b10",
+  "years": "2024–2026",
+  "engines": [
+    {
+      "name": "2.0 TDI MHEV plus & 2.0 TDI quattro ultra (150 kW / 204 KS)",
+      "slug": "2-0-tdi",
+      "engine_codes": [
+        "ECRA (2.0 TDI 204 KS – EA288 evo2 MHEV plus 48V, FWD ili quattro ultra)"
+      ],
+      "fuel": "diesel",
+      "specs": {
+        "oil": {
+          "viscosity": "0W-20 (ISKLJUČIVO fabrička norma za EA288 evo2 MHEV plus!)",
+          "oem_spec": "VW 509 00 (0W-20 – obavezno zbog twin-dosing SCR/DPF sistema i MHEV plus hibridnog sklopa)",
+          "capacity_with_filter": "5.5 L",
+          "drain_plug_torque": "30 Nm (M14x1.5)",
+          "coolant_spec": "VW TL 774-L (G12evo – rozi, poseban rashladni krug za 48V MHEV plus elektromotor)",
+          "coolant_capacity": "12.5 L",
+          "ac_gas": "R1234yf (520 g)"
+        },
+        "filters": {
+          "oil_filter_type": "Uložak filtera (Cartridge)",
+          "air_filter_type": "Panelni / cilindrični uložak filtera u desnom kućištu",
+          "cabin_filter_type": "Polen filter sa aktivnim ugljem / alergen filter (254 x 235 x 32 mm)",
+          "fuel_filter_type": "Linijski metalni filter ispod podnice vozila (obavezna odzračna procedura dijagnostikom nakon zamjene)"
+        },
+        "battery": {
+          "type_key": "agm_or_efb",
+          "capacity_ah": "92–95 Ah AGM (12V akumulator u prtljažniku + 48V LFP baterija 1.7 kWh za MHEV plus – obavezno BEM kodiranje putem ODIS)",
+          "cca_en": "850 A",
+          "dimensions_mm": "353 x 175 x 190 mm",
+          "polarity_key": "right_plus"
+        },
+        "bulbs": {
+          "headlight_type_key": "led",
+          "low_beam": "Full LED / Full LED Matrix sa digitalnim OLED potpisima: integrisani LED modul",
+          "high_beam": "Full LED / Full LED Matrix: integrisani LED modul",
+          "fog_light": "Integrisano svjetlo za loše vrijeme u glavnim LED farovima (nema zasebnih maglenki)",
+          "front_turn": "Dinamički LED",
+          "license_plate": "Fabrički LED modul"
+        },
+        "wheels": {
+          "bolt_pattern": "5x112",
+          "center_bore": "66.6 mm (PPC – Premium Platform Combustion, centralna rupa 66.6 mm)",
+          "lug_torque": "140 Nm (M14x1.5 – kuglasta glava šarafa R13; novi A5 B10 koristi 140 Nm!)",
+          "rim_sizes": [
+            "7Jx17 ET32 / 7.5Jx17 ET32",
+            "8Jx18 ET37 (Advanced / S-line)",
+            "8.5Jx19 ET40 (S-line / Audi Sport)",
+            "8.5Jx20 ET40 (Audi Sport)"
+          ],
+          "tire_sizes": [
+            "205/60 R17 / 225/55 R17",
+            "235/45 R18",
+            "245/40 R19",
+            "245/35 R20"
+          ],
+          "tire_pressure_normal": "2.5 bar / 2.3 bar",
+          "tire_pressure_loaded": "2.8 bar / 3.1 bar"
+        },
+        "ignition_drivetrain": {
+          "glow_or_spark": "4x grijač 4.4V (sa senzorom pritiska na 3. cilindru)",
+          "flywheel_type": "Plivajući zamajac DMF + MHEV plus elektromotor 18 kW na izlaznom vratilu mjenjača (automatik S tronic 7 brzina DL382)",
+          "transmission_oil": "Automatik S tronic 7 brzina (DL382 / 0CK FWD & 0CL quattro ultra): 3.5 L ATF dio kvačila/mehatronike (VW G 055 529 – zamjena svakih 60.000 km) + 3.8 L MTF mehanički dio (VW G 052 549) + 0.8–1.0 L zadnji diferencijal"
+        },
+        "service_intervals": {
+          "oil_change_km": "15.000 km / 1 god. (LongLife fabrički 30.000 km)",
+          "timing_drive_key": "timing_belt",
+          "timing_interval": "210.000 km fabrički (preporuka zamjene na 150.000–180.000 km ili 8–10 godina zajedno sa vodenom pumpom)",
+          "wiper_front": "600 mm / 500 mm",
+          "wiper_rear": "400 mm (Avant karavan; Limousine liftback nema zadnji brisač)"
+        }
+      }
+    },
+    {
+      "name": "2.0 TFSI & 2.0 TFSI quattro ultra (110 kW / 150 KS & 150 kW / 204 KS)",
+      "slug": "2-0-tfsi",
+      "engine_codes": [
+        "DWZA (2.0 TFSI 150 KS FWD – EA888 evo4 VTG)",
+        "DWZB (2.0 TFSI 204 KS – FWD ili quattro ultra EA888 evo4 VTG)"
+      ],
+      "fuel": "petrol",
+      "specs": {
+        "oil": {
+          "viscosity": "0W-20 (ISKLJUČIVO fabrička norma za EA888 evo4!)",
+          "oem_spec": "VW 508 00 (0W-20 – obavezno za VTG turbinu sa varijabilnom geometrijom, Miller ciklus i GPF filter čestica)",
+          "capacity_with_filter": "5.2 L",
+          "drain_plug_torque": "30 Nm (plastični karter – novi plastični čep na svakoj zamjeni!)",
+          "coolant_spec": "VW TL 774-L (G12evo – rozi)",
+          "coolant_capacity": "9.5 L",
+          "ac_gas": "R1234yf (520 g)"
+        },
+        "filters": {
+          "oil_filter_type": "Uložak filtera (Cartridge – gore na motoru)",
+          "air_filter_type": "Panelni / cilindrični uložak filtera",
+          "cabin_filter_type": "Polen filter sa aktivnim ugljem / alergen filter (254 x 235 x 32 mm)",
+          "fuel_filter_type": "Integrisan u rezervoaru"
+        },
+        "battery": {
+          "type_key": "agm_or_efb",
+          "capacity_ah": "80–92 Ah AGM (12V akumulator u prtljažniku – obavezno BEM kodiranje putem ODIS)",
+          "cca_en": "800–850 A",
+          "dimensions_mm": "315 x 175 x 190 mm | 353 x 175 x 190 mm",
+          "polarity_key": "right_plus"
+        },
+        "bulbs": {
+          "headlight_type_key": "led",
+          "low_beam": "Full LED / Full LED Matrix: integrisani LED modul",
+          "high_beam": "Full LED / Full LED Matrix: integrisani LED modul",
+          "fog_light": "Integrisano u glavnim LED farovima",
+          "front_turn": "Dinamički LED",
+          "license_plate": "Fabrički LED modul"
+        },
+        "wheels": {
+          "bolt_pattern": "5x112",
+          "center_bore": "66.6 mm",
+          "lug_torque": "140 Nm (M14x1.5)",
+          "rim_sizes": [
+            "7Jx17 ET32 / 7.5Jx17 ET32",
+            "8Jx18 ET37",
+            "8.5Jx19 ET40",
+            "8.5Jx20 ET40"
+          ],
+          "tire_sizes": [
+            "205/60 R17 / 225/55 R17",
+            "235/45 R18",
+            "245/40 R19",
+            "245/35 R20"
+          ],
+          "tire_pressure_normal": "2.4 bar / 2.2 bar",
+          "tire_pressure_loaded": "2.7 bar / 3.0 bar"
+        },
+        "ignition_drivetrain": {
+          "glow_or_spark": "4x iridijumska svjećica NGK PLFER7A8EG (zamjena na 60.000 km)",
+          "flywheel_type": "Plivajući zamajac DMF (isključivo automatik S tronic 7 brzina DL382)",
+          "transmission_oil": "Automatik S tronic 7 brzina (DL382 / 0CK FWD & 0CL quattro ultra): 3.5 L ATF (VW G 055 529 – zamjena svakih 60.000 km) + 3.8 L MTF (VW G 052 549) + 0.8–1.0 L zadnji diferencijal"
+        },
+        "service_intervals": {
+          "oil_change_km": "10.000–15.000 km / 1 god.",
+          "timing_drive_key": "timing_chain",
+          "timing_interval": "Razvodni lanac (EA888 evo4)",
+          "wiper_front": "600 mm / 500 mm",
+          "wiper_rear": "400 mm (Avant karavan)"
+        }
+      }
+    },
+    {
+      "name": "2.0 TFSI e-hybrid quattro Plug-in Hybrid (220 kW / 299 KS & 270 kW / 367 KS)",
+      "slug": "2-0-tfsi-e-hybrid",
+      "engine_codes": [
+        "2.0 TFSI e-hybrid 220 kW / 299 KS (25.9 kWh bruto baterija – Limousine & Avant)",
+        "2.0 TFSI e-hybrid 270 kW / 367 KS (25.9 kWh bruto baterija – Limousine & Avant)"
+      ],
+      "fuel": "petrol",
+      "specs": {
+        "oil": {
+          "viscosity": "0W-20 (ISKLJUČIVO!)",
+          "oem_spec": "VW 508 00 (0W-20 – prilagođeno čestim hladnim startovima hibridnog pogona i GPF filteru čestica)",
+          "capacity_with_filter": "5.2 L",
+          "drain_plug_torque": "30 Nm (plastični karter – novi plastični čep na svakoj zamjeni)",
+          "coolant_spec": "VW TL 774-L (G12evo rozi – poseban rashladni krug za visokonaponsku bateriju 25.9 kWh)",
+          "coolant_capacity": "13.0 L",
+          "ac_gas": "R1234yf (550 g – električni kompresor klime sa POE uljem)"
+        },
+        "filters": {
+          "oil_filter_type": "Uložak filtera (Cartridge – gore na motoru)",
+          "air_filter_type": "Panelni / cilindrični uložak filtera",
+          "cabin_filter_type": "Polen filter sa aktivnim ugljem / alergen filter (254 x 235 x 32 mm)",
+          "fuel_filter_type": "Integrisan u rezervoaru pod pritiskom (zatvoreni PHEV sistem)"
+        },
+        "battery": {
+          "type_key": "agm_or_efb",
+          "capacity_ah": "80–92 Ah AGM (12V pomoćni akumulator u prtljažniku – obavezno BEM kodiranje)",
+          "cca_en": "800–850 A",
+          "dimensions_mm": "315 x 175 x 190 mm | 353 x 175 x 190 mm",
+          "polarity_key": "right_plus"
+        },
+        "bulbs": {
+          "headlight_type_key": "led",
+          "low_beam": "Full LED / Full LED Matrix: integrisani LED modul",
+          "high_beam": "Full LED / Full LED Matrix: integrisani LED modul",
+          "fog_light": "Integrisano u glavnim LED farovima",
+          "front_turn": "Dinamički LED",
+          "license_plate": "Fabrički LED modul"
+        },
+        "wheels": {
+          "bolt_pattern": "5x112",
+          "center_bore": "66.6 mm",
+          "lug_torque": "140 Nm (M14x1.5)",
+          "rim_sizes": [
+            "8Jx18 ET37 (minimum za e-hybrid zbog veće mase i većih kočionih diskova)",
+            "8.5Jx19 ET40",
+            "8.5Jx20 ET40"
+          ],
+          "tire_sizes": [
+            "235/45 R18",
+            "245/40 R19",
+            "245/35 R20"
+          ],
+          "tire_pressure_normal": "2.7 bar / 2.6 bar",
+          "tire_pressure_loaded": "2.9 bar / 3.2 bar"
+        },
+        "ignition_drivetrain": {
+          "glow_or_spark": "4x iridijumska svjećica NGK PLFER7A8EG (zamjena na 60.000 km)",
+          "flywheel_type": "Plivajući zamajac DMF + integrisani elektromotor 105 kW (automatik S tronic 7 brzina DL382e + quattro ultra)",
+          "transmission_oil": "Automatik S tronic 7 brzina za hibride (DL382e): ~4.5 L ATF (VW G 055 529 – stroga zamjena svakih 60.000 km!) + 3.8 L MTF (VW G 052 549) + 0.8–1.0 L zadnji diferencijal"
+        },
+        "service_intervals": {
+          "oil_change_km": "10.000–15.000 km / 1 god. (obavezna godišnja zamjena ulja zbog kondenzacije kod gradske vožnje na struju)",
+          "timing_drive_key": "timing_chain",
+          "timing_interval": "Razvodni lanac (EA888 evo4)",
+          "wiper_front": "600 mm / 500 mm",
+          "wiper_rear": "400 mm (Avant karavan)"
+        }
+      }
+    },
+    {
+      "name": "S5 3.0 V6 TFSI MHEV plus quattro (270 kW / 367 KS)",
+      "slug": "s5-3-0-v6-tfsi",
+      "engine_codes": [
+        "DWRB (S5 3.0 V6 TFSI VTG 367 KS quattro – MHEV plus 48V, Limousine & Avant)"
+      ],
+      "fuel": "petrol",
+      "specs": {
+        "oil": {
+          "viscosity": "0W-20 (fabrička norma VW 508 00 za novi 3.0 V6 TFSI VTG sa GPF filterom)",
+          "oem_spec": "VW 508 00 (0W-20 – obavezno zbog VTG turbine i GPF filtera čestica)",
+          "capacity_with_filter": "7.2 L",
+          "drain_plug_torque": "30 Nm (M14x1.5)",
+          "coolant_spec": "VW TL 774-L (G12evo – rozi, poseban rashladni krug za 48V MHEV plus elektromotor)",
+          "coolant_capacity": "13.5 L",
+          "ac_gas": "R1234yf (520 g)"
+        },
+        "filters": {
+          "oil_filter_type": "Uložak filtera (Cartridge – gore na motoru)",
+          "air_filter_type": "Sportski panelni / cilindrični uložak filtera",
+          "cabin_filter_type": "Polen filter sa aktivnim ugljem / alergen filter (254 x 235 x 32 mm)",
+          "fuel_filter_type": "Integrisan u rezervoaru"
+        },
+        "battery": {
+          "type_key": "agm_or_efb",
+          "capacity_ah": "95–105 Ah AGM (12V akumulator u prtljažniku + 48V LFP baterija 1.7 kWh za MHEV plus – obavezno BEM kodiranje putem ODIS)",
+          "cca_en": "850–950 A",
+          "dimensions_mm": "353 x 175 x 190 mm | 393 x 175 x 190 mm",
+          "polarity_key": "right_plus"
+        },
+        "bulbs": {
+          "headlight_type_key": "led",
+          "low_beam": "Full LED / Full LED Matrix sa digitalnim OLED potpisima: integrisani LED modul",
+          "high_beam": "Full LED / Full LED Matrix: integrisani LED modul",
+          "fog_light": "Integrisano u glavnim LED farovima",
+          "front_turn": "Dinamički LED",
+          "license_plate": "Fabrički LED modul"
+        },
+        "wheels": {
+          "bolt_pattern": "5x112",
+          "center_bore": "66.6 mm",
+          "lug_torque": "140 Nm (M14x1.5)",
+          "rim_sizes": [
+            "8.5Jx19 ET40 (serijske felge za S5 B10 – minimum zbog 360 mm prednjih kočionih diskova!)",
+            "8.5Jx20 ET40 (Audi Sport)"
+          ],
+          "tire_sizes": [
+            "245/40 R19",
+            "245/35 R20"
+          ],
+          "tire_pressure_normal": "2.7 bar / 2.5 bar",
+          "tire_pressure_loaded": "3.0 bar / 3.2 bar"
+        },
+        "ignition_drivetrain": {
+          "glow_or_spark": "6x iridijumska svjećica NGK SILFER8C7ES (zamjena na 30.000–45.000 km)",
+          "flywheel_type": "Plivajući zamajac DMF + MHEV plus elektromotor 18 kW (novi S5 B10 prelazi sa Tiptronica na ojačani S tronic 7 brzina DL382+ quattro sa Sport diferencijalom!)",
+          "transmission_oil": "Automatik S tronic 7 brzina (ojačani DL382+ quattro): 3.5 L ATF (VW G 055 529 – zamjena svakih 60.000 km) + 3.8 L MTF (VW G 052 549) + zadnji quattro Sport diferencijal (odvojeni ATF i hipoidni krugovi)"
+        },
+        "service_intervals": {
+          "oil_change_km": "8.000–10.000 km / 1 god.",
+          "timing_drive_key": "timing_chain",
+          "timing_interval": "Razvodni lanac sa zadnje strane motora",
+          "wiper_front": "600 mm / 500 mm",
+          "wiper_rear": "400 mm (Avant karavan)"
+        }
+      }
+    }
+  ]
+}

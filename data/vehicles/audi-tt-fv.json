@@ -1,0 +1,292 @@
+{
+  "brand": "Audi",
+  "brand_slug": "audi",
+  "model": "TT (FV / 8S)",
+  "model_slug": "tt-fv",
+  "years": "2014–2023",
+  "engines": [
+    {
+      "name": "2.0 TDI ultra & 2.0 TDI quattro (135 kW / 184 KS)",
+      "slug": "2-0-tdi",
+      "engine_codes": [
+        "CUNA (2.0 TDI 184 KS – i quattro EA288 2014–2018)"
+      ],
+      "fuel": "diesel",
+      "specs": {
+        "oil": {
+          "viscosity": "5W-30 / 0W-30",
+          "oem_spec": "VW 507 00 (obavezno za DPF filter)",
+          "capacity_with_filter": "4.7 L",
+          "drain_plug_torque": "30 Nm (M14x1.5)",
+          "coolant_spec": "VW TL 774-J (G13 ljubičasti – preporuka zamjene za G12evo rozi ako je posuda sa silikatom)",
+          "coolant_capacity": "8.4 L",
+          "ac_gas": "R134a (500 g – 2014–2016) | R1234yf (460 g – 2017–2018)"
+        },
+        "filters": {
+          "oil_filter_type": "Uložak filtera (Cartridge)",
+          "air_filter_type": "Panelni filter (292 x 177 x 70 mm)",
+          "cabin_filter_type": "Polen filter sa aktivnim ugljem / alergen filter (254 x 235 x 32 mm – ispod suvozačeve kasete)",
+          "fuel_filter_type": "Uložak filtera u kućištu"
+        },
+        "battery": {
+          "type_key": "agm_or_efb",
+          "capacity_ah": "70–75 Ah AGM (smješten u prtljažniku ispod podnice – obavezno BEM kodiranje putem ODIS/VCDS/OBDeleven!)",
+          "cca_en": "720–760 A",
+          "dimensions_mm": "278 x 175 x 190 mm",
+          "polarity_key": "right_plus"
+        },
+        "bulbs": {
+          "headlight_type_key": "xenon",
+          "low_beam": "Xenon Plus LED DRL (standard 2014–2018): D3S (35W) | Full LED / Matrix LED (standard od 2018+): integrisani LED modul",
+          "high_beam": "Xenon Plus: D3S | Full LED / Matrix LED: integrisani LED modul",
+          "fog_light": "Integrisano svjetlo za loše vrijeme u glavnim farovima (TT FV nema zasebne maglenke u braniku)",
+          "front_turn": "PSY24W (Xenon) | Dinamički LED (Full LED / Matrix LED)",
+          "license_plate": "Fabrički LED modul"
+        },
+        "wheels": {
+          "bolt_pattern": "5x112",
+          "center_bore": "57.1 mm (MQB platforma – 57.1 mm centralna rupa)",
+          "lug_torque": "120 Nm (M14x1.5 – kuglasta glava šarafa R13)",
+          "rim_sizes": [
+            "8Jx17 ET47 (serijske 17\" – minimum zbog 312 mm diskova)",
+            "8.5Jx18 ET50 (S-line)",
+            "9Jx19 ET52 (Audi Sport)",
+            "9Jx20 ET52 (Audi Sport)"
+          ],
+          "tire_sizes": [
+            "225/50 R17",
+            "245/40 R18",
+            "245/35 R19",
+            "255/30 R20"
+          ],
+          "tire_pressure_normal": "2.3 bar / 2.1 bar",
+          "tire_pressure_loaded": "2.5 bar / 2.4 bar"
+        },
+        "ignition_drivetrain": {
+          "glow_or_spark": "4x grijač 4.4V (sa senzorom pritiska na 3. cilindru)",
+          "flywheel_type": "Plivajući zamajac DMF (manuelni 6 brzina MQ350 i automatik S tronic DSG 6 brzina mokro kvačilo DQ250)",
+          "transmission_oil": "Manuelni 6 brzina (MQ350): 2.3 L (VW G 052 171) | Automatik S tronic 6 brzina (mokro kvačilo DQ250 – quattro): 5.2–5.5 L (VW G 052 182 – zamjena svakih 60.000 km) | Haldex Gen 5 quattro spojnica + ugaoni prenos + zadnji diferencijal: 0.7 L Haldex (VW G 060 175 – svakih 45.000 km) + ~0.9 L ugaoni prenos + ~0.9 L zadnji diferencijal"
+        },
+        "service_intervals": {
+          "oil_change_km": "15.000 km / 1 god. (LongLife fabrički 30.000 km)",
+          "timing_drive_key": "timing_belt",
+          "timing_interval": "210.000 km fabrički (preporuka zamjene na 150.000–180.000 km ili 8–10 godina zajedno sa vodenom pumpom)",
+          "wiper_front": "550 mm / 530 mm (Bosch Aerotwin A937S)",
+          "wiper_rear": "Nema zadnji brisač"
+        }
+      }
+    },
+    {
+      "name": "1.8 TFSI, 2.0 TFSI & 40 / 45 TFSI / quattro (132–180 kW / 180–245 KS)",
+      "slug": "1-8-2-0-tfsi",
+      "engine_codes": [
+        "CJSA / CJSB (1.8 TFSI 180 KS – EA888 Gen 3 2015–2018)",
+        "CHHC (2.0 TFSI 230 KS – i quattro EA888 Gen 3 2014–2018)",
+        "DKZB / DNNB (40 TFSI 2.0 197 KS – EA888 Gen 3B / evo4 facelift 2018–2023)",
+        "DKTB / DNPA (45 TFSI 2.0 245 KS – i quattro EA888 Gen 3 / evo4 facelift 2018–2023)"
+      ],
+      "fuel": "petrol",
+      "specs": {
+        "oil": {
+          "viscosity": "5W-30 / 0W-30 / 5W-40 (VW 504 00 / 502 00 – 1.8 TFSI CJSA i 2.0 TFSI 230 KS CHHC 2014–2018) | 0W-20 (ISKLJUČIVO za 40 TFSI DKZB/DNNB i novije 45 TFSI DNPA sa GPF filterom od 2018+: VW 508 00!)",
+          "oem_spec": "VW 508 00 (0W-20 obavezno za 40 TFSI i motore sa GPF filterom od 2018+) | VW 504 00 / VW 502 00 (2014–2018 bez GPF-a)",
+          "capacity_with_filter": "5.2 L (1.8 TFSI CJSA/CJSB) | 5.7 L (svi 2.0 TFSI EA888 poprečni)",
+          "drain_plug_torque": "30 Nm (plastični karter – novi plastični čep na svakoj zamjeni!)",
+          "coolant_spec": "VW TL 774-J / L (G13 ljubičasti | G12evo rozi od 2020.)",
+          "coolant_capacity": "8.4 L",
+          "ac_gas": "R134a (500 g – 2014–2016) | R1234yf (460 g – 2017–2023)"
+        },
+        "filters": {
+          "oil_filter_type": "Uložak filtera (Cartridge)",
+          "air_filter_type": "Panelni filter (292 x 177 x 70 mm)",
+          "cabin_filter_type": "Polen filter sa aktivnim ugljem / alergen filter (254 x 235 x 32 mm)",
+          "fuel_filter_type": "Integrisan u rezervoaru"
+        },
+        "battery": {
+          "type_key": "agm_or_efb",
+          "capacity_ah": "70–75 Ah AGM (smješten u prtljažniku ispod podnice – obavezno BEM kodiranje putem ODIS/VCDS/OBDeleven)",
+          "cca_en": "720–760 A",
+          "dimensions_mm": "278 x 175 x 190 mm",
+          "polarity_key": "right_plus"
+        },
+        "bulbs": {
+          "headlight_type_key": "led",
+          "low_beam": "Xenon Plus LED DRL (2014–2018): D3S (35W) | Full LED / Matrix LED (standard od 2018+): integrisani LED modul",
+          "high_beam": "Xenon Plus: D3S | Full LED / Matrix LED: integrisani LED modul",
+          "fog_light": "Integrisano u glavnim farovima",
+          "front_turn": "PSY24W / Dinamički LED",
+          "license_plate": "Fabrički LED modul"
+        },
+        "wheels": {
+          "bolt_pattern": "5x112",
+          "center_bore": "57.1 mm",
+          "lug_torque": "120 Nm (M14x1.5)",
+          "rim_sizes": [
+            "8Jx17 ET47 (1.8 TFSI / 40 TFSI – 312 mm prednji diskovi)",
+            "8.5Jx18 ET50 (S-line – minimum za 2.0 / 45 TFSI sa 338/340 mm diskovima)",
+            "9Jx19 ET52 (Audi Sport)",
+            "9Jx20 ET52 (Audi Sport)"
+          ],
+          "tire_sizes": [
+            "225/50 R17",
+            "245/40 R18",
+            "245/35 R19",
+            "255/30 R20"
+          ],
+          "tire_pressure_normal": "2.3 bar / 2.1 bar",
+          "tire_pressure_loaded": "2.5 bar / 2.4 bar"
+        },
+        "ignition_drivetrain": {
+          "glow_or_spark": "4x iridijumska svjećica NGK PLFER7A8EG (zamjena na 40.000–60.000 km)",
+          "flywheel_type": "Plivajući zamajac DMF (manuelni 6 brzina MQ350, S tronic DSG 7 brzina suho kvačilo DQ200 na 1.8 TFSI i S tronic DSG 6/7 brzina mokro kvačilo DQ250/DQ381 na 2.0 / 40 / 45 TFSI)",
+          "transmission_oil": "Manuelni 6 brzina (MQ350): 2.3 L (VW G 052 171 / G 052 527) | Automatik S tronic 6 brzina (mokro kvačilo DQ250 – 2014–2018): 5.2–5.5 L (VW G 052 182 – svakih 60.000 km) | Automatik S tronic 7 brzina (mokro kvačilo DQ381 – 2018–2023): 6.0 L (VW G 055 529 – svakih 60.000 km) | Haldex Gen 5 quattro spojnica + ugaoni prenos + zadnji diferencijal: 0.7 L Haldex (VW G 060 175 – svakih 45.000 km) + ~0.9 L ugaoni prenos + ~0.9 L zadnji diferencijal"
+        },
+        "service_intervals": {
+          "oil_change_km": "8.000–10.000 km / 1 god.",
+          "timing_drive_key": "timing_chain",
+          "timing_interval": "Razvodni lanac (EA888 Gen 3 / Gen 3B / evo4)",
+          "wiper_front": "550 mm / 530 mm (Bosch Aerotwin A937S)",
+          "wiper_rear": "Nema zadnji brisač"
+        }
+      }
+    },
+    {
+      "name": "TTS 2.0 TFSI quattro (225–235 kW / 306–320 KS)",
+      "slug": "tts-2-0-tfsi-quattro",
+      "engine_codes": [
+        "CJXG (TTS 2.0 TFSI IS38 Turbo 310 KS quattro – 2014–2018)",
+        "DNUF / DNFD (TTS 2.0 TFSI IS38 Turbo 306 / 320 KS quattro – sa GPF-om facelift 2018–2023)"
+      ],
+      "fuel": "petrol",
+      "specs": {
+        "oil": {
+          "viscosity": "5W-30 / 0W-30 / 5W-40 (CJXG 2014–2018: VW 504 00 / 502 00) | 0W-30 / 5W-30 (DNUF/DNFD sa GPF filterom 2018–2023: ISKLJUČIVO norma VW 504 00 zbog GPF filtera čestica!)",
+          "oem_spec": "VW 504 00 (obavezno za TTS od 2018+ sa GPF filterom) | VW 502 00 (samo CJXG 2014–2018 bez GPF-a na fiksnom intervalu)",
+          "capacity_with_filter": "5.7 L",
+          "drain_plug_torque": "30 Nm (plastični karter – novi plastični čep na svakoj zamjeni!)",
+          "coolant_spec": "VW TL 774-J / L (G13 ljubičasti | G12evo rozi)",
+          "coolant_capacity": "9.0 L",
+          "ac_gas": "R134a (500 g) | R1234yf (460 g)"
+        },
+        "filters": {
+          "oil_filter_type": "Uložak filtera (Cartridge)",
+          "air_filter_type": "Sportski panelni filter (292 x 177 x 70 mm)",
+          "cabin_filter_type": "Polen filter sa aktivnim ugljem / alergen filter (254 x 235 x 32 mm)",
+          "fuel_filter_type": "Integrisan u rezervoaru"
+        },
+        "battery": {
+          "type_key": "agm_or_efb",
+          "capacity_ah": "70–75 Ah AGM (smješten u prtljažniku ispod podnice – obavezno BEM kodiranje putem ODIS)",
+          "cca_en": "720–760 A",
+          "dimensions_mm": "278 x 175 x 190 mm",
+          "polarity_key": "right_plus"
+        },
+        "bulbs": {
+          "headlight_type_key": "led",
+          "low_beam": "Full LED / Matrix LED (standard na TTS): integrisani LED modul | Xenon Plus (rani): D3S (35W)",
+          "high_beam": "Full LED / Matrix LED: integrisani LED modul | Xenon Plus: D3S",
+          "fog_light": "Integrisano u glavnim LED farovima",
+          "front_turn": "Dinamički LED",
+          "license_plate": "Fabrički LED modul"
+        },
+        "wheels": {
+          "bolt_pattern": "5x112",
+          "center_bore": "57.1 mm",
+          "lug_torque": "120 Nm (M14x1.5)",
+          "rim_sizes": [
+            "8.5Jx18 ET50 (serijske 18\" – minimum za TTS zbog 338 mm prednjih kočionih diskova i fiksnih 4-klipnih čeljusti!)",
+            "9Jx19 ET52 (Audi Sport)",
+            "9Jx20 ET52 (Audi Sport)"
+          ],
+          "tire_sizes": [
+            "245/40 R18",
+            "245/35 R19",
+            "255/30 R20"
+          ],
+          "tire_pressure_normal": "2.4 bar / 2.1 bar",
+          "tire_pressure_loaded": "2.6 bar / 2.4 bar"
+        },
+        "ignition_drivetrain": {
+          "glow_or_spark": "4x iridijumska svjećica NGK PLFER7A8EG / SILFER8C7ES (zamjena na 30.000–45.000 km)",
+          "flywheel_type": "Plivajući zamajac DMF (manuelni 6 brzina MQ350 i automatik S tronic DSG 6/7 brzina mokro kvačilo DQ250 / DQ381 + stalni quattro pogon)",
+          "transmission_oil": "Manuelni 6 brzina (MQ350): 2.3 L (VW G 052 171 / G 052 527) | Automatik S tronic 6 brzina (DQ250 – 2014–2018): 5.2–5.5 L (VW G 052 182 – svakih 50.000–60.000 km) | Automatik S tronic 7 brzina (DQ381 – 2018–2023): 6.0 L (VW G 055 529 – svakih 60.000 km) | Haldex Gen 5 quattro spojnica + ugaoni prenos + zadnji diferencijal: 0.7 L Haldex (VW G 060 175 – svakih 30.000–45.000 km) + ~0.9 L ugaoni prenos + ~0.9 L zadnji diferencijal"
+        },
+        "service_intervals": {
+          "oil_change_km": "7.500–10.000 km / 1 god.",
+          "timing_drive_key": "timing_chain",
+          "timing_interval": "Razvodni lanac (EA888 Gen 3 / evo4)",
+          "wiper_front": "550 mm / 530 mm (Bosch Aerotwin A937S)",
+          "wiper_rear": "Nema zadnji brisač"
+        }
+      }
+    },
+    {
+      "name": "TT RS 2.5 TFSI 5-cilindara quattro (294 kW / 400 KS)",
+      "slug": "tt-rs-2-5-tfsi",
+      "engine_codes": [
+        "DAZA (TT RS 2.5 TFSI 400 KS quattro – aluminijski blok bez GPF-a 2016–2018)",
+        "DNWA (TT RS 2.5 TFSI 400 KS quattro – aluminijski blok sa GPF-om 2019–2023)"
+      ],
+      "fuel": "petrol",
+      "specs": {
+        "oil": {
+          "viscosity": "0W-30 / 5W-30 (ISKLJUČIVO norma VW 504 00 za DNWA sa GPF-om; preporučeno i za DAZA uz zamjenu na 7.500 km)",
+          "oem_spec": "VW 504 00 (obavezno za DNWA sa GPF filterom čestica) | VW 502 00 (samo DAZA bez GPF-a)",
+          "capacity_with_filter": "7.1 L (novi aluminijski 2.5 TFSI blok EA855 evo)",
+          "drain_plug_torque": "30 Nm (M14x1.5)",
+          "coolant_spec": "VW TL 774-J / L (G13 ljubičasti | G12evo rozi)",
+          "coolant_capacity": "10.5 L",
+          "ac_gas": "R1234yf (460 g)"
+        },
+        "filters": {
+          "oil_filter_type": "Uložak filtera (Cartridge)",
+          "air_filter_type": "Sportski panelni filter visokog protoka",
+          "cabin_filter_type": "Polen filter sa aktivnim ugljem / alergen filter (254 x 235 x 32 mm)",
+          "fuel_filter_type": "Integrisan u rezervoaru"
+        },
+        "battery": {
+          "type_key": "agm_or_efb",
+          "capacity_ah": "75–80 Ah AGM (smješten u prtljažniku ispod podnice – obavezno BEM kodiranje putem ODIS)",
+          "cca_en": "760–800 A",
+          "dimensions_mm": "315 x 175 x 190 mm",
+          "polarity_key": "right_plus"
+        },
+        "bulbs": {
+          "headlight_type_key": "led",
+          "low_beam": "Full LED / Matrix LED sa OLED zadnjim svjetlima (standard na TT RS): integrisani LED modul",
+          "high_beam": "Full LED / Matrix LED: integrisani LED modul",
+          "fog_light": "TT RS nema prednje maglenke (usisnici za hlađenje kočnica i hladnjaka ulja)",
+          "front_turn": "Dinamički LED",
+          "license_plate": "Fabrički LED modul"
+        },
+        "wheels": {
+          "bolt_pattern": "5x112",
+          "center_bore": "57.1 mm",
+          "lug_torque": "120 Nm (M14x1.5)",
+          "rim_sizes": [
+            "9Jx19 ET52 (serijske / zimski set – apsolutni minimum za TT RS FV zbog 370 mm čeličnih ili 370 mm keramičkih kočionih diskova i 8-klipnih čeljusti!)",
+            "9Jx20 ET52 (Audi Sport)"
+          ],
+          "tire_sizes": [
+            "245/35 R19",
+            "255/30 R20"
+          ],
+          "tire_pressure_normal": "2.6 bar / 2.2 bar",
+          "tire_pressure_loaded": "2.8 bar / 2.5 bar"
+        },
+        "ignition_drivetrain": {
+          "glow_or_spark": "5x iridijumska svjećica NGK SILFER8C7ES (zamjena na 30.000 km)",
+          "flywheel_type": "Plivajući zamajac DMF (ojačani automatik S tronic DSG 7 brzina mokro kvačilo DQ500 + stalni quattro pogon)",
+          "transmission_oil": "Automatik S tronic 7 brzina (mokro kvačilo DQ500): 6.0 L (VW G 052 182 – stroga zamjena svakih 50.000 km!) | Haldex Gen 5 quattro spojnica + ugaoni prenos + zadnji diferencijal: 0.7 L Haldex (VW G 060 175 – svakih 30.000–45.000 km) + ~0.9 L ugaoni prenos + ~0.9 L zadnji diferencijal"
+        },
+        "service_intervals": {
+          "oil_change_km": "7.500–10.000 km / 1 god.",
+          "timing_drive_key": "timing_chain",
+          "timing_interval": "Razvodni lanac (2.5 TFSI 5-cilindara EA855 evo)",
+          "wiper_front": "550 mm / 530 mm (Bosch Aerotwin A937S)",
+          "wiper_rear": "Nema zadnji brisač"
+        }
+      }
+    }
+  ]
+}

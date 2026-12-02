@@ -1,0 +1,233 @@
+{
+  "brand": "Audi",
+  "brand_slug": "audi",
+  "model": "Q5 (8R)",
+  "model_slug": "q5-8r",
+  "years": "2008–2017",
+  "engines": [
+    {
+      "name": "2.0 TDI Common-Rail & 2.0 TDI quattro (100–140 kW / 136–190 KS)",
+      "slug": "2-0-tdi",
+      "engine_codes": [
+        "CAGB / CJCB / CSUB (136 KS FWD)",
+        "CAGA / CJCA / CJCD / CSUA (143 / 150 KS – i quattro)",
+        "CAHA (170 KS quattro – 2008–2012)",
+        "CGLC / CMGB (177 KS quattro – facelift 2012–2015)",
+        "CNHA (190 KS quattro – 2014–2017)"
+      ],
+      "fuel": "diesel",
+      "specs": {
+        "oil": {
+          "viscosity": "5W-30 / 0W-30",
+          "oem_spec": "VW 507 00 (obavezno za DPF filter)",
+          "capacity_with_filter": "5.0 L (EA189: CAGA/CAHA/CJCA/CGLC) | 4.7 L (EA288 CNHA 190 KS)",
+          "drain_plug_torque": "30 Nm (M14x1.5)",
+          "coolant_spec": "VW TL 774-G / J (G12++ ili G13 ljubičasti)",
+          "coolant_capacity": "8.8 L",
+          "ac_gas": "R134a (570–600 g)"
+        },
+        "filters": {
+          "oil_filter_type": "Uložak filtera (Cartridge)",
+          "air_filter_type": "Cilindrični uložak filtera u desnom kućištu (322 x 138 mm)",
+          "cabin_filter_type": "Polen filter sa aktivnim ugljem (280 x 240 x 35 mm – ispod suvozačeve kasete)",
+          "fuel_filter_type": "Linijski metalni filter ispod podnice vozila (8K0 127 400 A – obavezna odzračna procedura dijagnostikom nakon zamjene!)"
+        },
+        "battery": {
+          "type_key": "agm_or_efb",
+          "capacity_ah": "92–95 Ah AGM (smješten u prtljažniku ispod rezervnog točka – obavezno BEM kodiranje putem VCDS/OBDeleven/ODIS!)",
+          "cca_en": "850 A",
+          "dimensions_mm": "353 x 175 x 190 mm",
+          "polarity_key": "right_plus"
+        },
+        "bulbs": {
+          "headlight_type_key": "xenon",
+          "low_beam": "Bi-Xenon Plus LED DRL: D3S (35W) | Halogeni projektor: H7 (55W)",
+          "high_beam": "Bi-Xenon Plus: D3S (35W) | Halogeni: H7 (55W)",
+          "fog_light": "H11 (55W – 2008–2012) | H8 (35W – facelift 2012–2017)",
+          "front_turn": "PSY24W (Xenon) | PWY24W (facelift) | PY21W (halogen)",
+          "license_plate": "C5W (36 mm – 2 komada) | Fabrički LED modul (facelift 2012–2017)"
+        },
+        "wheels": {
+          "bolt_pattern": "5x112",
+          "center_bore": "66.6 mm (MLB platforma – 66.6 mm centralna rupa)",
+          "lug_torque": "140 Nm (M14x1.5 – kuglasta glava šarafa R14; Q5 8R koristi pojačan moment pritezanja od 140 Nm!)",
+          "rim_sizes": [
+            "7Jx17 ET37 / 8Jx17 ET39 (Attraction / Ambition – minimum za 2.0 TDI zbog 320 mm diskova)",
+            "8Jx18 ET39 (S-line)",
+            "8Jx19 ET39 (Audi Sport)",
+            "8.5Jx20 ET33 (Audi Sport / Offroad paket)"
+          ],
+          "tire_sizes": [
+            "235/65 R17",
+            "235/60 R18",
+            "235/55 R19",
+            "255/45 R20"
+          ],
+          "tire_pressure_normal": "2.4 bar / 2.2 bar",
+          "tire_pressure_loaded": "2.7 bar / 3.0 bar"
+        },
+        "ignition_drivetrain": {
+          "glow_or_spark": "4x grijač 4.4V (Bosch 0 250 403 009)",
+          "flywheel_type": "Plivajući zamajac DMF (manuelni 6 brzina 0B1/0B2 i automatik S tronic 7 brzina DL501 0B5 quattro)",
+          "transmission_oil": "Manuelni 6 brzina (0B1 FWD): 2.2 L (VW G 052 532) | Manuelni 6 brzina quattro (0B2): 3.8 L | Automatik S tronic 7 brzina quattro (DL501 / 0B5): 6.7 L ATF dio kvačila/mehatronike (VW G 052 529 – stroga zamjena svakih 60.000 km!) + 4.3 L MTF mehanički dio/Torsen (VW G 055 532) + 1.0 L zadnji diferencijal (75W-90 GL-5)"
+        },
+        "service_intervals": {
+          "oil_change_km": "15.000 km / 1 god. (LongLife fabrički 30.000 km)",
+          "timing_drive_key": "timing_belt",
+          "timing_interval": "180.000–210.000 km fabrički (preporuka zamjene na 150.000 km ili 8–10 godina zajedno sa vodenom pumpom; kod 2008–2009 modela provjeriti imbus osovinicu uljne pumpe)",
+          "wiper_front": "600 mm / 500 mm (Bosch Aerotwin A298S)",
+          "wiper_rear": "330 mm (Bosch Rear A331H)"
+        }
+      }
+    },
+    {
+      "name": "3.0 TDI V6 & SQ5 3.0 TDI Bi-Turbo quattro (176–250 kW / 240–340 KS)",
+      "slug": "3-0-tdi-sq5-v6",
+      "engine_codes": [
+        "CCWA (3.0 TDI V6 240 KS quattro – 2008–2012)",
+        "CDUD (3.0 TDI V6 245 KS quattro – facelift 2012–2014)",
+        "CTBA / CTBC (3.0 TDI V6 258 KS clean diesel quattro – 2014–2017)",
+        "CGQB (SQ5 3.0 TDI V6 Bi-Turbo 313 KS quattro – 2012–2015)",
+        "CVUB (SQ5 plus 3.0 TDI V6 Bi-Turbo 340 KS quattro – 2015–2017)"
+      ],
+      "fuel": "diesel",
+      "specs": {
+        "oil": {
+          "viscosity": "5W-30 / 0W-30",
+          "oem_spec": "VW 507 00 (obavezno za DPF filter i V6 razvodni lanac)",
+          "capacity_with_filter": "6.9 L (CCWA 240 KS) | 6.4 L (CDUD 245 KS & SQ5 Bi-Turbo CGQB/CVUB) | 6.1 L (CTBA/CTBC 258 KS)",
+          "drain_plug_torque": "30 Nm (M14x1.5)",
+          "coolant_spec": "VW TL 774-G / J (G12++ ili G13 ljubičasti)",
+          "coolant_capacity": "12.0 L",
+          "ac_gas": "R134a (570–600 g)"
+        },
+        "filters": {
+          "oil_filter_type": "Uložak filtera (Cartridge – gore u sredini V-bloka)",
+          "air_filter_type": "Cilindrični uložak filtera (322 x 138 mm)",
+          "cabin_filter_type": "Polen filter sa aktivnim ugljem (280 x 240 x 35 mm)",
+          "fuel_filter_type": "Linijski metalni filter ispod podnice vozila (8K0 127 400 A – obavezna odzračna procedura dijagnostikom)"
+        },
+        "battery": {
+          "type_key": "agm_or_efb",
+          "capacity_ah": "95–105 Ah AGM (smješten u prtljažniku ispod rezervnog točka – obavezno BEM kodiranje putem VCDS/OBDeleven/ODIS)",
+          "cca_en": "850–950 A",
+          "dimensions_mm": "353 x 175 x 190 mm | 393 x 175 x 190 mm",
+          "polarity_key": "right_plus"
+        },
+        "bulbs": {
+          "headlight_type_key": "xenon",
+          "low_beam": "Bi-Xenon Plus LED DRL (standard na SQ5): D3S (35W) | Halogeni (rani 3.0 TDI): H7 (55W)",
+          "high_beam": "Bi-Xenon Plus: D3S | Halogeni: H7 (55W)",
+          "fog_light": "H11 / H8 (3.0 TDI) | SQ5 nema prednje maglenke (usisnici u braniku)",
+          "front_turn": "PSY24W / PWY24W",
+          "license_plate": "C5W (36 mm) | Fabrički LED modul (facelift / SQ5)"
+        },
+        "wheels": {
+          "bolt_pattern": "5x112",
+          "center_bore": "66.6 mm",
+          "lug_torque": "140 Nm (M14x1.5 – kuglasta glava šarafa R14)",
+          "rim_sizes": [
+            "8Jx17 ET39 (minimum za 3.0 TDI 240/245/258 KS – 345 mm prednji diskovi)",
+            "8Jx19 ET39 / 8.5Jx20 ET33 (apsolutni minimum 19\" za SQ5 TDI zbog 380 mm prednjih kočionih diskova!; serijske 20\"/21\" na SQ5)",
+            "8.5Jx21 ET33 (SQ5 / Audi Sport)"
+          ],
+          "tire_sizes": [
+            "235/65 R17 (3.0 TDI)",
+            "235/60 R18 (3.0 TDI)",
+            "235/55 R19 (3.0 TDI / zimski SQ5)",
+            "255/45 R20 / 255/40 R21 (SQ5)"
+          ],
+          "tire_pressure_normal": "2.5 bar / 2.3 bar (SQ5: 2.7 / 2.5 bar)",
+          "tire_pressure_loaded": "2.8 bar / 3.1 bar"
+        },
+        "ignition_drivetrain": {
+          "glow_or_spark": "6x grijač 4.4V (Bosch 0 250 403 009)",
+          "flywheel_type": "Plivajući zamajac DMF (S tronic DL501 0B5 na 3.0 TDI 240/245/258 KS) | Konverter obrtnog momenta (automatik Tiptronic ZF 8 brzina 8HP55A na svim SQ5 3.0 TDI Bi-Turbo modelima!)",
+          "transmission_oil": "Automatik S tronic 7 brzina quattro (DL501 / 0B5 – 3.0 TDI): 6.7 L ATF (VW G 052 529 – stroga zamjena svakih 60.000 km!) + 4.3 L MTF (VW G 055 532) + 1.0 L zadnji diferencijal | Automatik Tiptronic 8 brzina quattro (ZF 8HP55A – SQ5 Bi-Turbo): ~9.0 L (ZF LifeguardFluid 8 – preporuka zamjene na 60.000–80.000 km) + prednji, centralni Torsen i zadnji diferencijal"
+        },
+        "service_intervals": {
+          "oil_change_km": "10.000–15.000 km / 1 god. (redovna zamjena ulja čuva gornje zatezače razvodnog lanca V6 motora)",
+          "timing_drive_key": "timing_chain",
+          "timing_interval": "Razvodni lanac sa zadnje strane motora (do mjenjača)",
+          "wiper_front": "600 mm / 500 mm (Bosch Aerotwin A298S)",
+          "wiper_rear": "330 mm (Bosch Rear A331H)"
+        }
+      }
+    },
+    {
+      "name": "2.0 TFSI, 2.0 TFSI Hybrid, 3.2 FSI V6 & 3.0 TFSI V6 quattro (132–260 kW / 180–354 KS)",
+      "slug": "2-0-tfsi-v6-sq5",
+      "engine_codes": [
+        "CDNB / CDNC / CAEB (2.0 TFSI 180 / 211 KS quattro – EA888 Gen 2 2008–2012)",
+        "CNCD / CNCB (2.0 TFSI 180 / 225 / 230 KS quattro – EA888 Gen 3 facelift 2012–2017)",
+        "CHJA (2.0 TFSI Hybrid 245 KS quattro – Tiptronic 8 brzina 2011–2016)",
+        "CALB (3.2 FSI V6 270 KS quattro – 2008–2012)",
+        "CTUC / CTVA / CTUD (3.0 TFSI V6 Kompresor 272 KS & SQ5 TFSI 354 KS quattro – facelift 2012–2017)"
+      ],
+      "fuel": "petrol",
+      "specs": {
+        "oil": {
+          "viscosity": "5W-40 / 0W-40 / 5W-30 (preporuka 5W-40 puna sintetika sa fiksnim intervalom 8.000–10.000 km zbog uljnih karika na Gen 2 motorima CDNB/CDNC)",
+          "oem_spec": "VW 502 00 (fiksni interval 8.000–10.000 km) | VW 504 00",
+          "capacity_with_filter": "4.6 L (2.0 TFSI Gen 2 & Hybrid) | 4.7 L (2.0 TFSI Gen 3 CNCD) | 6.2 L (3.2 FSI V6 & 3.0 TFSI / SQ5 TFSI)",
+          "drain_plug_torque": "30 Nm (M14x1.5 – čelični karter Gen 2 | plastični čep Gen 3)",
+          "coolant_spec": "VW TL 774-G / J (G12++ ili G13 ljubičasti)",
+          "coolant_capacity": "9.0 L (2.0 TFSI) | 12.0 L (V6 / Hybrid)",
+          "ac_gas": "R134a (570–600 g)"
+        },
+        "filters": {
+          "oil_filter_type": "Navojni filter (2.0 TFSI) | Uložak filtera (3.2 FSI & 3.0 TFSI V6 – gore na motoru)",
+          "air_filter_type": "Cilindrični uložak filtera (322 x 138 mm)",
+          "cabin_filter_type": "Polen filter sa aktivnim ugljem (280 x 240 x 35 mm)",
+          "fuel_filter_type": "Integrisan u modulu pumpe goriva u rezervoaru"
+        },
+        "battery": {
+          "type_key": "agm_or_efb",
+          "capacity_ah": "80–95 Ah AGM (smješten u prtljažniku ispod rezervnog točka + 1.3 kWh Li-Ion baterija na Hybridu – obavezno BEM kodiranje)",
+          "cca_en": "800–850 A",
+          "dimensions_mm": "315 x 175 x 190 mm | 353 x 175 x 190 mm",
+          "polarity_key": "right_plus"
+        },
+        "bulbs": {
+          "headlight_type_key": "xenon",
+          "low_beam": "Bi-Xenon Plus LED DRL: D3S (35W) | Halogeni: H7 (55W)",
+          "high_beam": "Bi-Xenon Plus: D3S | Halogeni: H7 (55W)",
+          "fog_light": "H11 / H8",
+          "front_turn": "PSY24W / PWY24W / PY21W",
+          "license_plate": "C5W (36 mm) | Fabrički LED modul (facelift)"
+        },
+        "wheels": {
+          "bolt_pattern": "5x112",
+          "center_bore": "66.6 mm",
+          "lug_torque": "140 Nm (M14x1.5 – kuglasta glava šarafa R14)",
+          "rim_sizes": [
+            "7Jx17 ET37 / 8Jx17 ET39 (2.0 TFSI / 3.2 V6)",
+            "8Jx18 ET39 (S-line)",
+            "8Jx19 ET39 (minimum za SQ5 TFSI 354 KS zbog 380 mm prednjih diskova)",
+            "8.5Jx20 ET33 / 8.5Jx21 ET33 (Audi Sport / SQ5)"
+          ],
+          "tire_sizes": [
+            "235/65 R17",
+            "235/60 R18",
+            "235/55 R19",
+            "255/45 R20 / 255/40 R21"
+          ],
+          "tire_pressure_normal": "2.4 bar / 2.2 bar",
+          "tire_pressure_loaded": "2.7 bar / 3.0 bar"
+        },
+        "ignition_drivetrain": {
+          "glow_or_spark": "4x iridijumska svjećica NGK PFR7S8EG / PLFER7A8EG (2.0 TFSI – 40.000–60.000 km) | 6x iridijumska NGK PFR8S8EG (3.0 TFSI / SQ5 TFSI – 40.000 km)",
+          "flywheel_type": "Plivajući zamajac DMF (manuelni 6 brzina i S tronic DL501 0B5) | Konverter obrtnog momenta (automatik Tiptronic ZF 8 brzina 8HP55A na facelift 2.0 TFSI, Hybrid, 3.0 TFSI i SQ5 TFSI)",
+          "transmission_oil": "Automatik S tronic 7 brzina quattro (DL501 / 0B5 – 2008–2012): 6.7 L ATF (VW G 052 529 – svakih 60.000 km) + 4.3 L MTF + 1.0 L zadnji diferencijal | Automatik Tiptronic 8 brzina quattro (ZF 8HP55A – facelift 2012–2017): ~9.0 L (ZF LifeguardFluid 8 – preporuka zamjene na 60.000–80.000 km) + prednji, centralni Torsen i zadnji diferencijal"
+        },
+        "service_intervals": {
+          "oil_change_km": "8.000–10.000 km / 1 god. (obavezna kontrola nivoa ulja i revizije zatezača lanca na Gen 2 2.0 TFSI motorima)",
+          "timing_drive_key": "timing_chain",
+          "timing_interval": "Razvodni lanac (EA888 Gen 2 / Gen 3 i V6 motori)",
+          "wiper_front": "600 mm / 500 mm (Bosch Aerotwin A298S)",
+          "wiper_rear": "330 mm (Bosch Rear A331H)"
+        }
+      }
+    }
+  ]
+}

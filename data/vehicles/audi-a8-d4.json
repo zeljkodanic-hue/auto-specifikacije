@@ -1,0 +1,299 @@
+{
+  "brand": "Audi",
+  "brand_slug": "audi",
+  "model": "A8 (D4 / 4H)",
+  "model_slug": "a8-d4",
+  "years": "2010–2017",
+  "engines": [
+    {
+      "name": "3.0 TDI V6 & 3.0 TDI clean diesel quattro (150–193 kW / 204–262 KS)",
+      "slug": "3-0-tdi-v6",
+      "engine_codes": [
+        "CLAB (3.0 TDI V6 204 KS FWD – 2011–2013)",
+        "CDTA / CDTC / CMHA (3.0 TDI V6 250 KS quattro – 2010–2013)",
+        "CTBA / CTBB / CTBD (3.0 TDI V6 258 / 262 KS clean diesel quattro – facelift 2013–2017)"
+      ],
+      "fuel": "diesel",
+      "specs": {
+        "oil": {
+          "viscosity": "5W-30 / 0W-30",
+          "oem_spec": "VW 507 00 (obavezno za DPF filter i V6 razvodni lanac)",
+          "capacity_with_filter": "6.4 L (CDTA/CDTC/CLAB) | 6.1 L (EA897 evo: CTBA/CTBB/CTBD 258/262 KS)",
+          "drain_plug_torque": "30 Nm (M14x1.5)",
+          "coolant_spec": "VW TL 774-G / J (G12++ ili G13 ljubičasti)",
+          "coolant_capacity": "13.0 L",
+          "ac_gas": "R134a (640 g – 2-zonska klima | 760 g – 4-zonska klima za A8 L)"
+        },
+        "filters": {
+          "oil_filter_type": "Uložak filtera (Cartridge – gore u sredini V-bloka)",
+          "air_filter_type": "Cilindrični uložak filtera",
+          "cabin_filter_type": "Polen filter sa aktivnim ugljem (280 x 240 x 35 mm – ispod suvozačeve kasete)",
+          "fuel_filter_type": "Linijski metalni filter ispod podnice vozila (4H0 127 401 B – obavezna odzračna procedura dijagnostikom nakon zamjene!)"
+        },
+        "battery": {
+          "type_key": "agm_or_efb",
+          "capacity_ah": "105 Ah AGM (smješten u prtljažniku ispod rezervnog točka – obavezno BEM kodiranje putem VCDS/OBDeleven/ODIS!)",
+          "cca_en": "950 A",
+          "dimensions_mm": "393 x 175 x 190 mm",
+          "polarity_key": "right_plus"
+        },
+        "bulbs": {
+          "headlight_type_key": "led",
+          "low_beam": "Bi-Xenon Plus: D3S (35W) | Full LED / Matrix LED (facelift 2013–2017): integrisani LED modul",
+          "high_beam": "Bi-Xenon Plus: D3S | Full LED / Matrix LED: integrisani LED modul",
+          "fog_light": "Integrisano svjetlo za loše vrijeme u glavnim farovima (nema klasičnih maglenki u braniku – tu su radari za ACC)",
+          "front_turn": "PSY24W (Xenon) | Dinamički LED (Full LED / Matrix LED)",
+          "license_plate": "Fabrički LED modul"
+        },
+        "wheels": {
+          "bolt_pattern": "5x112",
+          "center_bore": "66.6 mm (MLB platforma – A8 D4 prelazi sa 57.1 mm na 66.6 mm centralnu rupu!)",
+          "lug_torque": "120 Nm (M14x1.5 – kuglasta glava šarafa R13)",
+          "rim_sizes": [
+            "7.5Jx17 ET26 / 8Jx17 ET30 (serijske na baznim verzijama – minimum za 3.0 TDI zbog 356 mm prednjih diskova!)",
+            "8Jx18 ET28 / 9Jx18 ET35",
+            "9Jx19 ET33 (S-line)",
+            "9Jx20 ET37 / 9Jx21 ET35 (Audi Sport)"
+          ],
+          "tire_sizes": [
+            "235/60 R17",
+            "235/55 R18 / 255/45 R18",
+            "255/45 R19",
+            "265/40 R20 / 275/35 R21"
+          ],
+          "tire_pressure_normal": "2.6 bar / 2.4 bar",
+          "tire_pressure_loaded": "2.9 bar / 3.2 bar"
+        },
+        "ignition_drivetrain": {
+          "glow_or_spark": "6x grijač 4.4V (Bosch 0 250 403 009 / sa senzorom pritiska)",
+          "flywheel_type": "Konverter obrtnog momenta (svi A8 D4 modeli koriste automatik Tiptronic 8 brzina ZF 8HP55A + stalni quattro pogon sa Torsen diferencijalom)",
+          "transmission_oil": "Automatik Tiptronic 8 brzina quattro (ZF 8HP55A): ~9.0 L (ZF LifeguardFluid 8 – preporuka zamjene na 60.000–80.000 km) + ~1.1 L prednji diferencijal + ~1.0 L centralni Torsen diferencijal + ~1.0 L zadnji diferencijal"
+        },
+        "service_intervals": {
+          "oil_change_km": "10.000–15.000 km / 1 god. (redovna zamjena ulja čuva gornje zatezače razvodnog lanca V6 motora)",
+          "timing_drive_key": "timing_chain",
+          "timing_interval": "Razvodni lanac sa zadnje strane motora (do mjenjača)",
+          "wiper_front": "650 mm / 500 mm (Bosch Aerotwin A297S – prskalice integrisane na metlicama kod novijih godišta)",
+          "wiper_rear": "Nema zadnji brisač"
+        }
+      }
+    },
+    {
+      "name": "4.2 TDI V8 quattro (258 kW / 350 KS & 283 kW / 385 KS)",
+      "slug": "4-2-tdi-v8",
+      "engine_codes": [
+        "CDSB (4.2 TDI V8 350 KS quattro – 2010–2013)",
+        "CTEC (4.2 TDI V8 385 KS clean diesel quattro – facelift 2013–2017)"
+      ],
+      "fuel": "diesel",
+      "specs": {
+        "oil": {
+          "viscosity": "5W-30 / 0W-30",
+          "oem_spec": "VW 507 00 (obavezno za DPF filter i V8 razvodni lanac)",
+          "capacity_with_filter": "9.4 L",
+          "drain_plug_torque": "30 Nm (M14x1.5)",
+          "coolant_spec": "VW TL 774-G / J (G12++ ili G13 ljubičasti)",
+          "coolant_capacity": "15.5 L",
+          "ac_gas": "R134a (640 g | 760 g – 4-zonska klima)"
+        },
+        "filters": {
+          "oil_filter_type": "Uložak filtera (Cartridge – gore u sredini V-bloka)",
+          "air_filter_type": "Dvostruki panelni/cilindrični filter (lijeva i desna strana)",
+          "cabin_filter_type": "Polen filter sa aktivnim ugljem (280 x 240 x 35 mm)",
+          "fuel_filter_type": "Linijski metalni filter ispod podnice vozila (4H0 127 401 B – obavezna odzračna procedura dijagnostikom)"
+        },
+        "battery": {
+          "type_key": "agm_or_efb",
+          "capacity_ah": "105 Ah AGM (smješten u prtljažniku ispod rezervnog točka – obavezno BEM kodiranje putem VCDS/OBDeleven/ODIS)",
+          "cca_en": "950 A",
+          "dimensions_mm": "393 x 175 x 190 mm",
+          "polarity_key": "right_plus"
+        },
+        "bulbs": {
+          "headlight_type_key": "led",
+          "low_beam": "Full LED / Matrix LED: integrisani LED modul | Bi-Xenon Plus: D3S (35W)",
+          "high_beam": "Full LED / Matrix LED: integrisani LED modul | Bi-Xenon Plus: D3S",
+          "fog_light": "Integrisano u glavnim LED farovima",
+          "front_turn": "Dinamički LED",
+          "license_plate": "Fabrički LED modul"
+        },
+        "wheels": {
+          "bolt_pattern": "5x112",
+          "center_bore": "66.6 mm",
+          "lug_torque": "120 Nm (M14x1.5)",
+          "rim_sizes": [
+            "8Jx18 ET28 / 9Jx18 ET35 (apsolutni minimum za 4.2 TDI V8 zbog 380 mm prednjih kočionih diskova!)",
+            "9Jx19 ET33 (S-line)",
+            "9Jx20 ET37 / 9Jx21 ET35 (Audi Sport)"
+          ],
+          "tire_sizes": [
+            "235/55 R18 / 255/45 R18",
+            "255/45 R19",
+            "265/40 R20 / 275/35 R21"
+          ],
+          "tire_pressure_normal": "2.7 bar / 2.5 bar",
+          "tire_pressure_loaded": "3.0 bar / 3.2 bar"
+        },
+        "ignition_drivetrain": {
+          "glow_or_spark": "8x grijač 4.4V (Bosch 0 250 403 009)",
+          "flywheel_type": "Konverter obrtnog momenta (ojačani automatik Tiptronic 8 brzina ZF 8HP90A + stalni quattro pogon)",
+          "transmission_oil": "Automatik Tiptronic 8 brzina quattro (ZF 8HP90A): ~9.5 L (ZF LifeguardFluid 8 – preporuka zamjene na 60.000–80.000 km) + prednji, centralni Torsen i zadnji diferencijal (kod quattro Sport diferencijala odvojeni ATF i hipoidni krugovi!)"
+        },
+        "service_intervals": {
+          "oil_change_km": "10.000–15.000 km / 1 god.",
+          "timing_drive_key": "timing_chain",
+          "timing_interval": "Razvodni lanac sa zadnje strane motora",
+          "wiper_front": "650 mm / 500 mm (Bosch Aerotwin A297S)",
+          "wiper_rear": "Nema zadnji brisač"
+        }
+      }
+    },
+    {
+      "name": "2.0 TFSI Hybrid, 3.0 TFSI V6 Kompresor & 4.2 FSI V8 quattro (180–273 kW / 245–372 KS)",
+      "slug": "2-0-hybrid-3-0-tfsi-4-2-fsi",
+      "engine_codes": [
+        "CHJA (2.0 TFSI Hybrid 245 KS – FWD 2012–2015)",
+        "CGWA / CGXC / CMDA (3.0 TFSI V6 Kompresor 290 / 310 KS quattro – 2010–2017)",
+        "CREA / CREG (3.0 TFSI V6 Kompresor 310 / 333 KS quattro – dual-injection facelift 2013–2017)",
+        "CDRA (4.2 FSI V8 372 KS quattro – 2010–2012)"
+      ],
+      "fuel": "petrol",
+      "specs": {
+        "oil": {
+          "viscosity": "5W-40 / 0W-40 / 5W-30 (preporuka 5W-40 puna sintetika sa fiksnim intervalom 8.000–10.000 km)",
+          "oem_spec": "VW 502 00 (fiksni interval 8.000–10.000 km) | VW 504 00",
+          "capacity_with_filter": "4.6 L (2.0 Hybrid CHJA) | 6.8 L (3.0 TFSI V6) | 8.8 L (4.2 FSI V8 CDRA)",
+          "drain_plug_torque": "30 Nm (M14x1.5)",
+          "coolant_spec": "VW TL 774-G / J (G12++ ili G13 ljubičasti)",
+          "coolant_capacity": "13.0 L (V6) | 15.0 L (V8)",
+          "ac_gas": "R134a (640 g | 760 g – 4-zonska klima)"
+        },
+        "filters": {
+          "oil_filter_type": "Uložak filtera (Cartridge – gore na motoru; navojni na 2.0 Hybrid)",
+          "air_filter_type": "Cilindrični uložak filtera (V6) | Dvostruki filter (V8)",
+          "cabin_filter_type": "Polen filter sa aktivnim ugljem (280 x 240 x 35 mm)",
+          "fuel_filter_type": "Integrisan u modulu pumpe goriva u rezervoaru"
+        },
+        "battery": {
+          "type_key": "agm_or_efb",
+          "capacity_ah": "95–105 Ah AGM (12V akumulator u prtljažniku ispod rezervnog točka + 1.3 kWh Li-Ion baterija na Hybridu – obavezno BEM kodiranje)",
+          "cca_en": "850–950 A",
+          "dimensions_mm": "353 x 175 x 190 mm | 393 x 175 x 190 mm",
+          "polarity_key": "right_plus"
+        },
+        "bulbs": {
+          "headlight_type_key": "led",
+          "low_beam": "Full LED / Matrix LED: integrisani LED modul | Bi-Xenon Plus: D3S (35W)",
+          "high_beam": "Full LED / Matrix LED: integrisani LED modul | Bi-Xenon Plus: D3S",
+          "fog_light": "Integrisano u glavnim LED farovima",
+          "front_turn": "PSY24W / Dinamički LED",
+          "license_plate": "Fabrički LED modul"
+        },
+        "wheels": {
+          "bolt_pattern": "5x112",
+          "center_bore": "66.6 mm",
+          "lug_torque": "120 Nm (M14x1.5)",
+          "rim_sizes": [
+            "7.5Jx17 ET26 / 8Jx17 ET30 (samo 2.0 Hybrid i 3.0 TFSI – 356 mm diskovi)",
+            "8Jx18 ET28 / 9Jx18 ET35 (minimum za 4.2 FSI V8 zbog 380 mm diskova)",
+            "9Jx19 ET33 (S-line)",
+            "9Jx20 ET37 / 9Jx21 ET35 (Audi Sport)"
+          ],
+          "tire_sizes": [
+            "235/60 R17",
+            "235/55 R18 / 255/45 R18",
+            "255/45 R19",
+            "265/40 R20 / 275/35 R21"
+          ],
+          "tire_pressure_normal": "2.6 bar / 2.4 bar",
+          "tire_pressure_loaded": "2.9 bar / 3.2 bar"
+        },
+        "ignition_drivetrain": {
+          "glow_or_spark": "4x iridijumska svjećica NGK PFR7S8EG (2.0 Hybrid) | 6x iridijumska NGK PFR7S8EG / PFR8S8EG (3.0 TFSI V6 – 40.000 km) | 8x iridijumska NGK PFR7W-TG (4.2 FSI V8 – 40.000 km)",
+          "flywheel_type": "Konverter obrtnog momenta (automatik Tiptronic 8 brzina ZF 8HP55A + stalni quattro pogon)",
+          "transmission_oil": "Automatik Tiptronic 8 brzina quattro (ZF 8HP55A): ~9.0 L (ZF LifeguardFluid 8 – preporuka zamjene na 60.000–80.000 km) + prednji, centralni Torsen i zadnji diferencijal"
+        },
+        "service_intervals": {
+          "oil_change_km": "8.000–10.000 km / 1 god.",
+          "timing_drive_key": "timing_chain",
+          "timing_interval": "Razvodni lanac sa zadnje strane motora",
+          "wiper_front": "650 mm / 500 mm (Bosch Aerotwin A297S)",
+          "wiper_rear": "Nema zadnji brisač"
+        }
+      }
+    },
+    {
+      "name": "4.0 TFSI V8 Bi-Turbo, S8 / S8 plus 4.0 V8 & A8 L W12 6.3 FSI quattro (309–445 kW / 420–605 KS)",
+      "slug": "4-0-tfsi-s8-w12",
+      "engine_codes": [
+        "CEUA (4.0 TFSI V8 Bi-Turbo 420 KS quattro – 2012–2013)",
+        "CTGA (4.0 TFSI V8 Bi-Turbo 435 KS quattro – facelift 2013–2017)",
+        "CGTA / CTFA (S8 4.0 TFSI V8 Bi-Turbo 520 KS quattro – 2012–2017)",
+        "DDTA (S8 plus 4.0 TFSI V8 Bi-Turbo 605 KS quattro – 2015–2017)",
+        "CEJA / CTNA (A8 L W12 6.3 FSI 500 KS quattro – 12 cilindara 2011–2017)"
+      ],
+      "fuel": "petrol",
+      "specs": {
+        "oil": {
+          "viscosity": "5W-40 / 0W-40 / 5W-30 (preporuka 5W-40 / 0W-40 puna sintetika sa fiksnim intervalom 7.500–10.000 km)",
+          "oem_spec": "VW 502 00 (obavezno na fiksnom intervalu za 4.0 TFSI V8, S8 i W12) | VW 504 00",
+          "capacity_with_filter": "8.3 L (4.0 TFSI V8, S8 & S8 plus) | 12.2 L (A8 L W12 6.3 FSI)",
+          "drain_plug_torque": "30 Nm (M14x1.5)",
+          "coolant_spec": "VW TL 774-G / J (G12++ ili G13 ljubičasti)",
+          "coolant_capacity": "15.5 L (4.0 V8 / S8) | 17.5 L (W12 6.3)",
+          "ac_gas": "R134a (640 g | 760 g – 4-zonska klima)"
+        },
+        "filters": {
+          "oil_filter_type": "Uložak filtera (Cartridge – gore na motoru)",
+          "air_filter_type": "Dvostruki sportski panelni/cilindrični filter (uz redovnu kontrolu uljnih sita turbina kod 4.0 TFSI V8 / S8!)",
+          "cabin_filter_type": "Polen filter sa aktivnim ugljem (280 x 240 x 35 mm)",
+          "fuel_filter_type": "Integrisan u modulu pumpe goriva u rezervoaru"
+        },
+        "battery": {
+          "type_key": "agm_or_efb",
+          "capacity_ah": "105 Ah AGM (smješten u prtljažniku ispod rezervnog točka – obavezno BEM kodiranje putem VCDS/OBDeleven/ODIS)",
+          "cca_en": "950 A",
+          "dimensions_mm": "393 x 175 x 190 mm",
+          "polarity_key": "right_plus"
+        },
+        "bulbs": {
+          "headlight_type_key": "led",
+          "low_beam": "Full LED / Matrix LED (standard na S8 i W12): integrisani LED modul",
+          "high_beam": "Full LED / Matrix LED: integrisani LED modul",
+          "fog_light": "Integrisano u glavnim LED farovima (S8 i W12 nemaju klasične maglenke)",
+          "front_turn": "Dinamički LED",
+          "license_plate": "Fabrički LED modul"
+        },
+        "wheels": {
+          "bolt_pattern": "5x112",
+          "center_bore": "66.6 mm",
+          "lug_torque": "120 Nm (M14x1.5)",
+          "rim_sizes": [
+            "8Jx18 ET28 (minimum samo za 4.0 TFSI 420/435 KS – 380 mm diskovi)",
+            "9Jx19 ET33 (zimski set – apsolutni minimum za S8 520/605 KS i W12 zbog 400 mm čeličnih ili 420 mm keramičkih kočionih diskova!)",
+            "9Jx20 ET37 / 9Jx21 ET35 (serijske felge za S8 / S8 plus / W12)"
+          ],
+          "tire_sizes": [
+            "255/45 R18 (4.0 TFSI)",
+            "255/45 R19 (S8 zimski / W12)",
+            "265/40 R20 / 275/35 R21 (serijske za S8 / S8 plus / W12)"
+          ],
+          "tire_pressure_normal": "2.7 bar / 2.5 bar (S8/W12: 2.9 / 2.7 bar)",
+          "tire_pressure_loaded": "3.0 bar / 3.2 bar"
+        },
+        "ignition_drivetrain": {
+          "glow_or_spark": "8x iridijumska svjećica NGK SILFER8C7ES (4.0 TFSI V8, S8 & S8 plus – zamjena na 30.000 km) | 12x svjećica NGK PZFR5N-11T / PLFER7A8EG (W12 6.3 FSI – 60.000 km)",
+          "flywheel_type": "Konverter obrtnog momenta (ojačani automatik Tiptronic 8 brzina ZF 8HP90A + stalni quattro sa Sport diferencijalom)",
+          "transmission_oil": "Automatik Tiptronic 8 brzina quattro (ZF 8HP90A): ~9.5 L (ZF LifeguardFluid 8 – preporuka zamjene na 60.000 km) + prednji diferencijal (~1.1 L) + centralni Torsen diferencijal (~1.0 L) + zadnji quattro Sport diferencijal (odvojeni ATF i hipoidni krugovi!)"
+        },
+        "service_intervals": {
+          "oil_change_km": "7.500–10.000 km / 1 god. (kod 4.0 TFSI V8 i S8 obavezna provjera i nadogradnja uljnog sita dovoda ulja do turbina!)",
+          "timing_drive_key": "timing_chain",
+          "timing_interval": "Razvodni lanac sa zadnje strane motora",
+          "wiper_front": "650 mm / 500 mm (Bosch Aerotwin A297S)",
+          "wiper_rear": "Nema zadnji brisač"
+        }
+      }
+    }
+  ]
+}
