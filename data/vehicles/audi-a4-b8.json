@@ -6,23 +6,15 @@
   "years": "2007–2015",
   "engines": [
     {
-      "name": "2.0 TDI Common-Rail & 2.0 TDI quattro (88–140 kW / 120–190 KS)",
+      "name": "2.0 TDI (88–140 kW / 120–190 KS)",
       "slug": "2-0-tdi",
-      "engine_codes": [
-        "CAGC / CJCC (120 KS)",
-        "CAGB / CJCB / CSUB (136 KS TDIe / ultra)",
-        "CAGA / CJCA / CMEA / CMFA (143 KS – i quattro)",
-        "CJCD / CSUA (150 KS – facelift 2013–2015)",
-        "CAHA (170 KS – i quattro 2008–2012)",
-        "CGLC / CMGB (177 KS – i quattro / allroad facelift 2012–2015)",
-        "CNHA / CNHC (190 KS – i quattro / allroad 2013–2015)"
-      ],
+      "engine_codes": ["CAGC", "CAGB", "CAGA", "CJCA", "CJCB", "CJCD", "CMFA", "CAHA", "CGLC", "CNHC", "CSU"],
       "fuel": "diesel",
       "specs": {
         "oil": {
           "viscosity": "5W-30 / 0W-30",
-          "oem_spec": "VW 507 00 (obavezno za DPF filter)",
-          "capacity_with_filter": "5.0 L (Euro 5 – CAGA/CAHA/CJCA/CGLC) | 4.7 L (Euro 6 – CNHA/CNHC 190 KS)",
+          "oem_spec": "VW 507 00",
+          "capacity_with_filter": "5.0 L (Euro 5 – CAGA/CAHA/CGLC) | 4.7 L (Euro 6 – CNHC/CSU)",
           "drain_plug_torque": "30 Nm (M14x1.5)",
           "coolant_spec": "VW TL 774-G / J (G12++ ili G13 ljubičasti)",
           "coolant_capacity": "8.0–8.5 L",
@@ -31,66 +23,51 @@
         "filters": {
           "oil_filter_type": "Uložak filtera (Cartridge)",
           "air_filter_type": "Cilindrični uložak (136 x 320 mm)",
-          "cabin_filter_type": "Polen filter sa aktivnim ugljem (280 x 240 x 35 mm – ispod suvozačeve kasete)",
-          "fuel_filter_type": "Linijski metalni filter ispod podnice (8K0 127 400 A – obavezna odzračna procedura dijagnostikom nakon zamjene!)"
+          "cabin_filter_type": "Polen filter sa aktivnim ugljem (280 x 240 x 35 mm)",
+          "fuel_filter_type": "Linijski metalni filter ispod podnice (8K0 127 400 A)"
         },
         "battery": {
           "type_key": "agm_or_efb",
-          "capacity_ah": "80–95 Ah AGM (smješten u prtljažniku ispod rezervnog točka – obavezno BEM kodiranje putem VCDS/OBDeleven/ODIS)",
+          "capacity_ah": "80–95 Ah (smješten u prtljažniku ispod rezervnog točka – obavezno kodiranje putem VCDS)",
           "cca_en": "800–850 A",
           "dimensions_mm": "315 x 175 x 190 mm | 353 x 175 x 190 mm",
           "polarity_key": "right_plus"
         },
         "bulbs": {
-          "headlight_type_key": "xenon",
-          "low_beam": "Bi-Xenon Plus LED DRL: D3S (35W) | Halogeni: H7 (55W)",
+          "headlight_type_key": "bixenon",
+          "low_beam": "Bi-Xenon Plus: D3S (35W) | Halogeni: H7 (55W)",
           "high_beam": "Bi-Xenon Plus: D3S (35W) | Halogeni: H7 (55W)",
-          "fog_light": "H11 (55W – 2007–2011) | H8 (35W – facelift 2012–2015)",
+          "fog_light": "H11 (55W) – 2007–2011 | H8 (35W) – facelift 2012–2015",
           "front_turn": "PSY24W (Xenon) | PWY24W (facelift) | PY21W (halogen)",
-          "license_plate": "C5W (36 mm) | Fabrički LED modul (facelift 2012–2015)"
+          "license_plate": "C5W (36 mm) | Fabrički LED modul (facelift)"
         },
         "wheels": {
           "bolt_pattern": "5x112",
-          "center_bore": "66.6 mm (MLB platforma – felge sa 57.1 mm ne odgovaraju bez obrade!)",
-          "lug_torque": "120 Nm (M14x1.5 – kuglasta glava šarafa R13)",
-          "rim_sizes": [
-            "7Jx16 ET39 / 7.5Jx16 ET45",
-            "7.5Jx17 ET45 / 8Jx17 ET47 (7Jx17 ET26 za allroad)",
-            "8Jx18 ET47 (8Jx18 ET26 za allroad)",
-            "8.5Jx19 ET43 (8Jx19 ET26 za allroad)"
-          ],
-          "tire_sizes": [
-            "205/60 R16",
-            "225/55 R16",
-            "225/50 R17 (225/55 R17 za allroad)",
-            "245/45 R17",
-            "245/40 R18 (245/45 R18 za allroad)",
-            "255/35 R19 (245/40 R19 za allroad)"
-          ],
-          "tire_pressure_normal": "2.3 bar / 2.1 bar (TDIe: 2.6 / 2.4 bar)",
+          "center_bore": "66.6 mm",
+          "lug_torque": "120 Nm (M14x1.5)",
+          "rim_sizes": ["7Jx16 ET39", "7.5Jx16 ET45", "7.5Jx17 ET45", "8Jx17 ET47", "8Jx18 ET47", "8.5Jx19 ET43"],
+          "tire_sizes": ["205/60 R16", "225/55 R16", "225/50 R17", "245/45 R17", "245/40 R18", "255/35 R19"],
+          "tire_pressure_normal": "2.3 bar / 2.1 bar",
           "tire_pressure_loaded": "2.6 bar / 2.8 bar"
         },
         "ignition_drivetrain": {
           "glow_or_spark": "4x grijač 4.4V (Bosch 0 250 403 009)",
-          "flywheel_type": "Plivajući zamajac DMF (manuelni 6 brzina 0B1/0B2, Multitronic CVT 0AW i S tronic DL501 0B5)",
-          "transmission_oil": "Manuelni 6 brzina (0B1 FWD): 2.2 L (VW G 052 532) | Manuelni 6 brzina quattro (0B2): 3.8 L | Multitronic CVT (0AW – FWD): 7.0–7.5 L ATF (VW G 052 516 – svakih 60.000 km) | S tronic 7 brzina quattro (0B5 DL501): 6.7 L ATF (VW G 052 529 – svakih 60.000 km) + 4.3 L MTF (VW G 055 532) + 1.0 L zadnji diferencijal"
+          "flywheel_type": "Plivajući zamajac DMF (manuelni 6 brzina / Multitronic / S-tronic)",
+          "transmission_oil": "Manuelni 6 brzina: 2.2–4.5 L (zavisno od oznake 0B1/0B2/0B4) | Multitronic (0AW): 7.0–7.5 L CVT ulje | S-tronic (0B5): 6.7 L ATF + 4.5 L MTF"
         },
         "service_intervals": {
           "oil_change_km": "15.000 km / 1 god. (LongLife 30.000 km)",
           "timing_drive_key": "timing_belt",
-          "timing_interval": "180.000 km (2007–2009) | 210.000 km (2010–2015) – preporuka zamjene na 150.000 km sa vodenom pumpom; kod 2008–2009 provjeriti imbus osovinicu uljne pumpe",
+          "timing_interval": "180.000 km (2007–2009) | 210.000 km (2010–2015)",
           "wiper_front": "600 mm / 500 mm (Bosch Aerotwin A298S)",
-          "wiper_rear": "400 mm (Avant / allroad karavan)"
+          "wiper_rear": "400 mm (Avant karavan)"
         }
       }
     },
     {
       "name": "2.7 TDI V6 (140 kW / 190 KS)",
       "slug": "2-7-tdi-v6",
-      "engine_codes": [
-        "CAMA",
-        "CGKA"
-      ],
+      "engine_codes": ["CAMA", "CGKA"],
       "fuel": "diesel",
       "specs": {
         "oil": {
@@ -103,20 +80,20 @@
           "ac_gas": "R134a (570–620 g)"
         },
         "filters": {
-          "oil_filter_type": "Uložak filtera (Cartridge – gore u sredini V-bloka)",
+          "oil_filter_type": "Uložak filtera (Cartridge)",
           "air_filter_type": "Cilindrični uložak (136 x 320 mm)",
           "cabin_filter_type": "Polen filter sa aktivnim ugljem (280 x 240 x 35 mm)",
           "fuel_filter_type": "Linijski metalni filter (8K0 127 400 A)"
         },
         "battery": {
           "type_key": "agm_or_efb",
-          "capacity_ah": "95–110 Ah AGM (u prtljažniku – obavezno BEM kodiranje)",
+          "capacity_ah": "95–110 Ah (u prtljažniku – obavezno kodiranje)",
           "cca_en": "850–920 A",
           "dimensions_mm": "353 x 175 x 190 mm | 393 x 175 x 190 mm",
           "polarity_key": "right_plus"
         },
         "bulbs": {
-          "headlight_type_key": "xenon",
+          "headlight_type_key": "bixenon",
           "low_beam": "Bi-Xenon Plus: D3S (35W) | Halogeni: H7 (55W)",
           "high_beam": "Bi-Xenon Plus: D3S (35W) | Halogeni: H7 (55W)",
           "fog_light": "H11 (55W)",
@@ -127,104 +104,18 @@
           "bolt_pattern": "5x112",
           "center_bore": "66.6 mm",
           "lug_torque": "120 Nm (M14x1.5)",
-          "rim_sizes": [
-            "7Jx16 ET39",
-            "7.5Jx17 ET45",
-            "8Jx17 ET47",
-            "8Jx18 ET47",
-            "8.5Jx19 ET43"
-          ],
-          "tire_sizes": [
-            "225/55 R16",
-            "225/50 R17",
-            "245/45 R17",
-            "245/40 R18",
-            "255/35 R19"
-          ],
+          "rim_sizes": ["7Jx16 ET39", "7.5Jx17 ET45", "8Jx17 ET47", "8Jx18 ET47", "8.5Jx19 ET43"],
+          "tire_sizes": ["225/55 R16", "225/50 R17", "245/45 R17", "245/40 R18", "255/35 R19"],
           "tire_pressure_normal": "2.4 bar / 2.1 bar",
           "tire_pressure_loaded": "2.7 bar / 2.8 bar"
         },
         "ignition_drivetrain": {
-          "glow_or_spark": "6x grijač 4.4V (Bosch 0 250 403 009)",
+          "glow_or_spark": "6x grijač 4.4V",
           "flywheel_type": "Plivajući zamajac DMF (manuelni 6 brzina / Multitronic)",
-          "transmission_oil": "Manuelni 6 brzina (0B2): 4.5 L | Multitronic CVT (0AW): 7.0–7.5 L ATF (VW G 052 516 – svakih 60.000 km)"
+          "transmission_oil": "Manuelni 6 brzina (0B2): 4.5 L | Multitronic (0AW): 7.0–7.5 L CVT ulje"
         },
         "service_intervals": {
           "oil_change_km": "15.000 km / 1 god. (LongLife 30.000 km)",
-          "timing_drive_key": "timing_chain",
-          "timing_interval": "Razvodni lanac (sa zadnje strane motora) + zupčasti kaiš pumpe visokog pritiska naprijed (zamjena kaiša na 180.000–210.000 km)",
-          "wiper_front": "600 mm / 500 mm",
-          "wiper_rear": "400 mm (Avant karavan)"
-        }
-      }
-    },
-    {
-      "name": "3.0 TDI V6 & 3.0 TDI quattro (150–180 kW / 204–245 KS)",
-      "slug": "3-0-tdi-v6",
-      "engine_codes": [
-        "CLAB (204 KS FWD – facelift)",
-        "CAPA / CCWA / CCLA (240 KS quattro – 2007–2011)",
-        "CDUC / CKVB / CKVC (245 KS quattro – facelift 2011–2015)"
-      ],
-      "fuel": "diesel",
-      "specs": {
-        "oil": {
-          "viscosity": "5W-30 / 0W-30",
-          "oem_spec": "VW 507 00",
-          "capacity_with_filter": "6.9 L (CAPA/CCWA) | 6.4 L (CDUC/CLAB/CKVB/CKVC)",
-          "drain_plug_torque": "30 Nm (M14x1.5)",
-          "coolant_spec": "VW TL 774-G / J (G12++ ili G13 ljubičasti)",
-          "coolant_capacity": "10.5–11.5 L",
-          "ac_gas": "R134a (570–620 g)"
-        },
-        "filters": {
-          "oil_filter_type": "Uložak filtera (Cartridge – gore u sredini V-bloka)",
-          "air_filter_type": "Cilindrični uložak (136 x 320 mm)",
-          "cabin_filter_type": "Polen filter sa aktivnim ugljem (280 x 240 x 35 mm)",
-          "fuel_filter_type": "Linijski metalni filter (8K0 127 400 A)"
-        },
-        "battery": {
-          "type_key": "agm_or_efb",
-          "capacity_ah": "95–110 Ah AGM (u prtljažniku – obavezno BEM kodiranje)",
-          "cca_en": "850–920 A",
-          "dimensions_mm": "353 x 175 x 190 mm | 393 x 175 x 190 mm",
-          "polarity_key": "right_plus"
-        },
-        "bulbs": {
-          "headlight_type_key": "xenon",
-          "low_beam": "Bi-Xenon Plus: D3S (35W) | Halogeni: H7 (55W)",
-          "high_beam": "Bi-Xenon Plus: D3S (35W) | Halogeni: H7 (55W)",
-          "fog_light": "H11 (55W – 2007–2011) | H8 (35W – facelift 2012–2015)",
-          "front_turn": "PSY24W | PWY24W (facelift)",
-          "license_plate": "C5W (36 mm) | LED (facelift)"
-        },
-        "wheels": {
-          "bolt_pattern": "5x112",
-          "center_bore": "66.6 mm",
-          "lug_torque": "120 Nm (M14x1.5)",
-          "rim_sizes": [
-            "7.5Jx16 ET45 (samo 204 KS)",
-            "7.5Jx17 ET45 (minimum za 240/245 KS – 320/345 mm diskovi)",
-            "8Jx18 ET47",
-            "8.5Jx19 ET43"
-          ],
-          "tire_sizes": [
-            "225/55 R16",
-            "225/50 R17",
-            "245/45 R17",
-            "245/40 R18",
-            "255/35 R19"
-          ],
-          "tire_pressure_normal": "2.5 bar / 2.2 bar",
-          "tire_pressure_loaded": "2.8 bar / 2.9 bar"
-        },
-        "ignition_drivetrain": {
-          "glow_or_spark": "6x grijač 4.4V (Bosch 0 250 403 009)",
-          "flywheel_type": "Plivajući zamajac DMF (manuelni 6 brzina / S-tronic / Multitronic) | Konverter obrtnog momenta (Tiptronic 6 brzina kod ranijih CAPA)",
-          "transmission_oil": "Manuelni 6 brzina (0B4): 4.5 L | Multitronic CVT (0AW – 204 KS FWD): 7.0–7.5 L ATF | S-tronic (0B5 DL501): 6.7 L ATF (VW G 052 529 – svakih 60.000 km) + 4.3–4.5 L MTF (VW G 055 532) + 1.0 L zadnji diferencijal | Tiptronic (0B6): ~9.0 L ZF Lifeguard 8"
-        },
-        "service_intervals": {
-          "oil_change_km": "10.000–15.000 km / 1 god. (redovna zamjena ulja čuva gornje zatezače V6 lanca)",
           "timing_drive_key": "timing_chain",
           "timing_interval": "Razvodni lanac (sa zadnje strane motora) + zupčasti kaiš pumpe visokog pritiska naprijed",
           "wiper_front": "600 mm / 500 mm",
@@ -233,18 +124,73 @@
       }
     },
     {
+      "name": "3.0 TDI V6 (150 kW / 204 KS, 176 kW / 240 KS & 180 kW / 245 KS)",
+      "slug": "3-0-tdi-v6",
+      "engine_codes": ["CLAB", "CAPA", "CCWA", "CCLA", "CDUC", "CKVB", "CKVC"],
+      "fuel": "diesel",
+      "specs": {
+        "oil": {
+          "viscosity": "5W-30 / 0W-30",
+          "oem_spec": "VW 507 00",
+          "capacity_with_filter": "6.9 L (CAPA/CCWA) | 6.4 L (CDUC/CLAB/CKVB)",
+          "drain_plug_torque": "30 Nm (M14x1.5)",
+          "coolant_spec": "VW TL 774-G / J (G12++ ili G13 ljubičasti)",
+          "coolant_capacity": "10.5–11.5 L",
+          "ac_gas": "R134a (570–620 g)"
+        },
+        "filters": {
+          "oil_filter_type": "Uložak filtera (Cartridge)",
+          "air_filter_type": "Cilindrični uložak (136 x 320 mm)",
+          "cabin_filter_type": "Polen filter sa aktivnim ugljem (280 x 240 x 35 mm)",
+          "fuel_filter_type": "Linijski metalni filter (8K0 127 400 A)"
+        },
+        "battery": {
+          "type_key": "agm_or_efb",
+          "capacity_ah": "95–110 Ah AGM (u prtljažniku – obavezno kodiranje)",
+          "cca_en": "850–920 A",
+          "dimensions_mm": "353 x 175 x 190 mm | 393 x 175 x 190 mm",
+          "polarity_key": "right_plus"
+        },
+        "bulbs": {
+          "headlight_type_key": "bixenon",
+          "low_beam": "Bi-Xenon Plus: D3S (35W) | Halogeni: H7 (55W)",
+          "high_beam": "Bi-Xenon Plus: D3S (35W) | Halogeni: H7 (55W)",
+          "fog_light": "H11 (55W) – 2007–2011 | H8 (35W) – facelift 2012–2015",
+          "front_turn": "PSY24W | PWY24W (facelift)",
+          "license_plate": "C5W (36 mm) | LED (facelift)"
+        },
+        "wheels": {
+          "bolt_pattern": "5x112",
+          "center_bore": "66.6 mm",
+          "lug_torque": "120 Nm (M14x1.5)",
+          "rim_sizes": ["7.5Jx16 ET45 (samo 204 KS)", "7.5Jx17 ET45 (minimum za 240/245 KS – 320 mm diskovi)", "8Jx18 ET47", "8.5Jx19 ET43"],
+          "tire_sizes": ["225/55 R16", "225/50 R17", "245/45 R17", "245/40 R18", "255/35 R19"],
+          "tire_pressure_normal": "2.5 bar / 2.2 bar",
+          "tire_pressure_loaded": "2.8 bar / 2.9 bar"
+        },
+        "ignition_drivetrain": {
+          "glow_or_spark": "6x grijač 4.4V",
+          "flywheel_type": "Plivajući zamajac DMF (manuelni 6 brzina / S-tronic) | Konverter obrtnog momenta (Tiptronic 6 brzina kod ranijih CAPA)",
+          "transmission_oil": "Manuelni 6 brzina (0B4): 4.5 L | S-tronic (0B5 DL501): 6.7 L ATF + 4.5 L MTF | Tiptronic (0B6): ~9.0 L ZF Lifeguard 8"
+        },
+        "service_intervals": {
+          "oil_change_km": "15.000 km / 1 god. (LongLife 30.000 km)",
+          "timing_drive_key": "timing_chain",
+          "timing_interval": "Razvodni lanac (sa zadnje strane motora)",
+          "wiper_front": "600 mm / 500 mm",
+          "wiper_rear": "400 mm (Avant karavan)"
+        }
+      }
+    },
+    {
       "name": "1.8 TFSI (88 kW / 120 KS, 118 kW / 160 KS & 125 kW / 170 KS)",
       "slug": "1-8-tfsi",
-      "engine_codes": [
-        "CABA / CDHA (120 KS – EA888 Gen 2)",
-        "CABB / CDHB (160 KS – EA888 Gen 2)",
-        "CJEB (170 KS – EA888 Gen 3 facelift 2011–2015)"
-      ],
+      "engine_codes": ["CABA", "CDHA", "CABB", "CDHB", "CJEB"],
       "fuel": "petrol",
       "specs": {
         "oil": {
-          "viscosity": "5W-40 / 5W-30 / 0W-30 (preporuka 5W-40 puna sintetika zbog uljnih karika na Gen 2)",
-          "oem_spec": "VW 502 00 (fiksni interval 8.000–10.000 km) | VW 504 00",
+          "viscosity": "5W-30 / 5W-40 / 0W-30",
+          "oem_spec": "VW 504 00 (LongLife) | VW 502 00 (fiksni interval 15.000 km)",
           "capacity_with_filter": "4.6 L (EA888 Gen 2: CABA/CDHB) | 4.7 L (EA888 Gen 3: CJEB 170 KS)",
           "drain_plug_torque": "30 Nm (M14x1.5)",
           "coolant_spec": "VW TL 774-G / J (G12++ ili G13 ljubičasti)",
@@ -258,17 +204,17 @@
           "fuel_filter_type": "Integrisan u rezervoaru (doživotni)"
         },
         "battery": {
-          "type_key": "agm_or_efb",
-          "capacity_ah": "68–80 Ah (AGM kod Start-Stop modela – obavezno BEM kodiranje)",
+          "type_key": "standard_lead",
+          "capacity_ah": "68–80 Ah (AGM kod Start-Stop modela – obavezno kodiranje)",
           "cca_en": "680–800 A",
           "dimensions_mm": "278 x 175 x 190 mm | 315 x 175 x 190 mm",
           "polarity_key": "right_plus"
         },
         "bulbs": {
-          "headlight_type_key": "xenon",
+          "headlight_type_key": "bixenon",
           "low_beam": "Bi-Xenon Plus: D3S (35W) | Halogeni: H7 (55W)",
           "high_beam": "Bi-Xenon Plus: D3S (35W) | Halogeni: H7 (55W)",
-          "fog_light": "H11 (55W – 2007–2011) | H8 (35W – facelift 2012–2015)",
+          "fog_light": "H11 (55W) – 2007–2011 | H8 (35W) – facelift 2012–2015",
           "front_turn": "PSY24W | PWY24W (facelift) | PY21W (halogen)",
           "license_plate": "C5W (36 mm) | LED (facelift)"
         },
@@ -276,50 +222,34 @@
           "bolt_pattern": "5x112",
           "center_bore": "66.6 mm",
           "lug_torque": "120 Nm (M14x1.5)",
-          "rim_sizes": [
-            "7Jx16 ET39",
-            "7.5Jx16 ET45",
-            "7.5Jx17 ET45",
-            "8Jx18 ET47",
-            "8.5Jx19 ET43"
-          ],
-          "tire_sizes": [
-            "205/60 R16",
-            "225/55 R16",
-            "225/50 R17",
-            "245/40 R18",
-            "255/35 R19"
-          ],
+          "rim_sizes": ["7Jx16 ET39", "7.5Jx16 ET45", "7.5Jx17 ET45", "8Jx18 ET47", "8.5Jx19 ET43"],
+          "tire_sizes": ["205/60 R16", "225/55 R16", "225/50 R17", "245/40 R18", "255/35 R19"],
           "tire_pressure_normal": "2.2 bar / 2.0 bar",
           "tire_pressure_loaded": "2.5 bar / 2.7 bar"
         },
         "ignition_drivetrain": {
-          "glow_or_spark": "4x iridijumska svjećica NGK PFR7S8EG (Gen 2 – 40.000 km) | NGK PLFER7A8EG (Gen 3 CJEB – 60.000 km)",
+          "glow_or_spark": "4x iridijum/platinasta svjećica NGK PFR7S8EG (Gen 2) / PLFER7A8EG (Gen 3) – zamjena na 60.000 km",
           "flywheel_type": "Plivajući zamajac DMF (manuelni 6 brzina / Multitronic)",
-          "transmission_oil": "Manuelni 6 brzina (0B1/0B2): 2.2–3.8 L | Multitronic CVT (0AW): 7.0–7.5 L ATF (VW G 052 516 – svakih 60.000 km)"
+          "transmission_oil": "Manuelni 6 brzina (0B1/0B2): 2.2–4.5 L | Multitronic (0AW): 7.0–7.5 L CVT ulje"
         },
         "service_intervals": {
-          "oil_change_km": "8.000–10.000 km / 1 god. (strogo skratiti interval zbog karika i razvodnog lanca)",
+          "oil_change_km": "10.000–15.000 km / 1 god. (strogo skratiti interval zbog karika i razvodnog lanca)",
           "timing_drive_key": "timing_chain",
-          "timing_interval": "Razvodni lanac (obavezna kontrola revizije zatezača lanca na 100.000–120.000 km kod EA888 Gen 2)",
+          "timing_interval": "Razvodni lanac (preporučena kontrola zatezača i istegnutosti na 100.000–120.000 km kod EA888 Gen 2)",
           "wiper_front": "600 mm / 500 mm",
           "wiper_rear": "400 mm (Avant karavan)"
         }
       }
     },
     {
-      "name": "2.0 TFSI & 2.0 TFSI quattro (132–165 kW / 180–225 KS)",
+      "name": "2.0 TFSI (132 kW / 180 KS, 155 kW / 211 KS & 165 kW / 225 KS)",
       "slug": "2-0-tfsi",
-      "engine_codes": [
-        "CDNB / CAEA / CFKA (180 KS – EA888 Gen 2)",
-        "CDNC / CAEB / CPMA (211 KS – i quattro / allroad)",
-        "CNCD (225 KS – EA888 Gen 3 facelift 2013–2015)"
-      ],
+      "engine_codes": ["CDNB", "CAEA", "CDNC", "CAEB", "CNCD"],
       "fuel": "petrol",
       "specs": {
         "oil": {
-          "viscosity": "5W-40 / 5W-30 / 0W-30 (preporuka 5W-40 puna sintetika zbog uljnih karika na Gen 2)",
-          "oem_spec": "VW 502 00 (fiksni interval 8.000–10.000 km) | VW 504 00",
+          "viscosity": "5W-30 / 5W-40 / 0W-30",
+          "oem_spec": "VW 504 00 (LongLife) | VW 502 00 (fiksni interval 15.000 km)",
           "capacity_with_filter": "4.6 L (CDNB/CDNC) | 4.7 L (CNCD 225 KS)",
           "drain_plug_torque": "30 Nm (M14x1.5)",
           "coolant_spec": "VW TL 774-G / J (G12++ ili G13 ljubičasti)",
@@ -334,16 +264,16 @@
         },
         "battery": {
           "type_key": "agm_or_efb",
-          "capacity_ah": "75–95 Ah AGM (u prtljažniku – obavezno BEM kodiranje)",
+          "capacity_ah": "75–95 Ah (AGM kod Start-Stop modela – obavezno kodiranje)",
           "cca_en": "760–850 A",
           "dimensions_mm": "315 x 175 x 190 mm | 353 x 175 x 190 mm",
           "polarity_key": "right_plus"
         },
         "bulbs": {
-          "headlight_type_key": "xenon",
+          "headlight_type_key": "bixenon",
           "low_beam": "Bi-Xenon Plus: D3S (35W) | Halogeni: H7 (55W)",
           "high_beam": "Bi-Xenon Plus: D3S (35W) | Halogeni: H7 (55W)",
-          "fog_light": "H11 (55W – 2007–2011) | H8 (35W – facelift 2012–2015)",
+          "fog_light": "H11 (55W) – 2007–2011 | H8 (35W) – facelift 2012–2015",
           "front_turn": "PSY24W | PWY24W (facelift) | PY21W (halogen)",
           "license_plate": "C5W (36 mm) | LED (facelift)"
         },
@@ -351,32 +281,20 @@
           "bolt_pattern": "5x112",
           "center_bore": "66.6 mm",
           "lug_torque": "120 Nm (M14x1.5)",
-          "rim_sizes": [
-            "7.5Jx16 ET45",
-            "7.5Jx17 ET45",
-            "8Jx17 ET47",
-            "8Jx18 ET47",
-            "8.5Jx19 ET43"
-          ],
-          "tire_sizes": [
-            "225/55 R16",
-            "225/50 R17",
-            "245/45 R17",
-            "245/40 R18",
-            "255/35 R19"
-          ],
+          "rim_sizes": ["7.5Jx16 ET45", "7.5Jx17 ET45", "8Jx17 ET47", "8Jx18 ET47", "8.5Jx19 ET43"],
+          "tire_sizes": ["225/55 R16", "225/50 R17", "245/45 R17", "245/40 R18", "255/35 R19"],
           "tire_pressure_normal": "2.3 bar / 2.1 bar",
           "tire_pressure_loaded": "2.6 bar / 2.8 bar"
         },
         "ignition_drivetrain": {
-          "glow_or_spark": "4x iridijumska svjećica NGK PFR7S8EG (Gen 2 – 40.000 km) | NGK PLFER7A8EG (Gen 3 CNCD – 60.000 km)",
-          "flywheel_type": "Plivajući zamajac DMF (manuelni 6 brzina / Multitronic / S-tronic / Tiptronic)",
-          "transmission_oil": "Manuelni 6 brzina: 2.2–3.8 L | Multitronic CVT (0AW): 7.0–7.5 L ATF | S-tronic quattro (0B5 DL501): 6.7 L ATF + 4.3–4.5 L MTF + 1.0 L zadnji diferencijal | Tiptronic ZF 8HP55: ~9.0 L"
+          "glow_or_spark": "4x iridijum/platinasta svjećica NGK PFR7S8EG (zamjena na 60.000 km)",
+          "flywheel_type": "Plivajući zamajac DMF (manuelni 6 brzina / Multitronic / S-tronic)",
+          "transmission_oil": "Manuelni 6 brzina: 2.2–4.5 L | Multitronic (0AW): 7.0–7.5 L CVT | S-tronic quattro (0B5): 6.7 L ATF + 4.5 L MTF | Tiptronic (0B6): ~9.0 L"
         },
         "service_intervals": {
-          "oil_change_km": "8.000–10.000 km / 1 god. (stroga kontrola nivoa ulja kod 2008–2011 CDNB/CDNC)",
+          "oil_change_km": "10.000–15.000 km / 1 god. (stroga kontrola nivoa ulja kod 2008–2011 CDNB/CDNC)",
           "timing_drive_key": "timing_chain",
-          "timing_interval": "Razvodni lanac (obavezna kontrola revizije zatezača lanca na 100.000–120.000 km)",
+          "timing_interval": "Razvodni lanac (preporučena kontrola zatezača lanca na 100.000–120.000 km)",
           "wiper_front": "600 mm / 500 mm",
           "wiper_rear": "400 mm (Avant karavan)"
         }
@@ -385,9 +303,7 @@
     {
       "name": "3.2 FSI V6 (195 kW / 265 KS)",
       "slug": "3-2-fsi-v6",
-      "engine_codes": [
-        "CALA"
-      ],
+      "engine_codes": ["CALA"],
       "fuel": "petrol",
       "specs": {
         "oil": {
@@ -407,13 +323,13 @@
         },
         "battery": {
           "type_key": "standard_lead",
-          "capacity_ah": "95 Ah (u prtljažniku – obavezno BEM kodiranje)",
+          "capacity_ah": "95 Ah (u prtljažniku – obavezno kodiranje)",
           "cca_en": "800–850 A",
           "dimensions_mm": "353 x 175 x 190 mm",
           "polarity_key": "right_plus"
         },
         "bulbs": {
-          "headlight_type_key": "xenon",
+          "headlight_type_key": "bixenon",
           "low_beam": "Bi-Xenon Plus: D3S (35W)",
           "high_beam": "Bi-Xenon Plus: D3S (35W)",
           "fog_light": "H11 (55W)",
@@ -424,17 +340,8 @@
           "bolt_pattern": "5x112",
           "center_bore": "66.6 mm",
           "lug_torque": "120 Nm (M14x1.5)",
-          "rim_sizes": [
-            "7.5Jx17 ET45 (minimum – 320 mm diskovi)",
-            "8Jx18 ET47",
-            "8.5Jx19 ET43"
-          ],
-          "tire_sizes": [
-            "225/50 R17",
-            "245/45 R17",
-            "245/40 R18",
-            "255/35 R19"
-          ],
+          "rim_sizes": ["7.5Jx17 ET45 (minimum – 320 mm diskovi)", "8Jx18 ET47", "8.5Jx19 ET43"],
+          "tire_sizes": ["225/50 R17", "245/45 R17", "245/40 R18", "255/35 R19"],
           "tire_pressure_normal": "2.4 bar / 2.1 bar",
           "tire_pressure_loaded": "2.7 bar / 2.8 bar"
         },
@@ -453,41 +360,38 @@
       }
     },
     {
-      "name": "S4 3.0 TFSI V6 & RS4 Avant 4.2 FSI V8 quattro (245–331 kW / 333–450 KS)",
-      "slug": "s4-rs4-quattro",
-      "engine_codes": [
-        "CAKA / CCBA / CGWC / CGXC / CREC (S4 3.0 TFSI V6 Kompresor 333 KS)",
-        "CFSA (RS4 Avant 4.2 FSI V8 450 KS – 2012–2015)"
-      ],
+      "name": "S4 3.0 TFSI V6 (245 kW / 333 KS)",
+      "slug": "s4-3-0-tfsi-v6",
+      "engine_codes": ["CAKA", "CCBA", "CGWC", "CGXC", "CREC"],
       "fuel": "petrol",
       "specs": {
         "oil": {
-          "viscosity": "5W-40 / 5W-30 / 0W-40 (preporuka 5W-40 puna sintetika sa fiksnim intervalom 7.500–10.000 km)",
-          "oem_spec": "VW 502 00 (obavezno na fiksnom intervalu za S4 i RS4) | VW 504 00",
-          "capacity_with_filter": "6.2 L (S4 CAKA/CGWC) | 6.8 L (S4 CREC) | 9.7 L (RS4 4.2 V8 CFSA)",
+          "viscosity": "5W-30 / 5W-40",
+          "oem_spec": "VW 504 00 | VW 502 00",
+          "capacity_with_filter": "6.2 L (CAKA/CGWC) | 6.8 L (CREC)",
           "drain_plug_torque": "30 Nm (M14x1.5)",
           "coolant_spec": "VW TL 774-G / J (G12++ ili G13 ljubičasti)",
-          "coolant_capacity": "11.5 L (S4 V6) | 13.5 L (RS4 V8)",
+          "coolant_capacity": "11.5 L",
           "ac_gas": "R134a (570–620 g)"
         },
         "filters": {
-          "oil_filter_type": "Uložak filtera (Cartridge – gore na motoru)",
-          "air_filter_type": "Cilindrični sportski uložak (136 x 320 mm – S4) | Dvostruki sportski filter (RS4 V8)",
+          "oil_filter_type": "Uložak filtera (Cartridge)",
+          "air_filter_type": "Cilindrični sportski uložak (136 x 320 mm)",
           "cabin_filter_type": "Polen filter sa aktivnim ugljem (280 x 240 x 35 mm)",
           "fuel_filter_type": "Integrisan u rezervoaru"
         },
         "battery": {
           "type_key": "agm_or_efb",
-          "capacity_ah": "95–105 Ah AGM (u prtljažniku – obavezno BEM kodiranje)",
+          "capacity_ah": "95–105 Ah AGM (u prtljažniku – obavezno kodiranje)",
           "cca_en": "850–950 A",
           "dimensions_mm": "353 x 175 x 190 mm | 393 x 175 x 190 mm",
           "polarity_key": "right_plus"
         },
         "bulbs": {
-          "headlight_type_key": "xenon",
+          "headlight_type_key": "bixenon",
           "low_beam": "Bi-Xenon Plus: D3S (35W)",
           "high_beam": "Bi-Xenon Plus: D3S (35W)",
-          "fog_light": "H11 (55W – S4 2009–2011) | H8 (35W – S4 facelift) | RS4 nema prednje maglenke",
+          "fog_light": "H11 (55W) – 2009–2011 | H8 (35W) – facelift 2012–2015",
           "front_turn": "PSY24W | PWY24W (facelift)",
           "license_plate": "LED modul"
         },
@@ -495,28 +399,20 @@
           "bolt_pattern": "5x112",
           "center_bore": "66.6 mm",
           "lug_torque": "120 Nm (M14x1.5)",
-          "rim_sizes": [
-            "8Jx18 ET47 (minimum za S4 – 345 mm prednji diskovi)",
-            "8.5Jx19 ET43 (S4 opcija / zimski set za RS4 – apsolutni minimum za RS4 zbog 365 mm diskova!)",
-            "9Jx19 ET24 / 9Jx20 ET26 (serijske felge za RS4 B8)"
-          ],
-          "tire_sizes": [
-            "245/40 R18 (S4)",
-            "255/35 R19 (S4)",
-            "265/35 R19 / 265/30 R20 (RS4)"
-          ],
-          "tire_pressure_normal": "2.6 bar / 2.3 bar (RS4: 2.8 / 2.5 bar)",
+          "rim_sizes": ["8Jx18 ET47 (minimum – 345 mm prednji diskovi)", "8.5Jx19 ET43"],
+          "tire_sizes": ["245/40 R18", "255/35 R19"],
+          "tire_pressure_normal": "2.6 bar / 2.3 bar",
           "tire_pressure_loaded": "2.9 bar / 2.9 bar"
         },
         "ignition_drivetrain": {
-          "glow_or_spark": "6x iridijumska svjećica NGK PFR8S8EG (S4 – 40.000–60.000 km) | 8x iridijumska NGK PFR7W-TG (RS4 4.2 V8 – 40.000 km)",
+          "glow_or_spark": "6x iridijum/platinasta svjećica NGK PFR8S8EG (zamjena na 60.000 km)",
           "flywheel_type": "Plivajući zamajac DMF (manuelni 6 brzina / S-tronic 7 brzina)",
-          "transmission_oil": "Manuelni 6 brzina (0B4): 4.5 L | S-tronic (0B5 DL501 – S4 & RS4): 6.7 L ATF (VW G 052 529 – svakih 50.000–60.000 km) + 4.3–4.5 L MTF (VW G 055 532) + 1.0 L zadnji diferencijal (kod Sport diferencijala odvojeni ATF i hipoidni krugovi!)"
+          "transmission_oil": "Manuelni 6 brzina (0B4): 4.5 L | S-tronic (0B5 DL501): 6.7 L ATF + 4.5 L MTF (zamjena ATF na 60.000 km)"
         },
         "service_intervals": {
-          "oil_change_km": "7.500–10.000 km / 1 god.",
+          "oil_change_km": "10.000–15.000 km / 1 god.",
           "timing_drive_key": "timing_chain",
-          "timing_interval": "Razvodni lanac (sa zadnje strane motora; kod S4 3.0 TFSI kontrola gornjih zatezača lanca i ulja kompresora)",
+          "timing_interval": "Razvodni lanac (sa zadnje strane motora)",
           "wiper_front": "600 mm / 500 mm",
           "wiper_rear": "400 mm (Avant karavan)"
         }
