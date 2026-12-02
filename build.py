@@ -29,6 +29,146 @@ POPULAR_PICKS = [
     ("c-w204", "220"),
 ]
 
+# Najčešće ponavljajuće fraze i oznake u vrijednostima vozila (bs ostaje nepromijenjen)
+VALUE_REPLACEMENTS = {
+    "en": {
+        "Uložak filtera (Cartridge)": "Filter cartridge",
+        "Uložak filtera": "Filter cartridge",
+        "Navojni filter (Spin-on)": "Spin-on oil filter",
+        "Navojni filter": "Spin-on oil filter",
+        "Panelni filter": "Panel filter",
+        "Integrisan u rezervoaru": "In-tank (integrated)",
+        "Polen filter sa aktivnim ugljem": "Activated carbon cabin filter",
+        "alergen filter": "allergen filter",
+        "Fabrički LED modul": "Factory LED module",
+        "10.000–15.000 km / 1 god.": "10,000–15,000 km / 1 yr",
+        "15.000 km / 1 god. (LongLife fabrički 30.000 km)": "15,000 km / 1 yr (LongLife factory 30,000 km)",
+        "LongLife fabrički": "LongLife factory",
+        "Plivajući": "Dual-mass",
+        "Manuelni": "Manual",
+        "manuelni": "manual",
+        "Automatik": "Automatic",
+        "brzina": "speeds",
+        "zamajac": "flywheel",
+        "zamjena": "replacement",
+        "ljubičasti": "violet",
+        "zeleni": "green",
+        "crveni": "red",
+        "bez Start-Stop": "without Start-Stop",
+        "sa Start-Stop": "with Start-Stop",
+        "dnevno svjetlo": "daytime running light",
+        "žmigavac": "turn signal",
+        "1 god.": "1 yr",
+        "god.": "yr",
+    },
+    "de": {
+        "Uložak filtera (Cartridge)": "Filtereinsatz",
+        "Uložak filtera": "Filtereinsatz",
+        "Navojni filter (Spin-on)": "Anschraubfilter",
+        "Navojni filter": "Anschraubfilter",
+        "Panelni filter": "Plattenfilter",
+        "Integrisan u rezervoaru": "Im Tank integriert",
+        "Polen filter sa aktivnim ugljem": "Aktivkohle-Innenraumfilter",
+        "alergen filter": "Allergenfilter",
+        "Fabrički LED modul": "Werkseitiges LED-Modul",
+        "10.000–15.000 km / 1 god.": "10.000–15.000 km / 1 Jahr",
+        "15.000 km / 1 god. (LongLife fabrički 30.000 km)": "15.000 km / 1 Jahr (LongLife ab Werk 30.000 km)",
+        "LongLife fabrički": "LongLife ab Werk",
+        "Plivajući": "Zweimassen",
+        "Manuelni": "Schaltgetriebe",
+        "manuelni": "Schaltgetriebe",
+        "Automatik": "Automatik",
+        "brzina": "Gänge",
+        "zamajac": "Schwungrad",
+        "zamjena": "Wechsel",
+        "ljubičasti": "violett",
+        "zeleni": "grün",
+        "crveni": "rot",
+        "bez Start-Stop": "ohne Start-Stopp",
+        "sa Start-Stop": "mit Start-Stopp",
+        "dnevno svjetlo": "Tagfahrlicht",
+        "žmigavac": "Blinker",
+        "1 god.": "1 Jahr",
+        "god.": "Jahr",
+    },
+    "fr": {
+        "Uložak filtera (Cartridge)": "Cartouche filtrante",
+        "Uložak filtera": "Cartouche filtrante",
+        "Navojni filter (Spin-on)": "Filtre à visser",
+        "Navojni filter": "Filtre à visser",
+        "Panelni filter": "Filtre plat",
+        "Integrisan u rezervoaru": "Intégré au réservoir",
+        "Polen filter sa aktivnim ugljem": "Filtre d'habitacle à charbon actif",
+        "alergen filter": "filtre anti-allergènes",
+        "Fabrički LED modul": "Module LED d'origine",
+        "10.000–15.000 km / 1 god.": "10 000–15 000 km / 1 an",
+        "15.000 km / 1 god. (LongLife fabrički 30.000 km)": "15 000 km / 1 an (LongLife d'origine 30 000 km)",
+        "LongLife fabrički": "LongLife d'origine",
+        "Plivajući": "Volant bimasse",
+        "Manuelni": "Boîte manuelle",
+        "manuelni": "boîte manuelle",
+        "Automatik": "Boîte automatique",
+        "brzina": "vitesses",
+        "zamajac": "volant moteur",
+        "zamjena": "remplacement",
+        "ljubičasti": "violet",
+        "zeleni": "vert",
+        "crveni": "rouge",
+        "bez Start-Stop": "sans Start-Stop",
+        "sa Start-Stop": "avec Start-Stop",
+        "dnevno svjetlo": "feu de jour",
+        "žmigavac": "clignotant",
+        "1 god.": "1 an",
+        "god.": "an",
+    },
+    "es": {
+        "Uložak filtera (Cartridge)": "Cartucho de filtro",
+        "Uložak filtera": "Cartucho de filtro",
+        "Navojni filter (Spin-on)": "Filtro roscado",
+        "Navojni filter": "Filtro roscado",
+        "Panelni filter": "Filtro de panel",
+        "Integrisan u rezervoaru": "Integrado en el depósito",
+        "Polen filter sa aktivnim ugljem": "Filtro de habitáculo de carbón activo",
+        "alergen filter": "filtro antialérgenos",
+        "Fabrički LED modul": "Módulo LED de fábrica",
+        "10.000–15.000 km / 1 god.": "10.000–15.000 km / 1 año",
+        "15.000 km / 1 god. (LongLife fabrički 30.000 km)": "15.000 km / 1 año (LongLife de fábrica 30.000 km)",
+        "LongLife fabrički": "LongLife de fábrica",
+        "Plivajući": "Bimasa",
+        "Manuelni": "Manual",
+        "manuelni": "manual",
+        "Automatik": "Automático",
+        "brzina": "velocidades",
+        "zamajac": "volante motor",
+        "zamjena": "sustitución",
+        "ljubičasti": "violeta",
+        "zeleni": "verde",
+        "crveni": "rojo",
+        "bez Start-Stop": "sin Start-Stop",
+        "sa Start-Stop": "con Start-Stop",
+        "dnevno svjetlo": "luz diurna",
+        "žmigavac": "intermitente",
+        "1 god.": "1 año",
+        "god.": "año",
+    },
+}
+
+
+def localize_value(val, lang: str):
+    if lang == "bs" or val is None:
+        return val
+    if isinstance(val, str):
+        repl = VALUE_REPLACEMENTS.get(lang, {})
+        out = val
+        for old, new in repl.items():
+            out = out.replace(old, new)
+        return out
+    if isinstance(val, list):
+        return [localize_value(item, lang) for item in val]
+    if isinstance(val, dict):
+        return {k: localize_value(v, lang) for k, v in val.items()}
+    return val
+
 
 def load_json(path: Path):
     with open(path, "r", encoding="utf-8") as f:
@@ -175,6 +315,11 @@ def build():
         alt_comp = {l: f"{SITE_URL}/{l}/{locales[l]['compare_slug']}/" for l in all_langs}
         rel_comp = {l: f"/{l}/{locales[l]['compare_slug']}/" for l in all_langs}
 
+        lang_full_vehicles = [
+            {**item, "specs": localize_value(item["specs"], lang)}
+            for item in full_vehicles
+        ]
+
         comp_html = compare_tpl.render(
             t=t,
             all_langs=all_langs,
@@ -183,7 +328,7 @@ def build():
             canonical_url=f"{SITE_URL}/{lang}/{comp_slug}/",
             alt_urls=alt_comp,
             rel_urls=rel_comp,
-            full_vehicles_json=json.dumps(full_vehicles, ensure_ascii=False),
+            full_vehicles_json=json.dumps(lang_full_vehicles, ensure_ascii=False),
             labels_json=json.dumps(t["labels"], ensure_ascii=False),
             values_json=json.dumps(t["values"], ensure_ascii=False),
         )
@@ -252,6 +397,8 @@ def build():
                     brand=v["brand"], model=v["model"], engine=e["name"]
                 )
 
+                localized_engine = {**e, "specs": localize_value(e["specs"], lang)}
+
                 v_html = vehicle_tpl.render(
                     t=t,
                     all_langs=all_langs,
@@ -261,7 +408,7 @@ def build():
                     alt_urls=alt_vehicle,
                     rel_urls=rel_vehicle,
                     vehicle=v,
-                    engine=e,
+                    engine=localized_engine,
                     vehicle_id=vid,
                 )
                 write_html(DIST_DIR / lang / rel_path / "index.html", v_html)
