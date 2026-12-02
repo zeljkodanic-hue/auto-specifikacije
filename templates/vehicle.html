@@ -18,7 +18,14 @@
   <strong>{{ engine.name }}</strong>
 </nav>
 
-<article class="vehicle-page">
+<article class="vehicle-page"
+  id="vehicle-data"
+  data-path="{{ vehicle.brand_slug }}/{{ vehicle.model_slug }}/{{ engine.slug }}/"
+  data-brand="{{ vehicle.brand }}"
+  data-model="{{ vehicle.model }}"
+  data-years="{{ vehicle.years }}"
+  data-engine="{{ engine.name }}"
+  data-code="{{ engine.engine_codes[0] if engine.engine_codes else '' }}">
   <div class="vehicle-header">
     <div>
       <span class="badge">{{ vehicle.years }}</span>
@@ -78,4 +85,36 @@
   </section>
   {% endif %}
 </article>
+
+<script>
+(function () {
+  const STORAGE_KEY = "auto_spec_recent_v1";
+  const MAX_ITEMS = 6;
+  const el = document.getElementById("vehicle-data");
+  if (!el) return;
+
+  const entry = {
+    path: el.dataset.path || "",
+    brand: el.dataset.brand || "",
+    model: el.dataset.model || "",
+    years: el.dataset.years || "",
+    engine: el.dataset.engine || "",
+    code: el.dataset.code || ""
+  };
+
+  if (!entry.path) return;
+
+  try {
+    const raw = localStorage.getItem(STORAGE_KEY);
+    let list = raw ? JSON.parse(raw) : [];
+    if (!Array.isArray(list)) list = [];
+
+    list = list.filter(item => item && item.path !== entry.path);
+    list.unshift(entry);
+    list = list.slice(0, MAX_ITEMS);
+
+    localStorage.setItem(STORAGE_KEY, JSON.stringify(list));
+  } catch (e) {}
+})();
+</script>
 {% endblock %}

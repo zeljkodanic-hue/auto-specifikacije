@@ -31,6 +31,56 @@
   </div>
 </section>
 
+<section id="recent-section" style="display: none;">
+  <h2>{{ t.recently_viewed | default("Nedavno pregledano") }}</h2>
+  <div id="recent-grid" class="popular-grid"></div>
+</section>
+
+<script>
+(function () {
+  const STORAGE_KEY = "auto_spec_recent_v1";
+  const section = document.getElementById("recent-section");
+  const grid = document.getElementById("recent-grid");
+  if (!section || !grid) return;
+
+  const escapeHtml = (str) => String(str || "")
+    .replace(/&/g, "&amp;")
+    .replace(/</g, "&lt;")
+    .replace(/>/g, "&gt;")
+    .replace(/"/g, "&quot;");
+
+  try {
+    const raw = localStorage.getItem(STORAGE_KEY);
+    const list = raw ? JSON.parse(raw) : [];
+    if (!Array.isArray(list) || list.length === 0) return;
+
+    const langPrefix = "/{{ t.lang_code }}/";
+
+    grid.innerHTML = list.map(item => {
+      const cleanPath = String(item.path || item.url || "")
+        .replace(/^\/(bs|en|de)\//, "")
+        .replace(/^\/+/, "");
+      const href = cleanPath ? `${langPrefix}${cleanPath}` : (item.url || langPrefix);
+      const codeBadge = item.code
+        ? `<span class="badge code">${escapeHtml(item.code)}</span>`
+        : "";
+      return `
+        <a class="car-card" href="${escapeHtml(href)}">
+          <div>
+            <span class="badge">${escapeHtml(item.years)}</span>
+            ${codeBadge}
+          </div>
+          <h3>${escapeHtml(item.brand)} ${escapeHtml(item.model)}</h3>
+          <p>${escapeHtml(item.engine)}</p>
+        </a>
+      `;
+    }).join("");
+
+    section.style.display = "";
+  } catch (e) {}
+})();
+</script>
+
 <section>
   <h2>{{ t.popular_vehicles }}</h2>
   <div class="popular-grid">

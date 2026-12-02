@@ -191,7 +191,50 @@ def build():
         sitemap_urls.append(f"{SITE_URL}/{lang}/{comp_slug}/")
 
         if lang == DEFAULT_LANG:
-            redirect_html = f'<meta http-equiv="refresh" content="0; url=/{DEFAULT_LANG}/">'
+            supported_langs_json = json.dumps(all_langs, ensure_ascii=False)
+            fallback_lang = "en" if "en" in all_langs else DEFAULT_LANG
+            redirect_html = f"""<!doctype html>
+<html lang="{DEFAULT_LANG}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Redirecting...</title>
+  <script>
+    (function () {{
+      const supported = new Set({supported_langs_json});
+      const fallback = "{fallback_lang}";
+      const langs = Array.isArray(navigator.languages) && navigator.languages.length
+        ? navigator.languages
+        : [navigator.language || ""];
+
+      let target = null;
+      for (const raw of langs) {{
+        const code = String(raw || "").toLowerCase().replace("_", "-");
+        const base = code.split("-")[0];
+
+        if (supported.has(code)) {{
+          target = code;
+          break;
+        }}
+        if (supported.has(base)) {{
+          target = base;
+          break;
+        }}
+        if ((base === "hr" || base === "sr") && supported.has("bs")) {{
+          target = "bs";
+          break;
+        }}
+      }}
+
+      window.location.replace("/" + (target || fallback) + "/");
+    }})();
+  </script>
+  <noscript>
+    <meta http-equiv="refresh" content="0; url=/{DEFAULT_LANG}/">
+  </noscript>
+</head>
+<body></body>
+</html>"""
             write_html(DIST_DIR / "index.html", redirect_html)
 
         # Stranice vozila i motora
