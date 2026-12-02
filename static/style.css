@@ -605,14 +605,41 @@ section > h2 {
   color: #ffffff;
 }
 
+.feedback-callout {
+  margin-top: 10px;
+  padding: 10px 14px;
+  background: rgba(234, 88, 12, 0.12);
+  border: 1px solid rgba(251, 146, 60, 0.45);
+  border-left: 4px solid var(--accent);
+  border-radius: 8px;
+}
+
+.feedback-title {
+  margin: 0 0 6px;
+  color: #f8fafc;
+  font-weight: 500;
+}
+
+.feedback-callout .contact-line {
+  margin: 0;
+}
+
+.header-inner,
+.header-left {
+  display: flex;
+  align-items: center;
+  flex-wrap: nowrap;
+}
+
+.logo,
+.nav-link {
+  white-space: nowrap;
+}
+
 /* MOBILNI TELEFONI */
 @media (max-width: 768px) {
   .selector-grid, .compare-selectors {
     grid-template-columns: 1fr;
-  }
-
-  .header-inner {
-    flex-wrap: wrap;
   }
 
   .hero h1 {
@@ -644,16 +671,6 @@ section > h2 {
   .compare-table td:nth-child(3) {
     width: 36%;
   }
-.header-inner,
-.header-left {
-  display: flex;
-  align-items: center;
-  flex-wrap: nowrap;
-}
-
-.logo,
-.nav-link {
-  white-space: nowrap;
 }
 
 @media (max-width: 640px) {
@@ -684,23 +701,4 @@ section > h2 {
     font-size: 0.78rem;
     padding: 5px 6px;
   }
-}
-.feedback-callout {
-  margin-top: 10px;
-  padding: 10px 14px;
-  background: rgba(234, 88, 12, 0.12);
-  border: 1px solid rgba(251, 146, 60, 0.45);
-  border-left: 4px solid var(--accent);
-  border-radius: 8px;
-}
-
-.feedback-title {
-  margin: 0 0 6px;
-  color: #f8fafc;
-  font-weight: 500;
-}
-
-.feedback-callout .contact-line {
-  margin: 0;
-}
 }
