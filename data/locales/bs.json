@@ -34,7 +34,8 @@
   "oil_match": "✓ Motorno ulje: Ista gradacija i specifikacija.",
   "oil_diff": "ℹ Motorno ulje: Različita gradacija ili norma.",
   "disclaimer": "Napomena: Podaci su informativnog karaktera. Prije kupovine dijelova ili servisa provjerite broj šasije (VIN) i servisnu knjižicu vozila.",
-  "contact_prompt": "Primijetili ste grešku ili želite da dodamo novi model vozila? Pišite nam na:",
+  "feedback_callout": "Pomozite da zajedno gradimo tačnu i korisnu bazu! Ukažite na eventualnu grešku u podacima, predložite model ili motor koji nedostaje ili podijelite prijedlog za unapređenje sajta.",
+  "contact_prompt": "Pišite nam na:",
   "contact_email": "[MAIL_ADRESA_OVDJE]",
   "seo": {
     "vehicle_title": "{brand} {model} {engine} – Ulje, akumulator, sijalice, felge i servis",

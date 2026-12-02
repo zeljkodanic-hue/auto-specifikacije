@@ -33,8 +33,9 @@
   "bulb_diff": "ℹ Abblendlicht: Unterschiedlicher Lampentyp.",
   "oil_match": "✓ Motoröl: Identische Viskosität und Freigabe.",
   "oil_diff": "ℹ Motoröl: Unterschiedliche Viskosität oder Freigabe.",
-  "disclaimer": "Hinweis: Alle Angaben ohne Gewähr. Bitte prüfen Sie vor dem Teilekauf immer Ihre Fahrgestellnummer (FIN) und das Serviceheft.",
-  "contact_prompt": "Fehler entdeckt oder ein bestimmtes Fahrzeugmodell gewünscht? Schreiben Sie uns an:",
+  "disclaimer": "Hinweis: Die Daten dienen nur zu Informationszwecken. Prüfen Sie vor dem Kauf von Teilen oder Wartungsarbeiten die FIN/VIN und das Serviceheft des Fahrzeugs.",
+  "feedback_callout": "Helfen Sie uns, eine genaue und nützliche Datenbank gemeinsam aufzubauen! Melden Sie eventuelle Fehler in den Daten, schlagen Sie fehlende Modelle oder Motoren vor oder teilen Sie Verbesserungsideen.",
+  "contact_prompt": "Schreiben Sie uns an:",
   "contact_email": "[MAIL_ADRESA_OVDJE]",
   "seo": {
     "vehicle_title": "{brand} {model} {engine} – Ölmenge, Batterie, Lampen, Lochkreis & Service",

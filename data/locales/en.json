@@ -33,8 +33,9 @@
   "bulb_diff": "ℹ Low Beam: Different bulb type.",
   "oil_match": "✓ Engine Oil: Identical viscosity and OEM spec.",
   "oil_diff": "ℹ Engine Oil: Different viscosity or spec.",
-  "disclaimer": "Disclaimer: Data is for informational purposes only. Always verify with your VIN and owner's manual before purchasing parts.",
-  "contact_prompt": "Spotted an error or want us to add a specific vehicle model? Contact us at:",
+  "disclaimer": "Note: Data is for informational purposes only. Before purchasing parts or servicing, verify your vehicle's VIN and service history.",
+  "feedback_callout": "Help us build an accurate and useful database together! Point out any data error, suggest a model or engine that is missing, or share an idea to improve the site.",
+  "contact_prompt": "Write to us at:",
   "contact_email": "[MAIL_ADRESA_OVDJE]",
   "seo": {
     "vehicle_title": "{brand} {model} {engine} – Oil Capacity, Battery, Bulbs, Wheels & Service Specs",

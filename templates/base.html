@@ -48,10 +48,13 @@
     <div class="container footer-inner">
       <div class="disclaimer-box">
         <p>{{ t.disclaimer }}</p>
-        <p class="contact-line">
-          📩 {{ t.contact_prompt }}
-          <a href="mailto:{{ t.contact_email }}" class="contact-link">{{ t.contact_email }}</a>
-        </p>
+        <div class="feedback-callout">
+          <p class="feedback-title">{{ t.feedback_callout }}</p>
+          <p class="contact-line">
+            📩 {{ t.contact_prompt }}
+            <a href="mailto:{{ t.contact_email }}" class="contact-link">{{ t.contact_email }}</a>
+          </p>
+        </div>
       </div>
       <div class="footer-bottom">
         <span>© 2026 {{ t.site_name }}</span>
