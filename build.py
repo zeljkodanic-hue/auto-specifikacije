@@ -41,35 +41,11 @@ VALUE_REPLACEMENTS = {
         "Polen filter sa aktivnim ugljem": "Activated carbon cabin filter",
         "alergen filter": "allergen filter",
         "Fabrički LED modul": "Factory LED module",
-        "Osvjetljenje krivine u faru:": "Cornering light in headlight:",
         "10.000–15.000 km / 1 god.": "10,000–15,000 km / 1 yr",
         "15.000 km / 1 god. (LongLife fabrički 30.000 km)": "15,000 km / 1 yr (LongLife factory 30,000 km)",
-        "LongLife fabrički": "LongLife factory",
-        "Konverter obrtnog momenta": "Torque converter",
-        "brzinski automatik": "-speed automatic",
-        "Plivajući": "Dual-mass",
-        "Manuelni": "Manual",
-        "manuelni": "manual",
-        "Automatik": "Automatic",
-        "brzina": "speeds",
-        "zamajac": "flywheel",
-        "zamjena": "replacement",
-        "ljubičasti": "violet",
-        "zeleni": "green",
-        "crveni": "red",
         "bez Start-Stop": "without Start-Stop",
         "sa Start-Stop": "with Start-Stop",
-        "dnevno svjetlo": "daytime running light",
-        "žmigavac": "turn signal",
-        "grijači": "glow plugs",
-        "grijač": "glow plug",
-        "fabrički": "factory",
-        "preporuka": "recommended",
-        "godine": "years",
-        "godina": "years",
-        "1 god.": "1 yr",
-        "god.": "yr",
-        "ili": "or",
+        " KS)": " HP)",
     },
     "de": {
         "Uložak filtera (Cartridge)": "Filtereinsatz",
@@ -81,35 +57,11 @@ VALUE_REPLACEMENTS = {
         "Polen filter sa aktivnim ugljem": "Aktivkohle-Innenraumfilter",
         "alergen filter": "Allergenfilter",
         "Fabrički LED modul": "Werkseitiges LED-Modul",
-        "Osvjetljenje krivine u faru:": "Abbiegelicht im Scheinwerfer:",
         "10.000–15.000 km / 1 god.": "10.000–15.000 km / 1 Jahr",
         "15.000 km / 1 god. (LongLife fabrički 30.000 km)": "15.000 km / 1 Jahr (LongLife ab Werk 30.000 km)",
-        "LongLife fabrički": "LongLife ab Werk",
-        "Konverter obrtnog momenta": "Drehmomentwandler",
-        "brzinski automatik": "-Gang-Automatik",
-        "Plivajući": "Zweimassen",
-        "Manuelni": "Schaltgetriebe",
-        "manuelni": "Schaltgetriebe",
-        "Automatik": "Automatik",
-        "brzina": "Gänge",
-        "zamajac": "Schwungrad",
-        "zamjena": "Wechsel",
-        "ljubičasti": "violett",
-        "zeleni": "grün",
-        "crveni": "rot",
         "bez Start-Stop": "ohne Start-Stopp",
         "sa Start-Stop": "mit Start-Stopp",
-        "dnevno svjetlo": "Tagfahrlicht",
-        "žmigavac": "Blinker",
-        "grijači": "Glühkerzen",
-        "grijač": "Glühkerze",
-        "fabrički": "ab Werk",
-        "preporuka": "Empfehlung",
-        "godine": "Jahre",
-        "godina": "Jahre",
-        "1 god.": "1 Jahr",
-        "god.": "Jahr",
-        "ili": "oder",
+        " KS)": " PS)",
     },
     "fr": {
         "Uložak filtera (Cartridge)": "Cartouche filtrante",
@@ -121,35 +73,11 @@ VALUE_REPLACEMENTS = {
         "Polen filter sa aktivnim ugljem": "Filtre d'habitacle à charbon actif",
         "alergen filter": "filtre anti-allergènes",
         "Fabrički LED modul": "Module LED d'origine",
-        "Osvjetljenje krivine u faru:": "Éclairage d'intersection dans le phare :",
         "10.000–15.000 km / 1 god.": "10 000–15 000 km / 1 an",
         "15.000 km / 1 god. (LongLife fabrički 30.000 km)": "15 000 km / 1 an (LongLife d'origine 30 000 km)",
-        "LongLife fabrički": "LongLife d'origine",
-        "Konverter obrtnog momenta": "Convertisseur de couple",
-        "brzinski automatik": " vitesses automatique",
-        "Plivajući": "Volant bimasse",
-        "Manuelni": "Boîte manuelle",
-        "manuelni": "boîte manuelle",
-        "Automatik": "Boîte automatique",
-        "brzina": "vitesses",
-        "zamajac": "volant moteur",
-        "zamjena": "remplacement",
-        "ljubičasti": "violet",
-        "zeleni": "vert",
-        "crveni": "rouge",
         "bez Start-Stop": "sans Start-Stop",
         "sa Start-Stop": "avec Start-Stop",
-        "dnevno svjetlo": "feu de jour",
-        "žmigavac": "clignotant",
-        "grijači": "bougies de préchauffage",
-        "grijač": "bougie de préchauffage",
-        "fabrički": "d'origine",
-        "preporuka": "recommandation",
-        "godine": "ans",
-        "godina": "ans",
-        "1 god.": "1 an",
-        "god.": "an",
-        "ili": "ou",
+        " KS)": " ch)",
     },
     "es": {
         "Uložak filtera (Cartridge)": "Cartucho de filtro",
@@ -161,52 +89,41 @@ VALUE_REPLACEMENTS = {
         "Polen filter sa aktivnim ugljem": "Filtro de habitáculo de carbón activo",
         "alergen filter": "filtro antialérgenos",
         "Fabrički LED modul": "Módulo LED de fábrica",
-        "Osvjetljenje krivine u faru:": "Luz de giro en el faro:",
         "10.000–15.000 km / 1 god.": "10.000–15.000 km / 1 año",
         "15.000 km / 1 god. (LongLife fabrički 30.000 km)": "15.000 km / 1 año (LongLife de fábrica 30.000 km)",
-        "LongLife fabrički": "LongLife de fábrica",
-        "Konverter obrtnog momenta": "Convertidor de par",
-        "brzinski automatik": " velocidades automático",
-        "Plivajući": "Bimasa",
-        "Manuelni": "Manual",
-        "manuelni": "manual",
-        "Automatik": "Automático",
-        "brzina": "velocidades",
-        "zamajac": "volante motor",
-        "zamjena": "sustitución",
-        "ljubičasti": "violeta",
-        "zeleni": "verde",
-        "crveni": "rojo",
         "bez Start-Stop": "sin Start-Stop",
         "sa Start-Stop": "con Start-Stop",
-        "dnevno svjetlo": "luz diurna",
-        "žmigavac": "intermitente",
-        "grijači": "calentadores",
-        "grijač": "calentador",
-        "fabrički": "de fábrica",
-        "preporuka": "recomendación",
-        "godine": "años",
-        "godina": "años",
-        "1 god.": "1 año",
-        "god.": "año",
-        "ili": "o",
+        " KS)": " CV)",
     },
 }
 
 
-def localize_value(val, lang: str):
+def load_value_translations() -> dict:
+    path = DATA_DIR / "value_translations.json"
+    if path.exists():
+        return load_json(path)
+    return {}
+
+
+def localize_value(val, lang: str, translations: dict):
     if lang == "bs" or val is None:
         return val
     if isinstance(val, str):
+        entry = translations.get(val)
+        if isinstance(entry, dict):
+            tr = entry.get(lang)
+            if isinstance(tr, str) and tr.strip():
+                return tr.strip()
+
         repl = VALUE_REPLACEMENTS.get(lang, {})
         out = val
         for old, new in repl.items():
             out = out.replace(old, new)
         return out
     if isinstance(val, list):
-        return [localize_value(item, lang) for item in val]
+        return [localize_value(item, lang, translations) for item in val]
     if isinstance(val, dict):
-        return {k: localize_value(v, lang) for k, v in val.items()}
+        return {k: localize_value(v, lang, translations) for k, v in val.items()}
     return val
 
 
@@ -329,6 +246,8 @@ def build():
 
     popular_vehicles = build_popular_vehicles(catalog, POPULAR_LIMIT)
 
+    value_translations = load_value_translations()
+
     sitemap_urls = []
 
     for lang, t in locales.items():
@@ -356,7 +275,7 @@ def build():
         rel_comp = {l: f"/{l}/{locales[l]['compare_slug']}/" for l in all_langs}
 
         lang_full_vehicles = [
-            {**item, "specs": localize_value(item["specs"], lang)}
+            {**item, "specs": localize_value(item["specs"], lang, value_translations)}
             for item in full_vehicles
         ]
 
@@ -437,7 +356,7 @@ def build():
                     brand=v["brand"], model=v["model"], engine=e["name"]
                 )
 
-                localized_engine = {**e, "specs": localize_value(e["specs"], lang)}
+                localized_engine = {**e, "specs": localize_value(e["specs"], lang, value_translations)}
 
                 v_html = vehicle_tpl.render(
                     t=t,
