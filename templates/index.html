@@ -58,7 +58,7 @@
 
     grid.innerHTML = list.map(item => {
       const cleanPath = String(item.path || item.url || "")
-        .replace(/^\/(bs|en|de)\//, "")
+        .replace(/^\/(bs|en|de|fr|es)\//, "")
         .replace(/^\/+/, "");
       const href = cleanPath ? `${langPrefix}${cleanPath}` : (item.url || langPrefix);
       const codeBadge = item.code
