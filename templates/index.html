@@ -34,7 +34,7 @@
 <section>
   <h2>{{ t.popular_vehicles }}</h2>
   <div class="popular-grid">
-    {% for item in catalog[:12] %}
+    {% for item in popular_vehicles %}
     <a class="car-card" href="/{{ t.lang_code }}/{{ item.url }}">
       <div>
         <span class="badge">{{ item.years }}</span>

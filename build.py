@@ -5,12 +5,29 @@ from jinja2 import Environment, FileSystemLoader
 
 SITE_URL = "https://tvojadomena.com"  # Kasnije zamijeni svojom pravom domenom
 DEFAULT_LANG = "bs"
+POPULAR_LIMIT = 12
 
 ROOT = Path(__file__).parent
 DATA_DIR = ROOT / "data"
 TEMPLATES_DIR = ROOT / "templates"
 STATIC_DIR = ROOT / "static"
 DIST_DIR = ROOT / "dist"
+
+# Prioritetna lista popularnih vozila: (model_slug, dio_engine_slug_ili_None_za_prvi_motor)
+POPULAR_PICKS = [
+    ("golf-7", "2-0-tdi"),
+    ("golf-6", "2-0-tdi"),
+    ("golf-5", "1-9-tdi"),
+    ("passat-b8", "2-0-tdi"),
+    ("passat-b7", "2-0-tdi"),
+    ("passat-b6", "2-0-tdi"),
+    ("caddy-4", "2-0-tdi"),
+    ("amarok-1", "2-0-tdi"),
+    ("octavia-a7", "2-0-tdi"),
+    ("a4-b8", "2-0-tdi"),
+    ("serija-3-f30", "320d"),
+    ("c-w204", "220"),
+]
 
 
 def load_json(path: Path):
@@ -22,6 +39,54 @@ def write_html(path: Path, content: str):
     path.parent.mkdir(parents=True, exist_ok=True)
     with open(path, "w", encoding="utf-8") as f:
         f.write(content)
+
+
+def build_popular_vehicles(catalog: list[dict], limit: int = POPULAR_LIMIT) -> list[dict]:
+    popular = []
+    used_ids = set()
+
+    for model_slug, engine_hint in POPULAR_PICKS:
+        if len(popular) >= limit:
+            break
+
+        match = None
+        for item in catalog:
+            if item["id"] in used_ids or item["model_slug"] != model_slug:
+                continue
+            if not engine_hint or engine_hint in item["engine_slug"]:
+                match = item
+                break
+
+        # Ako traženi motor tog modela još nije u katalogu, uzmi prvi slobodan motor tog modela
+        if not match:
+            for item in catalog:
+                if item["id"] not in used_ids and item["model_slug"] == model_slug:
+                    match = item
+                    break
+
+        if match:
+            popular.append(match)
+            used_ids.add(match["id"])
+
+    # Dopuni preostala mjesta drugim modelima (po mogućnosti različitim model_slug)
+    seen_models = {p["model_slug"] for p in popular}
+    for item in catalog:
+        if len(popular) >= limit:
+            break
+        if item["id"] not in used_ids and item["model_slug"] not in seen_models:
+            popular.append(item)
+            used_ids.add(item["id"])
+            seen_models.add(item["model_slug"])
+
+    # Ako i dalje fali do limita, popuni bilo kojim preostalim stavkama
+    for item in catalog:
+        if len(popular) >= limit:
+            break
+        if item["id"] not in used_ids:
+            popular.append(item)
+            used_ids.add(item["id"])
+
+    return popular
 
 
 def build():
@@ -69,6 +134,7 @@ def build():
                 "year_from": y_from,
                 "year_to": y_to,
                 "engine": e["name"],
+                "engine_slug": e["slug"],
                 "codes": codes_str,
                 "url": f"{v['brand_slug']}/{v['model_slug']}/{e['slug']}/"
             })
@@ -80,6 +146,8 @@ def build():
                 "engine": e["name"],
                 "specs": e["specs"]
             })
+
+    popular_vehicles = build_popular_vehicles(catalog, POPULAR_LIMIT)
 
     sitemap_urls = []
 
@@ -96,6 +164,7 @@ def build():
             alt_urls=alt_home,
             rel_urls=rel_home,
             catalog=catalog,
+            popular_vehicles=popular_vehicles,
             catalog_json=json.dumps(catalog, ensure_ascii=False),
         )
         write_html(DIST_DIR / lang / "index.html", home_html)
