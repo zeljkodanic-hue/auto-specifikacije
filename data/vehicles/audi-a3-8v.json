@@ -1,0 +1,438 @@
+{
+  "brand": "Audi",
+  "brand_slug": "audi",
+  "model": "A3 (8V)",
+  "model_slug": "a3-8v",
+  "years": "2012–2020",
+  "engines": [
+    {
+      "name": "1.6 TDI Common-Rail (77–85 kW / 105–116 KS)",
+      "slug": "1-6-tdi",
+      "engine_codes": [
+        "CLHA (105 KS – EA288 2012–2014)",
+        "CRKB / CXXB / DBKA (110 KS – EA288 2013–2016)",
+        "DDYA / DGTE (116 KS – EA288 facelift 2017–2020)"
+      ],
+      "fuel": "diesel",
+      "specs": {
+        "oil": {
+          "viscosity": "5W-30 / 0W-30",
+          "oem_spec": "VW 507 00 (obavezno za DPF filter)",
+          "capacity_with_filter": "4.7 L",
+          "drain_plug_torque": "30 Nm (M14x1.5)",
+          "coolant_spec": "VW TL 774-J / L (G13 ljubičasti | G12evo rozi od 2020.)",
+          "coolant_capacity": "8.4 L",
+          "ac_gas": "R134a (500 g – 2012–2016) | R1234yf (460 g – 2017–2020)"
+        },
+        "filters": {
+          "oil_filter_type": "Uložak filtera (Cartridge)",
+          "air_filter_type": "Panelni filter (292 x 177 x 70 mm)",
+          "cabin_filter_type": "Polen filter sa aktivnim ugljem / alergen filter (254 x 235 x 32 mm)",
+          "fuel_filter_type": "Uložak filtera u kućištu"
+        },
+        "battery": {
+          "type_key": "agm_or_efb",
+          "capacity_ah": "70 Ah AGM (Start-Stop – obavezno kodiranje putem ODIS/VCDS/OBDeleven)",
+          "cca_en": "720–760 A",
+          "dimensions_mm": "278 x 175 x 190 mm",
+          "polarity_key": "right_plus"
+        },
+        "bulbs": {
+          "headlight_type_key": "xenon",
+          "low_beam": "Halogeni (2012–2016): H7 (55W) | Bi-Xenon Plus (2012–2016): D3S (35W) | Xenon Plus (25W facelift 2016–2020): D5S (25W) | Full LED / Matrix LED: integrisani LED modul",
+          "high_beam": "Halogeni: H7 (55W) | Bi-Xenon Plus: D3S / D5S | Full LED / Matrix LED: integrisani LED modul",
+          "fog_light": "H8 (35W) | Integrisano u glavnim LED farovima (Full LED)",
+          "front_turn": "PY21W (halogen) | PSY24W (Xenon) | Dinamički LED (Matrix LED facelift)",
+          "license_plate": "Fabrički LED modul"
+        },
+        "wheels": {
+          "bolt_pattern": "5x112",
+          "center_bore": "57.1 mm",
+          "lug_torque": "120 Nm (M14x1.5 – kuglasta glava šarafa R13)",
+          "rim_sizes": [
+            "6.5Jx16 ET46 (Attraction / Ambition / ultra)",
+            "7.5Jx17 ET51 (Sport / Design / S-line)",
+            "7.5Jx18 ET51 / 8Jx18 ET46 (S-line – 8J ET46 je za A3 Limousine!)"
+          ],
+          "tire_sizes": [
+            "205/55 R16",
+            "225/45 R17",
+            "225/40 R18"
+          ],
+          "tire_pressure_normal": "2.3 bar / 2.1 bar (ultra: 2.6 / 2.4 bar)",
+          "tire_pressure_loaded": "2.6 bar / 2.9 bar"
+        },
+        "ignition_drivetrain": {
+          "glow_or_spark": "4x grijač 4.4V (sa senzorom pritiska na 3. cilindru)",
+          "flywheel_type": "Plivajući zamajac DMF (manuelni 6 brzina MQ250 i automatik S tronic DSG7 DQ200)",
+          "transmission_oil": "Manuelni 6 brzina (MQ250): 2.1 L (VW G 052 512) | Automatik S tronic 7 brzina (suho dvostruko kvačilo DQ200): 1.7–1.9 L (mehanički dio) + 1.0 L (mehatronika)"
+        },
+        "service_intervals": {
+          "oil_change_km": "15.000 km / 1 god. (LongLife fabrički 30.000 km)",
+          "timing_drive_key": "timing_belt",
+          "timing_interval": "210.000 km fabrički (preporuka zamjene na 150.000–180.000 km ili 8–10 godina zajedno sa vodenom pumpom)",
+          "wiper_front": "650 mm / 450 mm (Bosch Aerotwin A863S)",
+          "wiper_rear": "330 mm (3 vrata i Sportback; Limousine i Cabriolet nemaju zadnji brisač)"
+        }
+      }
+    },
+    {
+      "name": "2.0 TDI Common-Rail & 2.0 TDI quattro (110 kW / 150 KS & 135 kW / 184 KS)",
+      "slug": "2-0-tdi",
+      "engine_codes": [
+        "CRBC / CRLB / CRUA / DCYA / DFGA (150 KS – EA288 i quattro)",
+        "CUNA / DGCA (184 KS – EA288 i quattro)"
+      ],
+      "fuel": "diesel",
+      "specs": {
+        "oil": {
+          "viscosity": "5W-30 / 0W-30",
+          "oem_spec": "VW 507 00 (obavezno za DPF filter)",
+          "capacity_with_filter": "4.7 L",
+          "drain_plug_torque": "30 Nm (M14x1.5)",
+          "coolant_spec": "VW TL 774-J / L (G13 ljubičasti | G12evo rozi od 2020.)",
+          "coolant_capacity": "8.8 L",
+          "ac_gas": "R134a (500 g – 2012–2016) | R1234yf (460 g – 2017–2020)"
+        },
+        "filters": {
+          "oil_filter_type": "Uložak filtera (Cartridge)",
+          "air_filter_type": "Panelni filter (292 x 177 x 70 mm)",
+          "cabin_filter_type": "Polen filter sa aktivnim ugljem / alergen filter (254 x 235 x 32 mm)",
+          "fuel_filter_type": "Uložak filtera u kućištu"
+        },
+        "battery": {
+          "type_key": "agm_or_efb",
+          "capacity_ah": "70–80 Ah AGM (Start-Stop – obavezno kodiranje putem ODIS/VCDS/OBDeleven)",
+          "cca_en": "760–800 A",
+          "dimensions_mm": "278 x 175 x 190 mm | 315 x 175 x 190 mm",
+          "polarity_key": "right_plus"
+        },
+        "bulbs": {
+          "headlight_type_key": "xenon",
+          "low_beam": "Bi-Xenon Plus (2012–2016): D3S (35W) | Xenon Plus (25W facelift 2016–2020): D5S (25W) | Full LED / Matrix LED: integrisani LED modul | Halogeni: H7 (55W)",
+          "high_beam": "Bi-Xenon Plus: D3S / D5S | Full LED / Matrix LED: integrisani LED modul | Halogeni: H7 (55W)",
+          "fog_light": "H8 (35W) | Integrisano u glavnim LED farovima (Full LED)",
+          "front_turn": "PY21W / PSY24W | Dinamički LED (Matrix LED facelift)",
+          "license_plate": "Fabrički LED modul"
+        },
+        "wheels": {
+          "bolt_pattern": "5x112",
+          "center_bore": "57.1 mm",
+          "lug_torque": "120 Nm (M14x1.5)",
+          "rim_sizes": [
+            "6.5Jx16 ET46 (samo 150 KS FWD – 312 mm diskovi)",
+            "7.5Jx17 ET51 (Sport / Design / S-line – minimum za 184 KS sa 340 mm diskovima!)",
+            "7.5Jx18 ET51 / 8Jx18 ET46 (S-line)",
+            "8Jx19 ET49 (Audi Sport)"
+          ],
+          "tire_sizes": [
+            "205/55 R16",
+            "225/45 R17",
+            "225/40 R18",
+            "235/35 R19"
+          ],
+          "tire_pressure_normal": "2.4 bar / 2.2 bar",
+          "tire_pressure_loaded": "2.7 bar / 3.0 bar"
+        },
+        "ignition_drivetrain": {
+          "glow_or_spark": "4x grijač 4.4V (sa senzorom pritiska na 3. cilindru)",
+          "flywheel_type": "Plivajući zamajac DMF (manuelni 6 brzina MQ350 i automatik S tronic DSG6 DQ250 / DSG7 DQ381)",
+          "transmission_oil": "Manuelni 6 brzina (MQ350): 2.3 L (VW G 052 171) | Automatik S tronic 6 brzina (DQ250): 5.2–5.5 L (VW G 052 182) | Automatik S tronic 7 brzina (mokro kvačilo DQ381 od 2017.): 6.0 L (VW G 055 529 – zamjena svakih 60.000 km) | Haldex Gen 5 quattro spojnica (2.0 TDI quattro): 0.7 L (VW G 060 175 – zamjena svakih 45.000 km)"
+        },
+        "service_intervals": {
+          "oil_change_km": "15.000 km / 1 god. (LongLife fabrički 30.000 km)",
+          "timing_drive_key": "timing_belt",
+          "timing_interval": "210.000 km fabrički (preporuka zamjene na 150.000–180.000 km ili 8–10 godina zajedno sa vodenom pumpom)",
+          "wiper_front": "650 mm / 450 mm (Bosch Aerotwin A863S)",
+          "wiper_rear": "330 mm (3 vrata i Sportback)"
+        }
+      }
+    },
+    {
+      "name": "1.0 TFSI 3-cilindra, 1.2 TFSI & 1.4 TFSI / 1.5 TFSI Turbo (77–110 kW / 105–150 KS)",
+      "slug": "1-0-1-4-1-5-tfsi",
+      "engine_codes": [
+        "CHZD / DKRF (1.0 TFSI 115/116 KS – 3 cilindra 2016–2020)",
+        "CJZA (1.2 TFSI 105 KS – EA211 kaiš 2013–2014)",
+        "CYVB (1.2 TFSI 110 KS – EA211 kaiš 2014–2016)",
+        "CMBA / CXSA / CZCA (1.4 TFSI 122/125 KS – EA211)",
+        "CPTA / CZEA (1.4 TFSI COD 140/150 KS – i g-tron CNG)",
+        "DADA / DPCA (1.5 TFSI COD 150 KS – EA211 evo 2017–2020)"
+      ],
+      "fuel": "petrol",
+      "specs": {
+        "oil": {
+          "viscosity": "5W-30 / 0W-30 (1.2 TFSI i 1.4 TFSI 2012–2018) | 0W-20 (1.5 TFSI DADA/DPCA i 1.0 TFSI DKRF sa GPF filterom od 2018.)",
+          "oem_spec": "VW 504 00 (1.2 TFSI, 1.4 TFSI i rani 1.0 TFSI CHZD) | VW 508 00 (0W-20 obavezno za 1.5 TFSI COD i motore sa GPF filterom)",
+          "capacity_with_filter": "4.0 L (1.0 TFSI, 1.2 TFSI & 1.4 TFSI) | 4.3 L (1.5 TFSI)",
+          "drain_plug_torque": "30 Nm (M14x1.5)",
+          "coolant_spec": "VW TL 774-J / L (G13 ljubičasti | G12evo rozi od 2020.)",
+          "coolant_capacity": "7.8 L",
+          "ac_gas": "R134a (500 g – 2012–2016) | R1234yf (460 g – 2017–2020)"
+        },
+        "filters": {
+          "oil_filter_type": "Navojni filter (Spin-on)",
+          "air_filter_type": "Panelni filter",
+          "cabin_filter_type": "Polen filter sa aktivnim ugljem / alergen filter (254 x 235 x 32 mm)",
+          "fuel_filter_type": "Integrisan u rezervoaru (doživotni)"
+        },
+        "battery": {
+          "type_key": "agm_or_efb",
+          "capacity_ah": "59–70 Ah EFB / AGM (Start-Stop – obavezno kodiranje putem ODIS/VCDS/OBDeleven)",
+          "cca_en": "540–680 A",
+          "dimensions_mm": "242 x 175 x 190 mm",
+          "polarity_key": "right_plus"
+        },
+        "bulbs": {
+          "headlight_type_key": "xenon",
+          "low_beam": "Halogeni: H7 (55W) | Bi-Xenon Plus: D3S (35W) | Xenon Plus (25W facelift): D5S (25W) | Full LED / Matrix LED: integrisani LED modul",
+          "high_beam": "Halogeni: H7 (55W) | Bi-Xenon Plus: D3S / D5S | Full LED / Matrix LED: integrisani LED modul",
+          "fog_light": "H8 (35W) | Integrisano u glavnim LED farovima (Full LED)",
+          "front_turn": "PY21W / PSY24W | Dinamički LED",
+          "license_plate": "Fabrički LED modul"
+        },
+        "wheels": {
+          "bolt_pattern": "5x112",
+          "center_bore": "57.1 mm",
+          "lug_torque": "120 Nm (M14x1.5)",
+          "rim_sizes": [
+            "6.5Jx16 ET46 (Attraction / Ambition)",
+            "7.5Jx17 ET51 (Sport / Design / S-line)",
+            "7.5Jx18 ET51 / 8Jx18 ET46 (S-line)",
+            "8Jx19 ET49 (Audi Sport)"
+          ],
+          "tire_sizes": [
+            "205/55 R16",
+            "225/45 R17",
+            "225/40 R18",
+            "235/35 R19"
+          ],
+          "tire_pressure_normal": "2.3 bar / 2.1 bar",
+          "tire_pressure_loaded": "2.6 bar / 2.9 bar"
+        },
+        "ignition_drivetrain": {
+          "glow_or_spark": "3x / 4x iridijumska svjećica NGK PZKER7A8EGS / ILKER7A8EGS (zamjena na 60.000 km; na 1.4 TFSI g-tron CNG na 30.000–45.000 km)",
+          "flywheel_type": "Plivajući zamajac DMF (manuelni 6 brzina MQ200 / MQ250 i automatik S tronic DSG7 DQ200)",
+          "transmission_oil": "Manuelni 6 brzina (MQ200 / MQ250): 2.1 L (VW G 052 512) | Automatik S tronic 7 brzina (suho dvostruko kvačilo DQ200): 1.7–1.9 L (mehanički dio) + 1.0 L (mehatronika)"
+        },
+        "service_intervals": {
+          "oil_change_km": "10.000–15.000 km / 1 god.",
+          "timing_drive_key": "timing_belt",
+          "timing_interval": "210.000 km fabrički (svi 1.0, 1.2, 1.4 i 1.5 TFSI u A3 8V pripadaju EA211/evo seriji sa suhim zupčastim kaišem; preporuka zamjene na 150.000–180.000 km ili 10 godina)",
+          "wiper_front": "650 mm / 450 mm (Bosch Aerotwin A863S)",
+          "wiper_rear": "330 mm (3 vrata i Sportback)"
+        }
+      }
+    },
+    {
+      "name": "1.4 TFSI e-tron Plug-in Hybrid (150 kW / 204 KS – 2014–2020)",
+      "slug": "1-4-tfsi-e-tron",
+      "engine_codes": [
+        "CUKB (204 KS – 8.8 kWh baterija, Sportback)"
+      ],
+      "fuel": "petrol",
+      "specs": {
+        "oil": {
+          "viscosity": "5W-30 / 0W-30 (VW 504 00 – rani modeli) | 0W-20 (VW 508 00 – noviji)",
+          "oem_spec": "VW 504 00 / VW 508 00 (obavezna godišnja zamjena ulja zbog česte vožnje na struju i kondenzacije u karteru)",
+          "capacity_with_filter": "4.0 L",
+          "drain_plug_torque": "30 Nm (M14x1.5)",
+          "coolant_spec": "VW TL 774-J / L (G13 ljubičasti – poseban rashladni krug za visokonaponsku bateriju 8.8 kWh)",
+          "coolant_capacity": "10.2 L",
+          "ac_gas": "R134a (540 g – 2014–2016) | R1234yf (500 g – 2017–2020 – električni kompresor klime sa POE uljem)"
+        },
+        "filters": {
+          "oil_filter_type": "Navojni filter (Spin-on)",
+          "air_filter_type": "Panelni filter",
+          "cabin_filter_type": "Polen filter sa aktivnim ugljem / alergen filter (254 x 235 x 32 mm)",
+          "fuel_filter_type": "Integrisan u rezervoaru pod pritiskom (zatvoreni PHEV sistem)"
+        },
+        "battery": {
+          "type_key": "agm_or_efb",
+          "capacity_ah": "60–70 Ah AGM (12V pomoćni akumulator u prtljažniku – obavezno kodiranje)",
+          "cca_en": "640–720 A",
+          "dimensions_mm": "242 x 175 x 190 mm | 278 x 175 x 190 mm",
+          "polarity_key": "right_plus"
+        },
+        "bulbs": {
+          "headlight_type_key": "led",
+          "low_beam": "Full LED / Bi-Xenon Plus: integrisani LED modul / D3S (35W)",
+          "high_beam": "Full LED / Bi-Xenon Plus: integrisani LED modul / D3S",
+          "fog_light": "Integrisano u glavnim LED farovima",
+          "front_turn": "PSY24W / Dinamički LED",
+          "license_plate": "Fabrički LED modul"
+        },
+        "wheels": {
+          "bolt_pattern": "5x112",
+          "center_bore": "57.1 mm",
+          "lug_torque": "120 Nm (M14x1.5)",
+          "rim_sizes": [
+            "6.5Jx16 ET46 (e-tron Aero)",
+            "7.5Jx17 ET51",
+            "7.5Jx18 ET51"
+          ],
+          "tire_sizes": [
+            "205/55 R16",
+            "225/45 R17",
+            "225/40 R18"
+          ],
+          "tire_pressure_normal": "2.5 bar / 2.4 bar",
+          "tire_pressure_loaded": "2.7 bar / 3.0 bar"
+        },
+        "ignition_drivetrain": {
+          "glow_or_spark": "4x iridijumska svjećica NGK PZKER7A8EGS (zamjena na 60.000 km)",
+          "flywheel_type": "Plivajući zamajac DMF + integrisani elektromotor (automatik S tronic DSG6 DQ400E)",
+          "transmission_oil": "Automatik S tronic 6 brzina za hibride (mokro kvačilo DQ400E): 6.5 L (VW G 052 182 – stroga zamjena svakih 60.000 km!)"
+        },
+        "service_intervals": {
+          "oil_change_km": "10.000–15.000 km / 1 god. (obavezna zamjena jednom godišnje zbog kratkih relacija benzinskog motora)",
+          "timing_drive_key": "timing_belt",
+          "timing_interval": "210.000 km fabrički (suhi zupčasti kaiš; preporuka zamjene na 150.000–180.000 km ili 10 godina)",
+          "wiper_front": "650 mm / 450 mm (Bosch Aerotwin A863S)",
+          "wiper_rear": "330 mm (Sportback)"
+        }
+      }
+    },
+    {
+      "name": "1.8 TFSI, 2.0 TFSI & S3 quattro (132–228 kW / 180–310 KS)",
+      "slug": "1-8-2-0-tfsi-s3",
+      "engine_codes": [
+        "CJSA / CJSB (1.8 TFSI 180 KS – i quattro 2012–2016)",
+        "CZPB / DKZA (2.0 TFSI 190 KS – i quattro facelift 2016–2020)",
+        "CJXC (S3 300 KS quattro – 2013–2016)",
+        "DJHA / DNUE (S3 310 / 300 KS quattro – facelift 2016–2020)"
+      ],
+      "fuel": "petrol",
+      "specs": {
+        "oil": {
+          "viscosity": "0W-20 (noviji Euro 6d sa GPF-om: DKZA/DNUE) | 0W-30 / 5W-30 / 5W-40 (2012–2018 bez GPF-a: CJSA/CJSB/CZPB/CJXC/DJHA)",
+          "oem_spec": "VW 508 00 (0W-20 za motore od 2018+ sa GPF-om) | VW 504 00 / VW 502 00",
+          "capacity_with_filter": "5.2 L (1.8 TFSI) | 5.7 L (2.0 TFSI & S3)",
+          "drain_plug_torque": "30 Nm (plastični karter – novi plastični čep na svakoj zamjeni!)",
+          "coolant_spec": "VW TL 774-J / L (G13 ljubičasti | G12evo rozi od 2020.)",
+          "coolant_capacity": "9.2 L",
+          "ac_gas": "R134a (500 g – 2012–2016) | R1234yf (460 g – 2017–2020)"
+        },
+        "filters": {
+          "oil_filter_type": "Uložak filtera (Cartridge)",
+          "air_filter_type": "Panelni filter (sportski na S3)",
+          "cabin_filter_type": "Polen filter sa aktivnim ugljem / alergen filter (254 x 235 x 32 mm)",
+          "fuel_filter_type": "Integrisan u rezervoaru"
+        },
+        "battery": {
+          "type_key": "agm_or_efb",
+          "capacity_ah": "70–75 Ah AGM (Start-Stop – obavezno kodiranje putem ODIS/VCDS/OBDeleven)",
+          "cca_en": "720–760 A",
+          "dimensions_mm": "278 x 175 x 190 mm",
+          "polarity_key": "right_plus"
+        },
+        "bulbs": {
+          "headlight_type_key": "xenon",
+          "low_beam": "Bi-Xenon Plus (standard na S3 2013–2016): D3S (35W) | Full LED / Matrix LED (standard na S3 facelift): integrisani LED modul",
+          "high_beam": "Bi-Xenon Plus: D3S | Full LED / Matrix LED: integrisani LED modul",
+          "fog_light": "H8 (35W – A3) | S3 nema prednje maglenke (hladnjaci u braniku)",
+          "front_turn": "PSY24W | Dinamički LED",
+          "license_plate": "Fabrički LED modul"
+        },
+        "wheels": {
+          "bolt_pattern": "5x112",
+          "center_bore": "57.1 mm",
+          "lug_torque": "120 Nm (M14x1.5)",
+          "rim_sizes": [
+            "7.5Jx17 ET51 (apsolutni minimum za S3 300/310 KS – 340 mm prednji diskovi! | 16\" samo na 1.8 TFSI 312 mm)",
+            "7.5Jx18 ET51 / 8Jx18 ET46 (serijske na S3 / S-line)",
+            "8Jx19 ET49 (Audi Sport)"
+          ],
+          "tire_sizes": [
+            "225/45 R17",
+            "225/40 R18",
+            "235/35 R19"
+          ],
+          "tire_pressure_normal": "2.4 bar / 2.2 bar (S3: 2.6 / 2.4 bar)",
+          "tire_pressure_loaded": "2.7 bar / 3.0 bar"
+        },
+        "ignition_drivetrain": {
+          "glow_or_spark": "4x iridijumska svjećica NGK PLFER7A8EG (1.8/2.0 TFSI – 40.000–60.000 km; S3 – 30.000–45.000 km)",
+          "flywheel_type": "Plivajući zamajac DMF (manuelni 6 brzina MQ350 i automatik S tronic DSG6 DQ250 / DSG7 DQ381; DSG7 DQ200 kod 1.8 TFSI FWD)",
+          "transmission_oil": "Manuelni 6 brzina (MQ350): 2.3 L (VW G 052 171) | Automatik S tronic 6 brzina (DQ250): 5.2–5.5 L (VW G 052 182) | Automatik S tronic 7 brzina (mokro kvačilo DQ381): 6.0 L (VW G 055 529 – zamjena svakih 60.000 km) | Haldex Gen 5 quattro spojnica (quattro / S3): 0.7 L (VW G 060 175 – zamjena svakih 45.000 km)"
+        },
+        "service_intervals": {
+          "oil_change_km": "8.000–10.000 km / 1 god.",
+          "timing_drive_key": "timing_chain",
+          "timing_interval": "Razvodni lanac (EA888 Gen 3)",
+          "wiper_front": "650 mm / 450 mm (Bosch Aerotwin A863S)",
+          "wiper_rear": "330 mm (3 vrata i Sportback)"
+        }
+      }
+    },
+    {
+      "name": "RS3 2.5 TFSI 5-cilindara quattro (270 kW / 367 KS & 294 kW / 400 KS)",
+      "slug": "rs3-2-5-tfsi",
+      "engine_codes": [
+        "CZGB (367 KS – blok od livenog gvožđa 2015–2016)",
+        "DAZA (400 KS – aluminijski blok bez GPF-a 2017–2018)",
+        "DNWA (400 KS – aluminijski blok sa GPF-om 2019–2020)"
+      ],
+      "fuel": "petrol",
+      "specs": {
+        "oil": {
+          "viscosity": "0W-30 / 5W-30 / 5W-40 (VW 504 00 / VW 502 00; za DNWA sa GPF filterom koristiti VW 504 00 0W-30 / 5W-30)",
+          "oem_spec": "VW 504 00 (obavezno za DNWA sa GPF-om) | VW 502 00 (CZGB / DAZA na fiksnom intervalu 7.500–10.000 km)",
+          "capacity_with_filter": "7.1 L (DAZA / DNWA aluminijski blok) | 6.5 L (CZGB)",
+          "drain_plug_torque": "30 Nm (M14x1.5)",
+          "coolant_spec": "VW TL 774-J / L (G13 ljubičasti | G12evo rozi)",
+          "coolant_capacity": "10.5 L",
+          "ac_gas": "R134a (500 g – 2015–2016) | R1234yf (460 g – 2017–2020)"
+        },
+        "filters": {
+          "oil_filter_type": "Uložak filtera (Cartridge)",
+          "air_filter_type": "Sportski panelni filter visokog protoka",
+          "cabin_filter_type": "Polen filter sa aktivnim ugljem / alergen filter (254 x 235 x 32 mm)",
+          "fuel_filter_type": "Integrisan u rezervoaru"
+        },
+        "battery": {
+          "type_key": "agm_or_efb",
+          "capacity_ah": "75–80 Ah AGM (smješten u prtljažniku – obavezno kodiranje putem ODIS/VCDS/OBDeleven)",
+          "cca_en": "760–800 A",
+          "dimensions_mm": "315 x 175 x 190 mm",
+          "polarity_key": "right_plus"
+        },
+        "bulbs": {
+          "headlight_type_key": "led",
+          "low_beam": "Full LED / Full LED Matrix: integrisani LED modul",
+          "high_beam": "Full LED / Full LED Matrix: integrisani LED modul",
+          "fog_light": "RS3 nema prednje maglenke (usisnici za hlađenje kočnica i hladnjaka ulja)",
+          "front_turn": "Dinamički LED",
+          "license_plate": "Fabrički LED modul"
+        },
+        "wheels": {
+          "bolt_pattern": "5x112",
+          "center_bore": "57.1 mm",
+          "lug_torque": "120 Nm (M14x1.5)",
+          "rim_sizes": [
+            "8Jx19 ET49 (standardne felge na sva 4 točka)",
+            "8.5Jx19 ET53 naprijed / 8Jx19 ET49 nazad (opcija širih prednjih guma kod RS3)"
+          ],
+          "tire_sizes": [
+            "235/35 R19 (sva 4 točka)",
+            "255/30 R19 naprijed / 235/35 R19 nazad (opcija širih prednjih guma)"
+          ],
+          "tire_pressure_normal": "2.8 bar / 2.5 bar",
+          "tire_pressure_loaded": "3.0 bar / 2.8 bar"
+        },
+        "ignition_drivetrain": {
+          "glow_or_spark": "5x iridijumska svjećica NGK SILFER8C7ES (zamjena na 30.000 km)",
+          "flywheel_type": "Plivajući zamajac DMF (ojačani automatik S tronic DSG 7 brzina DQ500 + stalni quattro pogon)",
+          "transmission_oil": "Automatik S tronic 7 brzina (mokro kvačilo DQ500): 6.0 L (VW G 052 182 – zamjena svakih 60.000 km) | Haldex Gen 5 quattro spojnica + ugaoni prenos + zadnji diferencijal: 0.7 L Haldex (VW G 060 175 – svakih 30.000–45.000 km) + ~1.0 L diferencijal"
+        },
+        "service_intervals": {
+          "oil_change_km": "7.500–10.000 km / 1 god.",
+          "timing_drive_key": "timing_chain",
+          "timing_interval": "Razvodni lanac (2.5 TFSI 5-cilindara)",
+          "wiper_front": "650 mm / 450 mm (Bosch Aerotwin A863S)",
+          "wiper_rear": "330 mm (Sportback; Limousine nema zadnji brisač)"
+        }
+      }
+    }
+  ]
+}
