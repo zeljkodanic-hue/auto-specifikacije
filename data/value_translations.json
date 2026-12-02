@@ -204,10 +204,10 @@
     "es": ""
   },
   "VW 507 00 (obavezno za DPF filter)": {
-    "en": "",
-    "de": "",
-    "fr": "",
-    "es": ""
+    "en": "VW 507 00 (mandatory for DPF filter)",
+    "de": "VW 507 00 (zwingend erforderlich für DPF)",
+    "fr": "VW 507 00 (obligatoire pour filtre FAP)",
+    "es": "VW 507 00 (obligatorio para filtro DPF)"
   },
   "280 mm": {
     "en": "",
