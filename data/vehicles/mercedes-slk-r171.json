@@ -1,0 +1,214 @@
+{
+  "brand": "Mercedes-Benz",
+  "brand_slug": "mercedes-benz",
+  "model": "SLK-Klasa (R171) & SLK 55 AMG",
+  "model_slug": "slk-r171",
+  "years": "2004–2011",
+  "engines": [
+    {
+      "name": "SLK 200 Kompressor 1.8 4-cilindra (120–135 kW / 163–184 KS)",
+      "slug": "petrol-slk-r171-m271",
+      "engine_codes": [
+        "M271.944 (SLK 200 Kompressor 163 KS – 1.8 4-cilindra sa mehaničkim kompresorom, pre-LCI 2004–2008)",
+        "M271.954 (SLK 200 Kompressor 184 KS – 1.8 4-cilindra sa mehaničkim kompresorom, LCI 2008–2011)"
+      ],
+      "fuel": "petrol",
+      "specs": {
+        "oil": {
+          "viscosity": "5W-40 / 0W-40 / 5W-30 (preporuka 5W-40 puna sintetika MB 229.5 na intervalu 8.000–10.000 km)",
+          "oem_spec": "MB 229.5 (najbolji izbor za M271 motore sa kompresorom)",
+          "capacity_with_filter": "5.5 L (M271 1.8 Kompressor)",
+          "drain_plug_torque": "25–30 Nm (M14x1.5 – preporuka zamjene bakarne podloške)",
+          "coolant_spec": "MB 325.0 / Glysantin G48 (plavo-zeleni koncentrat)",
+          "coolant_capacity": "7.5 L",
+          "ac_gas": "R134a (670 ± 20 g)"
+        },
+        "filters": {
+          "oil_filter_type": "Uložak filtera (Cartridge)",
+          "air_filter_type": "Panelni filter",
+          "cabin_filter_type": "Polen filter sa aktivnim ugljem (ispod suvozačeve kasete u kabini)",
+          "fuel_filter_type": "Linijski metalni filter sa integrisanim regulatorom pritiska (ispod podnice kod zadnjeg lijevog točka)"
+        },
+        "battery": {
+          "type_key": "agm_or_efb",
+          "capacity_ah": "70–74 Ah standardni / AGM akumulator (smješten u motornom prostoru naprijed desno kod požarnog zida)",
+          "cca_en": "680–760 A",
+          "dimensions_mm": "278 x 175 x 190 mm",
+          "polarity_key": "right_plus"
+        },
+        "bulbs": {
+          "headlight_type_key": "halogen",
+          "low_beam": "Halogeni: H7 (55W) | Bi-Xenon / ILS (opcija): D2S (35W – pre-LCI) / D1S (35W – LCI 2008–2011)",
+          "high_beam": "Halogeni: H7 (55W) | Bi-Xenon / ILS: D2S/D1S + H7 (55W)",
+          "fog_light": "H11 (55W – pre-LCI) | H7 (55W – LCI / AMG paket)",
+          "front_turn": "PY21W (narandžasta sijalica)",
+          "license_plate": "C5W (36 mm – 2 komada)"
+        },
+        "wheels": {
+          "bolt_pattern": "5x112",
+          "center_bore": "66.6 mm (standardni Mercedes centralni otvor 66.6 mm)",
+          "lug_torque": "110 Nm (M12x1.5 – sferni/kuglasti šarafi R12; R171 dijeli podvozje sa W203 i koristi M12x1.5 šarafe na 110 Nm!)",
+          "rim_sizes": [
+            "7Jx16 ET34 naprijed / 8Jx16 ET30 nazad (serijske 16\" na SLK 200 Kompressor – 288 mm prednji diskovi)",
+            "7.5Jx17 ET36 naprijed / 8.5Jx17 ET30 nazad (17\" staggered set)",
+            "7.5Jx18 ET37 naprijed / 8.5Jx18 ET30 nazad (AMG Line 18\" – staggered set)"
+          ],
+          "tire_sizes": [
+            "205/55 R16 naprijed + 225/50 R16 nazad (ili 205/55 R16 square za zimu)",
+            "225/45 R17 naprijed + 245/40 R17 nazad",
+            "225/40 R18 naprijed + 245/35 R18 nazad"
+          ],
+          "tire_pressure_normal": "2.1 bar / 2.3 bar",
+          "tire_pressure_loaded": "2.3 bar / 2.6 bar"
+        },
+        "ignition_drivetrain": {
+          "glow_or_spark": "4x iridijumska svjećica NGK IFR6D10 (zamjena na 40.000 km)",
+          "flywheel_type": "Plivajući zamajac DMF (manuelni 6 brzina 716.6); konverter obrtnog momenta (automatik 5 brzina 5G-TRONIC 722.6)",
+          "transmission_oil": "Manuelni 6 brzina (716.6): ~1.5 L (MB 235.10 / 75W-80 GL-4) | Automatik 5 brzina 5G-TRONIC (722.6): ~8.0 L (MB 236.14 – zamjena svakih 60.000 km sa filterom i konektorom) | Zadnji diferencijal: ~1.1 L (MB 235.7 / 75W-85 GL-5)"
+        },
+        "service_intervals": {
+          "oil_change_km": "8.000–10.000 km / 1 god. (poznate slabe tačke M271: jednoredni razvodni lanac i lančanici bregastih oko 100.000–120.000 km, magneti bregastih — ugraditi adapter kablove protiv prodora ulja u motornu instalaciju, i crijeva oduška uljnih para ispod kompresora)",
+          "timing_drive_key": "timing_chain",
+          "timing_interval": "Jednoredni razvodni lanac (M271 1.8 Kompressor)",
+          "wiper_front": "550 mm / 550 mm (Bosch Aerotwin A931S – oba brisača iste dužine 550 mm)",
+          "wiper_rear": "Nema zadnji brisač"
+        }
+      }
+    },
+    {
+      "name": "SLK 280, SLK 300 & SLK 350 3.0 / 3.5 V6 (170–224 kW / 231–305 KS)",
+      "slug": "petrol-slk-r171-v6",
+      "engine_codes": [
+        "M272.942 (SLK 280 231 KS 2005–2009 & SLK 300 231 KS 2009–2011 – 3.0 V6)",
+        "M272.963 / M272.969 (SLK 350 272 KS pre-LCI 2004–2008 & SLK 350 Sportmotor 305 KS LCI 2008–2011 – 3.5 V6)"
+      ],
+      "fuel": "petrol",
+      "specs": {
+        "oil": {
+          "viscosity": "0W-40 / 5W-40 / 5W-30 (preporuka 0W-40 / 5W-40 puna sintetika MB 229.5 na intervalu 8.000–10.000 km)",
+          "oem_spec": "MB 229.5 (najbolji izbor za M272 V6 motore)",
+          "capacity_with_filter": "8.0 L (M272 3.0 & 3.5 V6)",
+          "drain_plug_torque": "25–30 Nm (M14x1.5)",
+          "coolant_spec": "MB 325.0 / Glysantin G48 (plavo-zeleni)",
+          "coolant_capacity": "9.5 L",
+          "ac_gas": "R134a (670 ± 20 g)"
+        },
+        "filters": {
+          "oil_filter_type": "Uložak filtera (Cartridge)",
+          "air_filter_type": "Dvostruki panelni filter (2 komada – lijeva i desna strana usisne kutije)",
+          "cabin_filter_type": "Polen filter sa aktivnim ugljem (ispod suvozačeve kasete)",
+          "fuel_filter_type": "Linijski metalni filter (rani modeli) | Integrisan u rezervoaru (kasniji modeli)"
+        },
+        "battery": {
+          "type_key": "agm_or_efb",
+          "capacity_ah": "74–80 Ah standardni / AGM akumulator (u motornom prostoru naprijed desno)",
+          "cca_en": "750–800 A",
+          "dimensions_mm": "278 x 175 x 190 mm | 315 x 175 x 190 mm",
+          "polarity_key": "right_plus"
+        },
+        "bulbs": {
+          "headlight_type_key": "halogen",
+          "low_beam": "Halogeni: H7 (55W) | Bi-Xenon / ILS: D2S (pre-LCI) / D1S (LCI)",
+          "high_beam": "Halogeni: H7 (55W) | Bi-Xenon / ILS: D2S/D1S + H7 (55W)",
+          "fog_light": "H11 (pre-LCI) | H7 (LCI / AMG paket)",
+          "front_turn": "PY21W",
+          "license_plate": "C5W (36 mm)"
+        },
+        "wheels": {
+          "bolt_pattern": "5x112",
+          "center_bore": "66.6 mm",
+          "lug_torque": "110 Nm (M12x1.5 – sferni/kuglasti šarafi R12)",
+          "rim_sizes": [
+            "7.5Jx17 ET36 naprijed / 8.5Jx17 ET30 nazad (serijske 17\" na V6 modelima – minimum 17\" zbog 330/345 mm prednjih kočionih diskova!)",
+            "7.5Jx18 ET37 naprijed / 8.5Jx18 ET30 nazad (AMG Line 18\")"
+          ],
+          "tire_sizes": [
+            "225/45 R17 naprijed + 245/40 R17 nazad",
+            "225/40 R18 naprijed + 245/35 R18 nazad"
+          ],
+          "tire_pressure_normal": "2.2 bar / 2.4 bar",
+          "tire_pressure_loaded": "2.4 bar / 2.7 bar"
+        },
+        "ignition_drivetrain": {
+          "glow_or_spark": "6x iridijumska svjećica NGK PLKR7A (M272 V6 – zamjena na 50.000 km)",
+          "flywheel_type": "Plivajući zamajac DMF (manuelni 6 brzina 716.6); konverter obrtnog momenta (automatik 7 brzina 7G-TRONIC 722.9)",
+          "transmission_oil": "Manuelni 6 brzina (716.6): ~1.5 L (MB 235.10 / 75W-80 GL-4) | Automatik 7 brzina 7G-TRONIC (722.9): ~9.0 L (MB 236.14 / MB 236.15 – zamjena svakih 60.000 km sa filterom) | Zadnji diferencijal: ~1.1 L (MB 235.7 / 75W-85 GL-5)"
+        },
+        "service_intervals": {
+          "oil_change_km": "8.000–10.000 km / 1 god. (na ranim M272 V6 2004–2007 provjeriti zupčanik balansne osovine i poluge klapni usisne grane)",
+          "timing_drive_key": "timing_chain",
+          "timing_interval": "Dvostruki razvodni lanac (M272 V6)",
+          "wiper_front": "550 mm / 550 mm (Bosch Aerotwin A931S)",
+          "wiper_rear": "Nema zadnji brisač"
+        }
+      }
+    },
+    {
+      "name": "Mercedes-Benz SLK 55 AMG (R171) 5.4 V8 (265–294 kW / 360–400 KS)",
+      "slug": "petrol-amg-slk55-r171-m113",
+      "engine_codes": [
+        "M113.989 (SLK 55 AMG 360 KS & SLK 55 AMG Black Series 400 KS – ručno sklapani 5.4 V8 atmosferac, zadnji pogon, 2004–2010)"
+      ],
+      "fuel": "petrol",
+      "specs": {
+        "oil": {
+          "viscosity": "0W-40 / 5W-40 (ISKLJUČIVO puna sintetika MB 229.5 0W-40 / 5W-40 – fabrički Mobil 1 New Life / FS 0W-40)",
+          "oem_spec": "MB 229.5 (0W-40 / 5W-40 – obavezno u M113 AMG V8 motoru)",
+          "capacity_with_filter": "8.5 L (M113.989 5.4 V8)",
+          "drain_plug_torque": "25–30 Nm (M14x1.5)",
+          "coolant_spec": "MB 325.0 / Glysantin G48 (plavo-zeleni)",
+          "coolant_capacity": "10.5 L",
+          "ac_gas": "R134a (670 ± 20 g)"
+        },
+        "filters": {
+          "oil_filter_type": "Uložak filtera (Cartridge)",
+          "air_filter_type": "Dvostruki sportski panelni filter (2 komada – lijeva i desna kutija)",
+          "cabin_filter_type": "Polen filter sa aktivnim ugljem (ispod suvozačeve kasete)",
+          "fuel_filter_type": "Integrisan u rezervoaru"
+        },
+        "battery": {
+          "type_key": "agm_or_efb",
+          "capacity_ah": "74–80 Ah AGM (u motornom prostoru naprijed desno)",
+          "cca_en": "760–800 A",
+          "dimensions_mm": "278 x 175 x 190 mm | 315 x 175 x 190 mm",
+          "polarity_key": "right_plus"
+        },
+        "bulbs": {
+          "headlight_type_key": "xenon",
+          "low_beam": "Bi-Xenon / ILS (standard na SLK 55 AMG): D2S (pre-LCI) / D1S (LCI)",
+          "high_beam": "Bi-Xenon / ILS: D2S/D1S + H7 (55W)",
+          "fog_light": "H7 (55W)",
+          "front_turn": "PY21W",
+          "license_plate": "C5W (36 mm)"
+        },
+        "wheels": {
+          "bolt_pattern": "5x112",
+          "center_bore": "66.6 mm",
+          "lug_torque": "110 Nm (M12x1.5 – sferni/kuglasti šarafi R12)",
+          "rim_sizes": [
+            "7.5Jx18 ET37 naprijed / 8.5Jx18 ET30 nazad (serijske 18\" AMG felge – apsolutni minimum za 345/360 mm kompozitne prednje diskove i 6-klipne fiksne AMG čeljusti!)",
+            "8.5Jx19 ET25 naprijed / 9.5Jx19 ET20 nazad (kovane 19\" felge na SLK 55 AMG Black Series)"
+          ],
+          "tire_sizes": [
+            "225/40 R18 naprijed + 245/35 R18 nazad",
+            "235/35 R19 naprijed + 265/30 R19 nazad (Black Series)"
+          ],
+          "tire_pressure_normal": "2.4 bar / 2.5 bar",
+          "tire_pressure_loaded": "2.6 bar / 2.8 bar"
+        },
+        "ignition_drivetrain": {
+          "glow_or_spark": "16x platinasta svjećica NGK PFR5R-11 (M113 5.4 V8 – 16 svjećica, 2 po cilindru!)",
+          "flywheel_type": "Konverter obrtnog momenta (automatik 7 brzina AMG SPEEDSHIFT 7G-TRONIC 722.9 + opcioni AMG mehanički LSD šper diferencijal na Performance Package / Black Series)",
+          "transmission_oil": "Automatik 7 brzina AMG SPEEDSHIFT (722.9): ~9.0 L (MB 236.14 / MB 236.15 – preporuka zamjene svakih 45.000–50.000 km sa filterom) | Zadnji diferencijal: ~1.1 L (MB 235.7 75W-85 GL-5 za otvoreni | Castrol Syntrax Limited Slip 75W-140 / MB 235.61 za AMG LSD šper diferencijal)"
+        },
+        "service_intervals": {
+          "oil_change_km": "6.000–8.000 km / 1 god. (M113 5.4 V8 je izuzetno izdržljiv motor — redovno kontrolisati dihtunge poklopaca ventila, hladnjak ulja i nosače motora)",
+          "timing_drive_key": "timing_chain",
+          "timing_interval": "Dvostruki razvodni lanac (M113.989 5.4 V8)",
+          "wiper_front": "550 mm / 550 mm (Bosch Aerotwin A931S)",
+          "wiper_rear": "Nema zadnji brisač"
+        }
+      }
+    }
+  ]
+}

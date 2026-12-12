@@ -1,0 +1,220 @@
+{
+  "brand": "Mercedes-Benz",
+  "brand_slug": "mercedes-benz",
+  "model": "B-Klasa (W246 / W242)",
+  "model_slug": "b-class-w246",
+  "years": "2011–2018",
+  "engines": [
+    {
+      "name": "B 160 CDI, B 180 CDI & B 180 d 1.5 Common-Rail (66–80 kW / 90–109 KS)",
+      "slug": "diesel-b-class-w246-15-om607",
+      "engine_codes": [
+        "OM607.951 (B 160 CDI / B 160 d 90 KS & B 180 CDI / B 180 d 109 KS – 1.5 4-cilindra K9K sa zupčastim remenom, 2013–2018)"
+      ],
+      "fuel": "diesel",
+      "specs": {
+        "oil": {
+          "viscosity": "5W-30 / 0W-30 / 5W-40",
+          "oem_spec": "MB 229.51 / MB 229.52 (obavezno low-SAPS ulje za DPF filter čestica; za OM607 odgovara i RN0720 / ACEA C4 ili MB 229.51)",
+          "capacity_with_filter": "4.5 L (OM607.951 1.5 CDI)",
+          "drain_plug_torque": "20–25 Nm (M16x1.5 – četvrtasti ključ 8 mm na OM607)",
+          "coolant_spec": "MB 325.0 / Glysantin G48 (plavo-zeleni) ili MB 325.6 / G40 (ljubičasto-rozi od 2014+)",
+          "coolant_capacity": "6.5 L",
+          "ac_gas": "R134a (550 ± 15 g – do 2016.) | R1234yf (520 ± 15 g – LCI 2016–2018)"
+        },
+        "filters": {
+          "oil_filter_type": "Navojni metalni filter (Spin-on – Purflux LS932 / Mann W79)",
+          "air_filter_type": "Panelni filter (u lijevom kućištu)",
+          "cabin_filter_type": "Polen filter sa aktivnim ugljem (ispod suvozačeve kasete – 255 x 220 x 35 mm)",
+          "fuel_filter_type": "Kompletni plastični kanister sa senzorom vode (u motornom prostoru naprijed desno – obavezna upotreba ručne pumpice za gorivo nakon zamjene)"
+        },
+        "battery": {
+          "type_key": "agm_or_efb",
+          "capacity_ah": "70–80 Ah AGM (glavni akumulator u motornom prostoru naprijed desno + pomoćni Start-Stop AGM akumulator 12V 12Ah u prostoru za noge suvozača)",
+          "cca_en": "760–800 A",
+          "dimensions_mm": "278 x 175 x 190 mm | 315 x 175 x 190 mm",
+          "polarity_key": "right_plus"
+        },
+        "bulbs": {
+          "headlight_type_key": "halogen",
+          "low_beam": "Halogeni: H7 (55W) | Bi-Xenon (pre-LCI opcija): D1S (35W) | LED High Performance (LCI 2014–2018 opcija): integrisani LED modul",
+          "high_beam": "Halogeni: H15 (15/55W – dugo svjetlo + dnevno svjetlo) | Bi-Xenon: D1S | Full LED: integrisani LED modul",
+          "fog_light": "W246 nema prednje maglenke u braniku (LED dnevna svjetla u donjem dijelu branika na pre-LCI)",
+          "front_turn": "PY21W / PSY24W (Halogen/Xenon) | Integrisani LED (Full LED)",
+          "license_plate": "Fabrički LED modul (svi W246 modeli imaju LED osvjetljenje tablice)"
+        },
+        "wheels": {
+          "bolt_pattern": "5x112",
+          "center_bore": "66.6 mm (standardni Mercedes centralni otvor 66.6 mm)",
+          "lug_torque": "130 Nm (M14x1.5 – sferni/kuglasti šarafi R13)",
+          "rim_sizes": [
+            "6.5Jx15 ET47 (osnovne 15\" na B 160 CDI / B 180 CDI BlueEFFICIENCY)",
+            "6.5Jx16 ET49 (serijske 16\" na B 180 d)",
+            "7.5Jx17 ET52.5 (Style / Urban / Sport)",
+            "7.5Jx18 ET52 (AMG Line)"
+          ],
+          "tire_sizes": [
+            "195/65 R15",
+            "205/55 R16",
+            "225/45 R17",
+            "225/40 R18"
+          ],
+          "tire_pressure_normal": "2.3 bar / 2.2 bar (sa 18\": 2.5 / 2.3 bar)",
+          "tire_pressure_loaded": "2.6 bar / 2.8 bar"
+        },
+        "ignition_drivetrain": {
+          "glow_or_spark": "4x grijač 4.4V (Bosch 0 250 403 012 / Beru GE110)",
+          "flywheel_type": "Plivajući zamajac DMF (manuelni 6 brzina; dvostruko kvačilo 7G-DCT 724.0 na automatik verzijama)",
+          "transmission_oil": "Manuelni 6 brzina (Renault TL4 / Mercedes 711): ~2.0 L (75W-80 GL-4) | Automatik 7 brzina sa dvostrukim kvačilom 7G-DCT (724.0): ~6.0 L (MB 236.21 – preporuka zamjene svakih 60.000 km zajedno sa oba filtera mjenjača)"
+        },
+        "service_intervals": {
+          "oil_change_km": "10.000–12.000 km / 1 god. (ASSYST Plus fabrički do 25.000 km)",
+          "timing_drive_key": "timing_belt",
+          "timing_interval": "120.000–150.000 km / 6 god. (OM607 1.5 ima zupčasti remen i vodenu pumpu)",
+          "wiper_front": "650 mm / 475 mm (Bosch Aerotwin A622S – do 2015.) | 650 mm / 475 mm (Bosch Aerotwin A299S – LCI 2015–2018)",
+          "wiper_rear": "240 mm / 250 mm (Bosch Rear H240 / A251H)"
+        }
+      }
+    },
+    {
+      "name": "B 180 CDI (1.8), B 200 CDI / 200 d & B 220 CDI / 220 d (80–130 kW / 109–177 KS)",
+      "slug": "diesel-b-class-w246-om651",
+      "engine_codes": [
+        "OM651.901 (B 180 CDI 109 KS 1.8 – samo sa 7G-DCT automatikom 2011–2013 & B 200 CDI 136 KS 1.8 2011–2014)",
+        "OM651.930 (B 200 CDI / B 200 d 136 KS 2.1 2014–2018 & B 220 CDI / B 220 d 170 / 177 KS 2.1 – i 4MATIC, 2012–2018)"
+      ],
+      "fuel": "diesel",
+      "specs": {
+        "oil": {
+          "viscosity": "5W-30 / 0W-30 / 5W-40",
+          "oem_spec": "MB 229.51 / MB 229.52 (obavezno low-SAPS ulje za DPF filter čestica)",
+          "capacity_with_filter": "6.5 L (OM651 1.8 / 2.1 CDI)",
+          "drain_plug_torque": "25 Nm (M14x1.5 – preporuka zamjene bakarne podloške)",
+          "coolant_spec": "MB 325.0 / Glysantin G48 (plavo-zeleni) ili MB 325.6 / G40 (ljubičasto-rozi od 2014+)",
+          "coolant_capacity": "8.0 L",
+          "ac_gas": "R134a (550 ± 15 g – do 2016.) | R1234yf (520 ± 15 g – LCI 2016–2018)"
+        },
+        "filters": {
+          "oil_filter_type": "Uložak filtera (Cartridge)",
+          "air_filter_type": "Panelni filter (u lijevom kućištu)",
+          "cabin_filter_type": "Polen filter sa aktivnim ugljem (ispod suvozačeve kasete – 255 x 220 x 35 mm)",
+          "fuel_filter_type": "Metalni kanister sa integrisanim grijačem i senzorom vode (na motoru – samoodzračivanje preko pumpe u rezervoaru davanjem kontakta)"
+        },
+        "battery": {
+          "type_key": "agm_or_efb",
+          "capacity_ah": "80 Ah AGM (glavni akumulator naprijed desno + pomoćni Start-Stop AGM akumulator 12V 12Ah kod suvozačevih nogu)",
+          "cca_en": "800 A",
+          "dimensions_mm": "315 x 175 x 190 mm",
+          "polarity_key": "right_plus"
+        },
+        "bulbs": {
+          "headlight_type_key": "halogen",
+          "low_beam": "Halogeni: H7 (55W) | Bi-Xenon: D1S (35W) | LED High Performance (LCI): integrisani LED modul",
+          "high_beam": "Halogeni: H15 (15/55W) | Bi-Xenon: D1S | Full LED: integrisani LED modul",
+          "fog_light": "Nema prednje maglenke",
+          "front_turn": "PY21W / PSY24W / LED",
+          "license_plate": "Fabrički LED modul"
+        },
+        "wheels": {
+          "bolt_pattern": "5x112",
+          "center_bore": "66.6 mm",
+          "lug_torque": "130 Nm (M14x1.5 – sferni/kuglasti šarafi R13)",
+          "rim_sizes": [
+            "6.5Jx16 ET49 (serijske 16\" na B 200 CDI; za B 220 CDI / 220 d minimum 17\" zbog 320 mm perforiranih prednjih kočionih diskova)",
+            "7.5Jx17 ET52.5 (minimum za B 220 d)",
+            "7.5Jx18 ET52 (AMG Line)"
+          ],
+          "tire_sizes": [
+            "205/55 R16",
+            "225/45 R17",
+            "225/40 R18"
+          ],
+          "tire_pressure_normal": "2.4 bar / 2.2 bar",
+          "tire_pressure_loaded": "2.7 bar / 2.8 bar"
+        },
+        "ignition_drivetrain": {
+          "glow_or_spark": "4x grijač 4.4V (Bosch 0 250 403 008 / Beru GE115)",
+          "flywheel_type": "Plivajući zamajac DMF (manuelni 6 brzina; dvostruko kvačilo 7G-DCT 724.0 na automatik i 4MATIC verzijama)",
+          "transmission_oil": "Manuelni 6 brzina: ~1.8 L (MB 235.10) | Automatik 7 brzina sa dvostrukim kvačilom 7G-DCT (724.0): ~6.0 L (MB 236.21 – zamjena svakih 60.000 km sa oba filtera) | 4MATIC razvodnik pogona (PTU) i zadnji diferencijal: ~0.6 L naprijed + ~0.7 L nazad (MB 235.7 / 75W-85 GL-5)"
+        },
+        "service_intervals": {
+          "oil_change_km": "10.000–12.000 km / 1 god. (poznate slabe tačke OM651: plastično kućište filtera goriva/vode koje curi, zatezač razvodnog lanca sa zadnje strane motora i dizne)",
+          "timing_drive_key": "timing_chain",
+          "timing_interval": "Razvodni lanac sa zadnje strane motora (OM651)",
+          "wiper_front": "650 mm / 475 mm (Bosch Aerotwin A622S / A299S)",
+          "wiper_rear": "240 mm / 250 mm (Bosch Rear H240 / A251H)"
+        }
+      }
+    },
+    {
+      "name": "B 160, B 180, B 200, B 220, B 250 & B 200 Natural Gas (W242) Benzinci / CNG (75–155 kW / 102–211 KS)",
+      "slug": "petrol-cng-b-class-w246-w242",
+      "engine_codes": [
+        "M270.910 (B 160 102 KS, B 180 122 KS & B 200 156 KS – 1.6 4-cilindra Turbo, 2011–2018)",
+        "M270.920 (B 200 Natural Gas Drive W242 156 KS Benzin+Metan CNG, B 220 4MATIC 184 KS & B 250 / 4MATIC 211 KS – 2.0 4-cilindra Turbo, 2012–2018)"
+      ],
+      "fuel": "petrol",
+      "specs": {
+        "oil": {
+          "viscosity": "5W-30 / 0W-40 / 5W-40 (preporuka 5W-30 / 0W-40 puna sintetika sa fiksnim intervalom 8.000–10.000 km)",
+          "oem_spec": "MB 229.5 (najbolji izbor za M270 turbo benzince i CNG) ili MB 229.51 / 229.52",
+          "capacity_with_filter": "5.8 L (M270 1.6 & 2.0 Turbo)",
+          "drain_plug_torque": "25 Nm (M14x1.5)",
+          "coolant_spec": "MB 325.0 / Glysantin G48 (plavo-zeleni) ili MB 325.6 / G40 (ljubičasto-rozi od 2014+)",
+          "coolant_capacity": "7.5 L",
+          "ac_gas": "R134a (550 ± 15 g – do 2016.) | R1234yf (520 ± 15 g – LCI 2016–2018)"
+        },
+        "filters": {
+          "oil_filter_type": "Uložak filtera (Cartridge)",
+          "air_filter_type": "Panelni filter",
+          "cabin_filter_type": "Polen filter sa aktivnim ugljem (ispod suvozačeve kasete – 255 x 220 x 35 mm)",
+          "fuel_filter_type": "Integrisan u rezervoaru (+ filter gasa visokog pritiska na B 200 NGD CNG)"
+        },
+        "battery": {
+          "type_key": "agm_or_efb",
+          "capacity_ah": "70–80 Ah AGM (glavni akumulator naprijed desno + pomoćni Start-Stop AGM akumulator 12V 12Ah kod suvozačevih nogu)",
+          "cca_en": "760–800 A",
+          "dimensions_mm": "278 x 175 x 190 mm | 315 x 175 x 190 mm",
+          "polarity_key": "right_plus"
+        },
+        "bulbs": {
+          "headlight_type_key": "halogen",
+          "low_beam": "Halogeni: H7 (55W) | Bi-Xenon: D1S (35W) | LED High Performance (LCI): integrisani LED modul",
+          "high_beam": "Halogeni: H15 (15/55W) | Bi-Xenon: D1S | Full LED: integrisani LED modul",
+          "fog_light": "Nema prednje maglenke",
+          "front_turn": "PY21W / PSY24W / LED",
+          "license_plate": "Fabrički LED modul"
+        },
+        "wheels": {
+          "bolt_pattern": "5x112",
+          "center_bore": "66.6 mm",
+          "lug_torque": "130 Nm (M14x1.5 – sferni/kuglasti šarafi R13)",
+          "rim_sizes": [
+            "6.5Jx16 ET49 (B 160 / B 180 / B 200; za B 250 i B 200 NGD minimum 17\" zbog većih prednjih kočionih diskova)",
+            "7.5Jx17 ET52.5 (minimum za B 250 / B 200 NGD)",
+            "7.5Jx18 ET52 (AMG Line)"
+          ],
+          "tire_sizes": [
+            "205/55 R16",
+            "225/45 R17",
+            "225/40 R18"
+          ],
+          "tire_pressure_normal": "2.3 bar / 2.2 bar (B 250 / NGD: 2.5 / 2.4 bar)",
+          "tire_pressure_loaded": "2.6 bar / 2.8 bar"
+        },
+        "ignition_drivetrain": {
+          "glow_or_spark": "4x iridijumska svjećica NGK SILZKFR8D7S / Bosch ZR6SII3320 (zamjena na 40.000–50.000 km; na B 200 NGD CNG na 30.000 km)",
+          "flywheel_type": "Plivajući zamajac DMF (manuelni 6 brzina; dvostruko kvačilo 7G-DCT 724.0 na automatik i 4MATIC verzijama)",
+          "transmission_oil": "Manuelni 6 brzina: ~1.8 L (MB 235.10) | Automatik 7 brzina sa dvostrukim kvačilom 7G-DCT (724.0): ~6.0 L (MB 236.21 – zamjena svakih 60.000 km) | 4MATIC razvodnik pogona i zadnji diferencijal: ~0.6 L + ~0.7 L (MB 235.7)"
+        },
+        "service_intervals": {
+          "oil_change_km": "8.000–10.000 km / 1 god. (poznate stavke na M270: električni termostat, pumpa vode i separator uljnih para PCV)",
+          "timing_drive_key": "timing_chain",
+          "timing_interval": "Razvodni lanac (M270)",
+          "wiper_front": "650 mm / 475 mm (Bosch Aerotwin A622S / A299S)",
+          "wiper_rear": "240 mm / 250 mm (Bosch Rear H240 / A251H)"
+        }
+      }
+    }
+  ]
+}

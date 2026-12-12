@@ -1,0 +1,143 @@
+{
+  "brand": "Mercedes-Benz",
+  "brand_slug": "mercedes-benz",
+  "model": "AMG GT Coupé / Roadster (C190 / R190)",
+  "model_slug": "amg-gt-c190-r190",
+  "years": "2014–2023",
+  "engines": [
+    {
+      "name": "Mercedes-AMG GT, GT S, GT C, GT R & GT R Pro 4.0 V8 Bi-Turbo Dry-Sump (340–430 kW / 462–585 KS)",
+      "slug": "petrol-amg-gt-c190-r190-m178",
+      "engine_codes": [
+        "M178.980 (AMG GT 462 / 476 / 530 KS, AMG GT S 510 / 522 KS, AMG GT C 557 KS & AMG GT R / GT R Pro 585 KS – ručno sklapani 4.0 V8 Bi-Turbo sa suhim karterom 'dry-sump' i transaxle rasporedom, zadnji pogon, 2014–2021)"
+      ],
+      "fuel": "petrol",
+      "specs": {
+        "oil": {
+          "viscosity": "0W-40 / 5W-40 (ISKLJUČIVO puna sintetika MB 229.5 / MB 229.51 / MB 229.52 0W-40 / 5W-40 – fabrički Mobil 1 FS 0W-40 / ESP X3 0W-40)",
+          "oem_spec": "MB 229.5 (do 2018. bez GPF-a) | MB 229.51 / MB 229.52 (LCI 2019–2021 sa GPF filterom čestica)",
+          "capacity_with_filter": "7.0 L (servisna zamjena – ukupni suhi karter sistem sa eksternim rezervoarom ulja i hladnjacima prima 9.0 L; nivo se mjeri ISKLJUČIVO na vrućem motoru u leru nakon 1–2 min rada!)",
+          "drain_plug_torque": "25 Nm (M14x1.5 – dva čepa za ispuštanje: na bloku i na eksternom rezervoaru ulja)",
+          "coolant_spec": "MB 325.6 / Glysantin G40 (ljubičasto-rozi koncentrat – dva odvojena kruga za motor i vodene intercoolere)",
+          "coolant_capacity": "13.5 L (glavni krug) + 3.5 L (niskotemperaturni krug intercoolera)",
+          "ac_gas": "R134a (550 ± 15 g – do 2016.) | R1234yf (500 ± 15 g – 2017–2021)"
+        },
+        "filters": {
+          "oil_filter_type": "Uložak filtera (Cartridge)",
+          "air_filter_type": "Dvostruki sportski panelni filter (2 komada – lijeva i desna usisna kutija)",
+          "cabin_filter_type": "Polen filter sa aktivnim ugljem (ispod suvozačeve kasete u kabini)",
+          "fuel_filter_type": "Integrisan u rezervoaru"
+        },
+        "battery": {
+          "type_key": "agm_or_efb",
+          "capacity_ah": "40–60 Ah LiFePO4 12V baterija (fabrička ultra-lagana litijum-željezo-fosfatna 12V baterija u prtljažniku – puniti isključivo punjačem za LiFePO4 baterije!)",
+          "cca_en": "650–800 A",
+          "dimensions_mm": "242 x 175 x 190 mm",
+          "polarity_key": "right_plus"
+        },
+        "bulbs": {
+          "headlight_type_key": "led",
+          "low_beam": "LED High Performance (svi C190/R190 modeli su 100% Full LED): integrisani LED modul",
+          "high_beam": "LED High Performance: integrisani LED modul",
+          "fog_light": "C190 / R190 nema zasebne maglenke u braniku",
+          "front_turn": "Integrisani / dinamički LED",
+          "license_plate": "Fabrički LED modul"
+        },
+        "wheels": {
+          "bolt_pattern": "5x112",
+          "center_bore": "66.6 mm (standardni Mercedes centralni otvor 66.6 mm)",
+          "lug_torque": "130 Nm (M14x1.5 – sferni/kuglasti šarafi R13)",
+          "rim_sizes": [
+            "9Jx19 ET61 naprijed / 11Jx19 ET68 nazad (serijske 19\" AMG na osnovnom GT-u; GT S, GT C i GT R kreću od mješovitog 19\"/20\" seta!)",
+            "9Jx19 ET61 naprijed / 11Jx20 ET68 nazad (mješoviti 19\"/20\" kovani set na GT S – minimum za 390/402 mm prednje diskove i 6-klipne fiksne čeljusti)",
+            "9Jx19 ET61 naprijed / 12Jx20 ET46 nazad (široki 19\"/20\" kovani set na GT C i GT R / GT R Pro zbog proširenih zadnjih blatobrana i 4WS upravljanja zadnjim točkovima)"
+          ],
+          "tire_sizes": [
+            "255/35 R19 naprijed + 295/35 R19 nazad (osnovni GT)",
+            "265/35 R19 naprijed + 295/30 R20 nazad (GT S)",
+            "265/35 R19 naprijed + 305/30 R20 nazad (GT C) | 275/35 R19 naprijed + 325/30 R20 nazad (GT R / GT R Pro)"
+          ],
+          "tire_pressure_normal": "2.4 bar / 2.4 bar",
+          "tire_pressure_loaded": "2.6 bar / 2.7 bar"
+        },
+        "ignition_drivetrain": {
+          "glow_or_spark": "8x hladnija iridijumska svjećica NGK SILZKFR8E7S / Bosch ZR5SI332 (zamjena na 25.000–30.000 km)",
+          "flywheel_type": "Dvomaseni/sportski prigušivač vibracija + karbonsko pogonsko vratilo (torque tube) do transaxle mjenjača na zadnjoj osovini (7-brzinski mjenjač sa dvostrukim kvačilom AMG SPEEDSHIFT DCT 7G + mehanički LSD šper diferencijal na GT / GT S ili elektronski e-LSD šper diferencijal na GT C / GT R)",
+          "transmission_oil": "Transaxle mjenjač AMG SPEEDSHIFT DCT 7G (Getrag 7DCL750 – dva odvojena uljna kruga!): Kvačilo / hidraulika ~6.5–7.0 L (MB 236.25 DCTF) + Zupčanici / diferencijal ~3.5–4.0 L (75W-90 / MB 235.61 za e-LSD / LSD – obavezan prvi razradni servis diferencijala na 3.000 km i redovna zamjena svakih 45.000–50.000 km)"
+        },
+        "service_intervals": {
+          "oil_change_km": "5.000–7.500 km / 1 god. (obavezan prvi razradni servis zadnjeg diferencijala na 3.000 km; strogo paziti na proceduru mjerenja ulja kod suhog kartera na zagrijanom motoru)",
+          "timing_drive_key": "timing_chain",
+          "timing_interval": "Razvodni lanci (M178.980 4.0 V8 Bi-Turbo)",
+          "wiper_front": "550 mm / 550 mm (Bosch Aerotwin A931S)",
+          "wiper_rear": "Nema zadnji brisač"
+        }
+      }
+    },
+    {
+      "name": "Mercedes-AMG GT Black Series (C190) 4.0 V8 Bi-Turbo Flat-Plane Crank (537 kW / 730 KS)",
+      "slug": "petrol-amg-gt-black-series-c190",
+      "engine_codes": [
+        "M178.980 LS2 (AMG GT Black Series 730 KS / 800 Nm – ručno sklapani 4.0 V8 Bi-Turbo sa ravnom 'flat-plane' radilicom, većim turbopunjačima i suhim karterom, 2020–2023)"
+      ],
+      "fuel": "petrol",
+      "specs": {
+        "oil": {
+          "viscosity": "0W-40 / 5W-40 (ISKLJUČIVO puna sintetika MB 229.51 / MB 229.52 0W-40 – fabrički Mobil 1 ESP X3 0W-40)",
+          "oem_spec": "MB 229.51 / MB 229.52 (0W-40)",
+          "capacity_with_filter": "7.5 L (servisna zamjena – ukupni suhi karter sistem ~9.5 L; mjerenje isključivo na vrućem motoru u leru)",
+          "drain_plug_torque": "25 Nm (M14x1.5)",
+          "coolant_spec": "MB 325.6 / Glysantin G40 (ljubičasto-rozi koncentrat)",
+          "coolant_capacity": "18.0 L (glavni i povećani niskotemperaturni krug hlađenja)",
+          "ac_gas": "R1234yf (500 ± 15 g)"
+        },
+        "filters": {
+          "oil_filter_type": "Uložak filtera (Cartridge)",
+          "air_filter_type": "Dvostruki sportski panelni filter visokog protoka (2 komada)",
+          "cabin_filter_type": "Polen filter sa aktivnim ugljem (ispod suvozačeve kasete)",
+          "fuel_filter_type": "Integrisan u rezervoaru"
+        },
+        "battery": {
+          "type_key": "agm_or_efb",
+          "capacity_ah": "40–60 Ah LiFePO4 12V baterija u prtljažniku",
+          "cca_en": "650–800 A",
+          "dimensions_mm": "242 x 175 x 190 mm",
+          "polarity_key": "right_plus"
+        },
+        "bulbs": {
+          "headlight_type_key": "led",
+          "low_beam": "LED High Performance: integrisani LED modul",
+          "high_beam": "LED High Performance: integrisani LED modul",
+          "fog_light": "Nema zasebne maglenke u braniku",
+          "front_turn": "Integrisani / dinamički LED",
+          "license_plate": "Fabrički LED modul"
+        },
+        "wheels": {
+          "bolt_pattern": "5x112",
+          "center_bore": "66.6 mm",
+          "lug_torque": "130 Nm (M14x1.5 – sferni/kuglasti šarafi R13)",
+          "rim_sizes": [
+            "10Jx19 ET56 naprijed / 12Jx20 ET52 nazad (kovane 19\"/20\" AMG Black Series felge – apsolutni minimum za serijske 402 mm karbon-keramičke prednje diskove)"
+          ],
+          "tire_sizes": [
+            "285/35 R19 naprijed + 335/30 R20 nazad (Michelin Pilot Sport Cup 2 R MO1A)"
+          ],
+          "tire_pressure_normal": "2.3 bar / 2.3 bar (staza/hladne gume: 1.9 / 1.9 bar)",
+          "tire_pressure_loaded": "2.5 bar / 2.6 bar"
+        },
+        "ignition_drivetrain": {
+          "glow_or_spark": "8x specijalna trkaća iridijumska svjećica za M178 LS2 (zamjena na 20.000 km)",
+          "flywheel_type": "Karbonsko pogonsko vratilo + pojačani 7-brzinski transaxle mjenjač sa dvostrukim kvačilom AMG SPEEDSHIFT DCT 7G + elektronski zadnji e-LSD šper diferencijal",
+          "transmission_oil": "Transaxle mjenjač AMG SPEEDSHIFT DCT 7G: Kvačilo ~7.0 L (MB 236.25) + Zupčanici / e-LSD diferencijal ~4.0 L (MB 235.61 – zamjena nakon prvih 3.000 km i svakih 30.000 km / nakon vožnje na stazi)"
+        },
+        "service_intervals": {
+          "oil_change_km": "5.000 km / 1 god. (obavezan razradni servis na 3.000 km)",
+          "timing_drive_key": "timing_chain",
+          "timing_interval": "Razvodni lanci (M178 LS2 4.0 V8 Flat-Plane)",
+          "wiper_front": "550 mm / 550 mm (Bosch Aerotwin A931S)",
+          "wiper_rear": "Nema zadnji brisač"
+        }
+      }
+    }
+  ]
+}

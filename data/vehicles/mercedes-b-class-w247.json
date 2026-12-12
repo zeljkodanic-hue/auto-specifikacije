@@ -1,0 +1,224 @@
+{
+  "brand": "Mercedes-Benz",
+  "brand_slug": "mercedes-benz",
+  "model": "B-Klasa (W247)",
+  "model_slug": "b-class-w247",
+  "years": "2018–danas",
+  "engines": [
+    {
+      "name": "B 160 d & B 180 d 1.5 Common-Rail (70 kW / 95 KS & 85 kW / 116 KS)",
+      "slug": "diesel-b-class-w247-15-om608",
+      "engine_codes": [
+        "OM608.915 (B 160 d 95 KS & B 180 d 116 KS – 1.5 4-cilindra sa AdBlue SCR i zupčastim remenom, 2018–2020)"
+      ],
+      "fuel": "diesel",
+      "specs": {
+        "oil": {
+          "viscosity": "0W-20 / 5W-30 / 0W-30",
+          "oem_spec": "MB 229.71 (0W-20 – fabričko punjenje za nisku potrošnju) | MB 229.52 / MB 229.51 (5W-30 / 0W-30 – preporuka za duži vijek motora i DPF-a)",
+          "capacity_with_filter": "4.6 L (OM608.915 1.5 d)",
+          "drain_plug_torque": "20–25 Nm (M16x1.5)",
+          "coolant_spec": "MB 325.6 / Glysantin G40 (ljubičasto-rozi koncentrat, bez silikata)",
+          "coolant_capacity": "6.8 L",
+          "ac_gas": "R1234yf (520 ± 15 g)"
+        },
+        "filters": {
+          "oil_filter_type": "Navojni metalni filter (Spin-on)",
+          "air_filter_type": "Panelni filter (u lijevom kućištu)",
+          "cabin_filter_type": "Polen filter sa aktivnim ugljem / HEPA mikrofilter (ispod suvozačeve kasete)",
+          "fuel_filter_type": "Kompletni plastični kanister filter goriva (obavezno ozračiti sistem prije prvog paljenja)"
+        },
+        "battery": {
+          "type_key": "agm_or_efb",
+          "capacity_ah": "70–80 Ah AGM (glavni akumulator u motornom prostoru naprijed desno + pomoćni Start-Stop AGM akumulator 12V 12Ah kod suvozačevih nogu – obavezna registracija/BMS reset preko XENTRY / dijagnostike!)",
+          "cca_en": "760–800 A",
+          "dimensions_mm": "278 x 175 x 190 mm | 315 x 175 x 190 mm",
+          "polarity_key": "right_plus"
+        },
+        "bulbs": {
+          "headlight_type_key": "led",
+          "low_beam": "LED High Performance (standard na W247) | MULTIBEAM LED (opcija): integrisani LED modul",
+          "high_beam": "LED High Performance / MULTIBEAM LED: integrisani LED modul",
+          "fog_light": "W247 nema zasebne maglenke u braniku (integrisano svjetlo za loše vrijeme u glavnim LED farovima)",
+          "front_turn": "Integrisani / dinamički LED",
+          "license_plate": "Fabrički LED modul"
+        },
+        "wheels": {
+          "bolt_pattern": "5x112",
+          "center_bore": "66.6 mm (standardni Mercedes centralni otvor 66.6 mm)",
+          "lug_torque": "150 Nm (M14x1.5 – sferni/kuglasti šarafi R13; MFA2 W247 koristi 150 Nm moment pritezanja!)",
+          "rim_sizes": [
+            "6.5Jx16 ET44 (serijske 16\" felge – W247 prelazi na manji offset ET44–ET49)",
+            "7.5Jx17 ET49 (Style / Progressive)",
+            "7.5Jx18 ET49 (AMG Line)",
+            "7.5Jx19 ET49 (AMG Line / Multispoke 19\")"
+          ],
+          "tire_sizes": [
+            "205/60 R16",
+            "205/55 R17",
+            "225/45 R18",
+            "225/40 R19"
+          ],
+          "tire_pressure_normal": "2.4 bar / 2.2 bar (sa 18\"/19\": 2.5 / 2.3 bar)",
+          "tire_pressure_loaded": "2.7 bar / 2.8 bar"
+        },
+        "ignition_drivetrain": {
+          "glow_or_spark": "4x grijač 4.4V",
+          "flywheel_type": "Plivajući zamajac DMF (manuelni 6 brzina; dvostruko kvačilo 7G-DCT 724.0 na automatik verzijama)",
+          "transmission_oil": "Manuelni 6 brzina: ~2.0 L (MB 235.10 / 75W-80 GL-4) | Automatik 7 brzina sa dvostrukim kvačilom 7G-DCT (724.0): ~6.0 L (MB 236.21 – preporuka zamjene svakih 60.000 km zajedno sa oba filtera mjenjača)"
+        },
+        "service_intervals": {
+          "oil_change_km": "10.000–12.000 km / 1 god. (ASSYST Plus fabrički do 25.000 km)",
+          "timing_drive_key": "timing_belt",
+          "timing_interval": "120.000–150.000 km / 6 god. (OM608 1.5 ima zupčasti remen i vodenu pumpu)",
+          "wiper_front": "650 mm / 475 mm (Bosch Aerotwin A299S)",
+          "wiper_rear": "240 mm / 250 mm (Bosch Rear A251H)"
+        }
+      }
+    },
+    {
+      "name": "B 180 d (2.0), B 200 d & B 220 d 2.0 Common-Rail Aluminijumski Dizel (85–140 kW / 116–190 KS)",
+      "slug": "diesel-b-class-w247-om654q",
+      "engine_codes": [
+        "OM654q.916 (B 180 d 116 KS od 2020+, B 200 d 150 KS & B 220 d 190 KS – 2.0 4-cilindra poprečno postavljeni aluminijumski dizel sa SCR/DPF, i 4MATIC, 2018–danas)"
+      ],
+      "fuel": "diesel",
+      "specs": {
+        "oil": {
+          "viscosity": "0W-20 / 5W-30 / 0W-30",
+          "oem_spec": "MB 229.71 (0W-20 – fabričko punjenje za OM654) | MB 229.52 / MB 229.51 (5W-30 / 0W-30)",
+          "capacity_with_filter": "5.5 L (OM654q 2.0 d)",
+          "drain_plug_torque": "25 Nm (M14x1.5)",
+          "coolant_spec": "MB 325.6 / Glysantin G40 (ljubičasto-rozi koncentrat)",
+          "coolant_capacity": "8.0 L",
+          "ac_gas": "R1234yf (520 ± 15 g)"
+        },
+        "filters": {
+          "oil_filter_type": "Uložak filtera (Cartridge)",
+          "air_filter_type": "Panelni filter",
+          "cabin_filter_type": "Polen filter sa aktivnim ugljem / HEPA mikrofilter (ispod suvozačeve kasete)",
+          "fuel_filter_type": "Metalni/plastični kanister filter goriva (obavezno ozračiti sistem prije prvog paljenja)"
+        },
+        "battery": {
+          "type_key": "agm_or_efb",
+          "capacity_ah": "80 Ah AGM (glavni akumulator naprijed desno + pomoćni Start-Stop AGM akumulator 12V 12Ah kod suvozačevih nogu – obavezna registracija/BMS reset preko dijagnostike)",
+          "cca_en": "800 A",
+          "dimensions_mm": "315 x 175 x 190 mm",
+          "polarity_key": "right_plus"
+        },
+        "bulbs": {
+          "headlight_type_key": "led",
+          "low_beam": "LED High Performance / MULTIBEAM LED: integrisani LED modul",
+          "high_beam": "LED High Performance / MULTIBEAM LED: integrisani LED modul",
+          "fog_light": "Nema zasebne maglenke u braniku",
+          "front_turn": "Integrisani / dinamički LED",
+          "license_plate": "Fabrički LED modul"
+        },
+        "wheels": {
+          "bolt_pattern": "5x112",
+          "center_bore": "66.6 mm",
+          "lug_torque": "150 Nm (M14x1.5 – sferni/kuglasti šarafi R13)",
+          "rim_sizes": [
+            "6.5Jx16 ET44 (B 180 d / B 200 d; za B 220 d minimum 17\" zbog većih prednjih kočnica)",
+            "7.5Jx17 ET49 (minimum za B 220 d)",
+            "7.5Jx18 ET49 (AMG Line)",
+            "7.5Jx19 ET49 (AMG Line / Multispoke 19\")"
+          ],
+          "tire_sizes": [
+            "205/60 R16",
+            "205/55 R17",
+            "225/45 R18",
+            "225/40 R19"
+          ],
+          "tire_pressure_normal": "2.5 bar / 2.2 bar",
+          "tire_pressure_loaded": "2.8 bar / 2.8 bar"
+        },
+        "ignition_drivetrain": {
+          "glow_or_spark": "4x grijač 4.4V",
+          "flywheel_type": "Plivajući zamajac DMF (dvostruko kvačilo 8G-DCT 724.1 na svim 2.0 OM654q verzijama)",
+          "transmission_oil": "Automatik 8 brzina sa dvostrukim kvačilom 8G-DCT (724.1): ~6.0–6.5 L (MB 236.22 / MB 236.21 – preporuka zamjene svakih 60.000 km zajedno sa filterima) | 4MATIC pogon: ~0.6 L naprijed + ~0.7 L nazad (MB 235.7 / 75W-85 GL-5)"
+        },
+        "service_intervals": {
+          "oil_change_km": "10.000–12.000 km / 1 god. (ASSYST Plus fabrički do 25.000 km; na OM654 kontrolisati usisnu granu/EGR i redovno koristiti nisko-pepelnasto ulje)",
+          "timing_drive_key": "timing_chain",
+          "timing_interval": "Razvodni lanac sa zadnje strane motora (OM654q)",
+          "wiper_front": "650 mm / 475 mm (Bosch Aerotwin A299S)",
+          "wiper_rear": "240 mm / 250 mm (Bosch Rear A251H)"
+        }
+      }
+    },
+    {
+      "name": "B 160, B 180, B 200, B 220, B 250 & B 250 e PHEV Benzinci / Hybrid (80–165 kW / 109–224 KS)",
+      "slug": "petrol-hybrid-b-class-w247",
+      "engine_codes": [
+        "M282.914 (B 160 109 KS, B 180 136 KS & B 200 163 KS – 1.33 4-cilindra Turbo + 48V Mild-Hybrid od LCI 2023+, 2018–danas)",
+        "M260.920 (B 220 4MATIC 190 KS & B 250 / B 250 4MATIC 224 KS + 48V Mild-Hybrid od LCI 2023+ – 2.0 4-cilindra Turbo, 2018–danas)",
+        "M282.914 + elektromotor 75 / 80 kW (B 250 e Plug-in Hybrid 218 KS – 1.33 Turbo + 15.6 kWh baterija, 2020–danas)"
+      ],
+      "fuel": "petrol",
+      "specs": {
+        "oil": {
+          "viscosity": "0W-20 / 5W-30 / 0W-30 (ISKLJUČIVO norme odobrene za benzince sa GPF filterom čestica!)",
+          "oem_spec": "MB 229.71 (0W-20 – fabričko punjenje) | MB 229.52 / MB 229.51 (5W-30 / 0W-30)",
+          "capacity_with_filter": "5.5 L (M282 1.33 Turbo & B 250 e PHEV) | 5.8 L (M260 2.0 Turbo)",
+          "drain_plug_torque": "25 Nm (M14x1.5)",
+          "coolant_spec": "MB 325.6 / Glysantin G40 (ljubičasto-rozi – poseban rashladni krug za visokonaponsku bateriju i eDrive na B 250 e)",
+          "coolant_capacity": "7.5 L (160–250) | 10.5 L (B 250 e PHEV)",
+          "ac_gas": "R1234yf (520 ± 15 g – električni kompresor klime na B 250 e PHEV)"
+        },
+        "filters": {
+          "oil_filter_type": "Uložak filtera (Cartridge)",
+          "air_filter_type": "Panelni filter",
+          "cabin_filter_type": "Polen filter sa aktivnim ugljem / HEPA mikrofilter (ispod suvozačeve kasete)",
+          "fuel_filter_type": "Integrisan u rezervoaru"
+        },
+        "battery": {
+          "type_key": "agm_or_efb",
+          "capacity_ah": "70–80 Ah AGM (12V akumulator + pomoćni 12V 12Ah Start-Stop / 48V Li-Ion baterija od 2023+ / 15.6 kWh Li-Ion baterija na B 250 e – obavezna registracija/BMS reset preko dijagnostike)",
+          "cca_en": "760–800 A",
+          "dimensions_mm": "278 x 175 x 190 mm | 315 x 175 x 190 mm",
+          "polarity_key": "right_plus"
+        },
+        "bulbs": {
+          "headlight_type_key": "led",
+          "low_beam": "LED High Performance / MULTIBEAM LED: integrisani LED modul",
+          "high_beam": "LED High Performance / MULTIBEAM LED: integrisani LED modul",
+          "fog_light": "Nema zasebne maglenke u braniku",
+          "front_turn": "Integrisani / dinamički LED",
+          "license_plate": "Fabrički LED modul"
+        },
+        "wheels": {
+          "bolt_pattern": "5x112",
+          "center_bore": "66.6 mm",
+          "lug_torque": "150 Nm (M14x1.5 – sferni/kuglasti šarafi R13)",
+          "rim_sizes": [
+            "6.5Jx16 ET44 (B 160 / B 180 / B 200; za B 250 i B 250 e minimum 17\" zbog 320 mm prednjih kočnica!)",
+            "7.5Jx17 ET49 (minimum za B 250 / B 250 e)",
+            "7.5Jx18 ET49 (AMG Line)",
+            "7.5Jx19 ET49 (AMG Line / Multispoke 19\")"
+          ],
+          "tire_sizes": [
+            "205/60 R16",
+            "205/55 R17",
+            "225/45 R18",
+            "225/40 R19"
+          ],
+          "tire_pressure_normal": "2.4 bar / 2.2 bar (B 250 / B 250 e: 2.6 / 2.5 bar)",
+          "tire_pressure_loaded": "2.7 bar / 2.8 bar"
+        },
+        "ignition_drivetrain": {
+          "glow_or_spark": "4x iridijumska svjećica (zamjena na 40.000–50.000 km)",
+          "flywheel_type": "Dvostruko kvačilo 7G-DCT (724.0 – B 160/180/200) ili 8G-DCT (724.1 – B 220/250 i 8F-DCT hibridni DCT na B 250 e PHEV; rijetki manuelni 6 brzina na B 180/200)",
+          "transmission_oil": "Automatik 7G-DCT / 8G-DCT / 8F-DCT: ~6.0–6.5 L (MB 236.21 / MB 236.22 – preporuka zamjene svakih 60.000 km zajedno sa filterima!) | 4MATIC pogon: ~0.6 L naprijed + ~0.7 L nazad (MB 235.7)"
+        },
+        "service_intervals": {
+          "oil_change_km": "8.000–10.000 km / 1 god.",
+          "timing_drive_key": "timing_chain",
+          "timing_interval": "Razvodni lanac (M282 / M260)",
+          "wiper_front": "650 mm / 475 mm (Bosch Aerotwin A299S)",
+          "wiper_rear": "240 mm / 250 mm (Bosch Rear A251H)"
+        }
+      }
+    }
+  ]
+}

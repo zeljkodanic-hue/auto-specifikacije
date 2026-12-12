@@ -1,0 +1,286 @@
+{
+  "brand": "Mercedes-Benz",
+  "brand_slug": "mercedes-benz",
+  "model": "GLA-Klasa (X156) & GLA 45 AMG",
+  "model_slug": "gla-x156",
+  "years": "2013–2020",
+  "engines": [
+    {
+      "name": "GLA 180 CDI & GLA 180 d 1.5 Common-Rail (80 kW / 109 KS)",
+      "slug": "diesel-gla-x156-15-om607",
+      "engine_codes": [
+        "OM607.951 (GLA 180 CDI / GLA 180 d 109 KS – 1.5 4-cilindra K9K sa zupčastim remenom, prednji pogon, 2014–2020)"
+      ],
+      "fuel": "diesel",
+      "specs": {
+        "oil": {
+          "viscosity": "5W-30 / 0W-30 / 5W-40",
+          "oem_spec": "MB 229.51 / MB 229.52 (obavezno low-SAPS ulje za DPF filter čestica; za OM607 u praksi odgovara i RN0720 / ACEA C4 ili MB 229.51)",
+          "capacity_with_filter": "4.5 L (OM607.951 1.5 CDI)",
+          "drain_plug_torque": "20–25 Nm (M16x1.5 – četvrtasti ključ 8 mm na OM607)",
+          "coolant_spec": "MB 325.0 / Glysantin G48 (plavo-zeleni) ili MB 325.6 / G40 (ljubičasto-rozi od 2014+)",
+          "coolant_capacity": "6.5 L",
+          "ac_gas": "R134a (550 ± 15 g – do 2016.) | R1234yf (520 ± 15 g – LCI 2017–2020)"
+        },
+        "filters": {
+          "oil_filter_type": "Navojni metalni filter (Spin-on – Purflux LS932 / Mann W79)",
+          "air_filter_type": "Panelni filter (u lijevom kućištu)",
+          "cabin_filter_type": "Polen filter sa aktivnim ugljem (ispod suvozačeve kasete – 255 x 220 x 35 mm)",
+          "fuel_filter_type": "Kompletni plastični kanister sa senzorom vode (u motornom prostoru naprijed desno – obavezna upotreba ručne pumpice za gorivo nakon zamjene)"
+        },
+        "battery": {
+          "type_key": "agm_or_efb",
+          "capacity_ah": "70–80 Ah AGM (glavni akumulator u motornom prostoru naprijed desno + pomoćni Start-Stop AGM akumulator 12V 12Ah u prostoru za noge suvozača)",
+          "cca_en": "760–800 A",
+          "dimensions_mm": "278 x 175 x 190 mm | 315 x 175 x 190 mm",
+          "polarity_key": "right_plus"
+        },
+        "bulbs": {
+          "headlight_type_key": "halogen",
+          "low_beam": "Halogeni: H7 (55W) | Bi-Xenon (pre-LCI opcija): D1S (35W) | LED High Performance (LCI 2017–2020 opcija): integrisani LED modul",
+          "high_beam": "Halogeni: H15 (15/55W – dugo svjetlo + dnevno svjetlo) | Bi-Xenon: D1S | Full LED: integrisani LED modul",
+          "fog_light": "H11 (55W – Halogen/Xenon modeli sa prednjim maglenkama u donjem braniku) | LCI Full LED modeli nemaju zasebne maglenke",
+          "front_turn": "PY21W / PSY24W (Halogen/Xenon) | Integrisani LED (Full LED)",
+          "license_plate": "Fabrički LED modul (svi X156 modeli imaju LED osvjetljenje tablice)"
+        },
+        "wheels": {
+          "bolt_pattern": "5x112",
+          "center_bore": "66.6 mm (standardni Mercedes centralni otvor 66.6 mm)",
+          "lug_torque": "130 Nm (M14x1.5 – sferni/kuglasti šarafi R13)",
+          "rim_sizes": [
+            "6.5Jx17 ET38 (serijske 17\" felge – GLA X156 kreće od 17\" i ima manji SUV offset ET38–ET46 u odnosu na A-Klasu W176!)",
+            "7Jx18 ET46 (Style / Urban)",
+            "8Jx19 ET43.5 (AMG Line)"
+          ],
+          "tire_sizes": [
+            "215/60 R17",
+            "235/50 R18",
+            "235/45 R19"
+          ],
+          "tire_pressure_normal": "2.2 bar / 2.1 bar (sa 19\": 2.4 / 2.2 bar)",
+          "tire_pressure_loaded": "2.6 bar / 2.7 bar"
+        },
+        "ignition_drivetrain": {
+          "glow_or_spark": "4x grijač 4.4V (Bosch 0 250 403 012 / Beru GE110)",
+          "flywheel_type": "Plivajući zamajac DMF (manuelni 6 brzina; dvostruko kvačilo 7G-DCT 724.0 na automatik verzijama)",
+          "transmission_oil": "Manuelni 6 brzina (Renault TL4 / Mercedes 711): ~2.0 L (75W-80 GL-4) | Automatik 7 brzina sa dvostrukim kvačilom 7G-DCT (724.0): ~6.0 L (MB 236.21 – preporuka zamjene svakih 60.000 km zajedno sa oba filtera mjenjača)"
+        },
+        "service_intervals": {
+          "oil_change_km": "10.000–12.000 km / 1 god. (ASSYST Plus fabrički do 25.000 km)",
+          "timing_drive_key": "timing_belt",
+          "timing_interval": "120.000–150.000 km / 6 god. (OM607 1.5 ima zupčasti remen i vodenu pumpu)",
+          "wiper_front": "600 mm / 475 mm (Bosch Aerotwin A621S – do 2015.) | 600 mm / 475 mm (Bosch Aerotwin A298S – 2015–2020)",
+          "wiper_rear": "240 mm / 250 mm (Bosch Rear H240 / A251H)"
+        }
+      }
+    },
+    {
+      "name": "GLA 200 CDI / 200 d & GLA 220 CDI / 220 d 2.1 Common-Rail (100–130 kW / 136–177 KS)",
+      "slug": "diesel-gla-x156-om651",
+      "engine_codes": [
+        "OM651.930 (GLA 200 CDI / GLA 200 d 136 KS 2.1 & GLA 220 CDI / GLA 220 d 170 / 177 KS 2.1 – prednji pogon i 4MATIC, 2013–2020)"
+      ],
+      "fuel": "diesel",
+      "specs": {
+        "oil": {
+          "viscosity": "5W-30 / 0W-30 / 5W-40",
+          "oem_spec": "MB 229.51 / MB 229.52 (obavezno low-SAPS ulje za DPF filter čestica)",
+          "capacity_with_filter": "6.5 L (OM651 2.1 CDI)",
+          "drain_plug_torque": "25 Nm (M14x1.5 – preporuka zamjene bakarne podloške)",
+          "coolant_spec": "MB 325.0 / Glysantin G48 (plavo-zeleni) ili MB 325.6 / G40 (ljubičasto-rozi od 2014+)",
+          "coolant_capacity": "8.0 L",
+          "ac_gas": "R134a (550 ± 15 g – do 2016.) | R1234yf (520 ± 15 g – LCI 2017–2020)"
+        },
+        "filters": {
+          "oil_filter_type": "Uložak filtera (Cartridge)",
+          "air_filter_type": "Panelni filter (u lijevom kućištu)",
+          "cabin_filter_type": "Polen filter sa aktivnim ugljem (ispod suvozačeve kasete – 255 x 220 x 35 mm)",
+          "fuel_filter_type": "Metalni kanister sa integrisanim grijačem i senzorom vode (na motoru – samoodzračivanje preko pumpe u rezervoaru davanjem kontakta)"
+        },
+        "battery": {
+          "type_key": "agm_or_efb",
+          "capacity_ah": "80 Ah AGM (glavni akumulator naprijed desno + pomoćni Start-Stop AGM akumulator 12V 12Ah kod suvozačevih nogu)",
+          "cca_en": "800 A",
+          "dimensions_mm": "315 x 175 x 190 mm",
+          "polarity_key": "right_plus"
+        },
+        "bulbs": {
+          "headlight_type_key": "halogen",
+          "low_beam": "Halogeni: H7 (55W) | Bi-Xenon: D1S (35W) | LED High Performance (LCI): integrisani LED modul",
+          "high_beam": "Halogeni: H15 (15/55W) | Bi-Xenon: D1S | Full LED: integrisani LED modul",
+          "fog_light": "H11 (55W – pre-LCI) | Nema zasebne maglenke (LCI Full LED)",
+          "front_turn": "PY21W / PSY24W / LED",
+          "license_plate": "Fabrički LED modul"
+        },
+        "wheels": {
+          "bolt_pattern": "5x112",
+          "center_bore": "66.6 mm",
+          "lug_torque": "130 Nm (M14x1.5 – sferni/kuglasti šarafi R13)",
+          "rim_sizes": [
+            "6.5Jx17 ET38 (serijske 17\" na GLA 200 d / 220 d)",
+            "7Jx18 ET46 (Style / Urban)",
+            "8Jx19 ET43.5 (AMG Line)"
+          ],
+          "tire_sizes": [
+            "215/60 R17",
+            "235/50 R18",
+            "235/45 R19"
+          ],
+          "tire_pressure_normal": "2.3 bar / 2.1 bar",
+          "tire_pressure_loaded": "2.7 bar / 2.8 bar"
+        },
+        "ignition_drivetrain": {
+          "glow_or_spark": "4x grijač 4.4V (Bosch 0 250 403 008 / Beru GE115)",
+          "flywheel_type": "Plivajući zamajac DMF (manuelni 6 brzina; dvostruko kvačilo 7G-DCT 724.0 na automatik i 4MATIC verzijama)",
+          "transmission_oil": "Manuelni 6 brzina: ~1.8 L (MB 235.10) | Automatik 7 brzina sa dvostrukim kvačilom 7G-DCT (724.0): ~6.0 L (MB 236.21 – zamjena svakih 60.000 km sa oba filtera) | 4MATIC razvodnik pogona (PTU) i zadnji diferencijal: ~0.6 L naprijed + ~0.7 L nazad (MB 235.7 / 75W-85 GL-5)"
+        },
+        "service_intervals": {
+          "oil_change_km": "10.000–12.000 km / 1 god. (poznate slabe tačke OM651: plastično kućište filtera goriva/vode koje curi, zatezač razvodnog lanca sa zadnje strane motora i dizne)",
+          "timing_drive_key": "timing_chain",
+          "timing_interval": "Razvodni lanac sa zadnje strane motora (OM651)",
+          "wiper_front": "600 mm / 475 mm (Bosch Aerotwin A621S / A298S)",
+          "wiper_rear": "240 mm / 250 mm (Bosch Rear H240 / A251H)"
+        }
+      }
+    },
+    {
+      "name": "GLA 180, GLA 200, GLA 220 & GLA 250 1.6 / 2.0 Turbo Benzinci (90–155 kW / 122–211 KS)",
+      "slug": "petrol-gla-x156-m270",
+      "engine_codes": [
+        "M270.910 (GLA 180 122 KS & GLA 200 156 KS – 1.6 4-cilindra Turbo, 2014–2020)",
+        "M270.920 (GLA 220 4MATIC 184 KS & GLA 250 / GLA 250 4MATIC 211 KS – 2.0 4-cilindra Turbo, 2013–2020)"
+      ],
+      "fuel": "petrol",
+      "specs": {
+        "oil": {
+          "viscosity": "5W-30 / 0W-40 / 5W-40 (preporuka 5W-30 / 0W-40 puna sintetika sa fiksnim intervalom 8.000–10.000 km)",
+          "oem_spec": "MB 229.5 (najbolji izbor za M270 turbo benzince) ili MB 229.51 / 229.52",
+          "capacity_with_filter": "5.8 L (M270 1.6 & 2.0 Turbo)",
+          "drain_plug_torque": "25 Nm (M14x1.5)",
+          "coolant_spec": "MB 325.0 / Glysantin G48 (plavo-zeleni) ili MB 325.6 / G40 (ljubičasto-rozi od 2014+)",
+          "coolant_capacity": "7.5 L",
+          "ac_gas": "R134a (550 ± 15 g – do 2016.) | R1234yf (520 ± 15 g – LCI 2017–2020)"
+        },
+        "filters": {
+          "oil_filter_type": "Uložak filtera (Cartridge)",
+          "air_filter_type": "Panelni filter",
+          "cabin_filter_type": "Polen filter sa aktivnim ugljem (ispod suvozačeve kasete – 255 x 220 x 35 mm)",
+          "fuel_filter_type": "Integrisan u rezervoaru"
+        },
+        "battery": {
+          "type_key": "agm_or_efb",
+          "capacity_ah": "70–80 Ah AGM (glavni akumulator naprijed desno + pomoćni Start-Stop AGM akumulator 12V 12Ah kod suvozačevih nogu)",
+          "cca_en": "760–800 A",
+          "dimensions_mm": "278 x 175 x 190 mm | 315 x 175 x 190 mm",
+          "polarity_key": "right_plus"
+        },
+        "bulbs": {
+          "headlight_type_key": "halogen",
+          "low_beam": "Halogeni: H7 (55W) | Bi-Xenon: D1S (35W) | LED High Performance (LCI): integrisani LED modul",
+          "high_beam": "Halogeni: H15 (15/55W) | Bi-Xenon: D1S | Full LED: integrisani LED modul",
+          "fog_light": "H11 (55W – pre-LCI) | Nema zasebne maglenke (LCI Full LED)",
+          "front_turn": "PY21W / PSY24W / LED",
+          "license_plate": "Fabrički LED modul"
+        },
+        "wheels": {
+          "bolt_pattern": "5x112",
+          "center_bore": "66.6 mm",
+          "lug_torque": "130 Nm (M14x1.5 – sferni/kuglasti šarafi R13)",
+          "rim_sizes": [
+            "6.5Jx17 ET38 (serijske 17\" na GLA 180 / 200 / 250)",
+            "7Jx18 ET46 (Style / Urban)",
+            "8Jx19 ET43.5 (AMG Line)"
+          ],
+          "tire_sizes": [
+            "215/60 R17",
+            "235/50 R18",
+            "235/45 R19"
+          ],
+          "tire_pressure_normal": "2.3 bar / 2.1 bar (GLA 250: 2.5 / 2.2 bar)",
+          "tire_pressure_loaded": "2.6 bar / 2.8 bar"
+        },
+        "ignition_drivetrain": {
+          "glow_or_spark": "4x iridijumska svjećica NGK SILZKFR8D7S / Bosch ZR6SII3320 (zamjena na 40.000–50.000 km)",
+          "flywheel_type": "Plivajući zamajac DMF (manuelni 6 brzina; dvostruko kvačilo 7G-DCT 724.0 na automatik i 4MATIC verzijama)",
+          "transmission_oil": "Manuelni 6 brzina: ~1.8 L (MB 235.10) | Automatik 7 brzina sa dvostrukim kvačilom 7G-DCT (724.0): ~6.0 L (MB 236.21 – zamjena svakih 60.000 km) | 4MATIC razvodnik pogona i zadnji diferencijal: ~0.6 L + ~0.7 L (MB 235.7)"
+        },
+        "service_intervals": {
+          "oil_change_km": "8.000–10.000 km / 1 god. (poznate stavke na M270: električni termostat, pumpa vode i separator uljnih para PCV)",
+          "timing_drive_key": "timing_chain",
+          "timing_interval": "Razvodni lanac (M270)",
+          "wiper_front": "600 mm / 475 mm (Bosch Aerotwin A621S / A298S)",
+          "wiper_rear": "240 mm / 250 mm (Bosch Rear H240 / A251H)"
+        }
+      }
+    },
+    {
+      "name": "Mercedes-AMG GLA 45 4MATIC (X156) 2.0 Turbo (265 kW / 360 KS & 280 kW / 381 KS)",
+      "slug": "petrol-amg-gla45-x156",
+      "engine_codes": [
+        "M133.980 (GLA 45 AMG 360 KS 2014–2015 & Mercedes-AMG GLA 45 4MATIC 381 KS LCI 2015–2020 – ručno sklapani 2.0 4-cilindra TwinScroll Turbo)"
+      ],
+      "fuel": "petrol",
+      "specs": {
+        "oil": {
+          "viscosity": "0W-40 / 5W-40 (ISKLJUČIVO puna sintetika MB 229.5 0W-40 / 5W-40 – fabrički Mobil 1 New Life / FS 0W-40)",
+          "oem_spec": "MB 229.5 (0W-40 / 5W-40 – strogo zabranjena 5W-30 C3 ulja sa niskim HTHS-om u M133 AMG motoru)",
+          "capacity_with_filter": "5.5 L (M133.980 2.0 Turbo)",
+          "drain_plug_torque": "25 Nm (M14x1.5)",
+          "coolant_spec": "MB 325.0 / Glysantin G48 (plavo-zeleni) ili MB 325.6 / G40 (ljubičasto-rozi od 2014+ – odvojeni niskotemperaturni krug za vodeni intercooler)",
+          "coolant_capacity": "9.5 L",
+          "ac_gas": "R134a (550 ± 15 g – do 2016.) | R1234yf (520 ± 15 g – LCI 2017–2020)"
+        },
+        "filters": {
+          "oil_filter_type": "Uložak filtera (Cartridge)",
+          "air_filter_type": "Sportski panelni filter visokog protoka",
+          "cabin_filter_type": "Polen filter sa aktivnim ugljem (ispod suvozačeve kasete – 255 x 220 x 35 mm)",
+          "fuel_filter_type": "Integrisan u rezervoaru"
+        },
+        "battery": {
+          "type_key": "agm_or_efb",
+          "capacity_ah": "80 Ah AGM (glavni akumulator naprijed desno + pomoćni Start-Stop AGM akumulator 12V 12Ah kod suvozačevih nogu)",
+          "cca_en": "800 A",
+          "dimensions_mm": "315 x 175 x 190 mm",
+          "polarity_key": "right_plus"
+        },
+        "bulbs": {
+          "headlight_type_key": "xenon",
+          "low_beam": "Bi-Xenon (standard na pre-LCI GLA 45 AMG): D1S (35W) | LED High Performance (standard na LCI GLA 45 AMG): integrisani LED modul",
+          "high_beam": "Bi-Xenon: D1S | LED High Performance: integrisani LED modul",
+          "fog_light": "GLA 45 AMG nema prednje maglenke (veliki usisnici za hlađenje kočnica, ulja i hladnjaka mjenjača)",
+          "front_turn": "PSY24W / Integrisani LED",
+          "license_plate": "Fabrički LED modul"
+        },
+        "wheels": {
+          "bolt_pattern": "5x112",
+          "center_bore": "66.6 mm",
+          "lug_torque": "130 Nm (M14x1.5 – sferni/kuglasti šarafi R13)",
+          "rim_sizes": [
+            "8Jx18 ET43.5 (serijske 18\" AMG felge – apsolutni minimum za 350 mm perforirane prednje kočione diskove i 4-klipne fiksne AMG čeljusti)",
+            "8Jx19 ET43.5 (19\" AMG Multi-Spoke)",
+            "8.5Jx20 ET45 (kovane 20\" AMG Cross-Spoke felge)"
+          ],
+          "tire_sizes": [
+            "235/50 R18",
+            "235/45 R19",
+            "235/40 R20"
+          ],
+          "tire_pressure_normal": "2.6 bar / 2.2 bar",
+          "tire_pressure_loaded": "2.9 bar / 2.7 bar"
+        },
+        "ignition_drivetrain": {
+          "glow_or_spark": "4x hladnija iridijumska svjećica NGK SILZKFR8E7S / Bosch ZR5SI332 (zamjena na 20.000–30.000 km)",
+          "flywheel_type": "Dvostruko kvačilo AMG SPEEDSHIFT DCT 7 brzina (724.015 – sa Race Start Launch Control funkcijom + AMG Performance 4MATIC + opcioni mehanički prednji LSD diferencijal na LCI Dynamic Plus paketu)",
+          "transmission_oil": "Automatik 7 brzina sa dvostrukim kvačilom AMG SPEEDSHIFT DCT (724.015): ~6.5 L (MB 236.21 – preporuka zamjene svakih 40.000–50.000 km zajedno sa oba filtera) | Zadnji AMG 4MATIC diferencijal: ~0.9 L nazad (MB 235.7 / 75W-85 GL-5 – obavezan prvi razradni servis zadnjeg diferencijala na 3.000 km)"
+        },
+        "service_intervals": {
+          "oil_change_km": "5.000–7.500 km / 1 god. (obavezan prvi razradni servis na 3.000 km: zamjena ulja zadnjeg diferencijala)",
+          "timing_drive_key": "timing_chain",
+          "timing_interval": "Razvodni lanac (M133.980)",
+          "wiper_front": "600 mm / 475 mm (Bosch Aerotwin A621S / A298S)",
+          "wiper_rear": "240 mm / 250 mm (Bosch Rear H240 / A251H)"
+        }
+      }
+    }
+  ]
+}

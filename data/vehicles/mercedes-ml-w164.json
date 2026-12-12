@@ -1,0 +1,288 @@
+{
+  "brand": "Mercedes-Benz",
+  "brand_slug": "mercedes-benz",
+  "model": "ML-Klasa (W164) & ML 63 AMG",
+  "model_slug": "ml-w164",
+  "years": "2005–2011",
+  "engines": [
+    {
+      "name": "ML 280 CDI, ML 300 CDI, ML 320 CDI, ML 350 CDI & ML 350 BlueTEC 3.0 V6 Common-Rail 4MATIC (140–170 kW / 190–231 KS)",
+      "slug": "diesel-ml-w164-v6",
+      "engine_codes": [
+        "OM642.940 / OM642.820 / OM642.822 (ML 280 CDI / ML 300 CDI 190 / 204 KS, ML 320 CDI / ML 350 CDI 224 / 231 KS & ML 350 BlueTEC 211 KS – 3.0 V6 Common-Rail, 2005–2011)"
+      ],
+      "fuel": "diesel",
+      "specs": {
+        "oil": {
+          "viscosity": "5W-30 / 0W-30 / 5W-40",
+          "oem_spec": "MB 229.51 / MB 229.52 (obavezno low-SAPS ulje za DPF filter čestica i SCR/AdBlue sistem)",
+          "capacity_with_filter": "8.5 L (OM642 3.0 V6 – provjeriti šipkom nakon zagrijavanja)",
+          "drain_plug_torque": "25–30 Nm (M14x1.5 – preporuka zamjene bakarne podloške)",
+          "coolant_spec": "MB 325.0 / Glysantin G48 (plavo-zeleni koncentrat)",
+          "coolant_capacity": "11.5 L",
+          "ac_gas": "R134a (750 ± 20 g – bez zadnje klime) | R134a (1050 ± 20 g – sa 3-zonskom / zadnjom klimom)"
+        },
+        "filters": {
+          "oil_filter_type": "Uložak filtera (Cartridge)",
+          "air_filter_type": "Dvostruki panelni filter (2 komada – lijeva i desna strana motora)",
+          "cabin_filter_type": "2x polen filter sa aktivnim ugljem (ispod suvozačeve kasete)",
+          "fuel_filter_type": "Metalni kanister sa integrisanim grijačem i senzorom vode u sredini V-bloka"
+        },
+        "battery": {
+          "type_key": "agm_or_efb",
+          "capacity_ah": "95–100 Ah AGM (glavni akumulator smješten ispod suvozačevog sjedišta + pomoćni mali 12V 1.2Ah backup akumulator za mjenjač odmah pored njega)",
+          "cca_en": "850 A",
+          "dimensions_mm": "353 x 175 x 190 mm",
+          "polarity_key": "right_plus"
+        },
+        "bulbs": {
+          "headlight_type_key": "halogen",
+          "low_beam": "Halogeni: H7 (55W) | Bi-Xenon / ILS (opcija): D2S (35W – pre-LCI) / D1S (35W – LCI 2008–2011)",
+          "high_beam": "Halogeni: H7 (55W) | Bi-Xenon / ILS: D2S/D1S + H7 (55W)",
+          "fog_light": "HB4 / 9006 (51W – pre-LCI) | H11 (55W – LCI 2008–2011)",
+          "front_turn": "PY21W (narandžasta sijalica)",
+          "license_plate": "C5W (36 mm – 2 komada)"
+        },
+        "wheels": {
+          "bolt_pattern": "5x112",
+          "center_bore": "66.6 mm (standardni Mercedes centralni otvor 66.6 mm)",
+          "lug_torque": "150 Nm (M14x1.5 – sferni/kuglasti šarafi R13; SUV W164 koristi 150 Nm moment pritezanja)",
+          "rim_sizes": [
+            "7.5Jx17 ET56 / 8Jx17 ET56 (serijske 17\" na ML 280 / ML 300 / ML 320 CDI – 330 mm prednji diskovi)",
+            "8Jx18 ET60 (18\" felge)",
+            "8.5Jx19 ET56 / ET58 (Sport / Grand Edition)",
+            "8.5Jx20 ET56 / 9Jx20 ET57 (AMG Line 20\")"
+          ],
+          "tire_sizes": [
+            "235/65 R17",
+            "255/55 R18",
+            "255/50 R19",
+            "265/45 R20"
+          ],
+          "tire_pressure_normal": "2.2 bar / 2.2 bar (sa 19\"/20\": 2.3 / 2.4 bar)",
+          "tire_pressure_loaded": "2.6 bar / 3.0 bar"
+        },
+        "ignition_drivetrain": {
+          "glow_or_spark": "6x grijač 4.4V (Bosch 0 250 403 008 / Beru GE105)",
+          "flywheel_type": "Konverter obrtnog momenta (automatik 7 brzina 7G-TRONIC 722.9 + stalni 4MATIC pogon; opcija Off-Road Pro paket sa reduktorom i blokadom centralnog i zadnjeg diferencijala)",
+          "transmission_oil": "Automatik 7 brzina 7G-TRONIC (722.9): ~9.0 L (MB 236.14 do sredine 2010. / MB 236.15 od kraja 2010+ – preporuka zamjene svakih 60.000 km sa filterom) | Razvodnik pogona (Transfer Case): ~1.5 L (MB 236.12 / MB 236.14 ATF – kod Off-Road Pro paketa sa reduktorom ~3.0 L) | Prednji diferencijal: ~1.1 L (MB 235.7 / 75W-85 GL-5) | Zadnji diferencijal: ~1.1–1.2 L (MB 235.7 / 75W-85 GL-5)"
+        },
+        "service_intervals": {
+          "oil_change_km": "10.000–12.000 km / 1 god. (poznate slabe tačke OM642 V6: ljubičaste gumice hladnjaka ulja u V-bloku, zaptivka usisa turbine i klapne usisne grane M55; redovno provjeravati zadnji SAM modul u prtljažniku od prodora vlage kroz brtvu zadnjeg svjetla!)",
+          "timing_drive_key": "timing_chain",
+          "timing_interval": "Dvostruki razvodni lanac (OM642 3.0 V6)",
+          "wiper_front": "700 mm / 530 mm (Bosch Aerotwin A216S)",
+          "wiper_rear": "300 mm (Bosch Rear H301)"
+        }
+      }
+    },
+    {
+      "name": "ML 420 CDI & ML 450 CDI 4.0 V8 Common-Rail Bi-Turbo 4MATIC (225 kW / 306 KS)",
+      "slug": "diesel-ml-w164-v8",
+      "engine_codes": [
+        "OM629.912 (ML 420 CDI 306 KS 2006–2009 & ML 450 CDI 306 KS 2009–2011 – 4.0 V8 Common-Rail Bi-Turbo)"
+      ],
+      "fuel": "diesel",
+      "specs": {
+        "oil": {
+          "viscosity": "5W-30 / 0W-30 / 5W-40",
+          "oem_spec": "MB 229.51 / MB 229.52 (obavezno low-SAPS ulje za DPF filter čestica)",
+          "capacity_with_filter": "9.5–10.0 L (OM629 4.0 V8 Bi-Turbo)",
+          "drain_plug_torque": "25–30 Nm (M14x1.5)",
+          "coolant_spec": "MB 325.0 / Glysantin G48 (plavo-zeleni)",
+          "coolant_capacity": "13.5 L",
+          "ac_gas": "R134a (750 ± 20 g) | R134a (1050 ± 20 g – sa zadnjom klimom)"
+        },
+        "filters": {
+          "oil_filter_type": "Uložak filtera (Cartridge)",
+          "air_filter_type": "Dvostruki panelni filter (2 komada – lijeva i desna strana motora)",
+          "cabin_filter_type": "2x polen filter sa aktivnim ugljem (ispod suvozačeve kasete)",
+          "fuel_filter_type": "Metalni kanister filter goriva"
+        },
+        "battery": {
+          "type_key": "agm_or_efb",
+          "capacity_ah": "95–100 Ah AGM (ispod suvozačevog sjedišta + pomoćni backup akumulator za mjenjač)",
+          "cca_en": "850 A",
+          "dimensions_mm": "353 x 175 x 190 mm",
+          "polarity_key": "right_plus"
+        },
+        "bulbs": {
+          "headlight_type_key": "xenon",
+          "low_beam": "Bi-Xenon / ILS: D2S (pre-LCI) / D1S (LCI)",
+          "high_beam": "Bi-Xenon / ILS: D2S/D1S + H7 (55W)",
+          "fog_light": "HB4 (pre-LCI) | H11 (LCI)",
+          "front_turn": "PY21W",
+          "license_plate": "C5W (36 mm)"
+        },
+        "wheels": {
+          "bolt_pattern": "5x112",
+          "center_bore": "66.6 mm",
+          "lug_torque": "150 Nm (M14x1.5 – sferni/kuglasti šarafi R13)",
+          "rim_sizes": [
+            "8Jx18 ET60 (minimum 18\" na V8 dizelašima zbog 350 mm prednjih kočionih diskova)",
+            "8.5Jx19 ET56 / ET58",
+            "8.5Jx20 ET56 / 9Jx20 ET57 (AMG Line 20\")"
+          ],
+          "tire_sizes": [
+            "255/55 R18",
+            "255/50 R19",
+            "265/45 R20"
+          ],
+          "tire_pressure_normal": "2.4 bar / 2.4 bar",
+          "tire_pressure_loaded": "2.7 bar / 3.1 bar"
+        },
+        "ignition_drivetrain": {
+          "glow_or_spark": "8x grijač 7V",
+          "flywheel_type": "Konverter obrtnog momenta (automatik 7 brzina 7G-TRONIC 722.9 + stalni 4MATIC pogon)",
+          "transmission_oil": "Automatik 7 brzina 7G-TRONIC (722.9): ~9.0 L (MB 236.14 / MB 236.15 – zamjena svakih 60.000 km sa filterom) | Razvodnik pogona: ~1.5 L (MB 236.12 / MB 236.14 ATF) | Prednji i zadnji diferencijal: ~1.1 L naprijed + ~1.2 L nazad (MB 235.7 / 75W-85 GL-5)"
+        },
+        "service_intervals": {
+          "oil_change_km": "8.000–10.000 km / 1 god. (zahtjevan motor za održavanje zbog uskog prostora oko dva turbopunjača, EGR ventila i lanca)",
+          "timing_drive_key": "timing_chain",
+          "timing_interval": "Razvodni lanci (OM629 4.0 V8 Bi-Turbo)",
+          "wiper_front": "700 mm / 530 mm (Bosch Aerotwin A216S)",
+          "wiper_rear": "300 mm (Bosch Rear H301)"
+        }
+      }
+    },
+    {
+      "name": "ML 350, ML 500 & ML 550 3.5 V6 / 5.0 V8 / 5.5 V8 Benzinci 4MATIC (200–285 kW / 272–388 KS)",
+      "slug": "petrol-ml-w164-v6-v8",
+      "engine_codes": [
+        "M272.967 (ML 350 4MATIC 272 KS – 3.5 V6, 2005–2011)",
+        "M113.964 (ML 500 4MATIC 306 KS – 5.0 V8 atmosferac, 2005–2007) & M273.963 (ML 500 / ML 550 4MATIC 388 KS – 5.5 V8, 2007–2011)"
+      ],
+      "fuel": "petrol",
+      "specs": {
+        "oil": {
+          "viscosity": "0W-40 / 5W-40 / 5W-30 (preporuka 0W-40 / 5W-40 puna sintetika MB 229.5 na intervalu 8.000–10.000 km)",
+          "oem_spec": "MB 229.5 (najbolji izbor za M272, M113 i M273 motore)",
+          "capacity_with_filter": "8.0 L (M272 3.5 V6 & M113 5.0 V8) | 8.5 L (M273 5.5 V8)",
+          "drain_plug_torque": "25–30 Nm (M14x1.5)",
+          "coolant_spec": "MB 325.0 / Glysantin G48 (plavo-zeleni)",
+          "coolant_capacity": "11.5 L (V6) | 12.5 L (V8)",
+          "ac_gas": "R134a (750 ± 20 g) | R134a (1050 ± 20 g – sa zadnjom klimom)"
+        },
+        "filters": {
+          "oil_filter_type": "Uložak filtera (Cartridge)",
+          "air_filter_type": "Dvostruki panelni filter (2 komada – lijeva i desna strana usisne kutije)",
+          "cabin_filter_type": "2x polen filter sa aktivnim ugljem (ispod suvozačeve kasete)",
+          "fuel_filter_type": "Integrisan u rezervoaru"
+        },
+        "battery": {
+          "type_key": "agm_or_efb",
+          "capacity_ah": "95–100 Ah AGM (ispod suvozačevog sjedišta + pomoćni backup akumulator za mjenjač)",
+          "cca_en": "850 A",
+          "dimensions_mm": "353 x 175 x 190 mm",
+          "polarity_key": "right_plus"
+        },
+        "bulbs": {
+          "headlight_type_key": "halogen",
+          "low_beam": "Halogeni: H7 (55W) | Bi-Xenon / ILS: D2S (pre-LCI) / D1S (LCI)",
+          "high_beam": "Halogeni: H7 (55W) | Bi-Xenon / ILS: D2S/D1S + H7 (55W)",
+          "fog_light": "HB4 (pre-LCI) | H11 (LCI)",
+          "front_turn": "PY21W",
+          "license_plate": "C5W (36 mm)"
+        },
+        "wheels": {
+          "bolt_pattern": "5x112",
+          "center_bore": "66.6 mm",
+          "lug_torque": "150 Nm (M14x1.5 – sferni/kuglasti šarafi R13)",
+          "rim_sizes": [
+            "7.5Jx17 ET56 / 8Jx17 ET56 (ML 350; za ML 500 / ML 550 minimum 18\" zbog 350 mm prednjih diskova)",
+            "8Jx18 ET60",
+            "8.5Jx19 ET56 / ET58",
+            "8.5Jx20 ET56 / 9Jx20 ET57 (AMG Line 20\")"
+          ],
+          "tire_sizes": [
+            "235/65 R17",
+            "255/55 R18",
+            "255/50 R19",
+            "265/45 R20"
+          ],
+          "tire_pressure_normal": "2.2 bar / 2.2 bar (V8: 2.4 / 2.4 bar)",
+          "tire_pressure_loaded": "2.6 bar / 3.0 bar"
+        },
+        "ignition_drivetrain": {
+          "glow_or_spark": "6x iridijumska svjećica NGK PLKR7A (M272 V6) | 16x platinasta svjećica NGK PFR5R-11 (M113 5.0 V8 – 2 po cilindru) | 8x iridijumska svjećica NGK PLKR7A (M273 5.5 V8 – zamjena na 50.000 km)",
+          "flywheel_type": "Konverter obrtnog momenta (automatik 7 brzina 7G-TRONIC 722.9 + stalni 4MATIC pogon)",
+          "transmission_oil": "Automatik 7 brzina 7G-TRONIC (722.9): ~9.0 L (MB 236.14 / MB 236.15 – zamjena svakih 60.000 km sa filterom) | Razvodnik pogona: ~1.5 L (MB 236.12 / MB 236.14 ATF) | Prednji i zadnji diferencijal: ~1.1 L naprijed + ~1.2 L nazad (MB 235.7 / 75W-85 GL-5)"
+        },
+        "service_intervals": {
+          "oil_change_km": "8.000–10.000 km / 1 god. (na ranim M272/M273 2005–2007 provjeriti zupčanik balansne osovine / lančanik razvoda)",
+          "timing_drive_key": "timing_chain",
+          "timing_interval": "Dvostruki razvodni lanac (M272 / M113 / M273)",
+          "wiper_front": "700 mm / 530 mm (Bosch Aerotwin A216S)",
+          "wiper_rear": "300 mm (Bosch Rear H301)"
+        }
+      }
+    },
+    {
+      "name": "Mercedes-Benz ML 63 AMG 4MATIC (W164) 6.2 V8 (375 kW / 510 KS)",
+      "slug": "petrol-amg-ml63-w164-m156",
+      "engine_codes": [
+        "M156.980 (ML 63 AMG 4MATIC 510 KS – ručno sklapani 6.2 V8 atmosferac, 2006–2011)"
+      ],
+      "fuel": "petrol",
+      "specs": {
+        "oil": {
+          "viscosity": "0W-40 / 5W-40 (ISKLJUČIVO puna sintetika MB 229.5 0W-40 / 5W-40 – fabrički Mobil 1 New Life / FS 0W-40)",
+          "oem_spec": "MB 229.5 (0W-40 / 5W-40 – strogo zabranjena 5W-30 C3 ulja sa niskim HTHS-om u M156 6.2 V8 motoru)",
+          "capacity_with_filter": "8.5 L (M156.980 6.2 V8 – ukupni sistem sa hladnjacima ulja ~9.5 L; provjeriti šipkom na radnoj temperaturi)",
+          "drain_plug_torque": "25–30 Nm (M14x1.5)",
+          "coolant_spec": "MB 325.0 / Glysantin G48 (plavo-zeleni)",
+          "coolant_capacity": "13.5 L",
+          "ac_gas": "R134a (750 ± 20 g) | R134a (1050 ± 20 g – sa zadnjom klimom)"
+        },
+        "filters": {
+          "oil_filter_type": "Uložak filtera (Cartridge)",
+          "air_filter_type": "Dvostruki sportski panelni filter (2 komada – lijeva i desna kutija)",
+          "cabin_filter_type": "2x polen filter sa aktivnim ugljem (ispod suvozačeve kasete)",
+          "fuel_filter_type": "Integrisan u rezervoaru"
+        },
+        "battery": {
+          "type_key": "agm_or_efb",
+          "capacity_ah": "95–100 Ah AGM (ispod suvozačevog sjedišta + pomoćni backup akumulator za mjenjač)",
+          "cca_en": "850 A",
+          "dimensions_mm": "353 x 175 x 190 mm",
+          "polarity_key": "right_plus"
+        },
+        "bulbs": {
+          "headlight_type_key": "xenon",
+          "low_beam": "Bi-Xenon / ILS (standard na ML 63 AMG): D2S (pre-LCI) / D1S (LCI)",
+          "high_beam": "Bi-Xenon / ILS: D2S/D1S + H7 (55W)",
+          "fog_light": "HB4 (pre-LCI) | H11 (LCI)",
+          "front_turn": "PY21W",
+          "license_plate": "C5W (36 mm)"
+        },
+        "wheels": {
+          "bolt_pattern": "5x112",
+          "center_bore": "66.6 mm",
+          "lug_torque": "150 Nm (M14x1.5 – sferni/kuglasti šarafi R13)",
+          "rim_sizes": [
+            "10Jx20 ET46 (serijske 20\" AMG felge – apsolutni minimum za 390 mm prednje kočione diskove i velike 2-klipne/fiksne čeljusti)",
+            "10Jx21 ET37 (opcione 21\" AMG 5-Spoke felge)"
+          ],
+          "tire_sizes": [
+            "295/40 R20",
+            "295/35 R21"
+          ],
+          "tire_pressure_normal": "2.4 bar / 2.4 bar",
+          "tire_pressure_loaded": "2.8 bar / 3.1 bar"
+        },
+        "ignition_drivetrain": {
+          "glow_or_spark": "8x iridijumska svjećica NGK ILZKAR7A10 (zamjena na 30.000 km)",
+          "flywheel_type": "Konverter obrtnog momenta (automatik 7 brzina AMG SPEEDSHIFT 7G-TRONIC 722.9 + stalni AMG Performance 4MATIC pogon sa raspodjelom snage 40:60 naprijed:nazad)",
+          "transmission_oil": "Automatik 7 brzina AMG SPEEDSHIFT (722.9): ~9.0 L (MB 236.14 / MB 236.15 – preporuka zamjene svakih 45.000–50.000 km sa filterom) | Razvodnik pogona: ~1.5 L (MB 236.12 / MB 236.14 ATF) | Prednji i zadnji diferencijal: ~1.1 L naprijed + ~1.2 L nazad (MB 235.7 / 75W-85 GL-5)"
+        },
+        "service_intervals": {
+          "oil_change_km": "5.000–7.500 km / 1 god. (na ranim M156 2006–2010 obavezno provjeriti vijke glave motora 'head bolts' i hidropodizače)",
+          "timing_drive_key": "timing_chain",
+          "timing_interval": "Dvostruki razvodni lanac (M156 6.2 V8)",
+          "wiper_front": "700 mm / 530 mm (Bosch Aerotwin A216S)",
+          "wiper_rear": "300 mm (Bosch Rear H301)"
+        }
+      }
+    }
+  ]
+}

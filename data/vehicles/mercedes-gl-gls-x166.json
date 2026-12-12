@@ -1,0 +1,219 @@
+{
+  "brand": "Mercedes-Benz",
+  "brand_slug": "mercedes-benz",
+  "model": "GL / GLS-Klasa (X166) & AMG",
+  "model_slug": "gl-gls-x166",
+  "years": "2012–2019",
+  "engines": [
+    {
+      "name": "GL 350 BlueTEC & GLS 350 d 4MATIC 3.0 V6 Common-Rail (190 kW / 258 KS)",
+      "slug": "diesel-gl-gls-x166-v6",
+      "engine_codes": [
+        "OM642.826 (GL 350 BlueTEC 4MATIC 258 KS 2012–2015 & GLS 350 d 4MATIC 258 KS 2015–2019 – 3.0 V6 Common-Rail sa AdBlue SCR i DPF)"
+      ],
+      "fuel": "diesel",
+      "specs": {
+        "oil": {
+          "viscosity": "5W-30 / 0W-30 / 5W-40",
+          "oem_spec": "MB 229.51 / MB 229.52 (obavezno low-SAPS ulje za DPF filter čestica i SCR/AdBlue sistem)",
+          "capacity_with_filter": "8.0–8.5 L (OM642.826 3.0 V6 – provjeriti šipkom nakon zagrijavanja)",
+          "drain_plug_torque": "25–30 Nm (M14x1.5 – preporuka zamjene bakarne podloške)",
+          "coolant_spec": "MB 325.0 / Glysantin G48 (plavo-zeleni – do 2013.) | MB 325.6 / G40 (ljubičasto-rozi – 2014–2019)",
+          "coolant_capacity": "12.0 L",
+          "ac_gas": "R134a (750 ± 20 g – do 2016.) | R1234yf (700 ± 20 g – 2017–2019; dodati +250 g za 3-zonsku / zadnju klimu)"
+        },
+        "filters": {
+          "oil_filter_type": "Uložak filtera (Cartridge)",
+          "air_filter_type": "Dvostruki panelni filter (2 komada – lijeva i desna strana motora)",
+          "cabin_filter_type": "2x filter kabine (predfilter u motornom prostoru naprijed desno + glavni polen filter sa aktivnim ugljem ispod suvozačeve kasete)",
+          "fuel_filter_type": "Metalni kanister sa integrisanim grijačem i senzorom vode u sredini V-bloka"
+        },
+        "battery": {
+          "type_key": "agm_or_efb",
+          "capacity_ah": "95–100 Ah AGM (glavni akumulator smješten ispod suvozačevog sjedišta + pomoćni Start-Stop AGM akumulator 12V 12Ah u prtljažniku ispod podnice)",
+          "cca_en": "850 A",
+          "dimensions_mm": "353 x 175 x 190 mm",
+          "polarity_key": "right_plus"
+        },
+        "bulbs": {
+          "headlight_type_key": "led",
+          "low_beam": "GL X166 (2012–2015): Halogeni H7 (55W) ili Bi-Xenon / ILS D1S (35W) | GLS X166 (2015–2019): LED Intelligent Light System (integrisani LED modul)",
+          "high_beam": "Bi-Xenon: D1S + H7 (55W) | LED ILS: integrisani LED modul",
+          "fog_light": "X166 nema zasebne maglenke u braniku (LED dnevna svjetla na GL-u; integrisano svjetlo za loše vrijeme u farovima na GLS-u)",
+          "front_turn": "PSY24W / Integrisani LED",
+          "license_plate": "Fabrički LED modul (svi X166 modeli imaju LED osvjetljenje tablice)"
+        },
+        "wheels": {
+          "bolt_pattern": "5x112",
+          "center_bore": "66.6 mm (standardni Mercedes centralni otvor 66.6 mm)",
+          "lug_torque": "150 Nm (M14x1.5 – sferni/kuglasti šarafi R13)",
+          "rim_sizes": [
+            "8Jx18 ET56.5 (serijske 18\" felge – 350 mm prednji kočioni diskovi)",
+            "8.5Jx19 ET56 / ET62 (19\" felge)",
+            "8.5Jx20 ET56 / 9Jx20 ET57 (20\" felge)",
+            "10Jx21 ET46 (AMG Line 21\" felge)"
+          ],
+          "tire_sizes": [
+            "265/60 R18",
+            "275/55 R19",
+            "275/50 R20",
+            "295/40 R21"
+          ],
+          "tire_pressure_normal": "2.3 bar / 2.4 bar (sa 21\": 2.5 / 2.6 bar)",
+          "tire_pressure_loaded": "2.7 bar / 3.2 bar"
+        },
+        "ignition_drivetrain": {
+          "glow_or_spark": "6x grijač 4.4V (Bosch 0 250 403 008 / Beru GE105)",
+          "flywheel_type": "Konverter obrtnog momenta (automatik 7G-TRONIC PLUS 722.9 na GL 350 BlueTEC 2012–2015; automatik 9G-TRONIC 725.0 na GLS 350 d 2015–2019 + stalni 4MATIC pogon; opcija Off-Road Engineering paket sa reduktorom i blokadom centralnog diferencijala)",
+          "transmission_oil": "Automatik 7G-TRONIC PLUS (722.9): ~9.0 L (MB 236.15 – plavo/zeleno ATF ulje FE) | Automatik 9G-TRONIC (725.0 GLS): ~10.0–10.5 L (MB 236.17 – preporuka zamjene svakih 60.000 km sa karterom/filterom) | Razvodnik pogona (Transfer Case – samo na Off-Road paketu; standardni 4MATIC ima integrisani razvodnik): ~1.5 L (MB 236.14 / MB 236.15) | Prednji i zadnji diferencijal: ~1.1 L naprijed + ~1.2–1.5 L nazad (MB 235.7 / 75W-85 GL-5)"
+        },
+        "service_intervals": {
+          "oil_change_km": "10.000 km / 1 god. (poznate slabe tačke OM642 V6: ljubičaste gumice hladnjaka ulja u V-bloku, zaptivka usisa turbine i klapne usisne grane M55; redovno provjeravati AIRMATIC zračne jastuke i kompresor)",
+          "timing_drive_key": "timing_chain",
+          "timing_interval": "Dvostruki razvodni lanac (OM642.826 3.0 V6)",
+          "wiper_front": "650 mm / 580 mm (Bosch Aerotwin A294S – specifični X166 par)",
+          "wiper_rear": "300 mm (Bosch Rear H301)"
+        }
+      }
+    },
+    {
+      "name": "GL 400, GLS 400, GL 450, GLS 450, GL 500, GL 550 & GLS 500 / GLS 550 V6 / V8 Bi-Turbo 4MATIC (245–335 kW / 333–455 KS)",
+      "slug": "petrol-gl-gls-x166",
+      "engine_codes": [
+        "M276.821 (GL 400 / GLS 400 4MATIC 333 KS & GL 450 / GLS 450 4MATIC 367 KS – 3.0 V6 Bi-Turbo, 2013–2019)",
+        "M278.928 (GL 500 / GL 550 4MATIC 408 / 435 KS & GLS 500 / GLS 550 4MATIC 455 KS – 4.7 V8 Bi-Turbo, 2012–2019)"
+      ],
+      "fuel": "petrol",
+      "specs": {
+        "oil": {
+          "viscosity": "5W-40 / 0W-40 / 5W-30 (preporuka 5W-40 / 0W-40 puna sintetika MB 229.5 na intervalu 7.500–10.000 km)",
+          "oem_spec": "MB 229.5 (najbolji izbor za M276 Bi-Turbo i M278 V8 Bi-Turbo motore)",
+          "capacity_with_filter": "6.5 L (M276 3.0 V6 Bi-Turbo) | 8.5 L (M278 4.7 V8 Bi-Turbo)",
+          "drain_plug_torque": "25–30 Nm (M14x1.5)",
+          "coolant_spec": "MB 325.0 / Glysantin G48 (plavo-zeleni – do 2013.) | MB 325.6 / G40 (ljubičasto-rozi – 2014–2019, odvojeni krug vodenog intercoolera)",
+          "coolant_capacity": "12.0 L (V6) | 14.0 L (V8 Bi-Turbo)",
+          "ac_gas": "R134a (750 ± 20 g – do 2016.) | R1234yf (700 ± 20 g – 2017–2019; dodati +250 g za zadnju klimu)"
+        },
+        "filters": {
+          "oil_filter_type": "Uložak filtera (Cartridge)",
+          "air_filter_type": "Dvostruki panelni filter (2 komada – lijeva i desna strana motora)",
+          "cabin_filter_type": "2x filter kabine (predfilter u motornom prostoru + glavni polen filter sa aktivnim ugljem ispod suvozačeve kasete)",
+          "fuel_filter_type": "Integrisan u rezervoaru"
+        },
+        "battery": {
+          "type_key": "agm_or_efb",
+          "capacity_ah": "95–100 Ah AGM (ispod suvozačevog sjedišta + pomoćni Start-Stop AGM akumulator 12V 12Ah u prtljažniku ispod podnice)",
+          "cca_en": "850 A",
+          "dimensions_mm": "353 x 175 x 190 mm",
+          "polarity_key": "right_plus"
+        },
+        "bulbs": {
+          "headlight_type_key": "led",
+          "low_beam": "GL X166: Halogeni H7 ili Bi-Xenon / ILS D1S | GLS X166: LED Intelligent Light System (integrisani LED modul)",
+          "high_beam": "Bi-Xenon: D1S + H7 (55W) | LED ILS: integrisani LED modul",
+          "fog_light": "Nema zasebne maglenke u braniku",
+          "front_turn": "PSY24W / Integrisani LED",
+          "license_plate": "Fabrički LED modul"
+        },
+        "wheels": {
+          "bolt_pattern": "5x112",
+          "center_bore": "66.6 mm",
+          "lug_torque": "150 Nm (M14x1.5 – sferni/kuglasti šarafi R13)",
+          "rim_sizes": [
+            "8Jx18 ET56.5 (GL/GLS 400/450; za GL/GLS 500/550 minimum 19\"/20\" zbog 375 mm prednjih kočionih diskova)",
+            "8.5Jx19 ET56 / ET62",
+            "8.5Jx20 ET56 / 9Jx20 ET57",
+            "10Jx21 ET46 (AMG Line 21\")"
+          ],
+          "tire_sizes": [
+            "265/60 R18",
+            "275/55 R19",
+            "275/50 R20",
+            "295/40 R21"
+          ],
+          "tire_pressure_normal": "2.4 bar / 2.4 bar (V8: 2.5 / 2.5 bar)",
+          "tire_pressure_loaded": "2.8 bar / 3.2 bar"
+        },
+        "ignition_drivetrain": {
+          "glow_or_spark": "6x iridijumska svjećica NGK SILZKFR8D7S (M276) | 8x svjećica NGK SILZKFR8D7S (M278 V8 Bi-Turbo – zamjena na 40.000 km)",
+          "flywheel_type": "Konverter obrtnog momenta (automatik 7G-TRONIC PLUS 722.9 na GL-u; automatik 9G-TRONIC 725.0 na GLS-u + stalni 4MATIC pogon)",
+          "transmission_oil": "Automatik 7G-TRONIC PLUS (722.9): ~9.0 L (MB 236.15) | Automatik 9G-TRONIC (725.0): ~10.0–10.5 L (MB 236.17 – preporuka zamjene svakih 60.000 km sa karterom/filterom) | Prednji i zadnji diferencijal: ~1.1 L naprijed + ~1.2–1.5 L nazad (MB 235.7 / 75W-85 GL-5)"
+        },
+        "service_intervals": {
+          "oil_change_km": "7.500–10.000 km / 1 god. (na ranim M278 4.7 V8 Bi-Turbo 2012–2013 pratiti cilindarske košuljice i zatezače lanaca)",
+          "timing_drive_key": "timing_chain",
+          "timing_interval": "Razvodni lanci (M276 / M278)",
+          "wiper_front": "650 mm / 580 mm (Bosch Aerotwin A294S)",
+          "wiper_rear": "300 mm (Bosch Rear H301)"
+        }
+      }
+    },
+    {
+      "name": "Mercedes-Benz GL 63 AMG & AMG GLS 63 4MATIC (X166) 5.5 V8 Bi-Turbo (410–430 kW / 557–585 KS)",
+      "slug": "petrol-amg-gl63-gls63-x166",
+      "engine_codes": [
+        "M157.982 (GL 63 AMG 4MATIC 557 KS 2012–2015 & AMG GLS 63 4MATIC 585 KS 2015–2019 – ručno sklapani 5.5 V8 Bi-Turbo)"
+      ],
+      "fuel": "petrol",
+      "specs": {
+        "oil": {
+          "viscosity": "0W-40 / 5W-40 (ISKLJUČIVO puna sintetika MB 229.5 0W-40 / 5W-40 – fabrički Mobil 1 New Life / FS 0W-40)",
+          "oem_spec": "MB 229.5 (0W-40 / 5W-40 – strogo zabranjena 5W-30 C3 ulja sa niskim HTHS-om u M157 5.5 V8 Bi-Turbo motoru)",
+          "capacity_with_filter": "8.5 L (M157.982 5.5 V8 Bi-Turbo – ukupni sistem sa hladnjacima ulja ~9.5 L; provjeriti šipkom na radnoj temperaturi)",
+          "drain_plug_torque": "25–30 Nm (M14x1.5)",
+          "coolant_spec": "MB 325.0 / Glysantin G48 (plavo-zeleni – do 2013.) | MB 325.6 / G40 (ljubičasto-rozi – 2014–2019, odvojeni krug vodenog intercoolera)",
+          "coolant_capacity": "15.0 L",
+          "ac_gas": "R134a (750 ± 20 g – do 2016.) | R1234yf (700 ± 20 g – 2017–2019; dodati +250 g za zadnju klimu)"
+        },
+        "filters": {
+          "oil_filter_type": "Uložak filtera (Cartridge)",
+          "air_filter_type": "Dvostruki sportski panelni filter (2 komada – lijeva i desna kutija)",
+          "cabin_filter_type": "2x filter kabine (predfilter u motornom prostoru + glavni polen filter sa aktivnim ugljem ispod suvozačeve kasete)",
+          "fuel_filter_type": "Integrisan u rezervoaru"
+        },
+        "battery": {
+          "type_key": "agm_or_efb",
+          "capacity_ah": "95–100 Ah AGM (ispod suvozačevog sjedišta + pomoćni Start-Stop AGM akumulator 12V 12Ah u prtljažniku ispod podnice)",
+          "cca_en": "850 A",
+          "dimensions_mm": "353 x 175 x 190 mm",
+          "polarity_key": "right_plus"
+        },
+        "bulbs": {
+          "headlight_type_key": "led",
+          "low_beam": "GL 63 AMG: Bi-Xenon / ILS D1S (35W) | AMG GLS 63: LED Intelligent Light System (integrisani LED modul)",
+          "high_beam": "Bi-Xenon: D1S + H7 (55W) | LED ILS: integrisani LED modul",
+          "fog_light": "AMG modeli nemaju zasebne maglenke u braniku",
+          "front_turn": "PSY24W / Integrisani LED",
+          "license_plate": "Fabrički LED modul"
+        },
+        "wheels": {
+          "bolt_pattern": "5x112",
+          "center_bore": "66.6 mm",
+          "lug_torque": "150 Nm (M14x1.5 – sferni/kuglasti šarafi R13)",
+          "rim_sizes": [
+            "10Jx21 ET46 (serijske 21\" AMG felge – apsolutni minimum za 390 mm perforirane prednje diskove i 6-klipne fiksne AMG čeljusti)",
+            "10Jx22 ET46 (opcione 22\" AMG Multi-Spoke felge)"
+          ],
+          "tire_sizes": [
+            "295/40 R21",
+            "285/40 R22 / 295/35 R22"
+          ],
+          "tire_pressure_normal": "2.6 bar / 2.6 bar",
+          "tire_pressure_loaded": "2.9 bar / 3.3 bar"
+        },
+        "ignition_drivetrain": {
+          "glow_or_spark": "8x hladnija iridijumska svjećica NGK SILZKFR8E7S / Bosch ZR5SI332 (zamjena na 25.000–30.000 km)",
+          "flywheel_type": "Konverter obrtnog momenta (automatik 7 brzina AMG SPEEDSHIFT PLUS 7G-TRONIC 722.9 + stalni AMG Performance 4MATIC pogon sa raspodjelom snage 40:60 naprijed:nazad)",
+          "transmission_oil": "Automatik 7 brzina AMG SPEEDSHIFT PLUS (722.9): ~9.0 L (MB 236.15 – preporuka zamjene svakih 45.000–50.000 km sa filterom) | Prednji i zadnji diferencijal: ~1.1 L naprijed + ~1.5 L nazad (MB 235.7 / 75W-85 GL-5)"
+        },
+        "service_intervals": {
+          "oil_change_km": "5.000–7.500 km / 1 god. (redovno mijenjati ulje i kontrolisati gumice hladnjaka ulja i zatezače lanaca)",
+          "timing_drive_key": "timing_chain",
+          "timing_interval": "Razvodni lanci (M157.982 5.5 V8 Bi-Turbo)",
+          "wiper_front": "650 mm / 580 mm (Bosch Aerotwin A294S)",
+          "wiper_rear": "300 mm (Bosch Rear H301)"
+        }
+      }
+    }
+  ]
+}

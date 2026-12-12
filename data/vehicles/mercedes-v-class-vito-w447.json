@@ -1,0 +1,286 @@
+{
+  "brand": "Mercedes-Benz",
+  "brand_slug": "mercedes-benz",
+  "model": "V-Klasa / Vito / EQV (W447)",
+  "model_slug": "v-class-vito-w447",
+  "years": "2014–danas",
+  "engines": [
+    {
+      "name": "Vito 109 / 111 CDI & Vito 110 / 114 CDI 1.6 / 1.7 Common-Rail Prednji pogon FWD (65–100 kW / 88–136 KS)",
+      "slug": "diesel-vito-w447-fwd-om622-om626",
+      "engine_codes": [
+        "OM622.951 (Vito 109 CDI 88 KS & Vito 111 CDI 114 KS – 1.6 4-cilindra Common-Rail, prednji pogon FWD, 2014–2019)",
+        "OM626.951 (Vito 110 CDI 102 KS & Vito 114 CDI FWD 136 KS – 1.7 4-cilindra Common-Rail sa AdBlue SCR, prednji pogon FWD, 2019–2023)"
+      ],
+      "fuel": "diesel",
+      "specs": {
+        "oil": {
+          "viscosity": "5W-30 / 0W-30",
+          "oem_spec": "MB 229.51 / MB 229.52 (obavezno low-SAPS ulje za DPF filter čestica i SCR/AdBlue sistem)",
+          "capacity_with_filter": "6.2 L (OM622 1.6 CDI) | 5.7 L (OM626 1.7 CDI)",
+          "drain_plug_torque": "25 Nm (M14x1.5)",
+          "coolant_spec": "MB 325.6 / Glysantin G40 (ljubičasto-rozi koncentrat, bez silikata)",
+          "coolant_capacity": "8.5 L",
+          "ac_gas": "R134a (550 ± 20 g – do 2016.) | R1234yf (520 ± 20 g – 2017–2023; +280 g za zadnju klimu)"
+        },
+        "filters": {
+          "oil_filter_type": "Uložak filtera (Cartridge)",
+          "air_filter_type": "Panelni filter",
+          "cabin_filter_type": "Polen filter sa aktivnim ugljem (ispod suvozačeve kasete u kabini)",
+          "fuel_filter_type": "Uložak / kanister filter goriva sa senzorom vode"
+        },
+        "battery": {
+          "type_key": "agm_or_efb",
+          "capacity_ah": "95 Ah AGM (glavni akumulator smješten ispod suvozačevog sjedišta + pomoćni Start-Stop AGM akumulator 12V 12Ah ispod vozačevog sjedišta)",
+          "cca_en": "850 A",
+          "dimensions_mm": "353 x 175 x 190 mm",
+          "polarity_key": "right_plus"
+        },
+        "bulbs": {
+          "headlight_type_key": "halogen",
+          "low_beam": "Halogeni: H7 (55W) | LED Intelligent Light System (opcija na V-Klasi / Vitu): integrisani LED modul",
+          "high_beam": "Halogeni: H15 (55/15W – dugo + dnevno svjetlo) | LED ILS: integrisani LED modul",
+          "fog_light": "H11 (55W – kod halogenih farova)",
+          "front_turn": "PY21W (Halogen) | Integrisani LED (LED ILS)",
+          "license_plate": "W5W (2 komada – Vito) | Fabrički LED modul (V-Klasa)"
+        },
+        "wheels": {
+          "bolt_pattern": "5x112",
+          "center_bore": "66.6 mm (standardni Mercedes centralni otvor 66.6 mm)",
+          "lug_torque": "180 Nm (M14x1.5 – sferni/kuglasti šarafi R14)",
+          "rim_sizes": [
+            "6.5Jx16 ET52 (serijske 16\" čelične/alu felge – 300 mm prednji diskovi)",
+            "7Jx17 ET51 (17\" felge)"
+          ],
+          "tire_sizes": [
+            "195/65 R16C (104/102T) | 205/65 R16C (107/105T) | 225/60 R16",
+            "225/55 R17 (101V XL / 104H C)"
+          ],
+          "tire_pressure_normal": "3.0 bar / 3.0 bar (teretni C-gume: 3.3 / 3.5 bar)",
+          "tire_pressure_loaded": "3.5 bar / 4.2 bar"
+        },
+        "ignition_drivetrain": {
+          "glow_or_spark": "4x grijač 4.4V",
+          "flywheel_type": "Plivajući zamajac DMF (svi FWD modeli dolaze isključivo sa manuelnim mjenjačem 6 brzina za poprečni pogon)",
+          "transmission_oil": "Manuelni 6 brzina FWD: ~2.1–2.3 L (MB 235.10 / 75W-80 GL-4)"
+        },
+        "service_intervals": {
+          "oil_change_km": "10.000–12.000 km / 1 god. (redovno mijenjati ulje zbog manjeg kapaciteta kartera u teškom kombi vozilu)",
+          "timing_drive_key": "timing_chain",
+          "timing_interval": "Razvodni lanac (OM622 / OM626)",
+          "wiper_front": "700 mm / 650 mm (Bosch Aerotwin A298S)",
+          "wiper_rear": "400 mm (zadnja vrata / podizna vrata)"
+        }
+      }
+    },
+    {
+      "name": "V-Klasa V 200 / V 220 / V 250 d & Vito 114 / 116 / 119 CDI 2.1 OM651 Common-Rail RWD / 4MATIC (100–140 kW / 136–190 KS)",
+      "slug": "diesel-v-class-vito-w447-om651",
+      "engine_codes": [
+        "OM651.950 (V 200 d / Vito 114 CDI 136 KS, V 220 d / Vito 116 CDI 163 KS & V 250 d / Vito 119 CDI 190 KS – 2.1 4-cilindra Common-Rail sa lancem nazad, zadnji pogon RWD i stalni 4MATIC, 2014–2019)"
+      ],
+      "fuel": "diesel",
+      "specs": {
+        "oil": {
+          "viscosity": "5W-30 / 0W-30 / 5W-40",
+          "oem_spec": "MB 229.51 / MB 229.52 (obavezno low-SAPS ulje za DPF filter čestica i SCR/AdBlue sistem)",
+          "capacity_with_filter": "9.0 L (OM651.950 u W447 kombi/MPV izvedbi prima 9.0 L ulja!)",
+          "drain_plug_torque": "25–30 Nm (M14x1.5 – preporuka zamjene bakarne podloške)",
+          "coolant_spec": "MB 325.6 / Glysantin G40 (ljubičasto-rozi koncentrat, bez silikata)",
+          "coolant_capacity": "10.5–12.0 L (zavisno od zadnje klime / Webasto grijača)",
+          "ac_gas": "R134a (550 ± 20 g – do 2016.) | R1234yf (520 ± 20 g – 2017–2019; dodati +280–300 g za zadnji isparivač klime na V-Klasi)"
+        },
+        "filters": {
+          "oil_filter_type": "Uložak filtera (Cartridge)",
+          "air_filter_type": "Panelni filter",
+          "cabin_filter_type": "Polen filter sa aktivnim ugljem (ispod suvozačeve kasete u kabini)",
+          "fuel_filter_type": "Metalni kanister sa integrisanim grijačem i senzorom vode (samoodzračivanje preko pumpe u rezervoaru davanjem kontakta)"
+        },
+        "battery": {
+          "type_key": "agm_or_efb",
+          "capacity_ah": "95 Ah AGM (glavni akumulator smješten ispod suvozačevog sjedišta + pomoćni Start-Stop AGM akumulator 12V 12Ah ispod vozačevog sjedišta)",
+          "cca_en": "850 A",
+          "dimensions_mm": "353 x 175 x 190 mm",
+          "polarity_key": "right_plus"
+        },
+        "bulbs": {
+          "headlight_type_key": "led",
+          "low_beam": "Halogeni (Vito / osnovna V-Klasa): H7 (55W) | LED Intelligent Light System (V-Klasa standard na Avantgarde/Exclusive): integrisani LED modul",
+          "high_beam": "Halogeni: H15 (55/15W) | LED ILS: integrisani LED modul",
+          "fog_light": "H11 (55W – kod halogenih farova) | LED ILS ima integrisano svjetlo za loše vrijeme u glavnom faru",
+          "front_turn": "PY21W (Halogen) | Integrisani LED (LED ILS)",
+          "license_plate": "W5W (Vito) | Fabrički LED modul (V-Klasa)"
+        },
+        "wheels": {
+          "bolt_pattern": "5x112",
+          "center_bore": "66.6 mm (standardni Mercedes centralni otvor 66.6 mm)",
+          "lug_torque": "180 Nm za čelične felge / 170–180 Nm za alu felge (M14x1.5 – sferni/kuglasti šarafi R14)",
+          "rim_sizes": [
+            "6.5Jx16 ET52 (serijske 16\" na Vitu; V-Klasa kreće od 17\" zbog većih 330 mm prednjih kočionih diskova!)",
+            "7Jx17 ET51 (serijske 17\" na V-Klasi – minimum 17\" za V-Klasu i 4MATIC modele!)",
+            "7.5Jx18 ET52 (AMG Line / Avantgarde 18\")",
+            "8Jx19 ET52 (AMG Line 19\" felge)"
+          ],
+          "tire_sizes": [
+            "205/65 R16C (107/105T) | 225/60 R16",
+            "225/55 R17 (101V XL / 104H C)",
+            "245/45 R18 (100W XL)",
+            "245/45 R19 (102Y XL)"
+          ],
+          "tire_pressure_normal": "2.6 bar / 2.6 bar (V-Klasa XL) | 3.2 bar / 3.5 bar (teretni Vito C-gume)",
+          "tire_pressure_loaded": "3.0 bar / 3.3 bar (V-Klasa XL) | 3.5 bar / 4.2 bar (teretni Vito C)"
+        },
+        "ignition_drivetrain": {
+          "glow_or_spark": "4x grijač 4.4V (Bosch 0 250 403 008 / Beru GE115)",
+          "flywheel_type": "Plivajući zamajac DMF (manuelni 6 brzina ECO Gear 360 711.680); konverter obrtnog momenta (automatik 7 brzina 7G-TRONIC PLUS 722.9 + zadnji pogon ili stalni 4MATIC)",
+          "transmission_oil": "Manuelni 6 brzina ECO Gear (711.680): ~1.8–2.1 L (MB 235.10 / 75W-80 GL-4) | Automatik 7 brzina 7G-TRONIC PLUS (722.9): ~9.0 L (MB 236.15 – plavo/zeleno ATF ulje FE – zamjena svakih 60.000 km sa filterom) | Razvodnik pogona (4MATIC): ~0.8 L (MB 236.15) | Prednji i zadnji diferencijal: ~1.1 L naprijed + ~1.6 L nazad (MB 235.7 / 75W-85 GL-5)"
+        },
+        "service_intervals": {
+          "oil_change_km": "10.000–12.000 km / 1 god. (ASSYST Plus fabrički do 30.000–40.000 km; na OM651 pratiti zatezač lanca, plastično kućište filtera goriva/vode, podloške dizni i NOx senzore AdBlue sistema)",
+          "timing_drive_key": "timing_chain",
+          "timing_interval": "Razvodni lanac sa zadnje strane motora (OM651.950)",
+          "wiper_front": "700 mm / 650 mm (Bosch Aerotwin A298S)",
+          "wiper_rear": "400 mm (zadnja vrata)"
+        }
+      }
+    },
+    {
+      "name": "V-Klasa V 220 d, V 250 d, V 300 d & Vito 114 / 116 / 119 / 124 CDI 2.0 OM654 Common-Rail (100–174 kW / 136–237 KS)",
+      "slug": "diesel-v-class-vito-w447-om654",
+      "engine_codes": [
+        "OM654.920 (V 220 d / Vito 114 CDI 136 KS, V 220 d / Vito 116 CDI 163 KS, V 250 d / Vito 119 CDI 190 KS & V 300 d / Vito 124 CDI 237 / 239 KS – 2.0 4-cilindra aluminijumski Bi-Turbo dizel sa AdBlue SCR i DPF, zadnji pogon i 4MATIC, 2019–danas)"
+      ],
+      "fuel": "diesel",
+      "specs": {
+        "oil": {
+          "viscosity": "0W-20 / 5W-30 / 0W-30",
+          "oem_spec": "MB 229.71 / MB 229.72 (0W-20 – fabričko punjenje za OM654) | MB 229.52 / MB 229.51 (5W-30 / 0W-30 – preporuka za duži vijek motora i DPF-a pod opterećenjem)",
+          "capacity_with_filter": "7.5–8.0 L (OM654 u W447 V-Klasi/Vitu ima veći karter od 7.5–8.0 L – elektronsko mjerenje nivoa ulja preko instrument table / MBUX ekrana, nema klasične šipke)",
+          "drain_plug_torque": "25 Nm (M14x1.5)",
+          "coolant_spec": "MB 325.6 / Glysantin G40 (ljubičasto-rozi koncentrat, bez silikata)",
+          "coolant_capacity": "11.0–12.5 L (zavisno od zadnje klime / Webasto grijača)",
+          "ac_gas": "R1234yf (520 ± 20 g – prednja; dodati +280–300 g za zadnji isparivač klime na V-Klasi)"
+        },
+        "filters": {
+          "oil_filter_type": "Uložak filtera (Cartridge)",
+          "air_filter_type": "Panelni filter",
+          "cabin_filter_type": "Polen filter sa aktivnim ugljem (ispod suvozačeve kasete u kabini)",
+          "fuel_filter_type": "Metalni kanister filter goriva sa senzorom vode (obavezno ozračiti sistem dijagnostikom XENTRY prije prvog paljenja)"
+        },
+        "battery": {
+          "type_key": "agm_or_efb",
+          "capacity_ah": "95 Ah AGM (glavni akumulator smješten ispod suvozačevog sjedišta + pomoćni Start-Stop AGM akumulator 12V 12Ah ispod vozačevog sjedišta – obavezna registracija putem XENTRY / dijagnostike)",
+          "cca_en": "850 A",
+          "dimensions_mm": "353 x 175 x 190 mm",
+          "polarity_key": "right_plus"
+        },
+        "bulbs": {
+          "headlight_type_key": "led",
+          "low_beam": "Halogeni (osnovni Vito): H7 (55W) | LED Intelligent Light System / MULTIBEAM LED (LCI 2024+ standard na V-Klasi): integrisani LED modul",
+          "high_beam": "Halogeni: H15 (55/15W) | LED ILS / MULTIBEAM LED: integrisani LED modul",
+          "fog_light": "H11 (kod halogenih farova) | LED farovi imaju integrisano svjetlo za loše vrijeme",
+          "front_turn": "PY21W (Halogen) | Integrisani / dinamički LED",
+          "license_plate": "W5W (Vito) | Fabrički LED modul (V-Klasa)"
+        },
+        "wheels": {
+          "bolt_pattern": "5x112",
+          "center_bore": "66.6 mm (standardni Mercedes centralni otvor 66.6 mm)",
+          "lug_torque": "180 Nm za čelične felge / 170–180 Nm za alu felge (M14x1.5 – sferni/kuglasti šarafi R14)",
+          "rim_sizes": [
+            "6.5Jx16 ET52 (osnovni Vito; V-Klasa i 300 d / 124 CDI kreću od 17\" zbog 330 mm prednjih kočionih diskova!)",
+            "7Jx17 ET51 (serijske 17\" na V-Klasi)",
+            "7.5Jx18 ET52 (AMG Line / Avantgarde 18\")",
+            "8Jx19 ET52 (AMG Line / Exclusive 19\" felge)"
+          ],
+          "tire_sizes": [
+            "205/65 R16C (107/105T) | 225/60 R16",
+            "225/55 R17 (101V XL / 104H C)",
+            "245/45 R18 (100W XL)",
+            "245/45 R19 (102Y XL)"
+          ],
+          "tire_pressure_normal": "2.6 bar / 2.6 bar (V-Klasa XL) | 3.2 bar / 3.5 bar (teretni Vito C-gume)",
+          "tire_pressure_loaded": "3.0 bar / 3.3 bar (V-Klasa XL) | 3.5 bar / 4.2 bar (teretni Vito C)"
+        },
+        "ignition_drivetrain": {
+          "glow_or_spark": "4x grijač 4.4V",
+          "flywheel_type": "Plivajući zamajac DMF (manuelni 6 brzina ECO Gear 360 na Vitu); konverter obrtnog momenta (automatik 9 brzina 9G-TRONIC 725.0 standard na V-Klasi + zadnji pogon ili stalni 4MATIC)",
+          "transmission_oil": "Manuelni 6 brzina ECO Gear: ~1.8–2.1 L (MB 235.10) | Automatik 9 brzina 9G-TRONIC (725.0): ~10.0–10.5 L (MB 236.17 – preporuka zamjene svakih 60.000 km zajedno sa integrisanim karterom/filterom) | Razvodnik pogona (4MATIC): ~0.8 L (MB 236.15 / MB 236.17) | Prednji i zadnji diferencijal: ~1.1 L naprijed + ~1.6 L nazad (75W-85 GL-5 MB 239.71 / MB 235.7)"
+        },
+        "service_intervals": {
+          "oil_change_km": "10.000–12.000 km / 1 god. (ASSYST Plus fabrički do 30.000–40.000 km; na ranim OM654 2019–2020 provjeriti klackalice ventila 'rocker arms')",
+          "timing_drive_key": "timing_chain",
+          "timing_interval": "Razvodni lanac sa zadnje strane motora (OM654.920)",
+          "wiper_front": "700 mm / 650 mm (Bosch Aerotwin A298S)",
+          "wiper_rear": "400 mm (zadnja vrata)"
+        }
+      }
+    },
+    {
+      "name": "Mercedes-Benz EQV 300 & eVito Tourer (W447) Električni Pogon (150 kW / 204 KS)",
+      "slug": "electric-eqv-evito-w447",
+      "engine_codes": [
+        "eATS prednji sinhroni elektromotor 150 kW / 204 KS (EQV 300 & eVito Tourer – 60 kWh ili 90 kWh iskoristiva Li-Ion baterija u podnici, prednji pogon, 2020–danas)"
+      ],
+      "fuel": "electric",
+      "specs": {
+        "oil": {
+          "viscosity": "Nema motornog ulja (100% električni pogon – eATS)",
+          "oem_spec": "N/A (reduktor sa fiksnim prenosnim odnosom u prednjem pogonskom sklopu)",
+          "capacity_with_filter": "0 L (nema zamjene motornog ulja)",
+          "drain_plug_torque": "N/A",
+          "coolant_spec": "MB 325.6 / Glysantin G40 (ljubičasto-rozi koncentrat niske električne provodljivosti za termalni menadžment 90 kWh baterije i eATS pogona)",
+          "coolant_capacity": "15.0 L (krug baterije, punjača i elektromotora)",
+          "ac_gas": "R1234yf (750 ± 20 g – električni kompresor klime)"
+        },
+        "filters": {
+          "oil_filter_type": "Nema filtera motornog ulja",
+          "air_filter_type": "Nema filtera zraka motora",
+          "cabin_filter_type": "Polen filter sa aktivnim ugljem (ispod suvozačeve kasete u kabini)",
+          "fuel_filter_type": "Nema filtera goriva"
+        },
+        "battery": {
+          "type_key": "agm_or_efb",
+          "capacity_ah": "95 Ah AGM (12V pomoćni akumulator ispod suvozačevog sjedišta + 400V 60 kWh ili 90 kWh iskoristiva Li-Ion pogonska baterija u podnici vozila)",
+          "cca_en": "850 A",
+          "dimensions_mm": "353 x 175 x 190 mm",
+          "polarity_key": "right_plus"
+        },
+        "bulbs": {
+          "headlight_type_key": "led",
+          "low_beam": "LED Intelligent Light System / MULTIBEAM LED (standard na EQV): integrisani LED modul",
+          "high_beam": "LED ILS / MULTIBEAM LED: integrisani LED modul",
+          "fog_light": "Nema zasebne maglenke u braniku",
+          "front_turn": "Integrisani / dinamički LED",
+          "license_plate": "Fabrički LED modul"
+        },
+        "wheels": {
+          "bolt_pattern": "5x112",
+          "center_bore": "66.6 mm",
+          "lug_torque": "180 Nm (M14x1.5 – sferni/kuglasti šarafi R14)",
+          "rim_sizes": [
+            "7Jx17 ET51 (serijske 17\" aerodinamičke felge na EQV 300 / eVito Tourer – obavezne ojačane gume visokog indeksa nosivosti 104H zbog ukupne mase vozila od 3.500 kg!)",
+            "7.5Jx18 ET52 (opcione 18\" felge)"
+          ],
+          "tire_sizes": [
+            "225/55 R17 (104H XL / C)",
+            "245/45 R18 (100W XL)"
+          ],
+          "tire_pressure_normal": "3.0 bar / 3.0 bar (povećan pritisak zbog mase baterije od ~700 kg)",
+          "tire_pressure_loaded": "3.3 bar / 3.5 bar"
+        },
+        "ignition_drivetrain": {
+          "glow_or_spark": "Nema svjećica ni grijača",
+          "flywheel_type": "Jednostepeni reduktor sa integrisanim diferencijalom (prednji pogon)",
+          "transmission_oil": "Reduktor eATS elektromotora: ~1.1 L (specijalno MB ulje za e-pogone – preporuka zamjene svakih 80.000 km)"
+        },
+        "service_intervals": {
+          "oil_change_km": "Servisni pregled svakih 30.000 km / 1 god. (zamjena filtera kabine, kočione tečnosti DOT 4 LV svake 2 god. i kontrola rashladne tečnosti baterije)",
+          "timing_drive_key": "none",
+          "timing_interval": "Nema razvodnog mehanizma (električni pogon)",
+          "wiper_front": "700 mm / 650 mm (Bosch Aerotwin A298S)",
+          "wiper_rear": "400 mm"
+        }
+      }
+    }
+  ]
+}

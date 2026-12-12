@@ -1,0 +1,282 @@
+{
+  "brand": "Mercedes-Benz",
+  "brand_slug": "mercedes-benz",
+  "model": "Sprinter / eSprinter (W907 / W910)",
+  "model_slug": "sprinter-w907-w910",
+  "years": "2018–danas",
+  "engines": [
+    {
+      "name": "Sprinter 211 / 214 / 311 / 314 / 316 / 414 / 416 / 514 / 516 CDI 2.15 OM651 Common-Rail FWD & RWD (84–120 kW / 114–163 KS)",
+      "slug": "diesel-sprinter-w907-w910-om651",
+      "engine_codes": [
+        "OM651.958 (211/311 CDI 114 KS, 214/314/414/514 CDI 143 KS & 316/416/516 CDI 163 KS – 2.15 4-cilindra Common-Rail sa AdBlue SCR i DPF, prednji pogon W910 i zadnji pogon / 4x4 W907, 2018–2021)"
+      ],
+      "fuel": "diesel",
+      "specs": {
+        "oil": {
+          "viscosity": "5W-30 / 0W-30 / 5W-40",
+          "oem_spec": "MB 229.51 / MB 229.52 / MB 228.51 (obavezno low-SAPS ulje za DPF filter čestica i SCR/AdBlue sistem)",
+          "capacity_with_filter": "9.0 L (W910 prednji pogon FWD – poprečni motor) | 11.5 L (W907 zadnji pogon RWD / 4x4 – uzdužni motor)",
+          "drain_plug_torque": "25–30 Nm (M14x1.5)",
+          "coolant_spec": "MB 325.6 / Glysantin G40 (ljubičasto-rozi koncentrat, bez silikata)",
+          "coolant_capacity": "10.5–12.5 L (zavisno od zadnje klime / Webasto grijača)",
+          "ac_gas": "R1234yf (650 ± 20 g – samo prednja klima; dodati +350–450 g za krovnu / zadnju klimu)"
+        },
+        "filters": {
+          "oil_filter_type": "Uložak filtera (Cartridge)",
+          "air_filter_type": "Panelni filter",
+          "cabin_filter_type": "Polen filter sa aktivnim ugljem (u motornom prostoru ispod vjetrobrana sa desne strane)",
+          "fuel_filter_type": "Metalni kanister sa integrisanim grijačem i senzorom vode (samoodzračivanje preko pumpe u rezervoaru davanjem kontakta)"
+        },
+        "battery": {
+          "type_key": "agm_or_efb",
+          "capacity_ah": "92–95 Ah AGM (glavni akumulator smješten u podu ispred vozačevih nogu ispod poklopca + pomoćni Start-Stop / backup akumulator – obavezna registracija putem XENTRY / dijagnostike)",
+          "cca_en": "850 A",
+          "dimensions_mm": "353 x 175 x 190 mm",
+          "polarity_key": "right_plus"
+        },
+        "bulbs": {
+          "headlight_type_key": "halogen",
+          "low_beam": "Halogeni: H7 (55W) | LED High Performance (opcija): integrisani LED modul",
+          "high_beam": "Halogeni: H15 (55/15W – dugo + dnevno svjetlo) | LED High Performance: integrisani LED modul",
+          "fog_light": "H11 (55W – u donjem braniku)",
+          "front_turn": "PY21W (Halogen) | Integrisani LED (LED farovi)",
+          "license_plate": "W5W / Fabrički LED modul"
+        },
+        "wheels": {
+          "bolt_pattern": "6x130 (jednostruki zadnji točkovi 3.0t / 3.5t / 4.1t SRW i FWD W910) | 6x205 (dupli zadnji točkovi 5.0t / 5.5t DRW)",
+          "center_bore": "84.1 mm (6x130 SRW & FWD) | 161.0 mm (6x205 DRW)",
+          "lug_torque": "240 Nm za čelične felge / 180 Nm za alu felge (M14x1.5 – sferni/kuglasti šarafi R14 na 6x130; 180–200 Nm na 6x205 DRW)",
+          "rim_sizes": [
+            "6.5Jx16 ET62 (W907 RWD 6x130 SRW) | 6.5Jx16 ET54 (W910 FWD 6x130 – specifičan offset ET54 za prednji pogon!)",
+            "5.5Jx16 ET117 (čelične 16\" felge 6x205 DRW za 514/516 CDI)",
+            "6.5Jx17 ET62 / ET54 (opcione 17\" alu felge 6x130)"
+          ],
+          "tire_sizes": [
+            "225/75 R16C | 235/65 R16C (115/113R – standard na 311/314/316 CDI)",
+            "195/75 R16C | 205/75 R16C (za 514/516 CDI DRW)",
+            "235/60 R17C (opcione 17\" gume)"
+          ],
+          "tire_pressure_normal": "3.4 bar / 3.8 bar (3.5t SRW) | 3.8 bar / 3.5 bar (5.0t DRW)",
+          "tire_pressure_loaded": "3.8 bar / 4.5 bar"
+        },
+        "ignition_drivetrain": {
+          "glow_or_spark": "4x grijač 4.4V",
+          "flywheel_type": "Plivajući zamajac DMF (manuelni 6 brzina za FWD W910 ili ECO Gear 360 za RWD W907); konverter obrtnog momenta (automatik 9 brzina 9G-TRONIC na FWD W910 ili automatik 7 brzina 7G-TRONIC PLUS 722.9 na RWD W907)",
+          "transmission_oil": "Manuelni 6 brzina FWD (W910): ~2.2 L (MB 235.10) | Manuelni 6 brzina ECO Gear RWD (W907): ~2.1–2.3 L (MB 235.10) | Automatik 7 brzina 7G-TRONIC PLUS (722.9 RWD): ~9.0 L (MB 236.15) | Automatik 9 brzina 9G-TRONIC (FWD W910): ~9.5 L (MB 236.17) | Zadnji diferencijal (W907 RWD): ~1.8–2.2 L (SRW) / ~2.5–3.2 L (DRW) (MB 235.8 / 75W-90 GL-5)"
+        },
+        "service_intervals": {
+          "oil_change_km": "12.000–15.000 km / 1 god. (ASSYST fabrički do 40.000–60.000 km, ali za dug vijek motora i DPF-a pod opterećenjem mijenjati ulje na 12.000–15.000 km)",
+          "timing_drive_key": "timing_chain",
+          "timing_interval": "Razvodni lanac sa zadnje strane motora (OM651)",
+          "wiper_front": "650 mm / 600 mm (WET WIPER SYSTEM sa integrisanim prskalicama u metlicama kao opcija)",
+          "wiper_rear": "Nema (ili 400 mm)"
+        }
+      }
+    },
+    {
+      "name": "Sprinter 211 / 215 / 217 / 311 / 315 / 317 / 319 / 415 / 417 / 419 / 515 / 517 / 519 CDI 2.0 OM654 Common-Rail (84–140 kW / 114–190 KS)",
+      "slug": "diesel-sprinter-w907-w910-om654",
+      "engine_codes": [
+        "OM654.920 (211/311 CDI 114 KS, 215/315/415/515 CDI 150 KS, 217/317/417/517 CDI 170 KS & 319/419/519 CDI 190 KS – 2.0 4-cilindra aluminijumski dizel sa AdBlue SCR i DPF, prednji pogon W910, zadnji pogon W907 i stalni Torque-on-Demand AWD 4x4, 2021–danas)"
+      ],
+      "fuel": "diesel",
+      "specs": {
+        "oil": {
+          "viscosity": "0W-20 / 5W-30 / 0W-30",
+          "oem_spec": "MB 229.71 / MB 229.72 (0W-20 – fabričko punjenje za OM654) | MB 229.52 / MB 229.51 (5W-30 / 0W-30 – preporuka za duži vijek motora i DPF-a u teškom kombi režimu)",
+          "capacity_with_filter": "7.5–8.0 L (W910 FWD) | 9.5–10.0 L (W907 RWD / AWD – elektronsko mjerenje nivoa ulja preko instrument table / MBUX ekrana, nema klasične šipke)",
+          "drain_plug_torque": "25 Nm (M14x1.5)",
+          "coolant_spec": "MB 325.6 / Glysantin G40 (ljubičasto-rozi koncentrat, bez silikata)",
+          "coolant_capacity": "11.5–13.5 L",
+          "ac_gas": "R1234yf (650 ± 20 g – prednja; +350–450 g za krovnu / zadnju klimu)"
+        },
+        "filters": {
+          "oil_filter_type": "Uložak filtera (Cartridge)",
+          "air_filter_type": "Panelni filter",
+          "cabin_filter_type": "Polen filter sa aktivnim ugljem (u motornom prostoru ispod vjetrobrana sa desne strane)",
+          "fuel_filter_type": "Metalni kanister filter goriva sa senzorom vode (obavezno ozračiti sistem dijagnostikom XENTRY prije prvog paljenja)"
+        },
+        "battery": {
+          "type_key": "agm_or_efb",
+          "capacity_ah": "92–95 Ah AGM (glavni akumulator u podu ispred vozačevih nogu ispod poklopca – obavezna registracija putem XENTRY / dijagnostike)",
+          "cca_en": "850 A",
+          "dimensions_mm": "353 x 175 x 190 mm",
+          "polarity_key": "right_plus"
+        },
+        "bulbs": {
+          "headlight_type_key": "halogen",
+          "low_beam": "Halogeni: H7 (55W) | LED High Performance (opcija): integrisani LED modul",
+          "high_beam": "Halogeni: H15 (55/15W) | LED High Performance: integrisani LED modul",
+          "fog_light": "H11 (55W)",
+          "front_turn": "PY21W / Integrisani LED",
+          "license_plate": "W5W / Fabrički LED modul"
+        },
+        "wheels": {
+          "bolt_pattern": "6x130 (jednostruki zadnji točkovi 3.0t / 3.5t / 4.1t SRW i FWD W910) | 6x205 (dupli zadnji točkovi 5.0t / 5.5t DRW)",
+          "center_bore": "84.1 mm (6x130 SRW & FWD) | 161.0 mm (6x205 DRW)",
+          "lug_torque": "240 Nm za čelične felge / 180 Nm za alu felge (M14x1.5 – sferni/kuglasti šarafi R14 na 6x130; 180–200 Nm na 6x205 DRW)",
+          "rim_sizes": [
+            "6.5Jx16 ET62 (W907 RWD 6x130 SRW) | 6.5Jx16 ET54 (W910 FWD 6x130)",
+            "5.5Jx16 ET117 (čelične 16\" felge 6x205 DRW za 515/517/519 CDI)",
+            "6.5Jx17 ET62 / ET54 (opcione 17\" alu felge 6x130)"
+          ],
+          "tire_sizes": [
+            "225/75 R16C | 235/65 R16C (115/113R – standard na 315/317/319 CDI)",
+            "195/75 R16C | 205/75 R16C (za 515/517/519 CDI DRW)",
+            "235/60 R17C"
+          ],
+          "tire_pressure_normal": "3.4 bar / 3.8 bar (3.5t SRW) | 3.8 bar / 3.5 bar (5.0t DRW)",
+          "tire_pressure_loaded": "3.8 bar / 4.5 bar"
+        },
+        "ignition_drivetrain": {
+          "glow_or_spark": "4x grijač 4.4V",
+          "flywheel_type": "Plivajući zamajac DMF (manuelni 6 brzina); konverter obrtnog momenta (automatik 9 brzina 9G-TRONIC 725.0 standard na 319/519 CDI i opcija na 315/317 CDI + zadnji pogon ili stalni Torque-on-Demand AWD pogon)",
+          "transmission_oil": "Manuelni 6 brzina: ~2.1–2.3 L (MB 235.10) | Automatik 9 brzina 9G-TRONIC (725.0): ~10.0–10.5 L (MB 236.17 – preporuka zamjene svakih 60.000 km zajedno sa integrisanim karterom/filterom) | Razvodnik pogona (AWD): ~1.2 L (MB 236.17) | Prednji i zadnji diferencijal: ~1.1 L naprijed (AWD) + ~1.8–2.2 L (SRW) / ~2.5–3.2 L (DRW) nazad (MB 235.8 / MB 239.71 75W-85 / 75W-90 GL-5)"
+        },
+        "service_intervals": {
+          "oil_change_km": "12.000–15.000 km / 1 god. (ASSYST fabrički do 40.000–60.000 km; u teškoj dostavnoj vožnji mijenjati ulje na 12.000–15.000 km)",
+          "timing_drive_key": "timing_chain",
+          "timing_interval": "Razvodni lanac sa zadnje strane motora (OM654.920)",
+          "wiper_front": "650 mm / 600 mm (WET WIPER SYSTEM sa integrisanim prskalicama u metlicama)",
+          "wiper_rear": "Nema (ili 400 mm)"
+        }
+      }
+    },
+    {
+      "name": "Sprinter 319 / 419 / 519 CDI 3.0 V6 OM642 Common-Rail RWD / 4x4 (140 kW / 190 KS)",
+      "slug": "diesel-sprinter-w907-om642-v6",
+      "engine_codes": [
+        "OM642.899 (319 CDI / 419 CDI / 519 CDI 190 KS – 3.0 V6 Common-Rail sa AdBlue SCR i DPF, zadnji pogon W907 i uklopivi 4x4 sa reduktorom, 2018–2021)"
+      ],
+      "fuel": "diesel",
+      "specs": {
+        "oil": {
+          "viscosity": "5W-30 / 0W-30 / 5W-40",
+          "oem_spec": "MB 229.51 / MB 229.52 / MB 228.51 (obavezno low-SAPS ulje za DPF filter čestica i SCR/AdBlue sistem)",
+          "capacity_with_filter": "12.5 L (OM642.899 3.0 V6 u Sprinteru W907 – elektronsko mjerenje nivoa ulja preko instrument table / MBUX ekrana)",
+          "drain_plug_torque": "25–30 Nm (M14x1.5)",
+          "coolant_spec": "MB 325.6 / Glysantin G40 (ljubičasto-rozi koncentrat, bez silikata)",
+          "coolant_capacity": "13.5 L",
+          "ac_gas": "R1234yf (650 ± 20 g – prednja; +350–450 g za krovnu / zadnju klimu)"
+        },
+        "filters": {
+          "oil_filter_type": "Uložak filtera (Cartridge)",
+          "air_filter_type": "Panelni filter visokog kapaciteta",
+          "cabin_filter_type": "Polen filter sa aktivnim ugljem (u motornom prostoru ispod vjetrobrana sa desne strane)",
+          "fuel_filter_type": "Metalni kanister sa integrisanim grijačem i senzorom vode u sredini V-bloka"
+        },
+        "battery": {
+          "type_key": "agm_or_efb",
+          "capacity_ah": "92–95 Ah AGM (u podu ispred vozačevih nogu ispod poklopca – obavezna registracija putem XENTRY / dijagnostike)",
+          "cca_en": "850 A",
+          "dimensions_mm": "353 x 175 x 190 mm",
+          "polarity_key": "right_plus"
+        },
+        "bulbs": {
+          "headlight_type_key": "halogen",
+          "low_beam": "Halogeni: H7 (55W) | LED High Performance (opcija): integrisani LED modul",
+          "high_beam": "Halogeni: H15 (55/15W) | LED High Performance: integrisani LED modul",
+          "fog_light": "H11 (55W)",
+          "front_turn": "PY21W / Integrisani LED",
+          "license_plate": "W5W / Fabrički LED modul"
+        },
+        "wheels": {
+          "bolt_pattern": "6x130 (jednostruki zadnji točkovi 3.5t / 4.1t SRW) | 6x205 (dupli zadnji točkovi 5.0t / 5.5t DRW)",
+          "center_bore": "84.1 mm (6x130 SRW) | 161.0 mm (6x205 DRW)",
+          "lug_torque": "240 Nm za čelične felge / 180 Nm za alu felge (M14x1.5 – sferni/kuglasti šarafi R14 na 6x130; 180–200 Nm na 6x205 DRW)",
+          "rim_sizes": [
+            "6.5Jx16 ET62 (6x130 SRW)",
+            "5.5Jx16 ET117 (6x205 DRW – 519 CDI)",
+            "6.5Jx17 ET62 (opcione 17\" alu felge 6x130)"
+          ],
+          "tire_sizes": [
+            "225/75 R16C | 235/65 R16C (115/113R – 319 CDI)",
+            "195/75 R16C | 205/75 R16C (519 CDI DRW)",
+            "235/60 R17C"
+          ],
+          "tire_pressure_normal": "3.4 bar / 3.8 bar (3.5t SRW) | 3.8 bar / 3.5 bar (5.0t DRW)",
+          "tire_pressure_loaded": "3.8 bar / 4.5 bar"
+        },
+        "ignition_drivetrain": {
+          "glow_or_spark": "6x grijač 4.4V (Bosch 0 250 403 008 / Beru GE105)",
+          "flywheel_type": "Plivajući zamajac DMF (pojačani manuelni 6 brzina ECO Gear 480); konverter obrtnog momenta (automatik 7 brzina 7G-TRONIC PLUS 722.9 + zadnji pogon ili 4x4)",
+          "transmission_oil": "Manuelni 6 brzina ECO Gear 480: ~2.2–2.4 L (MB 235.10) | Automatik 7 brzina 7G-TRONIC PLUS (722.9): ~9.0 L (MB 236.15 – zamjena svakih 60.000 km sa filterom) | Razvodnik pogona (4x4): ~1.5–2.2 L (MB 236.15 / MB 235.10) | Zadnji diferencijal: ~1.8–2.2 L (SRW) / ~2.5–3.2 L (DRW) (MB 235.8 / 75W-90 GL-5)"
+        },
+        "service_intervals": {
+          "oil_change_km": "10.000–12.000 km / 1 god. (poznate slabe tačke OM642 V6: ljubičaste gumice hladnjaka ulja u V-bloku, zaptivka usisa turbine i klapne usisne grane M55)",
+          "timing_drive_key": "timing_chain",
+          "timing_interval": "Dvostruki razvodni lanac (OM642.899 3.0 V6)",
+          "wiper_front": "650 mm / 600 mm (WET WIPER SYSTEM)",
+          "wiper_rear": "Nema (ili 400 mm)"
+        }
+      }
+    },
+    {
+      "name": "Mercedes-Benz eSprinter (W910 / W907) Električni Pogon (85–150 kW / 116–204 KS)",
+      "slug": "electric-esprinter-w910-w907",
+      "engine_codes": [
+        "eATS prednji sinhroni elektromotor 85 kW / 116 KS (1. gen. eSprinter W910 FWD – 41 kWh ili 55 kWh baterija, 2019–2023)",
+        "eATS zadnji sinhroni elektromotor 100 kW / 136 KS ili 150 kW / 204 KS (2. gen. eSprinter W907 RWD – 56 kWh, 81 kWh ili 113 kWh LFP baterija u podnici, 2024–danas)"
+      ],
+      "fuel": "electric",
+      "specs": {
+        "oil": {
+          "viscosity": "Nema motornog ulja (100% električni pogon – eATS)",
+          "oem_spec": "N/A (integrisani reduktor u prednjem pogonu W910 ili zadnjoj e-osovini W907)",
+          "capacity_with_filter": "0 L (nema zamjene motornog ulja)",
+          "drain_plug_torque": "N/A",
+          "coolant_spec": "MB 325.6 / Glysantin G40 (ljubičasto-rozi koncentrat niske električne provodljivosti za termalni menadžment baterije i eATS pogona)",
+          "coolant_capacity": "14.0–18.0 L (krug baterije, invertera i elektromotora)",
+          "ac_gas": "R1234yf (750 ± 20 g – električni kompresor / toplotna pumpa)"
+        },
+        "filters": {
+          "oil_filter_type": "Nema filtera motornog ulja",
+          "air_filter_type": "Nema filtera zraka motora",
+          "cabin_filter_type": "Polen filter sa aktivnim ugljem (u motornom prostoru ispod vjetrobrana sa desne strane)",
+          "fuel_filter_type": "Nema filtera goriva"
+        },
+        "battery": {
+          "type_key": "agm_or_efb",
+          "capacity_ah": "92–95 Ah AGM (12V pomoćni akumulator u podu ispred vozačevih nogu + 400V 41/55 kWh ili 56/81/113 kWh visokonaponska pogonska baterija)",
+          "cca_en": "850 A",
+          "dimensions_mm": "353 x 175 x 190 mm",
+          "polarity_key": "right_plus"
+        },
+        "bulbs": {
+          "headlight_type_key": "halogen",
+          "low_beam": "Halogeni: H7 (55W) | LED High Performance (opcija): integrisani LED modul",
+          "high_beam": "Halogeni: H15 (55/15W) | LED High Performance: integrisani LED modul",
+          "fog_light": "H11 (55W)",
+          "front_turn": "PY21W / Integrisani LED",
+          "license_plate": "W5W / Fabrički LED modul"
+        },
+        "wheels": {
+          "bolt_pattern": "6x130 (jednostruki zadnji točkovi 3.5t / 4.25t SRW)",
+          "center_bore": "84.1 mm",
+          "lug_torque": "240 Nm za čelične felge / 180 Nm za alu felge (M14x1.5 – sferni/kuglasti šarafi R14)",
+          "rim_sizes": [
+            "6.5Jx16 ET54 (1. gen. W910 FWD) | 6.5Jx16 ET62 (2. gen. W907 RWD)"
+          ],
+          "tire_sizes": [
+            "225/75 R16C (116/114R) | 235/65 R16C (118/116R – pojačani indeks nosivosti zbog mase baterija)"
+          ],
+          "tire_pressure_normal": "3.6 bar / 4.0 bar",
+          "tire_pressure_loaded": "4.0 bar / 4.6 bar"
+        },
+        "ignition_drivetrain": {
+          "glow_or_spark": "Nema svjećica ni grijača",
+          "flywheel_type": "Jednostepeni reduktor sa integrisanim diferencijalom (prednji pogon W910 ili zadnja e-osovina W907)",
+          "transmission_oil": "Reduktor eATS elektromotora / zadnje e-osovine: ~1.1–1.5 L (specijalno MB ulje za e-pogone – preporuka zamjene svakih 80.000 km)"
+        },
+        "service_intervals": {
+          "oil_change_km": "Servisni pregled svakih 30.000–40.000 km / 1 god. (zamjena filtera kabine, kočione tečnosti DOT 4 LV svake 2 god. i kontrola rashladne tečnosti visokonaponske baterije)",
+          "timing_drive_key": "none",
+          "timing_interval": "Nema razvodnog mehanizma (električni pogon)",
+          "wiper_front": "650 mm / 600 mm (WET WIPER SYSTEM)",
+          "wiper_rear": "Nema (ili 400 mm)"
+        }
+      }
+    }
+  ]
+}

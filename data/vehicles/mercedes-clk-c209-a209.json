@@ -1,0 +1,290 @@
+{
+  "brand": "Mercedes-Benz",
+  "brand_slug": "mercedes-benz",
+  "model": "CLK-Klasa (C209 / A209) & AMG",
+  "model_slug": "clk-c209-a209",
+  "years": "2002–2010",
+  "engines": [
+    {
+      "name": "CLK 220 CDI, CLK 270 CDI & CLK 320 CDI Common-Rail (110–165 kW / 150–224 KS)",
+      "slug": "diesel-clk-c209-a209-cdi",
+      "engine_codes": [
+        "OM646.966 (CLK 220 CDI 150 KS – 2.1 4-cilindra Common-Rail Coupé, 2005–2009)",
+        "OM612.967 (CLK 270 CDI 170 KS – 2.7 5-cilindara Common-Rail Coupé, 2002–2005)",
+        "OM642.910 (CLK 320 CDI 224 KS – 3.0 V6 Common-Rail Coupé & Cabriolet, 2005–2010)"
+      ],
+      "fuel": "diesel",
+      "specs": {
+        "oil": {
+          "viscosity": "5W-30 / 0W-30 / 5W-40",
+          "oem_spec": "MB 229.51 / MB 229.31 (obavezno low-SAPS ulje za modele sa DPF-om) | MB 229.5 / MB 229.3 (za starije OM612/OM646 bez DPF-a)",
+          "capacity_with_filter": "6.5 L (OM646 2.1 4-cil.) | 7.0 L (OM612 2.7 5-cil.) | 8.5 L (OM642 3.0 V6)",
+          "drain_plug_torque": "25–30 Nm (M14x1.5 – preporuka zamjene bakarne podloške)",
+          "coolant_spec": "MB 325.0 / Glysantin G48 (plavo-zeleni koncentrat)",
+          "coolant_capacity": "8.5 L (4-cil.) | 9.5 L (5-cil.) | 10.5 L (3.0 V6)",
+          "ac_gas": "R134a (750 ± 20 g)"
+        },
+        "filters": {
+          "oil_filter_type": "Uložak filtera (Cartridge)",
+          "air_filter_type": "Panelni filter (1 komad na 4/5-cil. | 2 komada na OM642 3.0 V6)",
+          "cabin_filter_type": "Polen filter sa aktivnim ugljem (iznad akumulatora u motornom prostoru)",
+          "fuel_filter_type": "Metalni kanister filter goriva (obavezno napuniti čistim dizelom ili ozračiti sistem prije prvog paljenja)"
+        },
+        "battery": {
+          "type_key": "agm_or_efb",
+          "capacity_ah": "95–100 Ah standardni / AGM akumulator (smješten u motornom prostoru ispred suvozača ispod kućišta filtera kabine)",
+          "cca_en": "800–850 A",
+          "dimensions_mm": "353 x 175 x 190 mm",
+          "polarity_key": "right_plus"
+        },
+        "bulbs": {
+          "headlight_type_key": "halogen",
+          "low_beam": "Halogeni: H7 (55W) | Bi-Xenon (opcija): D2S (35W)",
+          "high_beam": "Halogeni: H7 (55W) | Bi-Xenon: D2S + H7 (55W)",
+          "fog_light": "HB4 / 9006 (51W – pre-LCI) | H11 (55W – LCI 2005–2010)",
+          "front_turn": "PY21W (narandžasta sijalica)",
+          "license_plate": "C5W (36 mm – 2 komada)"
+        },
+        "wheels": {
+          "bolt_pattern": "5x112",
+          "center_bore": "66.6 mm (standardni Mercedes centralni otvor 66.6 mm)",
+          "lug_torque": "110 Nm (M12x1.5 – sferni/kuglasti šarafi R12; C209/A209 dijeli W203 glavčine sa M12x1.5 šarafima i 110 Nm momentom pritezanja)",
+          "rim_sizes": [
+            "7Jx16 ET37 naprijed / 8Jx16 ET32 nazad (serijske 16\" na CLK 220 CDI / 270 CDI; za CLK 320 CDI i Sport paket minimum 17\" zbog 330 mm prednjih kočionih diskova)",
+            "7.5Jx17 ET36 naprijed / 8.5Jx17 ET30 nazad (Avantgarde / Sport – staggered set)",
+            "7.5Jx18 ET37 naprijed / 8.5Jx18 ET30 nazad (AMG paket)"
+          ],
+          "tire_sizes": [
+            "205/55 R16 naprijed + 225/50 R16 nazad (ili 205/55 R16 square)",
+            "225/45 R17 naprijed + 245/40 R17 nazad",
+            "225/40 R18 naprijed + 255/35 R18 nazad"
+          ],
+          "tire_pressure_normal": "2.2 bar / 2.3 bar (CLK 320 CDI: 2.3 / 2.5 bar)",
+          "tire_pressure_loaded": "2.5 bar / 2.9 bar"
+        },
+        "ignition_drivetrain": {
+          "glow_or_spark": "4x / 5x grijač 11V (OM646/OM612) | 6x grijač 4.4V (OM642 V6)",
+          "flywheel_type": "Plivajući zamajac DMF (manuelni 6 brzina na 220/270 CDI); konverter obrtnog momenta na automatiku 5G-TRONIC (722.6) i 7G-TRONIC (722.9 na CLK 320 CDI)",
+          "transmission_oil": "Manuelni 6 brzina (716.6): ~1.5 L (MB 235.10 / 75W-80 GL-4) | Automatik 5 brzina 5G-TRONIC (722.6): ~8.0 L (MB 236.14 – zamjena svakih 60.000 km sa filterom i obavezno zamijeniti električni konektor mjenjača) | Automatik 7 brzina 7G-TRONIC (722.9 – CLK 320 CDI): ~9.0 L (MB 236.14 / MB 236.15) | Zadnji diferencijal: ~1.1 L (MB 235.7 / 75W-85 GL-5)"
+        },
+        "service_intervals": {
+          "oil_change_km": "10.000–12.000 km / 1 god. (na OM646/OM612 provjeravati podloške dizni i termostat; na OM642 V6 kontrolisati gumice hladnjaka ulja u V-bloku i klapne usisne grane)",
+          "timing_drive_key": "timing_chain",
+          "timing_interval": "Dvostruki razvodni lanac (OM646 / OM612 / OM642)",
+          "wiper_front": "550 mm / 550 mm (klasični U-hook na pre-LCI 2002–2004 | Bosch Aerotwin A934S na LCI 2005–2010)",
+          "wiper_rear": "Nema zadnji brisač"
+        }
+      }
+    },
+    {
+      "name": "CLK 200 Kompressor & CLK 200 CGI 1.8 4-cilindra (120–135 kW / 163–184 KS)",
+      "slug": "petrol-clk-c209-a209-200k",
+      "engine_codes": [
+        "M271.940 / M271.955 (CLK 200 Kompressor 163 KS 2002–2006 & 184 KS LCI 2006–2010 – 1.8 4-cilindra Kompressor)",
+        "M271.942 (CLK 200 CGI 170 KS – 1.8 4-cilindra Kompressor sa direktnim ubrizgavanjem, 2003–2005)"
+      ],
+      "fuel": "petrol",
+      "specs": {
+        "oil": {
+          "viscosity": "5W-40 / 0W-40 / 5W-30 (preporuka 5W-40 / 0W-40 puna sintetika MB 229.5 na intervalu 8.000–10.000 km)",
+          "oem_spec": "MB 229.5 (najbolji izbor za M271 Kompressor motore) ili MB 229.3",
+          "capacity_with_filter": "5.5 L (M271 1.8 Kompressor)",
+          "drain_plug_torque": "25–30 Nm (M14x1.5)",
+          "coolant_spec": "MB 325.0 / Glysantin G48 (plavo-zeleni)",
+          "coolant_capacity": "7.5 L",
+          "ac_gas": "R134a (750 ± 20 g)"
+        },
+        "filters": {
+          "oil_filter_type": "Uložak filtera (Cartridge)",
+          "air_filter_type": "Panelni filter",
+          "cabin_filter_type": "Polen filter sa aktivnim ugljem (iznad akumulatora u motornom prostoru)",
+          "fuel_filter_type": "Linijski metalni filter sa integrisanim regulatorom pritiska (ispod podnice kod zadnjeg lijevog točka)"
+        },
+        "battery": {
+          "type_key": "agm_or_efb",
+          "capacity_ah": "74–80 Ah standardni / AGM akumulator (u motornom prostoru ispred suvozača)",
+          "cca_en": "680–750 A",
+          "dimensions_mm": "278 x 175 x 190 mm | 315 x 175 x 190 mm",
+          "polarity_key": "right_plus"
+        },
+        "bulbs": {
+          "headlight_type_key": "halogen",
+          "low_beam": "Halogeni: H7 (55W) | Bi-Xenon: D2S (35W)",
+          "high_beam": "Halogeni: H7 (55W) | Bi-Xenon: D2S + H7 (55W)",
+          "fog_light": "HB4 (pre-LCI) | H11 (LCI)",
+          "front_turn": "PY21W",
+          "license_plate": "C5W (36 mm)"
+        },
+        "wheels": {
+          "bolt_pattern": "5x112",
+          "center_bore": "66.6 mm",
+          "lug_torque": "110 Nm (M12x1.5 – sferni/kuglasti šarafi R12)",
+          "rim_sizes": [
+            "7Jx16 ET37 naprijed / 8Jx16 ET32 nazad",
+            "7.5Jx17 ET36 naprijed / 8.5Jx17 ET30 nazad",
+            "7.5Jx18 ET37 naprijed / 8.5Jx18 ET30 nazad"
+          ],
+          "tire_sizes": [
+            "205/55 R16 naprijed + 225/50 R16 nazad (ili 205/55 R16 square)",
+            "225/45 R17 naprijed + 245/40 R17 nazad",
+            "225/40 R18 naprijed + 255/35 R18 nazad"
+          ],
+          "tire_pressure_normal": "2.2 bar / 2.3 bar",
+          "tire_pressure_loaded": "2.5 bar / 2.9 bar"
+        },
+        "ignition_drivetrain": {
+          "glow_or_spark": "4x iridijumska svjećica NGK IFR6D10 (zamjena na 50.000–60.000 km)",
+          "flywheel_type": "Plivajući zamajac DMF (manuelni 6 brzina); konverter obrtnog momenta na automatiku 5G-TRONIC (722.6)",
+          "transmission_oil": "Manuelni 6 brzina (716.6): ~1.5 L (MB 235.10) | Automatik 5 brzina 5G-TRONIC (722.6): ~8.0 L (MB 236.14 – zamjena svakih 60.000 km sa filterom i konektorom) | Zadnji diferencijal: ~1.1 L (MB 235.7 / 75W-85 GL-5) | Eaton kompresor ulje: ~0.12 L (Mobil Jet Oil II)"
+        },
+        "service_intervals": {
+          "oil_change_km": "8.000–10.000 km / 1 god. (PAŽNJA na M271: jednoredni razvodni lanac i varijatori bregastih osovina – provjeriti na 120.000 km, te ugraditi stop-kablove na magnete bregastih da ulje ne uđe u motorni ECU)",
+          "timing_drive_key": "timing_chain",
+          "timing_interval": "Jednoredni razvodni lanac (M271 – kontrola na 120.000 km)",
+          "wiper_front": "550 mm / 550 mm (U-hook pre-LCI | Bosch Aerotwin A934S LCI)",
+          "wiper_rear": "Nema zadnji brisač"
+        }
+      }
+    },
+    {
+      "name": "CLK 240, CLK 280, CLK 320, CLK 350, CLK 500 & CLK 550 V6 / V8 (125–285 kW / 170–388 KS)",
+      "slug": "petrol-clk-c209-a209-v6-v8",
+      "engine_codes": [
+        "M112.912 / M112.955 (CLK 240 2.6 V6 170 KS & CLK 320 3.2 V6 218 KS – 2002–2005)",
+        "M272.940 / M272.960 (CLK 280 3.0 V6 231 KS & CLK 350 3.5 V6 272 KS – LCI 2005–2010)",
+        "M113.968 (CLK 500 5.0 V8 306 KS – 2002–2006) & M273.965 (CLK 500 / CLK 550 5.5 V8 388 KS – LCI 2006–2010)"
+      ],
+      "fuel": "petrol",
+      "specs": {
+        "oil": {
+          "viscosity": "0W-40 / 5W-40 / 5W-30 (preporuka 0W-40 / 5W-40 puna sintetika MB 229.5 na intervalu 8.000–10.000 km)",
+          "oem_spec": "MB 229.5 (najbolji izbor za M112, M272, M113 i M273 V6/V8)",
+          "capacity_with_filter": "8.0 L (M112 V6, M272 V6 & M113 5.0 V8) | 8.5 L (M273 5.5 V8)",
+          "drain_plug_torque": "25–30 Nm (M14x1.5)",
+          "coolant_spec": "MB 325.0 / Glysantin G48 (plavo-zeleni)",
+          "coolant_capacity": "10.0 L (V6) | 11.5 L (V8)",
+          "ac_gas": "R134a (750 ± 20 g)"
+        },
+        "filters": {
+          "oil_filter_type": "Uložak filtera (Cartridge)",
+          "air_filter_type": "Dvostruki panelni filter (2 komada – lijeva i desna strana usisne kutije)",
+          "cabin_filter_type": "Polen filter sa aktivnim ugljem (iznad akumulatora u motornom prostoru)",
+          "fuel_filter_type": "Linijski metalni filter sa integrisanim regulatorom pritiska (ispod podnice kod zadnjeg lijevog točka)"
+        },
+        "battery": {
+          "type_key": "agm_or_efb",
+          "capacity_ah": "95–100 Ah standardni / AGM akumulator (u motornom prostoru ispred suvozača)",
+          "cca_en": "800–850 A",
+          "dimensions_mm": "353 x 175 x 190 mm",
+          "polarity_key": "right_plus"
+        },
+        "bulbs": {
+          "headlight_type_key": "halogen",
+          "low_beam": "Halogeni: H7 (55W) | Bi-Xenon: D2S (35W)",
+          "high_beam": "Halogeni: H7 (55W) | Bi-Xenon: D2S + H7 (55W)",
+          "fog_light": "HB4 (pre-LCI) | H11 (LCI)",
+          "front_turn": "PY21W",
+          "license_plate": "C5W (36 mm)"
+        },
+        "wheels": {
+          "bolt_pattern": "5x112",
+          "center_bore": "66.6 mm",
+          "lug_torque": "110 Nm (M12x1.5 – sferni/kuglasti šarafi R12)",
+          "rim_sizes": [
+            "7Jx16 ET37 naprijed / 8Jx16 ET32 nazad (CLK 240 / 280 / 320; CLK 350, CLK 500 i CLK 550 zahtijevaju minimum 17\" zbog 330/345 mm prednjih kočionih diskova)",
+            "7.5Jx17 ET36 naprijed / 8.5Jx17 ET30 nazad",
+            "7.5Jx18 ET37 naprijed / 8.5Jx18 ET30 nazad (AMG paket)"
+          ],
+          "tire_sizes": [
+            "205/55 R16 naprijed + 225/50 R16 nazad",
+            "225/45 R17 naprijed + 245/40 R17 nazad",
+            "225/40 R18 naprijed + 255/35 R18 nazad"
+          ],
+          "tire_pressure_normal": "2.2 bar / 2.4 bar (V8: 2.4 / 2.5 bar)",
+          "tire_pressure_loaded": "2.5 bar / 2.9 bar"
+        },
+        "ignition_drivetrain": {
+          "glow_or_spark": "12x / 16x platinasta svjećica NGK PFR5R-11 (M112 V6 = 12 svjećica; M113 V8 = 16 svjećica – 2 po cilindru!) | 6x / 8x iridijumska svjećica NGK PLKR7A (M272 V6 = 6 svjećica; M273 V8 = 8 svjećica)",
+          "flywheel_type": "Plivajući zamajac DMF (rijetki manuelni 6 brzina na CLK 240/320); konverter obrtnog momenta na automatiku 5G-TRONIC (722.6 – pre-LCI) i 7G-TRONIC (722.9 – LCI V6 i V8)",
+          "transmission_oil": "Automatik 5 brzina 5G-TRONIC (722.6): ~8.0 L (MB 236.14 – zamjena svakih 60.000 km sa filterom i konektorom) | Automatik 7 brzina 7G-TRONIC (722.9): ~9.0 L (MB 236.14 / MB 236.15) | Zadnji diferencijal: ~1.1–1.2 L (MB 235.7 / 75W-85 GL-5)"
+        },
+        "service_intervals": {
+          "oil_change_km": "8.000–10.000 km / 1 god. (na M112/M113 predihtovati poklopce odušaka ulja; na ranim M272/M273 2005–2007 provjeriti zupčanik balansne osovine / lančanik razvoda)",
+          "timing_drive_key": "timing_chain",
+          "timing_interval": "Dvostruki razvodni lanac (M112 / M113 / M272 / M273)",
+          "wiper_front": "550 mm / 550 mm (U-hook pre-LCI | Bosch Aerotwin A934S LCI)",
+          "wiper_rear": "Nema zadnji brisač"
+        }
+      }
+    },
+    {
+      "name": "Mercedes-Benz CLK 55 AMG, CLK 63 AMG & CLK 63 AMG Black Series (270–373 kW / 367–507 KS)",
+      "slug": "petrol-amg-clk55-clk63-c209-a209",
+      "engine_codes": [
+        "M113.987 (CLK 55 AMG 367 KS – 5.4 V8 atmosferac, Coupé & Cabriolet, 2002–2006)",
+        "M156.982 (CLK 63 AMG 481 KS Coupé & Cabriolet 2006–2010 & CLK 63 AMG Black Series 507 KS Coupé 2007–2009 – ručno sklapani 6.2 V8 atmosferac)"
+      ],
+      "fuel": "petrol",
+      "specs": {
+        "oil": {
+          "viscosity": "0W-40 / 5W-40 (ISKLJUČIVO puna sintetika MB 229.5 0W-40 / 5W-40 – fabrički Mobil 1 New Life / FS 0W-40)",
+          "oem_spec": "MB 229.5 (0W-40 / 5W-40 – obavezno u M113 AMG i M156 6.2 V8)",
+          "capacity_with_filter": "8.5 L (M113 5.4 V8 & M156 6.2 V8 – provjeriti šipkom na radnoj temperaturi)",
+          "drain_plug_torque": "25–30 Nm (M14x1.5)",
+          "coolant_spec": "MB 325.0 / Glysantin G48 (plavo-zeleni)",
+          "coolant_capacity": "11.5 L (CLK 55 AMG) | 12.5 L (CLK 63 AMG)",
+          "ac_gas": "R134a (750 ± 20 g)"
+        },
+        "filters": {
+          "oil_filter_type": "Uložak filtera (Cartridge)",
+          "air_filter_type": "Dvostruki sportski panelni filter (2 komada – lijeva i desna kutija)",
+          "cabin_filter_type": "Polen filter sa aktivnim ugljem (iznad akumulatora u motornom prostoru)",
+          "fuel_filter_type": "Linijski filter (CLK 55 AMG) | Integrisan u rezervoaru (CLK 63 AMG)"
+        },
+        "battery": {
+          "type_key": "agm_or_efb",
+          "capacity_ah": "95–100 Ah AGM (u motornom prostoru ispred suvozača)",
+          "cca_en": "850 A",
+          "dimensions_mm": "353 x 175 x 190 mm",
+          "polarity_key": "right_plus"
+        },
+        "bulbs": {
+          "headlight_type_key": "xenon",
+          "low_beam": "Bi-Xenon (standard na AMG modelima): D2S (35W)",
+          "high_beam": "Bi-Xenon: D2S + H7 (55W)",
+          "fog_light": "HB4 (CLK 55 AMG) | H11 (CLK 63 AMG; Black Series nema maglenke)",
+          "front_turn": "PY21W",
+          "license_plate": "C5W (36 mm)"
+        },
+        "wheels": {
+          "bolt_pattern": "5x112",
+          "center_bore": "66.6 mm",
+          "lug_torque": "110 Nm (M12x1.5 – sferni/kuglasti šarafi R12)",
+          "rim_sizes": [
+            "7.5Jx18 ET37 naprijed / 8.5Jx18 ET30 nazad (serijske 18\" AMG na CLK 55 AMG i ranim CLK 63 AMG; CLK 63 sa 360 mm dvodijelnim diskovima i 6-klipnim čeljustima koristi 18\"/19\" AMG felge)",
+            "8Jx18 ET30 naprijed / 8.5Jx18 ET34 nazad (CLK 63 AMG)",
+            "9Jx19 ET25 naprijed / 9.5Jx19 ET31 nazad (kovane 19\" AMG felge na CLK 63 AMG Black Series sa proširenim blatobranima)"
+          ],
+          "tire_sizes": [
+            "225/40 R18 naprijed + 255/35 R18 nazad",
+            "265/30 R19 naprijed + 285/30 R19 nazad (CLK 63 AMG Black Series)"
+          ],
+          "tire_pressure_normal": "2.4 bar / 2.5 bar",
+          "tire_pressure_loaded": "2.7 bar / 3.0 bar"
+        },
+        "ignition_drivetrain": {
+          "glow_or_spark": "16x platinasta svjećica NGK PFR5R-11 (CLK 55 AMG M113 – 2 po cilindru) | 8x iridijumska svjećica NGK ILZKAR7A10 (CLK 63 AMG M156)",
+          "flywheel_type": "Konverter obrtnog momenta (automatik 5 brzina AMG SPEEDSHIFT 722.6 na CLK 55 AMG; automatik 7 brzina AMG SPEEDSHIFT 7G-TRONIC 722.9 na CLK 63 AMG + mehanički LSD šper diferencijal na CLK 63 AMG Black Series)",
+          "transmission_oil": "Automatik 5 brzina AMG SPEEDSHIFT (722.6 – CLK 55 AMG): ~8.0 L (MB 236.14) | Automatik 7 brzina AMG SPEEDSHIFT (722.9 – CLK 63 AMG): ~9.0 L (MB 236.14 / MB 236.15 – preporuka zamjene svakih 45.000–50.000 km sa filterom) | Zadnji diferencijal: ~1.2 L (MB 235.7 75W-85 GL-5 za standardni | Castrol Syntrax Limited Slip 75W-140 / MB 235.61 za Black Series LSD šper diferencijal)"
+        },
+        "service_intervals": {
+          "oil_change_km": "5.000–7.500 km / 1 god. (na M156 6.2 V8 obavezno provjeriti vijke glave motora 'head bolts' i hidropodizače)",
+          "timing_drive_key": "timing_chain",
+          "timing_interval": "Dvostruki razvodni lanac (M113 AMG / M156 6.2 V8)",
+          "wiper_front": "550 mm / 550 mm (U-hook pre-LCI | Bosch Aerotwin A934S LCI)",
+          "wiper_rear": "Nema zadnji brisač"
+        }
+      }
+    }
+  ]
+}

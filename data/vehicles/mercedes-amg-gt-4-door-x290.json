@@ -1,0 +1,146 @@
+{
+  "brand": "Mercedes-Benz",
+  "brand_slug": "mercedes-benz",
+  "model": "AMG GT 4-Door Coupé (X290)",
+  "model_slug": "amg-gt-4-door-x290",
+  "years": "2018–danas",
+  "engines": [
+    {
+      "name": "Mercedes-AMG GT 43 (4MATIC+) & GT 53 4MATIC+ 3.0 Redni 6-cilindar 48V EQ Boost (270–320 + 16 kW / 367–435 + 22 KS)",
+      "slug": "petrol-amg-gt43-gt53-x290",
+      "engine_codes": [
+        "M256.930 / M256.830 AMG (AMG GT 43 / 4MATIC+ 367 + 22 KS & AMG GT 53 4MATIC+ 435 + 22 KS – 3.0 redni 6-cilindar sa električnim kompresorom, izduvnom turbinom i 48V ISG starter-generatorom, 2018–danas)"
+      ],
+      "fuel": "petrol",
+      "specs": {
+        "oil": {
+          "viscosity": "0W-40 / 0W-30 / 5W-30 (MB 229.51 / MB 229.52 / MB 229.71 – preporuka puna sintetika 0W-40 / 5W-30 odobrene norme za GPF filter čestica)",
+          "oem_spec": "MB 229.52 / MB 229.51 / MB 229.71",
+          "capacity_with_filter": "8.5 L (M256 AMG 3.0 R6 – elektronsko mjerenje nivoa ulja preko instrument table / MBUX ekrana, nema klasične šipke)",
+          "drain_plug_torque": "25 Nm (M14x1.5)",
+          "coolant_spec": "MB 325.6 / Glysantin G40 (ljubičasto-rozi – dva odvojena rashladna kruga za motor i vodene intercoolere / e-kompresor)",
+          "coolant_capacity": "13.0 L",
+          "ac_gas": "R1234yf (590 ± 15 g – električni kompresor klime)"
+        },
+        "filters": {
+          "oil_filter_type": "Uložak filtera (Cartridge)",
+          "air_filter_type": "Sportski panelni filter visokog protoka",
+          "cabin_filter_type": "2x filter kabine (predfilter u motornom prostoru iznad akumulatora + glavni polen filter sa aktivnim ugljem ispod suvozačeve kasete)",
+          "fuel_filter_type": "Integrisan u rezervoaru"
+        },
+        "battery": {
+          "type_key": "agm_or_efb",
+          "capacity_ah": "95 Ah AGM (glavni 12V akumulator u motornom prostoru naprijed desno + 48V Li-Ion baterija – obavezna registracija 12V akumulatora putem XENTRY / dijagnostike)",
+          "cca_en": "850 A",
+          "dimensions_mm": "353 x 175 x 190 mm",
+          "polarity_key": "right_plus"
+        },
+        "bulbs": {
+          "headlight_type_key": "led",
+          "low_beam": "LED High Performance / MULTIBEAM LED (standard na svim X290 modelima): integrisani LED modul",
+          "high_beam": "LED High Performance / MULTIBEAM LED: integrisani LED modul",
+          "fog_light": "X290 nema zasebne maglenke u braniku",
+          "front_turn": "Integrisani / dinamički LED",
+          "license_plate": "Fabrički LED modul"
+        },
+        "wheels": {
+          "bolt_pattern": "5x112",
+          "center_bore": "66.6 mm (standardni Mercedes centralni otvor 66.6 mm)",
+          "lug_torque": "150 Nm (M14x1.5 – sferni/kuglasti šarafi R13; X290 koristi 150 Nm moment pritezanja!)",
+          "rim_sizes": [
+            "9.5Jx19 ET22 naprijed / 11Jx19 ET17 nazad (serijske široke 19\" AMG felge – apsolutni minimum za 360/390 mm prednje diskove i široku karoseriju X290!)",
+            "9.5Jx20 ET25.5 naprijed / 11Jx20 ET20 nazad (20\" AMG felge – staggered set)",
+            "10Jx21 ET30 naprijed / 11.5Jx21 ET30 nazad (kovane 21\" AMG Cross-Spoke felge)"
+          ],
+          "tire_sizes": [
+            "255/45 R19 naprijed + 285/40 R19 nazad",
+            "265/40 R20 naprijed + 295/35 R20 nazad",
+            "275/35 R21 naprijed + 315/30 R21 nazad"
+          ],
+          "tire_pressure_normal": "2.6 bar / 2.5 bar",
+          "tire_pressure_loaded": "2.9 bar / 3.1 bar"
+        },
+        "ignition_drivetrain": {
+          "glow_or_spark": "6x iridijumska svjećica (zamjena na 30.000–40.000 km)",
+          "flywheel_type": "Integrisani 48V elektromotor ISG (16 kW) + automatik 9 brzina AMG SPEEDSHIFT TCT 9G (725.1) + zadnji pogon (osnovni GT 43) ili potpuno varijabilni AMG Performance 4MATIC+ pogon sa Drift Mode funkcijom",
+          "transmission_oil": "Automatik AMG SPEEDSHIFT TCT 9G (725.1): ~10.0–10.5 L (MB 236.17 – preporuka zamjene svakih 45.000–50.000 km zajedno sa karterom/filterom) | Prednji diferencijal (4MATIC+): ~0.6 L (MB 239.72) | Zadnji diferencijal: ~1.2 L (75W-85 MB 239.71 za otvoreni | MB 235.61 za AMG e-LSD diferencijal)"
+        },
+        "service_intervals": {
+          "oil_change_km": "6.000–8.000 km / 1 god.",
+          "timing_drive_key": "timing_chain",
+          "timing_interval": "Razvodni lanac (M256 AMG 3.0 R6)",
+          "wiper_front": "600 mm / 550 mm (Bosch Aerotwin A108S)",
+          "wiper_rear": "Nema zadnji brisač"
+        }
+      }
+    },
+    {
+      "name": "Mercedes-AMG GT 63, GT 63 S 4MATIC+ & GT 63 S E PERFORMANCE (X290) 4.0 V8 Bi-Turbo / PHEV (430–620 kW / 585–843 KS)",
+      "slug": "petrol-hybrid-amg-gt63-gt63s-x290",
+      "engine_codes": [
+        "M177.980 AMG (AMG GT 63 4MATIC+ 585 KS & AMG GT 63 S 4MATIC+ 639 KS – ručno sklapani 4.0 V8 Bi-Turbo sa gašenjem cilindara, 2018–danas)",
+        "M177.880 + zadnji elektromotor 150 kW (AMG GT 63 S E PERFORMANCE 4MATIC+ 843 KS / 1470 Nm – ručno sklapani 4.0 V8 Bi-Turbo + 6.1 kWh AMG HPB baterija i 2-brzinski zadnji e-pogon, 2021–danas)"
+      ],
+      "fuel": "petrol",
+      "specs": {
+        "oil": {
+          "viscosity": "5W-40 / 0W-40 (ISKLJUČIVO puna sintetika MB 229.5 / MB 229.51 / MB 229.52 5W-40 / 0W-40 – fabrički Mobil 1 FS 0W-40 / ESP X3 0W-40)",
+          "oem_spec": "MB 229.5 / MB 229.51 / MB 229.52 (0W-40 / 5W-40)",
+          "capacity_with_filter": "9.0 L (M177 4.0 V8 Bi-Turbo – elektronsko mjerenje nivoa ulja preko instrument table / MBUX ekrana)",
+          "drain_plug_torque": "25 Nm (M14x1.5)",
+          "coolant_spec": "MB 325.6 / Glysantin G40 (ljubičasto-rozi – odvojeni niskotemperaturni krugovi za vodene intercoolere i 400V AMG HPB bateriju na E Performance)",
+          "coolant_capacity": "15.5 L (GT 63 / 63 S) | 17.5 L (GT 63 S E Performance)",
+          "ac_gas": "R1234yf (590 ± 15 g – električni kompresor klime na E Performance)"
+        },
+        "filters": {
+          "oil_filter_type": "Uložak filtera (Cartridge)",
+          "air_filter_type": "Dvostruki sportski panelni filter (2 komada – lijeva i desna kutija)",
+          "cabin_filter_type": "2x filter kabine (predfilter + glavni polen filter sa aktivnim ugljem ispod suvozačeve kasete)",
+          "fuel_filter_type": "Integrisan u rezervoaru"
+        },
+        "battery": {
+          "type_key": "agm_or_efb",
+          "capacity_ah": "78 Ah Li-Ion 12V baterija (+ 400V 6.1 kWh AMG High Performance baterija sa direktnim hlađenjem ćelija na GT 63 S E Performance – obavezna registracija 12V baterije putem dijagnostike)",
+          "cca_en": "800 A",
+          "dimensions_mm": "315 x 175 x 190 mm",
+          "polarity_key": "right_plus"
+        },
+        "bulbs": {
+          "headlight_type_key": "led",
+          "low_beam": "MULTIBEAM LED (standard na V8 modelima): integrisani LED modul",
+          "high_beam": "MULTIBEAM LED: integrisani LED modul",
+          "fog_light": "AMG modeli nemaju zasebne maglenke u braniku",
+          "front_turn": "Integrisani / dinamički LED",
+          "license_plate": "Fabrički LED modul"
+        },
+        "wheels": {
+          "bolt_pattern": "5x112",
+          "center_bore": "66.6 mm",
+          "lug_torque": "150 Nm (M14x1.5 – sferni/kuglasti šarafi R13)",
+          "rim_sizes": [
+            "9.5Jx20 ET25.5 naprijed / 11Jx20 ET20 nazad (serijske 20\" AMG felge – apsolutni minimum za 390/402 mm kompozitne/karbon-keramičke prednje diskove i 6-klipne čeljusti)",
+            "10Jx21 ET30 naprijed / 11.5Jx21 ET30 nazad (kovane 21\" AMG Cross-Spoke / Multi-Spoke felge)"
+          ],
+          "tire_sizes": [
+            "265/40 R20 naprijed + 295/35 R20 nazad",
+            "275/35 R21 naprijed + 315/30 R21 nazad"
+          ],
+          "tire_pressure_normal": "2.7 bar / 2.6 bar (GT 63 S E Performance: 2.8 / 2.8 bar)",
+          "tire_pressure_loaded": "3.0 bar / 3.2 bar"
+        },
+        "ignition_drivetrain": {
+          "glow_or_spark": "8x hladnija iridijumska svjećica (zamjena na 25.000–30.000 km)",
+          "flywheel_type": "Mokro startno kvačilo umjesto konvertera (automatik 9 brzina AMG SPEEDSHIFT MCT 9G + potpuno varijabilni AMG Performance 4MATIC+ pogon na sve točkove sa Drift Mode funkcijom, elektronski kontrolisani zadnji e-LSD šper diferencijal i aktivno upravljanje zadnjim točkovima 4WS)",
+          "transmission_oil": "Automatik AMG SPEEDSHIFT MCT 9G: ~10.0–10.5 L (MB 236.17 – preporuka zamjene svakih 45.000–50.000 km zajedno sa karterom/filterom) | Prednji diferencijal: ~0.6 L (MB 239.72) | Zadnji AMG e-LSD diferencijal / EDU: ~1.2 L (75W-140 MB 235.61 – obavezan prvi razradni servis zadnjeg diferencijala na 3.000 km)"
+        },
+        "service_intervals": {
+          "oil_change_km": "5.000–7.500 km / 1 god. (obavezan prvi razradni servis zadnjeg diferencijala na 3.000 km)",
+          "timing_drive_key": "timing_chain",
+          "timing_interval": "Razvodni lanci (M177 4.0 V8 Bi-Turbo)",
+          "wiper_front": "600 mm / 550 mm (Bosch Aerotwin A108S)",
+          "wiper_rear": "Nema zadnji brisač"
+        }
+      }
+    }
+  ]
+}

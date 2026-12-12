@@ -1,0 +1,298 @@
+{
+  "brand": "Mercedes-Benz",
+  "brand_slug": "mercedes-benz",
+  "model": "GLE-Klasa (V167 / C167) & AMG",
+  "model_slug": "gle-v167-c167",
+  "years": "2019–danas",
+  "engines": [
+    {
+      "name": "GLE 300 d & GLE 350 de PHEV 2.0 Common-Rail 4MATIC (180–245 kW / 245–333 KS)",
+      "slug": "diesel-hybrid-gle-v167-c167-om654",
+      "engine_codes": [
+        "OM654.920 (GLE 300 d 4MATIC 245 KS – 2.0 4-cilindra Bi-Turbo sa AdBlue SCR, pre-LCI 2019–2021)",
+        "OM654M.820 (GLE 300 d 4MATIC 269 / 272 + 20 KS – 2.0 4-cilindra Bi-Turbo sa integrisanim 48V ISG2 starter-generatorom u mjenjaču, 2021–danas)",
+        "OM654.920 / OM654.820 + elektromotor 100 kW (GLE 350 de 4MATIC Diesel Plug-in Hybrid 320 / 333 KS – 2.0 d + 31.2 kWh baterija, 2019–danas)"
+      ],
+      "fuel": "diesel",
+      "specs": {
+        "oil": {
+          "viscosity": "0W-20 / 5W-30 / 0W-30",
+          "oem_spec": "MB 229.71 / MB 229.72 (0W-20 – fabričko punjenje za OM654/OM654M) | MB 229.52 / MB 229.51 (5W-30 / 0W-30)",
+          "capacity_with_filter": "6.0–6.3 L (OM654 / OM654M 2.0 d – elektronsko mjerenje nivoa ulja preko MBUX ekrana, nema klasične šipke)",
+          "drain_plug_torque": "25 Nm (M14x1.5)",
+          "coolant_spec": "MB 325.6 / Glysantin G40 (ljubičasto-rozi koncentrat – odvojeni niskotemperaturni krug za vodeni intercooler i visokonaponsku bateriju na GLE 350 de)",
+          "coolant_capacity": "10.5 L (CDI / mHEV) | 14.0 L (GLE 350 de PHEV)",
+          "ac_gas": "R1234yf (650 ± 20 g – standard; +250 g za 3-zonsku / zadnju klimu; električni kompresor klime na 48V mHEV i PHEV modelima)"
+        },
+        "filters": {
+          "oil_filter_type": "Uložak filtera (Cartridge)",
+          "air_filter_type": "Panelni filter",
+          "cabin_filter_type": "2x filter kabine (predfilter u motornom prostoru naprijed desno + glavni polen filter sa aktivnim ugljem / HEPA mikrofilter ispod suvozačeve kasete)",
+          "fuel_filter_type": "Metalni kanister filter goriva sa senzorom vode (obavezno ozračiti sistem dijagnostikom XENTRY prije prvog paljenja)"
+        },
+        "battery": {
+          "type_key": "agm_or_efb",
+          "capacity_ah": "95 Ah AGM (glavni 12V akumulator ispod vozačevog sjedišta + 48V Li-Ion baterija na mHEV / 31.2 kWh Li-Ion baterija na GLE 350 de – obavezna registracija 12V akumulatora putem XENTRY / dijagnostike)",
+          "cca_en": "850 A",
+          "dimensions_mm": "353 x 175 x 190 mm",
+          "polarity_key": "right_plus"
+        },
+        "bulbs": {
+          "headlight_type_key": "led",
+          "low_beam": "LED High Performance (standard na svim V167/C167) | MULTIBEAM LED (opcija): integrisani LED modul",
+          "high_beam": "LED High Performance / MULTIBEAM LED: integrisani LED modul",
+          "fog_light": "GLE V167 / C167 nema zasebne maglenke u braniku (svjetlo za loše vrijeme integrisano u glavnim LED farovima)",
+          "front_turn": "Integrisani / dinamički LED",
+          "license_plate": "Fabrički LED modul"
+        },
+        "wheels": {
+          "bolt_pattern": "5x112",
+          "center_bore": "66.6 mm (standardni Mercedes centralni otvor 66.6 mm)",
+          "lug_torque": "150 Nm (M14x1.5 – sferni/kuglasti šarafi R13)",
+          "rim_sizes": [
+            "8Jx18 ET56.5 (serijske 18\" na osnovnom V167 SUV; za GLE 350 de PHEV, Coupé C167 i AMG Line minimum 19\"/20\" zbog 375 mm prednjih diskova!)",
+            "8.5Jx19 ET62.5 (square 19\" na SUV) | 8.5Jx19 ET53 naprijed / 8.5Jx19 ET29 nazad (Coupé C167)",
+            "9Jx20 ET57 (square) ili 9Jx20 ET57 naprijed / 9Jx20 ET44 nazad (AMG Line 20\")",
+            "10Jx21 ET54 naprijed / 11Jx21 ET49 nazad (AMG Line 21\" – staggered set)"
+          ],
+          "tire_sizes": [
+            "255/55 R18 (V167 SUV)",
+            "255/50 R19 (V167) | 275/55 R19 (C167 Coupé)",
+            "275/50 R20 (square)",
+            "275/45 R21 naprijed + 315/40 R21 nazad"
+          ],
+          "tire_pressure_normal": "2.3 bar / 2.3 bar (GLE 350 de PHEV: 2.6 / 2.7 bar)",
+          "tire_pressure_loaded": "2.7 bar / 3.1 bar"
+        },
+        "ignition_drivetrain": {
+          "glow_or_spark": "4x grijač 4.4V",
+          "flywheel_type": "Konverter obrtnog momenta / integrisani 48V elektromotor ISG2 (15 kW) u mjenjaču (automatik 9 brzina 9G-TRONIC 725.0 / 725.1 + stalni 4MATIC pogon)",
+          "transmission_oil": "Automatik 9 brzina 9G-TRONIC (725.0 / 725.1 ISG2 / PHEV): ~10.0–10.5 L (MB 236.17 – preporuka zamjene svakih 60.000 km zajedno sa integrisanim karterom/filterom) | Razvodnik pogona (Transfer Case): ~0.8–1.5 L (MB 236.15 / MB 236.17) | Prednji i zadnji diferencijal: ~1.1 L naprijed + ~1.1–1.2 L nazad (75W-85 GL-5 MB 239.71 / MB 235.7)"
+        },
+        "service_intervals": {
+          "oil_change_km": "10.000–12.000 km / 1 god. (ASSYST Plus fabrički do 25.000 km)",
+          "timing_drive_key": "timing_chain",
+          "timing_interval": "Razvodni lanac sa zadnje strane motora (OM654 / OM654M)",
+          "wiper_front": "650 mm / 580 mm (Bosch Aerotwin A294S; MAGIC VISION CONTROL sa grijanim integrisanim prskalicama kao opcija)",
+          "wiper_rear": "300 mm (V167 SUV – Bosch Rear H301; Coupé C167 nema zadnji brisač)"
+        }
+      }
+    },
+    {
+      "name": "GLE 350 d, GLE 400 d & GLE 450 d 4MATIC 2.9 / 3.0 Redni 6-cilindar Common-Rail (200–270 kW / 272–367 KS)",
+      "slug": "diesel-gle-v167-c167-om656",
+      "engine_codes": [
+        "OM656.929 (GLE 350 d 4MATIC 272 KS & GLE 400 d 4MATIC 330 KS – 2.9 redni 6-cilindar 'six-in-line' Bi-Turbo dizel, pre-LCI 2019–2023)",
+        "OM656M.829 (GLE 450 d 4MATIC 367 + 20 KS – 3.0 redni 6-cilindar Bi-Turbo dizel sa 48V ISG starter-generatorom, LCI 2023–danas)"
+      ],
+      "fuel": "diesel",
+      "specs": {
+        "oil": {
+          "viscosity": "0W-20 / 5W-30 / 0W-30",
+          "oem_spec": "MB 229.71 / MB 229.72 (0W-20 – fabričko punjenje za OM656/OM656M) | MB 229.52 / MB 229.51 (5W-30 / 0W-30)",
+          "capacity_with_filter": "8.0–8.5 L (OM656 / OM656M R6 – elektronsko mjerenje nivoa ulja preko MBUX ekrana)",
+          "drain_plug_torque": "25 Nm (M14x1.5)",
+          "coolant_spec": "MB 325.6 / Glysantin G40 (ljubičasto-rozi koncentrat)",
+          "coolant_capacity": "13.5 L",
+          "ac_gas": "R1234yf (650 ± 20 g – standard; +250 g za 3-zonsku / zadnju klimu)"
+        },
+        "filters": {
+          "oil_filter_type": "Uložak filtera (Cartridge)",
+          "air_filter_type": "Panelni filter",
+          "cabin_filter_type": "2x filter kabine (predfilter u motornom prostoru naprijed desno + glavni polen filter sa aktivnim ugljem / HEPA mikrofilter ispod suvozačeve kasete)",
+          "fuel_filter_type": "Metalni kanister filter goriva sa senzorom vode (obavezno ozračiti sistem dijagnostikom XENTRY prije prvog paljenja)"
+        },
+        "battery": {
+          "type_key": "agm_or_efb",
+          "capacity_ah": "95 Ah AGM (glavni 12V akumulator ispod vozačevog sjedišta + 48V Li-Ion baterija na LCI GLE 450 d – obavezna registracija 12V akumulatora putem XENTRY / dijagnostike)",
+          "cca_en": "850 A",
+          "dimensions_mm": "353 x 175 x 190 mm",
+          "polarity_key": "right_plus"
+        },
+        "bulbs": {
+          "headlight_type_key": "led",
+          "low_beam": "LED High Performance / MULTIBEAM LED: integrisani LED modul",
+          "high_beam": "LED High Performance / MULTIBEAM LED: integrisani LED modul",
+          "fog_light": "Nema zasebne maglenke u braniku",
+          "front_turn": "Integrisani / dinamički LED",
+          "license_plate": "Fabrički LED modul"
+        },
+        "wheels": {
+          "bolt_pattern": "5x112",
+          "center_bore": "66.6 mm",
+          "lug_torque": "150 Nm (M14x1.5 – sferni/kuglasti šarafi R13)",
+          "rim_sizes": [
+            "8.5Jx19 ET62.5 (minimum 19\" na 350 d / 400 d / 450 d zbog 375 mm prednjih kočionih diskova)",
+            "9Jx20 ET57 (square) ili 9Jx20 ET57 naprijed / 9Jx20 ET44 nazad (AMG Line 20\")",
+            "10Jx21 ET54 naprijed / 11Jx21 ET49 nazad (AMG Line 21\")",
+            "10Jx22 ET56.1 naprijed / 11Jx22 ET50 nazad (AMG Line 22\")"
+          ],
+          "tire_sizes": [
+            "255/50 R19 (V167) | 275/55 R19 (C167)",
+            "275/50 R20",
+            "275/45 R21 naprijed + 315/40 R21 nazad",
+            "285/40 R22 naprijed + 325/35 R22 nazad"
+          ],
+          "tire_pressure_normal": "2.4 bar / 2.4 bar (sa 21\"/22\": 2.6 / 2.6 bar)",
+          "tire_pressure_loaded": "2.8 bar / 3.1 bar"
+        },
+        "ignition_drivetrain": {
+          "glow_or_spark": "6x grijač 4.4V",
+          "flywheel_type": "Konverter obrtnog momenta / integrisani 48V elektromotor ISG (automatik 9 brzina 9G-TRONIC 725.0 / 725.1 + stalni 4MATIC pogon)",
+          "transmission_oil": "Automatik 9 brzina 9G-TRONIC (725.0 / 725.1): ~10.0–10.5 L (MB 236.17 – preporuka zamjene svakih 60.000 km zajedno sa integrisanim karterom/filterom) | Razvodnik pogona (Transfer Case): ~0.8–1.5 L (MB 236.15 / MB 236.17) | Prednji i zadnji diferencijal: ~1.1 L naprijed + ~1.1–1.2 L nazad (75W-85 GL-5 MB 239.71 / MB 235.7)"
+        },
+        "service_intervals": {
+          "oil_change_km": "10.000 km / 1 god. (redovno kontrolisati EGR sistem i koristiti nisko-pepelnasto ulje)",
+          "timing_drive_key": "timing_chain",
+          "timing_interval": "Razvodni lanac (OM656 / OM656M R6)",
+          "wiper_front": "650 mm / 580 mm (Bosch Aerotwin A294S)",
+          "wiper_rear": "300 mm (V167 SUV; Coupé C167 nema zadnji brisač)"
+        }
+      }
+    },
+    {
+      "name": "GLE 350, GLE 450, GLE 580 & GLE 400 e PHEV Benzinci / 48V Mild-Hybrid / Hybrid (190–380 kW / 258–517 KS)",
+      "slug": "petrol-hybrid-gle-v167-c167",
+      "engine_codes": [
+        "M264.920 / M254.920 (GLE 350 / 4MATIC 258 KS – 2.0 4-cilindra Turbo + 48V ISG2 na LCI 2023+, 2019–danas)",
+        "M254.920 + elektromotor 100 kW (GLE 400 e 4MATIC Plug-in Hybrid 381 KS – 2.0 Turbo + 31.2 kWh baterija, LCI 2023–danas)",
+        "M256.930 / M256.830 (GLE 450 4MATIC 367 + 22 KS & LCI 381 + 20 KS – 3.0 redni 6-cilindar Turbo + 48V ISG, 2019–danas)",
+        "M176.980 (GLE 580 4MATIC 489 + 22 KS & LCI 517 + 22 KS – 4.0 V8 Bi-Turbo + 48V ISG, 2019–danas)"
+      ],
+      "fuel": "petrol",
+      "specs": {
+        "oil": {
+          "viscosity": "0W-20 / 0W-30 / 5W-30 (ISKLJUČIVO norme odobrene za benzince sa GPF filterom čestica)",
+          "oem_spec": "MB 229.71 / MB 229.72 (0W-20 – fabričko punjenje za M264, M254 i M256) | MB 229.52 / MB 229.51 (0W-30 / 5W-30)",
+          "capacity_with_filter": "6.0 L (M264 / M254 2.0 4-cil. & GLE 400 e PHEV) | 8.5 L (M256 3.0 R6) | 9.0 L (M176 4.0 V8 Bi-Turbo)",
+          "drain_plug_torque": "25 Nm (M14x1.5)",
+          "coolant_spec": "MB 325.6 / Glysantin G40 (ljubičasto-rozi – odvojeni niskotemperaturni krugovi za intercooler, e-kompresor i PHEV bateriju)",
+          "coolant_capacity": "11.5 L (4-cil.) | 13.5 L (R6 / PHEV) | 15.5 L (V8 Bi-Turbo)",
+          "ac_gas": "R1234yf (650 ± 20 g – električni kompresor klime)"
+        },
+        "filters": {
+          "oil_filter_type": "Uložak filtera (Cartridge)",
+          "air_filter_type": "Panelni filter (4-cil. / R6) | Dvostruki panelni filter (2 komada – M176 V8)",
+          "cabin_filter_type": "2x filter kabine (predfilter u motornom prostoru + glavni polen filter sa aktivnim ugljem / HEPA mikrofilter ispod suvozačeve kasete)",
+          "fuel_filter_type": "Integrisan u rezervoaru"
+        },
+        "battery": {
+          "type_key": "agm_or_efb",
+          "capacity_ah": "95 Ah AGM (glavni 12V akumulator ispod vozačevog sjedišta + 48V Li-Ion baterija na mHEV / 31.2 kWh Li-Ion baterija na GLE 400 e PHEV – obavezna registracija 12V akumulatora putem XENTRY / dijagnostike)",
+          "cca_en": "850 A",
+          "dimensions_mm": "353 x 175 x 190 mm",
+          "polarity_key": "right_plus"
+        },
+        "bulbs": {
+          "headlight_type_key": "led",
+          "low_beam": "LED High Performance / MULTIBEAM LED: integrisani LED modul",
+          "high_beam": "LED High Performance / MULTIBEAM LED: integrisani LED modul",
+          "fog_light": "Nema zasebne maglenke u braniku",
+          "front_turn": "Integrisani / dinamički LED",
+          "license_plate": "Fabrički LED modul"
+        },
+        "wheels": {
+          "bolt_pattern": "5x112",
+          "center_bore": "66.6 mm",
+          "lug_torque": "150 Nm (M14x1.5 – sferni/kuglasti šarafi R13)",
+          "rim_sizes": [
+            "8.5Jx19 ET62.5 (minimum 19\" na GLE 350 / GLE 450; za GLE 580, GLE 400 e i Coupé C167 minimum 20\" zbog 375/400 mm prednjih diskova)",
+            "9Jx20 ET57 (square) ili 9Jx20 ET57 naprijed / 9Jx20 ET44 nazad (AMG Line 20\")",
+            "10Jx21 ET54 naprijed / 11Jx21 ET49 nazad (AMG Line 21\")",
+            "10Jx22 ET56.1 naprijed / 11Jx22 ET50 nazad (AMG Line 22\")"
+          ],
+          "tire_sizes": [
+            "255/50 R19 (V167) | 275/55 R19 (C167)",
+            "275/50 R20",
+            "275/45 R21 naprijed + 315/40 R21 nazad",
+            "285/40 R22 naprijed + 325/35 R22 nazad"
+          ],
+          "tire_pressure_normal": "2.4 bar / 2.4 bar (GLE 580 / GLE 400 e: 2.6 / 2.7 bar)",
+          "tire_pressure_loaded": "2.8 bar / 3.1 bar"
+        },
+        "ignition_drivetrain": {
+          "glow_or_spark": "4x iridijumska svjećica (4-cil.) | 6x iridijumska svjećica (GLE 450 R6) | 8x iridijumska svjećica (GLE 580 V8 – zamjena na 40.000 km)",
+          "flywheel_type": "Integrisani 48V elektromotor ISG (15 / 16 kW) + automatik 9 brzina 9G-TRONIC 725.0 / 725.1 + stalni 4MATIC pogon",
+          "transmission_oil": "Automatik 9 brzina 9G-TRONIC (725.0 / 725.1): ~10.0–10.5 L (MB 236.17 – preporuka zamjene svakih 60.000 km zajedno sa integrisanim karterom/filterom) | Razvodnik pogona (Transfer Case): ~0.8–1.5 L (MB 236.15 / MB 236.17) | Prednji i zadnji diferencijal: ~1.1 L naprijed + ~1.1–1.2 L nazad (75W-85 GL-5 MB 239.71 / MB 235.7)"
+        },
+        "service_intervals": {
+          "oil_change_km": "8.000–10.000 km / 1 god.",
+          "timing_drive_key": "timing_chain",
+          "timing_interval": "Razvodni lanac / lanci (M264 / M254 / M256 / M176)",
+          "wiper_front": "650 mm / 580 mm (Bosch Aerotwin A294S)",
+          "wiper_rear": "300 mm (V167 SUV; Coupé C167 nema zadnji brisač)"
+        }
+      }
+    },
+    {
+      "name": "Mercedes-AMG GLE 53 4MATIC+ & AMG GLE 63 S 4MATIC+ (V167 / C167) (320–450 kW / 435–612 KS)",
+      "slug": "petrol-amg-gle53-gle63s-v167-c167",
+      "engine_codes": [
+        "M256.930 / M256.830 AMG (AMG GLE 53 4MATIC+ 435 + 22 KS – 3.0 redni 6-cilindar sa električnim kompresorom, izduvnom turbinom i 48V ISG starter-generatorom, 2019–danas)",
+        "M177.980 (AMG GLE 63 4MATIC+ 571 + 22 KS & AMG GLE 63 S 4MATIC+ 612 + 22 KS – ručno sklapani 4.0 V8 Bi-Turbo sa 48V ISG starter-generatorom i gašenjem cilindara, 2020–danas)"
+      ],
+      "fuel": "petrol",
+      "specs": {
+        "oil": {
+          "viscosity": "0W-40 / 5W-40 / 0W-30 (za M177 GLE 63 / 63 S: ISKLJUČIVO puna sintetika MB 229.5 / MB 229.51 / MB 229.52 0W-40 / 5W-40; za M256 GLE 53 sa GPF-om: MB 229.51 / MB 229.52 / MB 229.71)",
+          "oem_spec": "MB 229.5 / MB 229.51 / MB 229.52 (0W-40 / 5W-40 za M177 V8 Bi-Turbo)",
+          "capacity_with_filter": "8.5 L (AMG GLE 53 3.0 R6) | 9.0 L (AMG GLE 63 / 63 S 4.0 V8 Bi-Turbo – elektronsko mjerenje nivoa ulja preko MBUX ekrana)",
+          "drain_plug_torque": "25 Nm (M14x1.5)",
+          "coolant_spec": "MB 325.6 / Glysantin G40 (ljubičasto-rozi – odvojeni niskotemperaturni krugovi za motor, vodene intercoolere i e-kompresor)",
+          "coolant_capacity": "13.5 L (GLE 53) | 16.5 L (GLE 63 / 63 S)",
+          "ac_gas": "R1234yf (650 ± 20 g – električni kompresor klime)"
+        },
+        "filters": {
+          "oil_filter_type": "Uložak filtera (Cartridge)",
+          "air_filter_type": "Sportski panelni filter (GLE 53) | Dvostruki sportski panelni filter (2 komada – GLE 63 / 63 S)",
+          "cabin_filter_type": "2x filter kabine (predfilter u motornom prostoru + glavni polen filter sa aktivnim ugljem / HEPA mikrofilter ispod suvozačeve kasete)",
+          "fuel_filter_type": "Integrisan u rezervoaru"
+        },
+        "battery": {
+          "type_key": "agm_or_efb",
+          "capacity_ah": "95 Ah AGM / Li-Ion 12V baterija (ispod vozačevog sjedišta + 48V Li-Ion baterija – obavezna registracija 12V baterije putem XENTRY / dijagnostike)",
+          "cca_en": "850 A",
+          "dimensions_mm": "353 x 175 x 190 mm",
+          "polarity_key": "right_plus"
+        },
+        "bulbs": {
+          "headlight_type_key": "led",
+          "low_beam": "LED High Performance / MULTIBEAM LED (standard na AMG GLE 63 S): integrisani LED modul",
+          "high_beam": "LED High Performance / MULTIBEAM LED: integrisani LED modul",
+          "fog_light": "AMG modeli nemaju zasebne maglenke u braniku",
+          "front_turn": "Integrisani / dinamički LED",
+          "license_plate": "Fabrički LED modul"
+        },
+        "wheels": {
+          "bolt_pattern": "5x112",
+          "center_bore": "66.6 mm",
+          "lug_torque": "150 Nm (M14x1.5 – sferni/kuglasti šarafi R13)",
+          "rim_sizes": [
+            "9Jx20 ET57 naprijed / 9Jx20 ET44 nazad (serijske 20\" AMG na GLE 53; za GLE 63 / 63 S minimum 21\" zbog 400 mm kompozitnih prednjih diskova i 6-klipnih fiksnih čeljusti!)",
+            "10Jx21 ET51 naprijed / 11Jx21 ET47 nazad (serijske 21\" AMG na GLE 63 S i opcija na GLE 53)",
+            "10Jx22 ET55 naprijed / 11.5Jx22 ET53 nazad (kovane 22\" AMG Cross-Spoke felge)"
+          ],
+          "tire_sizes": [
+            "275/50 R20 (GLE 53)",
+            "275/45 R21 naprijed + 315/40 R21 nazad",
+            "285/40 R22 naprijed + 325/35 R22 nazad"
+          ],
+          "tire_pressure_normal": "2.6 bar / 2.6 bar (GLE 63 S: 2.7 / 2.7 bar)",
+          "tire_pressure_loaded": "2.9 bar / 3.2 bar"
+        },
+        "ignition_drivetrain": {
+          "glow_or_spark": "6x iridijumska svjećica (GLE 53 – zamjena na 30.000–40.000 km) | 8x hladnija iridijumska svjećica (GLE 63 / 63 S – zamjena na 25.000–30.000 km)",
+          "flywheel_type": "Integrisani 48V elektromotor ISG (16 kW) + automatik 9 brzina AMG SPEEDSHIFT TCT 9G (725.0 / 725.1) + potpuno varijabilni AMG Performance 4MATIC+ pogon i elektronski kontrolisani zadnji e-LSD diferencijal (standard na GLE 63 S i AMG DYNAMIC PLUS paketu za GLE 53)",
+          "transmission_oil": "Automatik AMG SPEEDSHIFT TCT 9G (725.0 / 725.1): ~10.0–10.5 L (MB 236.17 – preporuka zamjene svakih 45.000–50.000 km zajedno sa karterom/filterom) | Razvodnik pogona (AMG 4MATIC+): ~0.8–1.5 L (MB 236.17) | Prednji diferencijal: ~1.1 L (MB 239.72) | Zadnji diferencijal: ~1.2 L (75W-85 MB 239.71 za otvoreni | 75W-140 MB 235.61 za AMG e-LSD šper diferencijal – obavezan prvi razradni servis zadnjeg diferencijala na 3.000 km)"
+        },
+        "service_intervals": {
+          "oil_change_km": "6.000–8.000 km / 1 god. (GLE 53) | 5.000–7.500 km / 1 god. (GLE 63 / 63 S – obavezan prvi razradni servis zadnjeg diferencijala na 3.000 km)",
+          "timing_drive_key": "timing_chain",
+          "timing_interval": "Razvodni lanci (M256 AMG / M177 4.0 V8 Bi-Turbo)",
+          "wiper_front": "650 mm / 580 mm (Bosch Aerotwin A294S)",
+          "wiper_rear": "300 mm (V167 SUV; Coupé C167 nema zadnji brisač)"
+        }
+      }
+    }
+  ]
+}

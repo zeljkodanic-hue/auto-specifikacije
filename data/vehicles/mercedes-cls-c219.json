@@ -1,0 +1,216 @@
+{
+  "brand": "Mercedes-Benz",
+  "brand_slug": "mercedes-benz",
+  "model": "CLS-Klasa (C219) & AMG",
+  "model_slug": "cls-c219",
+  "years": "2004–2010",
+  "engines": [
+    {
+      "name": "CLS 320 CDI & CLS 350 CDI 3.0 V6 Common-Rail (165 kW / 224 KS)",
+      "slug": "diesel-cls-c219-om642",
+      "engine_codes": [
+        "OM642.920 (CLS 320 CDI 224 KS 2005–2009 & CLS 350 CDI 224 KS 2009–2010 – 3.0 V6 Common-Rail, zadnji pogon)"
+      ],
+      "fuel": "diesel",
+      "specs": {
+        "oil": {
+          "viscosity": "5W-30 / 0W-30 / 5W-40",
+          "oem_spec": "MB 229.51 / MB 229.31 (obavezno low-SAPS ulje za DPF filter čestica)",
+          "capacity_with_filter": "8.0–8.5 L (OM642 3.0 V6 – provjeriti šipkom nakon zagrijavanja)",
+          "drain_plug_torque": "25–30 Nm (M14x1.5 – preporuka zamjene bakarne podloške)",
+          "coolant_spec": "MB 325.0 / Glysantin G48 (plavo-zeleni koncentrat)",
+          "coolant_capacity": "11.0 L",
+          "ac_gas": "R134a (590 ± 15 g)"
+        },
+        "filters": {
+          "oil_filter_type": "Uložak filtera (Cartridge)",
+          "air_filter_type": "Dvostruki panelni filter (2 komada – lijeva i desna strana motora)",
+          "cabin_filter_type": "Polen filter sa aktivnim ugljem (ispod suvozačeve kasete u kabini)",
+          "fuel_filter_type": "Metalni kanister sa integrisanim grijačem i senzorom vode u sredini V-bloka"
+        },
+        "battery": {
+          "type_key": "agm_or_efb",
+          "capacity_ah": "95–100 Ah standardni / AGM akumulator (smješten u prtljažniku ispod podnice)",
+          "cca_en": "800–850 A",
+          "dimensions_mm": "353 x 175 x 190 mm",
+          "polarity_key": "right_plus"
+        },
+        "bulbs": {
+          "headlight_type_key": "halogen",
+          "low_beam": "Halogeni: H7 (55W) | Bi-Xenon / ILS (opcija): D2S (35W)",
+          "high_beam": "Halogeni: H7 (55W) | Bi-Xenon / ILS: D2S + H7 (55W)",
+          "fog_light": "HB4 / 9006 (51W – pre-LCI) | H11 (55W – LCI 2008–2010)",
+          "front_turn": "PY21W / LED",
+          "license_plate": "C5W (36 mm – pre-LCI) | Fabrički LED modul (LCI 2008–2010)"
+        },
+        "wheels": {
+          "bolt_pattern": "5x112",
+          "center_bore": "66.6 mm (standardni Mercedes centralni otvor 66.6 mm)",
+          "lug_torque": "130 Nm (M14x1.5 – sferni/kuglasti šarafi R13)",
+          "rim_sizes": [
+            "8.5Jx17 ET28 naprijed / 8.5Jx17 ET18 nazad (serijske 17\" na CLS 320 CDI – 330 mm prednji diskovi)",
+            "8.5Jx18 ET28 naprijed / 8.5Jx18 ET18 nazad ili 8.5Jx18 ET25 naprijed / 9.5Jx18 ET28 nazad (18\" felge)",
+            "8.5Jx19 ET25 naprijed / 9.5Jx19 ET28 nazad (19\" felge)"
+          ],
+          "tire_sizes": [
+            "245/45 R17",
+            "245/40 R18 naprijed + 275/35 R18 nazad",
+            "255/35 R19 naprijed + 285/30 R19 nazad"
+          ],
+          "tire_pressure_normal": "2.3 bar / 2.5 bar",
+          "tire_pressure_loaded": "2.6 bar / 3.0 bar"
+        },
+        "ignition_drivetrain": {
+          "glow_or_spark": "6x grijač 4.4V (Bosch 0 250 403 008 / Beru GE105)",
+          "flywheel_type": "Konverter obrtnog momenta (automatik 7 brzina 7G-TRONIC 722.9 + zadnji pogon)",
+          "transmission_oil": "Automatik 7 brzina 7G-TRONIC (722.9): ~9.0 L (MB 236.14 / MB 236.15 – zamjena svakih 60.000 km sa filterom) | Zadnji diferencijal: ~1.2 L (MB 235.7 / 75W-85 GL-5)"
+        },
+        "service_intervals": {
+          "oil_change_km": "10.000–12.000 km / 1 god. (poznate slabe tačke OM642 V6: ljubičaste gumice hladnjaka ulja u V-bloku, zaptivka usisa turbine i klapne usisne grane M55)",
+          "timing_drive_key": "timing_chain",
+          "timing_interval": "Dvostruki razvodni lanac (OM642 3.0 V6)",
+          "wiper_front": "650 mm / 650 mm (Bosch Aerotwin A936S – oba brisača iste dužine 650 mm)",
+          "wiper_rear": "Nema zadnji brisač"
+        }
+      }
+    },
+    {
+      "name": "CLS 350, CLS 350 CGI, CLS 500 & CLS 550 V6 / V8 Benzinci (200–285 kW / 272–388 KS)",
+      "slug": "petrol-cls-c219-v6-v8",
+      "engine_codes": [
+        "M272.964 / M272.985 (CLS 350 272 KS & CLS 350 CGI 292 KS – 3.5 V6, 2004–2010)",
+        "M113.967 (CLS 500 306 KS – 5.0 V8 atmosferac, pre-LCI 2004–2006) & M273.960 (CLS 500 / CLS 550 388 KS – 5.5 V8, LCI 2006–2010)"
+      ],
+      "fuel": "petrol",
+      "specs": {
+        "oil": {
+          "viscosity": "0W-40 / 5W-40 / 5W-30 (preporuka 0W-40 / 5W-40 puna sintetika MB 229.5 na intervalu 8.000–10.000 km)",
+          "oem_spec": "MB 229.5 (najbolji izbor za M272, M113 i M273 motore)",
+          "capacity_with_filter": "8.0 L (M272 3.5 V6 & M113 5.0 V8) | 8.5 L (M273 5.5 V8)",
+          "drain_plug_torque": "25–30 Nm (M14x1.5)",
+          "coolant_spec": "MB 325.0 / Glysantin G48 (plavo-zeleni)",
+          "coolant_capacity": "11.0 L",
+          "ac_gas": "R134a (590 ± 15 g)"
+        },
+        "filters": {
+          "oil_filter_type": "Uložak filtera (Cartridge)",
+          "air_filter_type": "Dvostruki panelni filter (2 komada – lijeva i desna strana usisne kutije)",
+          "cabin_filter_type": "Polen filter sa aktivnim ugljem (ispod suvozačeve kasete u kabini)",
+          "fuel_filter_type": "Linijski metalni filter sa integrisanim regulatorom pritiska (ispod podnice kod zadnjeg lijevog točka)"
+        },
+        "battery": {
+          "type_key": "agm_or_efb",
+          "capacity_ah": "95–100 Ah standardni / AGM akumulator (u prtljažniku ispod podnice)",
+          "cca_en": "800–850 A",
+          "dimensions_mm": "353 x 175 x 190 mm",
+          "polarity_key": "right_plus"
+        },
+        "bulbs": {
+          "headlight_type_key": "halogen",
+          "low_beam": "Halogeni: H7 (55W) | Bi-Xenon / ILS: D2S (35W)",
+          "high_beam": "Halogeni: H7 (55W) | Bi-Xenon / ILS: D2S + H7 (55W)",
+          "fog_light": "HB4 (pre-LCI) | H11 (LCI)",
+          "front_turn": "PY21W / LED",
+          "license_plate": "C5W (pre-LCI) | Fabrički LED modul (LCI)"
+        },
+        "wheels": {
+          "bolt_pattern": "5x112",
+          "center_bore": "66.6 mm",
+          "lug_torque": "130 Nm (M14x1.5 – sferni/kuglasti šarafi R13)",
+          "rim_sizes": [
+            "8.5Jx17 ET28 naprijed / 8.5Jx17 ET18 nazad (CLS 350; za CLS 500 / CLS 550 minimum 18\" zbog 350 mm prednjih diskova)",
+            "8.5Jx18 ET25 naprijed / 9.5Jx18 ET28 nazad (18\" felge)",
+            "8.5Jx19 ET25 naprijed / 9.5Jx19 ET28 nazad (19\" felge)"
+          ],
+          "tire_sizes": [
+            "245/45 R17",
+            "245/40 R18 naprijed + 275/35 R18 nazad",
+            "255/35 R19 naprijed + 285/30 R19 nazad"
+          ],
+          "tire_pressure_normal": "2.3 bar / 2.5 bar (V8: 2.4 / 2.6 bar)",
+          "tire_pressure_loaded": "2.6 bar / 3.0 bar"
+        },
+        "ignition_drivetrain": {
+          "glow_or_spark": "6x iridijumska svjećica NGK PLKR7A (M272 V6) | 16x platinasta svjećica NGK PFR5R-11 (M113 5.0 V8 – 2 po cilindru) | 8x iridijumska svjećica NGK PLKR7A (M273 5.5 V8 – zamjena na 50.000 km)",
+          "flywheel_type": "Konverter obrtnog momenta (automatik 7 brzina 7G-TRONIC 722.9 + zadnji pogon)",
+          "transmission_oil": "Automatik 7 brzina 7G-TRONIC (722.9): ~9.0 L (MB 236.14 / MB 236.15 – zamjena svakih 60.000 km sa filterom) | Zadnji diferencijal: ~1.2 L (MB 235.7 / 75W-85 GL-5)"
+        },
+        "service_intervals": {
+          "oil_change_km": "8.000–10.000 km / 1 god. (na ranim M272/M273 2004–2007 provjeriti zupčanik balansne osovine / lančanik razvoda)",
+          "timing_drive_key": "timing_chain",
+          "timing_interval": "Dvostruki razvodni lanac (M272 / M113 / M273)",
+          "wiper_front": "650 mm / 650 mm (Bosch Aerotwin A936S)",
+          "wiper_rear": "Nema zadnji brisač"
+        }
+      }
+    },
+    {
+      "name": "Mercedes-Benz CLS 55 AMG Kompressor & CLS 63 AMG 5.4 V8 / 6.2 V8 (350–378 kW / 476–514 KS)",
+      "slug": "petrol-amg-cls55-cls63-c219",
+      "engine_codes": [
+        "M113.990 (CLS 55 AMG Kompressor 476 KS – ručno sklapani 5.4 V8 sa mehaničkim kompresorom, 2005–2006)",
+        "M156.983 (CLS 63 AMG 514 KS – ručno sklapani 6.2 V8 atmosferac, 2006–2010)"
+      ],
+      "fuel": "petrol",
+      "specs": {
+        "oil": {
+          "viscosity": "0W-40 / 5W-40 (ISKLJUČIVO puna sintetika MB 229.5 0W-40 / 5W-40 – fabrički Mobil 1 New Life / FS 0W-40)",
+          "oem_spec": "MB 229.5 (0W-40 / 5W-40 – obavezno u M113K Kompressor i M156 6.2 V8)",
+          "capacity_with_filter": "8.5 L (M113K 5.4 V8 Kompressor & M156 6.2 V8 – provjeriti šipkom na radnoj temperaturi)",
+          "drain_plug_torque": "25–30 Nm (M14x1.5)",
+          "coolant_spec": "MB 325.0 / Glysantin G48 (plavo-zeleni – odvojeni krug vodenog intercoolera na CLS 55 AMG)",
+          "coolant_capacity": "13.0 L",
+          "ac_gas": "R134a (590 ± 15 g)"
+        },
+        "filters": {
+          "oil_filter_type": "Uložak filtera (Cartridge)",
+          "air_filter_type": "Dvostruki sportski panelni filter (2 komada – lijeva i desna kutija)",
+          "cabin_filter_type": "Polen filter sa aktivnim ugljem (ispod suvozačeve kasete u kabini)",
+          "fuel_filter_type": "Linijski filter (CLS 55 AMG) | Integrisan u rezervoaru (CLS 63 AMG)"
+        },
+        "battery": {
+          "type_key": "agm_or_efb",
+          "capacity_ah": "95–100 Ah AGM (u prtljažniku ispod podnice)",
+          "cca_en": "850 A",
+          "dimensions_mm": "353 x 175 x 190 mm",
+          "polarity_key": "right_plus"
+        },
+        "bulbs": {
+          "headlight_type_key": "xenon",
+          "low_beam": "Bi-Xenon / ILS (standard na AMG modelima): D2S (35W)",
+          "high_beam": "Bi-Xenon / ILS: D2S + H7 (55W)",
+          "fog_light": "HB4 (CLS 55 AMG) | H11 (CLS 63 AMG)",
+          "front_turn": "PY21W (CLS 55 AMG) | Integrisani LED (CLS 63 AMG)",
+          "license_plate": "C5W (CLS 55 AMG) | Fabrički LED modul (CLS 63 AMG)"
+        },
+        "wheels": {
+          "bolt_pattern": "5x112",
+          "center_bore": "66.6 mm",
+          "lug_torque": "130 Nm (M14x1.5 – sferni/kuglasti šarafi R13)",
+          "rim_sizes": [
+            "8.5Jx18 ET25 naprijed / 9.5Jx18 ET28 nazad (serijske 18\" AMG felge – apsolutni minimum za 360 mm prednje kočione diskove i 8-klipne/6-klipne fiksne AMG čeljusti)",
+            "8.5Jx19 ET25 naprijed / 9.5Jx19 ET28 nazad (kovane 19\" AMG felge)"
+          ],
+          "tire_sizes": [
+            "255/40 R18 naprijed + 285/35 R18 nazad",
+            "255/35 R19 naprijed + 285/30 R19 nazad"
+          ],
+          "tire_pressure_normal": "2.5 bar / 2.6 bar",
+          "tire_pressure_loaded": "2.8 bar / 3.1 bar"
+        },
+        "ignition_drivetrain": {
+          "glow_or_spark": "16x iridijumska/platinasta svjećica NGK ILFR6A (CLS 55 AMG M113K – 2 po cilindru) | 8x iridijumska svjećica NGK ILZKAR7A10 (CLS 63 AMG M156)",
+          "flywheel_type": "Konverter obrtnog momenta (automatik 5 brzina AMG SPEEDSHIFT 722.6 na CLS 55 AMG; automatik 7 brzina AMG SPEEDSHIFT 7G-TRONIC 722.9 na CLS 63 AMG)",
+          "transmission_oil": "Automatik 5 brzina AMG SPEEDSHIFT (722.6 – CLS 55 AMG): ~8.0 L (MB 236.14 – zamjena svakih 45.000–50.000 km sa filterom i konektorom) | Automatik 7 brzina AMG SPEEDSHIFT (722.9 – CLS 63 AMG): ~9.0 L (MB 236.14 / MB 236.15 – zamjena svakih 45.000–50.000 km sa filterom) | Zadnji diferencijal: ~1.2 L (MB 235.7 75W-85 GL-5 za otvoreni | Castrol Syntrax Limited Slip 75W-140 / MB 235.61 za opcioni AMG LSD šper diferencijal)"
+        },
+        "service_intervals": {
+          "oil_change_km": "5.000–7.500 km / 1 god. (na CLS 55 AMG pratiti pumpu vodenog intercoolera; na CLS 63 AMG M156 obavezno provjeriti vijke glave motora 'head bolts' i hidropodizače)",
+          "timing_drive_key": "timing_chain",
+          "timing_interval": "Dvostruki razvodni lanac (M113K / M156 6.2 V8)",
+          "wiper_front": "650 mm / 650 mm (Bosch Aerotwin A936S)",
+          "wiper_rear": "Nema zadnji brisač"
+        }
+      }
+    }
+  ]
+}

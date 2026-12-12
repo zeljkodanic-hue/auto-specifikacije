@@ -1,0 +1,149 @@
+{
+  "brand": "Mercedes-Benz",
+  "brand_slug": "mercedes-benz",
+  "model": "CL-Klasa (C216) & AMG",
+  "model_slug": "cl-c216",
+  "years": "2006–2014",
+  "engines": [
+    {
+      "name": "CL 500, CL 550 & CL 600 V8 / V12 Benzinci (285–380 kW / 388–517 KS)",
+      "slug": "petrol-cl-c216-v8-v12",
+      "engine_codes": [
+        "M273.961 / M273.968 (CL 500 / CL 550 / 4MATIC 388 KS – 5.5 V8 atmosferac, pre-LCI 2006–2010)",
+        "M278.920 (CL 500 / CL 550 / 4MATIC BlueDIRECT 435 KS – 4.7 V8 Bi-Turbo, LCI 2010–2014)",
+        "M275.953 (CL 600 517 KS / 830 Nm – 5.5 V12 Bi-Turbo, zadnji pogon, 2006–2014)"
+      ],
+      "fuel": "petrol",
+      "specs": {
+        "oil": {
+          "viscosity": "0W-40 / 5W-40 / 5W-30 (preporuka 0W-40 / 5W-40 puna sintetika MB 229.5 na intervalu 7.500–10.000 km)",
+          "oem_spec": "MB 229.5 (najbolji izbor za M273, M278 V8 Bi-Turbo i M275 V12 Bi-Turbo motore)",
+          "capacity_with_filter": "8.5 L (M273 5.5 V8 & M278 4.7 V8 Bi-Turbo) | 9.0 L (M275 5.5 V12 Bi-Turbo)",
+          "drain_plug_torque": "25–30 Nm (M14x1.5 – preporuka zamjene bakarne podloške)",
+          "coolant_spec": "MB 325.0 / Glysantin G48 (plavo-zeleni – do 2013.) | MB 325.6 / G40 (ljubičasto-rozi – 2014.; odvojeni niskotemperaturni krug vodenog intercoolera na M278 V8 Bi-Turbo i M275 V12 Bi-Turbo)",
+          "coolant_capacity": "12.0 L (M273 V8) | 13.5 L (M278 V8 Bi-Turbo) | 15.0 L (M275 V12 Bi-Turbo)",
+          "ac_gas": "R134a (950 ± 20 g)"
+        },
+        "filters": {
+          "oil_filter_type": "Uložak filtera (Cartridge)",
+          "air_filter_type": "Dvostruki panelni filter (2 komada – lijeva i desna strana motora)",
+          "cabin_filter_type": "2x polen filter sa aktivnim ugljem (ispod suvozačeve kasete u kabini)",
+          "fuel_filter_type": "Integrisan u rezervoaru"
+        },
+        "battery": {
+          "type_key": "agm_or_efb",
+          "capacity_ah": "95 Ah AGM (glavni akumulator u motornom prostoru naprijed desno; na pre-LCI 2006–2010 dodatni veliki potrošački akumulator 12V 95Ah u prtljažniku iza zadnjeg sjedišta, a na LCI 2010–2014 pomoćni Start-Stop AGM 12Ah)",
+          "cca_en": "850 A",
+          "dimensions_mm": "353 x 175 x 190 mm",
+          "polarity_key": "right_plus"
+        },
+        "bulbs": {
+          "headlight_type_key": "xenon",
+          "low_beam": "Bi-Xenon / ILS (standard na svim C216 modelima): D1S (35W)",
+          "high_beam": "Bi-Xenon / ILS: D1S + H7 / H11 (55W)",
+          "fog_light": "H11 (pre-LCI 2006–2010) | LED dnevna svjetla u braniku bez zasebnih maglenki (LCI 2010–2014)",
+          "front_turn": "PY21W (pre-LCI) | Integrisani LED (LCI 2010–2014)",
+          "license_plate": "W5W (2 komada – pre-LCI) | Fabrički LED modul (LCI 2010–2014)"
+        },
+        "wheels": {
+          "bolt_pattern": "5x112",
+          "center_bore": "66.6 mm (standardni Mercedes centralni otvor 66.6 mm)",
+          "lug_torque": "150 Nm (M14x1.5 – sferni/kuglasti šarafi R13)",
+          "rim_sizes": [
+            "8Jx18 ET43 (serijske 18\" felge na CL 500 / CL 600 – minimum 18\" zbog 350 mm prednjih diskova i 4-klipnih fiksnih čeljusti)",
+            "8.5Jx19 ET43 naprijed / 9.5Jx19 ET43 nazad (AMG Line 19\" – staggered set)",
+            "8.5Jx20 ET43 naprijed / 9.5Jx20 ET43 nazad (AMG Line 20\" – staggered set)"
+          ],
+          "tire_sizes": [
+            "255/45 R18",
+            "255/40 R19 naprijed + 275/40 R19 nazad",
+            "255/35 R20 naprijed + 275/35 R20 nazad"
+          ],
+          "tire_pressure_normal": "2.4 bar / 2.5 bar (CL 600 V12: 2.5 / 2.6 bar)",
+          "tire_pressure_loaded": "2.7 bar / 3.0 bar"
+        },
+        "ignition_drivetrain": {
+          "glow_or_spark": "8x iridijumska svjećica NGK PLKR7A (M273) / NGK SILZKFR8D7S (M278 V8 Bi-Turbo) | 24x iridijumska svjećica NGK IFR6Q-G (CL 600 M275 V12 – 24 svjećice, 2 po cilindru!)",
+          "flywheel_type": "Konverter obrtnog momenta (automatik 7 brzina 7G-TRONIC / 7G-TRONIC PLUS 722.9 na CL 500 / CL 550; pojačani automatik 5 brzina 722.6 na CL 600 V12 Bi-Turbo)",
+          "transmission_oil": "Automatik 7 brzina 7G-TRONIC (722.9 – CL 500 / 550): ~9.0 L (MB 236.14 do 2010. / MB 236.15 od 2011+ – zamjena svakih 60.000 km sa filterom) | Automatik 5 brzina (722.6 – CL 600 V12): ~8.0–9.0 L (MB 236.14 – zamjena svakih 60.000 km sa filterom i konektorom) | Prednji i zadnji diferencijal: ~0.6 L naprijed (4MATIC) + ~1.2 L nazad (MB 235.7 / 75W-85 GL-5)"
+        },
+        "service_intervals": {
+          "oil_change_km": "7.500–10.000 km / 1 god. (ABC aktivni hidraulični ovjes je standard na svim zadnjepogonaškim CL 500 i CL 600 modelima — koristi Pentosin CHF 11S ulje i zahtijeva redovno ispiranje i zamjenu filtera svakih 40.000 km; CL 500 4MATIC koristi AIRMATIC zračni ovjes; na CL 600 V12 pratiti bobine/ignition rail V12 motora)",
+          "timing_drive_key": "timing_chain",
+          "timing_interval": "Dvostruki razvodni lanac / lanci (M273 / M278 / M275 V12)",
+          "wiper_front": "680 mm / 680 mm (Bosch Aerotwin A293S – specifični par dugih brisača za C216)",
+          "wiper_rear": "Nema zadnji brisač"
+        }
+      }
+    },
+    {
+      "name": "Mercedes-Benz CL 63 AMG & CL 65 AMG (C216) 6.2 V8 / 5.5 V8 Bi-Turbo / 6.0 V12 Bi-Turbo (386–463 kW / 525–630 KS)",
+      "slug": "petrol-amg-cl63-cl65-c216",
+      "engine_codes": [
+        "M156.984 (CL 63 AMG 525 KS – ručno sklapani 6.2 V8 atmosferac, pre-LCI 2006–2010)",
+        "M157.980 (CL 63 AMG 544 / 571 KS – ručno sklapani 5.5 V8 Bi-Turbo, LCI 2010–2014)",
+        "M275.982 (CL 65 AMG 612 / 630 KS / 1000 Nm – ručno sklapani 6.0 V12 Bi-Turbo, 2007–2014)"
+      ],
+      "fuel": "petrol",
+      "specs": {
+        "oil": {
+          "viscosity": "0W-40 / 5W-40 (ISKLJUČIVO puna sintetika MB 229.5 0W-40 / 5W-40 – fabrički Mobil 1 New Life / FS 0W-40)",
+          "oem_spec": "MB 229.5 (0W-40 / 5W-40 – strogo zabranjena 5W-30 C3 ulja sa niskim HTHS-om u M156, M157 i M275 AMG motorima)",
+          "capacity_with_filter": "8.5 L (M156 6.2 V8 & M157 5.5 V8 Bi-Turbo) | 9.0 L (M275 6.0 V12 Bi-Turbo)",
+          "drain_plug_torque": "25–30 Nm (M14x1.5)",
+          "coolant_spec": "MB 325.0 / Glysantin G48 (plavo-zeleni – do 2013.) | MB 325.6 / G40 (ljubičasto-rozi – 2014.; odvojeni krug vodenog intercoolera na M157 i M275 Bi-Turbo)",
+          "coolant_capacity": "13.5 L (CL 63 AMG) | 15.0 L (CL 65 AMG)",
+          "ac_gas": "R134a (950 ± 20 g)"
+        },
+        "filters": {
+          "oil_filter_type": "Uložak filtera (Cartridge)",
+          "air_filter_type": "Dvostruki sportski panelni filter (2 komada – lijeva i desna kutija)",
+          "cabin_filter_type": "2x polen filter sa aktivnim ugljem (ispod suvozačeve kasete)",
+          "fuel_filter_type": "Integrisan u rezervoaru"
+        },
+        "battery": {
+          "type_key": "agm_or_efb",
+          "capacity_ah": "95 Ah AGM (naprijed desno + pomoćni akumulator u prtljažniku)",
+          "cca_en": "850 A",
+          "dimensions_mm": "353 x 175 x 190 mm",
+          "polarity_key": "right_plus"
+        },
+        "bulbs": {
+          "headlight_type_key": "xenon",
+          "low_beam": "Bi-Xenon / ILS (standard na AMG modelima): D1S (35W)",
+          "high_beam": "Bi-Xenon / ILS: D1S + H7 / H11 (55W)",
+          "fog_light": "H11 (pre-LCI) | LED dnevna svjetla (LCI)",
+          "front_turn": "PY21W (pre-LCI) | Integrisani LED (LCI)",
+          "license_plate": "Fabrički LED modul"
+        },
+        "wheels": {
+          "bolt_pattern": "5x112",
+          "center_bore": "66.6 mm",
+          "lug_torque": "150 Nm (M14x1.5 – sferni/kuglasti šarafi R13)",
+          "rim_sizes": [
+            "8.5Jx19 ET43 naprijed / 9.5Jx19 ET43 nazad (serijske 19\" AMG felge – apsolutni minimum za 390 mm dvodijelne prednje diskove i velike 2-klipne plivajuće AMG čeljusti)",
+            "8.5Jx20 ET43 naprijed / 9.5Jx20 ET43 nazad (kovane 20\" AMG felge – standard na CL 65 AMG i LCI CL 63 Performance Package)"
+          ],
+          "tire_sizes": [
+            "255/40 R19 naprijed + 275/40 R19 nazad",
+            "255/35 R20 naprijed + 275/35 R20 nazad"
+          ],
+          "tire_pressure_normal": "2.6 bar / 2.6 bar",
+          "tire_pressure_loaded": "2.9 bar / 3.2 bar"
+        },
+        "ignition_drivetrain": {
+          "glow_or_spark": "8x iridijumska svjećica NGK ILZKAR7A10 (CL 63 M156) / NGK SILZKFR8E7S (CL 63 M157) | 24x iridijumska svjećica NGK IFR6Q-G (CL 65 M275 V12 – 24 svjećice, 2 po cilindru!)",
+          "flywheel_type": "Konverter obrtnog momenta (automatik 7G-TRONIC 722.9 na pre-LCI CL 63 M156; pojačani automatik 5 brzina AMG SPEEDSHIFT 722.6 na CL 65 AMG V12) | Mokro startno kvačilo umjesto konvertera (automatik 7 brzina AMG SPEEDSHIFT MCT 722.9 na LCI CL 63 AMG M157)",
+          "transmission_oil": "Automatik 7G-TRONIC / MCT (722.9 – CL 63 AMG): ~9.0 L (MB 236.14 / MB 236.15 – zamjena svakih 45.000–50.000 km sa filterom) | Automatik 5 brzina AMG SPEEDSHIFT (722.6 – CL 65 AMG): ~8.0–9.0 L (MB 236.14 – zamjena svakih 45.000–50.000 km sa filterom i konektorom) | Zadnji diferencijal: ~1.2 L (MB 235.7 75W-85 GL-5 za otvoreni | Castrol Syntrax Limited Slip 75W-140 / MB 235.61 za AMG LSD šper diferencijal)"
+        },
+        "service_intervals": {
+          "oil_change_km": "5.000–7.500 km / 1 god. (ABC aktivni hidraulični ovjes je standard na svim CL 63 / CL 65 AMG modelima — redovno mijenjati Pentosin CHF 11S ulje i filter; na pre-LCI CL 63 M156 provjeriti vijke glave motora, a na CL 65 V12 pratiti bobine/ignition rail V12 motora)",
+          "timing_drive_key": "timing_chain",
+          "timing_interval": "Dvostruki razvodni lanac / lanci (M156 / M157 / M275 V12)",
+          "wiper_front": "680 mm / 680 mm (Bosch Aerotwin A293S)",
+          "wiper_rear": "Nema zadnji brisač"
+        }
+      }
+    }
+  ]
+}

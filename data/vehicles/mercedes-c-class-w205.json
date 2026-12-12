@@ -1,0 +1,362 @@
+{
+  "brand": "Mercedes-Benz",
+  "brand_slug": "mercedes-benz",
+  "model": "C-Klasa (W205 / S205 / C205 / A205) & AMG",
+  "model_slug": "c-class-w205",
+  "years": "2014–2021",
+  "engines": [
+    {
+      "name": "C 180 d & C 200 d 1.6 Common-Rail (85 kW / 116 KS & 100 kW / 136 KS)",
+      "slug": "diesel-c-class-w205-16-om626",
+      "engine_codes": [
+        "OM626.951 (C 180 d / BlueTEC 116 KS & C 200 d / BlueTEC 136 KS – 1.6 4-cilindra uzdužno postavljeni dizel sa lancem i AdBlue SCR, pre-LCI 2014–2018)"
+      ],
+      "fuel": "diesel",
+      "specs": {
+        "oil": {
+          "viscosity": "5W-30 / 0W-30 / 5W-40",
+          "oem_spec": "MB 229.51 / MB 229.52 (obavezno low-SAPS ulje za DPF/SCR sistem; za OM626 u praksi odgovara i RN0720 / ACEA C4 ili MB 229.51/229.52)",
+          "capacity_with_filter": "5.5 L (OM626.951 1.6 d)",
+          "drain_plug_torque": "25 Nm (M16x1.5 – četvrtasti ključ 8 mm na OM626)",
+          "coolant_spec": "MB 325.6 / Glysantin G40 (ljubičasto-rozi koncentrat, bez silikata)",
+          "coolant_capacity": "7.8 L",
+          "ac_gas": "R134a (590 ± 15 g – do 2016.) | R1234yf (540 ± 15 g – 2017–2021)"
+        },
+        "filters": {
+          "oil_filter_type": "Uložak filtera (Cartridge)",
+          "air_filter_type": "Panelni filter",
+          "cabin_filter_type": "2x filter kabine (predfilter u motornom prostoru iznad akumulatora + glavni polen filter sa aktivnim ugljem ispod suvozačeve kasete)",
+          "fuel_filter_type": "Metalni kanister filter goriva (obavezno ozračiti sistem prije prvog paljenja)"
+        },
+        "battery": {
+          "type_key": "agm_or_efb",
+          "capacity_ah": "70–80 Ah AGM (glavni akumulator u motornom prostoru naprijed desno + pomoćni kondenzator / modul napona kod suvozačevih nogu – obavezna registracija/BMS reset preko XENTRY / dijagnostike)",
+          "cca_en": "760–800 A",
+          "dimensions_mm": "278 x 175 x 190 mm | 315 x 175 x 190 mm",
+          "polarity_key": "right_plus"
+        },
+        "bulbs": {
+          "headlight_type_key": "halogen",
+          "low_beam": "Halogeni (pre-LCI osnovni): H7 (55W) | LED High Performance / MULTIBEAM LED (LCI 2018–2021 standard): integrisani LED modul",
+          "high_beam": "Halogeni: H7 (55W) | Full LED / MULTIBEAM LED: integrisani LED modul",
+          "fog_light": "W205 / S205 / C205 / A205 nema zasebne prednje maglenke u braniku",
+          "front_turn": "PWY24W (Halogen) | Integrisani / dinamički LED (Full LED)",
+          "license_plate": "Fabrički LED modul (svi W205 modeli imaju LED osvjetljenje tablice)"
+        },
+        "wheels": {
+          "bolt_pattern": "5x112",
+          "center_bore": "66.6 mm (standardni Mercedes centralni otvor 66.6 mm)",
+          "lug_torque": "130 Nm (M14x1.5 – sferni/kuglasti šarafi R13)",
+          "rim_sizes": [
+            "6.5Jx16 ET38 (serijske 16\" na C 180 d / C 200 d)",
+            "7Jx17 ET48.5 (square) ili 7Jx17 ET48.5 naprijed / 8Jx17 ET54 nazad (Avantgarde / Exclusive)",
+            "7.5Jx18 ET44 naprijed / 8.5Jx18 ET49 nazad (AMG Line – staggered set)",
+            "7.5Jx19 ET44 naprijed / 8.5Jx19 ET52 nazad (AMG Line 19\")"
+          ],
+          "tire_sizes": [
+            "205/60 R16",
+            "225/50 R17 (ili 225/50 R17 naprijed + 245/45 R17 nazad)",
+            "225/45 R18 naprijed + 245/40 R18 nazad",
+            "225/40 R19 naprijed + 255/35 R19 nazad"
+          ],
+          "tire_pressure_normal": "2.4 bar / 2.3 bar (sa 18\"/19\": 2.5 / 2.4 bar)",
+          "tire_pressure_loaded": "2.7 bar / 3.0 bar"
+        },
+        "ignition_drivetrain": {
+          "glow_or_spark": "4x grijač 4.4V",
+          "flywheel_type": "Plivajući zamajac DMF (manuelni 6 brzina; konverter obrtnog momenta na automatiku 7G-TRONIC PLUS 722.9)",
+          "transmission_oil": "Manuelni 6 brzina (711.6): ~1.5–1.8 L (MB 235.10 / 75W-80 GL-4) | Automatik 7 brzina 7G-TRONIC PLUS (722.9): ~9.0 L (MB 236.15 – plavo/zeleno ATF ulje FE – preporuka zamjene svakih 60.000 km zajedno sa filterom) | Zadnji diferencijal: ~1.1 L (MB 235.7 / 75W-85 GL-5)"
+        },
+        "service_intervals": {
+          "oil_change_km": "10.000–12.000 km / 1 god. (ASSYST Plus fabrički do 25.000 km; na OM626 redovno kontrolisati NOx senzore, AdBlue grijač i EGR hladnjak)",
+          "timing_drive_key": "timing_chain",
+          "timing_interval": "Razvodni lanac (OM626 1.6 za razliku od poprečnog OM607 ima lanac!)",
+          "wiper_front": "550 mm / 550 mm (Bosch Aerotwin A102S – oba brisača iste dužine 550 mm)",
+          "wiper_rear": "330 mm (Karavan S205 – Bosch Rear A332H; Limuzina, Coupé i Cabrio nemaju zadnji brisač)"
+        }
+      }
+    },
+    {
+      "name": "C 220 d & C 250 d (2.1 OM651) i C 180 d, C 200 d, C 220 d, C 300 d & C 300 de (1.6 / 2.0 OM654) (90–225 kW / 122–306 KS)",
+      "slug": "diesel-c-class-w205-om651-om654",
+      "engine_codes": [
+        "OM651.921 (C 220 d 163 / 170 KS & C 250 d 204 KS – 2.1 4-cilindra pre-LCI, i 4MATIC, 2014–2018)",
+        "OM654.916 / OM654.920 (C 180 d 122 KS 1.6, C 200 d 150 KS 1.6 & 160 KS 2.0, C 220 d 194 KS 2.0, C 300 d 245 KS 2.0 & C 300 de Diesel Plug-in Hybrid 306 KS – LCI, i 4MATIC, 2018–2021)"
+      ],
+      "fuel": "diesel",
+      "specs": {
+        "oil": {
+          "viscosity": "0W-20 / 5W-30 / 0W-30",
+          "oem_spec": "MB 229.51 / MB 229.52 (5W-30 / 0W-30 – obavezno za OM651 i dozvoljeno za OM654) | MB 229.71 (0W-20 – fabričko punjenje za OM654 1.6/2.0)",
+          "capacity_with_filter": "6.5 L (OM651 2.1 d) | 6.0 L (OM654 1.6 / 2.0 d – elektronsko mjerenje nivoa ulja na LCI preko instrument table!)",
+          "drain_plug_torque": "25 Nm (M14x1.5)",
+          "coolant_spec": "MB 325.6 / Glysantin G40 (ljubičasto-rozi koncentrat – poseban rashladni krug za visokonaponsku bateriju na C 300 de)",
+          "coolant_capacity": "8.5 L (OM651 / OM654) | 11.5 L (C 300 de PHEV)",
+          "ac_gas": "R134a (590 ± 15 g – do 2016.) | R1234yf (540 ± 15 g – 2017–2021, električni kompresor klime na C 300 de)"
+        },
+        "filters": {
+          "oil_filter_type": "Uložak filtera (Cartridge)",
+          "air_filter_type": "Panelni filter",
+          "cabin_filter_type": "2x filter kabine (predfilter iznad akumulatora + glavni polen filter sa aktivnim ugljem ispod suvozačeve kasete)",
+          "fuel_filter_type": "Metalni kanister sa integrisanim grijačem i senzorom vode (samoodzračivanje preko pumpe u rezervoaru)"
+        },
+        "battery": {
+          "type_key": "agm_or_efb",
+          "capacity_ah": "80–95 Ah AGM (glavni akumulator naprijed desno + pomoćni modul napona / 13.5 kWh Li-Ion baterija na C 300 de – obavezna registracija/BMS reset preko XENTRY / dijagnostike)",
+          "cca_en": "800–850 A",
+          "dimensions_mm": "315 x 175 x 190 mm | 353 x 175 x 190 mm",
+          "polarity_key": "right_plus"
+        },
+        "bulbs": {
+          "headlight_type_key": "led",
+          "low_beam": "Halogeni (rijetki rani 220 d): H7 (55W) | LED High Performance / MULTIBEAM LED (standard na LCI i 300 d): integrisani LED modul",
+          "high_beam": "Halogeni: H7 (55W) | Full LED / MULTIBEAM LED: integrisani LED modul",
+          "fog_light": "Nema zasebne maglenke u braniku",
+          "front_turn": "PWY24W / Integrisani / dinamički LED",
+          "license_plate": "Fabrički LED modul"
+        },
+        "wheels": {
+          "bolt_pattern": "5x112",
+          "center_bore": "66.6 mm",
+          "lug_torque": "130 Nm (M14x1.5 – sferni/kuglasti šarafi R13)",
+          "rim_sizes": [
+            "6.5Jx16 ET38 (C 200 d / C 220 d; za C 250 d, C 300 d i AMG Line minimum 17\"/18\" zbog 330/342 mm perforiranih prednjih diskova)",
+            "7Jx17 ET48.5 (square) ili 7Jx17 ET48.5 naprijed / 8Jx17 ET54 nazad",
+            "7.5Jx18 ET44 naprijed / 8.5Jx18 ET49 nazad (AMG Line)",
+            "7.5Jx19 ET44 naprijed / 8.5Jx19 ET52 nazad (AMG Line 19\")"
+          ],
+          "tire_sizes": [
+            "205/60 R16",
+            "225/50 R17 (ili 225/50 R17 naprijed + 245/45 R17 nazad)",
+            "225/45 R18 naprijed + 245/40 R18 nazad",
+            "225/40 R19 naprijed + 255/35 R19 nazad"
+          ],
+          "tire_pressure_normal": "2.4 bar / 2.3 bar (C 300 d / C 300 de: 2.6 / 2.6 bar)",
+          "tire_pressure_loaded": "2.8 bar / 3.1 bar"
+        },
+        "ignition_drivetrain": {
+          "glow_or_spark": "4x grijač 4.4V",
+          "flywheel_type": "Plivajući zamajac DMF (manuelni 6 brzina na ranim 220 d; konverter obrtnog momenta na automatiku 7G-TRONIC PLUS 722.9 do 2016. i 9G-TRONIC 725.0 od 2016+ i svim LCI modelima)",
+          "transmission_oil": "Manuelni 6 brzina (711.6): ~1.5–1.8 L (MB 235.10) | Automatik 7G-TRONIC PLUS (722.9): ~9.0 L (MB 236.15 – plavo/zeleno ATF ulje) | Automatik 9 brzina 9G-TRONIC (725.0): ~9.5–10.0 L (MB 236.17 – preporuka zamjene svakih 60.000–80.000 km zajedno sa integrisanim karterom/filterom!) | Prednji i zadnji diferencijal: ~0.6 L naprijed (4MATIC) + ~1.1 L nazad (MB 235.7 / 75W-85 GL-5)"
+        },
+        "service_intervals": {
+          "oil_change_km": "10.000–12.000 km / 1 god. (ASSYST Plus fabrički do 25.000 km; na ranim OM654 2018–2019 provjeriti klackalice ventila 'rocker arms' i EGR hladnjak)",
+          "timing_drive_key": "timing_chain",
+          "timing_interval": "Razvodni lanac sa zadnje strane motora (OM651 / OM654)",
+          "wiper_front": "550 mm / 550 mm (Bosch Aerotwin A102S)",
+          "wiper_rear": "330 mm (S205 Karavan)"
+        }
+      }
+    },
+    {
+      "name": "C 160, C 180, C 200, C 250, C 300, C 350 e & C 300 e Benzinci / 48V EQ Boost / PHEV (95–235 kW / 129–320 KS)",
+      "slug": "petrol-hybrid-c-class-w205",
+      "engine_codes": [
+        "M274.910 / M274.920 (C 160 129 KS 1.6, C 180 156 KS 1.6, C 200 184 KS 2.0, C 250 211 KS 2.0, C 300 245 KS 2.0 & C 350 e Plug-in Hybrid 279 KS – pre-LCI, i 4MATIC, 2014–2018)",
+        "M264.915 / M264.920 (C 160 129 KS 1.5, C 180 156 KS 1.5/1.6, C 200 184 + 14 KS 1.5 48V EQ Boost, C 300 258 KS 2.0 & C 300 e Plug-in Hybrid 320 KS – LCI, i 4MATIC, 2018–2021)"
+      ],
+      "fuel": "petrol",
+      "specs": {
+        "oil": {
+          "viscosity": "5W-30 / 0W-30 / 0W-40 / 0W-20 (pre-LCI M274: MB 229.5 5W-30 / 0W-40; LCI M264 sa GPF filterom čestica: ISKLJUČIVO MB 229.51 / MB 229.52 / MB 229.71!)",
+          "oem_spec": "MB 229.5 (pre-LCI M274 bez GPF-a) | MB 229.52 / MB 229.51 / MB 229.71 (LCI M264 sa GPF-om)",
+          "capacity_with_filter": "6.0–6.5 L (M274 1.6 / 2.0) | 6.0 L (M264 1.5 / 2.0 – elektronsko mjerenje preko instrument table)",
+          "drain_plug_torque": "25 Nm (M14x1.5)",
+          "coolant_spec": "MB 325.6 / Glysantin G40 (ljubičasto-rozi – odvojeni niskotemperaturni krug za vodeni intercooler i PHEV bateriju)",
+          "coolant_capacity": "8.5 L (benzinci) | 11.5 L (C 350 e / C 300 e PHEV)",
+          "ac_gas": "R134a (590 ± 15 g – do 2016.) | R1234yf (540 ± 15 g – 2017–2021)"
+        },
+        "filters": {
+          "oil_filter_type": "Uložak filtera (Cartridge)",
+          "air_filter_type": "Panelni filter",
+          "cabin_filter_type": "2x filter kabine (predfilter iznad akumulatora + glavni polen filter sa aktivnim ugljem ispod suvozačeve kasete)",
+          "fuel_filter_type": "Integrisan u rezervoaru"
+        },
+        "battery": {
+          "type_key": "agm_or_efb",
+          "capacity_ah": "70–80 Ah AGM (12V akumulator naprijed desno + 48V Li-Ion baterija na C 200 EQ Boost / 6.4 ili 13.5 kWh Li-Ion baterija na C 350 e / C 300 e – obavezna registracija/BMS reset preko dijagnostike)",
+          "cca_en": "760–800 A",
+          "dimensions_mm": "278 x 175 x 190 mm | 315 x 175 x 190 mm",
+          "polarity_key": "right_plus"
+        },
+        "bulbs": {
+          "headlight_type_key": "led",
+          "low_beam": "Halogeni (rijetki osnovni pre-LCI): H7 (55W) | LED High Performance / MULTIBEAM LED (LCI standard): integrisani LED modul",
+          "high_beam": "Halogeni: H7 (55W) | Full LED / MULTIBEAM LED: integrisani LED modul",
+          "fog_light": "Nema zasebne maglenke u braniku",
+          "front_turn": "PWY24W / Integrisani / dinamički LED",
+          "license_plate": "Fabrički LED modul"
+        },
+        "wheels": {
+          "bolt_pattern": "5x112",
+          "center_bore": "66.6 mm",
+          "lug_torque": "130 Nm (M14x1.5 – sferni/kuglasti šarafi R13)",
+          "rim_sizes": [
+            "6.5Jx16 ET38 (C 160 / C 180 / C 200; za C 300, PHEV i AMG Line minimum 17\"/18\" zbog 330/342 mm prednjih diskova)",
+            "7Jx17 ET48.5 (square) ili 7Jx17 ET48.5 naprijed / 8Jx17 ET54 nazad",
+            "7.5Jx18 ET44 naprijed / 8.5Jx18 ET49 nazad (AMG Line)",
+            "7.5Jx19 ET44 naprijed / 8.5Jx19 ET52 nazad (AMG Line 19\")"
+          ],
+          "tire_sizes": [
+            "205/60 R16",
+            "225/50 R17",
+            "225/45 R18 naprijed + 245/40 R18 nazad",
+            "225/40 R19 naprijed + 255/35 R19 nazad"
+          ],
+          "tire_pressure_normal": "2.4 bar / 2.3 bar (PHEV: 2.6 / 2.6 bar)",
+          "tire_pressure_loaded": "2.7 bar / 3.0 bar"
+        },
+        "ignition_drivetrain": {
+          "glow_or_spark": "4x iridijumska svjećica NGK SILZKFR8D7S / Bosch ZR6SII3320 (zamjena na 40.000 km)",
+          "flywheel_type": "Plivajući zamajac DMF (manuelni 6 brzina na C 160/180/200; konverter obrtnog momenta na automatiku 7G-TRONIC PLUS 722.9 do 2016. i 9G-TRONIC 725.0 od 2016+ i svim LCI modelima)",
+          "transmission_oil": "Manuelni 6 brzina (711.6): ~1.5–1.8 L (MB 235.10) | Automatik 7G-TRONIC PLUS (722.9): ~9.0 L (MB 236.15) | Automatik 9 brzina 9G-TRONIC (725.0): ~9.5–10.0 L (MB 236.17 – preporuka zamjene svakih 60.000–80.000 km zajedno sa karterom/filterom) | Prednji i zadnji diferencijal: ~0.6 L naprijed (4MATIC) + ~1.1 L nazad (MB 235.7 / 75W-85 GL-5)"
+        },
+        "service_intervals": {
+          "oil_change_km": "8.000–10.000 km / 1 god. (na M274 kontrolisati impulsni prsten bregaste osovine i termostat; na LCI M264 redovno kontrolisati 48V starter-generator)",
+          "timing_drive_key": "timing_chain",
+          "timing_interval": "Razvodni lanac (M274 / M264)",
+          "wiper_front": "550 mm / 550 mm (Bosch Aerotwin A102S)",
+          "wiper_rear": "330 mm (S205 Karavan)"
+        }
+      }
+    },
+    {
+      "name": "C 400, C 450 AMG & Mercedes-AMG C 43 4MATIC 3.0 V6 Bi-Turbo (245–287 kW / 333–390 KS)",
+      "slug": "petrol-c400-amg-c43-w205",
+      "engine_codes": [
+        "M276.823 (C 400 4MATIC 333 KS, C 450 AMG 4MATIC 367 KS 2015–2016, AMG C 43 4MATIC 367 KS 2016–2018 & AMG C 43 4MATIC LCI 390 KS 2018–2021 – 3.0 V6 Bi-Turbo)"
+      ],
+      "fuel": "petrol",
+      "specs": {
+        "oil": {
+          "viscosity": "0W-40 / 5W-40 / 5W-30 (pre-LCI bez GPF-a: MB 229.5 0W-40 / 5W-40; LCI od 2018+ sa GPF filterom čestica: MB 229.51 / MB 229.52 0W-30 / 5W-30)",
+          "oem_spec": "MB 229.5 (pre-LCI) | MB 229.52 / MB 229.51 (LCI sa GPF-om)",
+          "capacity_with_filter": "6.5 L (M276.823 3.0 V6 Bi-Turbo)",
+          "drain_plug_torque": "25 Nm (M14x1.5)",
+          "coolant_spec": "MB 325.6 / Glysantin G40 (ljubičasto-rozi – odvojeni niskotemperaturni krug za vodeni intercooler)",
+          "coolant_capacity": "10.5 L",
+          "ac_gas": "R134a (590 ± 15 g – do 2016.) | R1234yf (540 ± 15 g – 2017–2021)"
+        },
+        "filters": {
+          "oil_filter_type": "Uložak filtera (Cartridge)",
+          "air_filter_type": "Dvostruki panelni filter (2 komada – lijevi i desni usis)",
+          "cabin_filter_type": "2x filter kabine (predfilter iznad akumulatora + glavni polen filter sa aktivnim ugljem ispod suvozačeve kasete)",
+          "fuel_filter_type": "Integrisan u rezervoaru"
+        },
+        "battery": {
+          "type_key": "agm_or_efb",
+          "capacity_ah": "80–95 Ah AGM (u motornom prostoru naprijed desno – obavezna registracija preko dijagnostike)",
+          "cca_en": "800–850 A",
+          "dimensions_mm": "315 x 175 x 190 mm | 353 x 175 x 190 mm",
+          "polarity_key": "right_plus"
+        },
+        "bulbs": {
+          "headlight_type_key": "led",
+          "low_beam": "LED High Performance / MULTIBEAM LED (standard na C 43 AMG): integrisani LED modul",
+          "high_beam": "LED High Performance / MULTIBEAM LED: integrisani LED modul",
+          "fog_light": "Nema zasebne maglenke u braniku",
+          "front_turn": "Integrisani / dinamički LED",
+          "license_plate": "Fabrički LED modul"
+        },
+        "wheels": {
+          "bolt_pattern": "5x112",
+          "center_bore": "66.6 mm",
+          "lug_torque": "130 Nm (M14x1.5 – sferni/kuglasti šarafi R13)",
+          "rim_sizes": [
+            "7.5Jx18 ET33 naprijed / 8.5Jx18 ET49 nazad (serijske 18\" AMG na C 43 – specifičan prednji offset ET33 zbog većih kočnica 360 mm i drugačije prednje osovine sa C 63!)",
+            "7.5Jx19 ET33 naprijed / 8.5Jx19 ET52 nazad (19\" AMG Multi-Spoke)"
+          ],
+          "tire_sizes": [
+            "225/45 R18 naprijed + 245/40 R18 nazad",
+            "225/40 R19 naprijed + 255/35 R19 nazad"
+          ],
+          "tire_pressure_normal": "2.5 bar / 2.4 bar",
+          "tire_pressure_loaded": "2.8 bar / 3.0 bar"
+        },
+        "ignition_drivetrain": {
+          "glow_or_spark": "6x iridijumska svjećica NGK SILZKFR8D7S (zamjena na 30.000–40.000 km)",
+          "flywheel_type": "Konverter obrtnog momenta (automatik 7G-TRONIC PLUS 722.9 na C 400 / C 450 AMG; automatik 9 brzina AMG SPEEDSHIFT TCT 9G 725.0 na AMG C 43 4MATIC sa raspodjelom snage 31:69 naprijed:nazad)",
+          "transmission_oil": "Automatik 7G-TRONIC PLUS (722.9): ~9.0 L (MB 236.15) | Automatik AMG SPEEDSHIFT TCT 9G (725.0): ~9.5–10.0 L (MB 236.17 – preporuka zamjene svakih 60.000 km sa karterom/filterom) | Prednji i zadnji diferencijal: ~0.6 L naprijed + ~1.1 L nazad (MB 235.7 / 75W-85 GL-5)"
+        },
+        "service_intervals": {
+          "oil_change_km": "7.500–10.000 km / 1 god.",
+          "timing_drive_key": "timing_chain",
+          "timing_interval": "Razvodni lanci (M276.823 V6 Bi-Turbo)",
+          "wiper_front": "550 mm / 550 mm (Bosch Aerotwin A102S)",
+          "wiper_rear": "330 mm (S205 Karavan)"
+        }
+      }
+    },
+    {
+      "name": "Mercedes-AMG C 63 & C 63 S (W205 / S205 / C205 / A205) 4.0 V8 Bi-Turbo (350 kW / 476 KS & 375 kW / 510 KS)",
+      "slug": "petrol-amg-c63-c63s-w205",
+      "engine_codes": [
+        "M177.980 (AMG C 63 476 KS & AMG C 63 S 510 KS – ručno sklapani 4.0 V8 Bi-Turbo sa 'Hot-V' turbinama, 2015–2021)"
+      ],
+      "fuel": "petrol",
+      "specs": {
+        "oil": {
+          "viscosity": "0W-40 / 5W-40 (ISKLJUČIVO puna sintetika MB 229.5 0W-40 / 5W-40 – fabrički Mobil 1 FS 0W-40 / AMG High Performance 0W-40!)",
+          "oem_spec": "MB 229.5 (0W-40 / 5W-40 – obavezno u M177 V8 Bi-Turbo motoru)",
+          "capacity_with_filter": "9.0 L (M177.980 4.0 V8 Bi-Turbo – provjeriti šipkom nakon zagrijavanja)",
+          "drain_plug_torque": "25 Nm (M14x1.5)",
+          "coolant_spec": "MB 325.6 / Glysantin G40 (ljubičasto-rozi – dva odvojena rashladna kruga za motor i vodene intercoolere)",
+          "coolant_capacity": "13.5 L",
+          "ac_gas": "R134a (590 ± 15 g – do 2016.) | R1234yf (540 ± 15 g – 2017–2021)"
+        },
+        "filters": {
+          "oil_filter_type": "Uložak filtera (Cartridge)",
+          "air_filter_type": "Dvostruki sportski panelni filter (2 komada – lijeva i desna kutija)",
+          "cabin_filter_type": "2x filter kabine (predfilter iznad akumulatora + glavni polen filter sa aktivnim ugljem ispod suvozačeve kasete)",
+          "fuel_filter_type": "Integrisan u rezervoaru"
+        },
+        "battery": {
+          "type_key": "agm_or_efb",
+          "capacity_ah": "80–95 Ah AGM (u motornom prostoru naprijed desno – obavezna registracija preko dijagnostike)",
+          "cca_en": "800–850 A",
+          "dimensions_mm": "315 x 175 x 190 mm | 353 x 175 x 190 mm",
+          "polarity_key": "right_plus"
+        },
+        "bulbs": {
+          "headlight_type_key": "led",
+          "low_beam": "LED High Performance / MULTIBEAM LED (standard na C 63 / C 63 S): integrisani LED modul",
+          "high_beam": "LED High Performance / MULTIBEAM LED: integrisani LED modul",
+          "fog_light": "C 63 / C 63 S nema prednje maglenke (veliki usisnici za hlađenje kočnica, ulja i hladnjaka mjenjača)",
+          "front_turn": "Integrisani / dinamički LED",
+          "license_plate": "Fabrički LED modul"
+        },
+        "wheels": {
+          "bolt_pattern": "5x112",
+          "center_bore": "66.6 mm",
+          "lug_torque": "130 Nm (M14x1.5 – sferni/kuglasti šarafi R13)",
+          "rim_sizes": [
+            "8.5Jx18 ET38 naprijed / 9.5Jx18 ET56 nazad (serijske 18\" AMG na osnovnom C 63; C 63 S zahtijeva minimum 19\" zbog 390 mm kompozitnih prednjih diskova i 6-klipnih fiksnih Brembo/AMG čeljusti!)",
+            "8.5Jx19 ET38 naprijed / 9.5Jx19 ET56 nazad (kovane 19\" AMG Cross-Spoke na Limuzini W205 / Karavanu S205)",
+            "9Jx19 ET25 naprijed / 10.5Jx19 ET57 nazad (serijske na Coupé C205 / Cabrio A205 sa širim blatobranima)",
+            "9Jx19 ET25 naprijed / 10.5Jx20 ET57 nazad (kovane 19\" naprijed + 20\" nazad na Coupé C205 / Cabrio A205)"
+          ],
+          "tire_sizes": [
+            "245/40 R18 naprijed + 265/40 R18 nazad (W205/S205 C 63)",
+            "245/35 R19 naprijed + 265/35 R19 nazad (W205/S205 C 63 S)",
+            "255/35 R19 naprijed + 285/30 R19 nazad (C205/A205 C 63)",
+            "255/35 R19 naprijed + 285/30 R20 nazad (C205/A205 C 63 S)"
+          ],
+          "tire_pressure_normal": "2.6 bar / 2.4 bar",
+          "tire_pressure_loaded": "2.9 bar / 2.9 bar"
+        },
+        "ignition_drivetrain": {
+          "glow_or_spark": "8x hladnija iridijumska svjećica NGK SILZKFR8E7S / Bosch ZR5SI332 (zamjena na 25.000–30.000 km)",
+          "flywheel_type": "Mokro startno kvačilo umjesto konvertera (automatik 7 brzina AMG SPEEDSHIFT MCT 722.9 na pre-LCI 2015–2018; automatik 9 brzina AMG SPEEDSHIFT MCT 9G 725.0 na LCI 2018–2021) + mehanički LSD šper diferencijal na C 63 / elektronski kontrolisani e-LSD šper diferencijal na C 63 S",
+          "transmission_oil": "Automatik AMG SPEEDSHIFT MCT 7G (722.9): ~9.0 L (MB 236.15) | Automatik AMG SPEEDSHIFT MCT 9G (725.0): ~9.5–10.0 L (MB 236.17 – preporuka zamjene svakih 45.000–50.000 km sa karterom/filterom) | Zadnji AMG LSD / e-LSD šper diferencijal: ~1.2 L (Castrol Syntrax Limited Slip 75W-140 / MB 235.61 – obavezan prvi razradni servis diferencijala na 3.000 km!)"
+        },
+        "service_intervals": {
+          "oil_change_km": "5.000–7.500 km / 1 god. (obavezan prvi razradni servis na 3.000 km: zamjena ulja zadnjeg diferencijala; na C 63 S redovno pratiti aktivne dinamičke nosače motora)",
+          "timing_drive_key": "timing_chain",
+          "timing_interval": "Razvodni lanci (M177.980 4.0 V8 Bi-Turbo)",
+          "wiper_front": "550 mm / 550 mm (Bosch Aerotwin A102S)",
+          "wiper_rear": "330 mm (S205 Karavan)"
+        }
+      }
+    }
+  ]
+}

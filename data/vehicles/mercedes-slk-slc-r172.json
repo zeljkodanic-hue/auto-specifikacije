@@ -1,0 +1,213 @@
+{
+  "brand": "Mercedes-Benz",
+  "brand_slug": "mercedes-benz",
+  "model": "SLK / SLC-Klasa (R172) & AMG",
+  "model_slug": "slk-slc-r172",
+  "years": "2011–2020",
+  "engines": [
+    {
+      "name": "SLK 250 CDI & SLC 250 d 2.1 4-cilindra Common-Rail Bi-Turbo (150 kW / 204 KS)",
+      "slug": "diesel-slk-slc-r172-om651",
+      "engine_codes": [
+        "OM651.980 (SLK 250 CDI 204 KS 2012–2015 & SLC 250 d 204 KS 2016–2017 – 2.1 4-cilindra Bi-Turbo dizel, zadnji pogon)"
+      ],
+      "fuel": "diesel",
+      "specs": {
+        "oil": {
+          "viscosity": "5W-30 / 0W-30 / 5W-40",
+          "oem_spec": "MB 229.51 / MB 229.52 (obavezno low-SAPS ulje za DPF filter čestica)",
+          "capacity_with_filter": "6.5 L (OM651.980 2.1 Bi-Turbo)",
+          "drain_plug_torque": "25–30 Nm (M14x1.5 – preporuka zamjene bakarne podloške)",
+          "coolant_spec": "MB 325.0 / Glysantin G48 (plavo-zeleni – do 2013.) | MB 325.6 / G40 (ljubičasto-rozi – 2014–2017)",
+          "coolant_capacity": "8.5 L",
+          "ac_gas": "R134a (550 ± 15 g – do 2016.) | R1234yf (500 ± 15 g – 2017)"
+        },
+        "filters": {
+          "oil_filter_type": "Uložak filtera (Cartridge)",
+          "air_filter_type": "Panelni filter",
+          "cabin_filter_type": "Polen filter sa aktivnim ugljem (ispod suvozačeve kasete u kabini)",
+          "fuel_filter_type": "Metalni kanister sa integrisanim grijačem i senzorom vode (samoodzračivanje preko pumpe u rezervoaru davanjem kontakta)"
+        },
+        "battery": {
+          "type_key": "agm_or_efb",
+          "capacity_ah": "70–80 Ah AGM (glavni akumulator u motornom prostoru naprijed desno + pomoćni Start-Stop AGM akumulator 12V 12Ah u prtljažniku)",
+          "cca_en": "760–800 A",
+          "dimensions_mm": "278 x 175 x 190 mm | 315 x 175 x 190 mm",
+          "polarity_key": "right_plus"
+        },
+        "bulbs": {
+          "headlight_type_key": "halogen",
+          "low_beam": "SLK R172 (2011–2015): Halogeni H7 (55W) ili Bi-Xenon / ILS D1S (35W) | SLC R172 (2016–2020): Halogeni H7 (osnovni) ili LED Intelligent Light System (integrisani LED modul)",
+          "high_beam": "Halogeni: H7 (55W) | Bi-Xenon: D1S + H7 (55W) | LED ILS: integrisani LED modul",
+          "fog_light": "R172 nema zasebne maglenke u braniku (LED dnevna svjetla u braniku na SLK; integrisano svjetlo za loše vrijeme u farovima na SLC)",
+          "front_turn": "PY21W / PSY24W (Halogen/Xenon) | Integrisani LED (LED ILS)",
+          "license_plate": "Fabrički LED modul (svi R172 modeli imaju LED osvjetljenje tablice)"
+        },
+        "wheels": {
+          "bolt_pattern": "5x112",
+          "center_bore": "66.6 mm (standardni Mercedes centralni otvor 66.6 mm)",
+          "lug_torque": "130 Nm (M14x1.5 – sferni/kuglasti šarafi R13; R172 prelazi na M14x1.5 šarafe i 130 Nm u odnosu na 110 Nm kod R171!)",
+          "rim_sizes": [
+            "7.5Jx17 ET42 naprijed / 8.5Jx17 ET36 nazad (serijske 17\" na SLK 250 CDI / SLC 250 d – 322 mm prednji diskovi)",
+            "7.5Jx18 ET42 naprijed / 8.5Jx18 ET36 nazad (AMG Line 18\" – staggered set)"
+          ],
+          "tire_sizes": [
+            "225/45 R17 naprijed + 245/40 R17 nazad (ili 225/45 R17 square za zimu)",
+            "225/40 R18 naprijed + 245/35 R18 nazad"
+          ],
+          "tire_pressure_normal": "2.2 bar / 2.3 bar",
+          "tire_pressure_loaded": "2.4 bar / 2.6 bar"
+        },
+        "ignition_drivetrain": {
+          "glow_or_spark": "4x grijač 4.4V (Bosch 0 250 403 008 / Beru GE115)",
+          "flywheel_type": "Plivajući zamajac DMF (rijetki manuelni 6 brzina); konverter obrtnog momenta (automatik 7G-TRONIC PLUS 722.9 na SLK 250 CDI i 9G-TRONIC 725.0 na SLC 250 d)",
+          "transmission_oil": "Manuelni 6 brzina (711.6): ~1.5 L (MB 235.10) | Automatik 7 brzina 7G-TRONIC PLUS (722.9): ~9.0 L (MB 236.15 – plavo/zeleno ATF ulje FE – zamjena svakih 60.000 km sa filterom) | Automatik 9 brzina 9G-TRONIC (725.0 SLC): ~9.5–10.0 L (MB 236.17) | Zadnji diferencijal: ~1.1 L (MB 235.7 / 75W-85 GL-5)"
+        },
+        "service_intervals": {
+          "oil_change_km": "10.000–12.000 km / 1 god. (ASSYST Plus fabrički do 25.000 km; na OM651 redovno pratiti zatezač lanca, plastično kućište filtera goriva/vode i podloške dizni)",
+          "timing_drive_key": "timing_chain",
+          "timing_interval": "Razvodni lanac sa zadnje strane motora (OM651.980)",
+          "wiper_front": "550 mm / 550 mm (Bosch Aerotwin A931S – oba brisača iste dužine 550 mm)",
+          "wiper_rear": "Nema zadnji brisač"
+        }
+      }
+    },
+    {
+      "name": "SLK 200, SLK 250, SLK 350 & SLC 180, SLC 200, SLC 300 4-cilindra Turbo / V6 (115–225 kW / 156–306 KS)",
+      "slug": "petrol-slk-slc-r172",
+      "engine_codes": [
+        "M271.860 / M271.861 (SLK 200 184 KS & SLK 250 204 KS – 1.8 4-cilindra Turbo, 2011–2015)",
+        "M274.910 / M274.920 (SLC 180 156 KS 1.6 Turbo, SLK 200 / SLC 200 184 KS 2.0 Turbo & SLC 300 245 KS 2.0 Turbo, 2015–2020)",
+        "M276.956 (SLK 350 BlueDIRECT 306 KS – 3.5 V6 atmosferac, 2011–2015)"
+      ],
+      "fuel": "petrol",
+      "specs": {
+        "oil": {
+          "viscosity": "5W-40 / 0W-40 / 5W-30 (preporuka 5W-40 / 0W-40 puna sintetika MB 229.5 na intervalu 7.500–10.000 km; kasni SLC 2018–2020 sa GPF filterom čestica: low-SAPS MB 229.51 / MB 229.52)",
+          "oem_spec": "MB 229.5 (do 2018. bez GPF-a) | MB 229.51 / MB 229.52 (kasni SLC sa GPF-om)",
+          "capacity_with_filter": "5.5 L (M271 1.8 Turbo) | 6.5 L (M274 1.6 / 2.0 Turbo & M276 3.5 V6)",
+          "drain_plug_torque": "25–30 Nm (M14x1.5)",
+          "coolant_spec": "MB 325.0 / Glysantin G48 (plavo-zeleni – do 2013.) | MB 325.6 / G40 (ljubičasto-rozi – 2014–2020)",
+          "coolant_capacity": "8.0 L (4-cil.) | 9.5 L (V6)",
+          "ac_gas": "R134a (550 ± 15 g – do 2016.) | R1234yf (500 ± 15 g – 2017–2020)"
+        },
+        "filters": {
+          "oil_filter_type": "Uložak filtera (Cartridge)",
+          "air_filter_type": "Panelni filter",
+          "cabin_filter_type": "Polen filter sa aktivnim ugljem (ispod suvozačeve kasete)",
+          "fuel_filter_type": "Integrisan u rezervoaru"
+        },
+        "battery": {
+          "type_key": "agm_or_efb",
+          "capacity_ah": "70–80 Ah AGM (glavni akumulator u motornom prostoru naprijed desno + pomoćni Start-Stop AGM akumulator 12V 12Ah u prtljažniku)",
+          "cca_en": "760–800 A",
+          "dimensions_mm": "278 x 175 x 190 mm | 315 x 175 x 190 mm",
+          "polarity_key": "right_plus"
+        },
+        "bulbs": {
+          "headlight_type_key": "halogen",
+          "low_beam": "SLK R172: Halogeni H7 (55W) ili Bi-Xenon / ILS D1S (35W) | SLC R172: Halogeni H7 ili LED ILS (integrisani LED modul)",
+          "high_beam": "Halogeni: H7 (55W) | Bi-Xenon: D1S + H7 (55W) | LED ILS: integrisani LED modul",
+          "fog_light": "Nema zasebne maglenke u braniku",
+          "front_turn": "PY21W / PSY24W / LED",
+          "license_plate": "Fabrički LED modul"
+        },
+        "wheels": {
+          "bolt_pattern": "5x112",
+          "center_bore": "66.6 mm",
+          "lug_torque": "130 Nm (M14x1.5 – sferni/kuglasti šarafi R13)",
+          "rim_sizes": [
+            "7Jx16 ET37.5 (osnovne 16\" samo na SLK 200 / SLC 180; za SLK 250, SLC 300, SLK 350 i AMG Line minimum 17\"/18\" zbog 322/344 mm prednjih diskova!)",
+            "7.5Jx17 ET42 naprijed / 8.5Jx17 ET36 nazad",
+            "7.5Jx18 ET42 naprijed / 8.5Jx18 ET36 nazad (AMG Line 18\")"
+          ],
+          "tire_sizes": [
+            "205/55 R16",
+            "225/45 R17 naprijed + 245/40 R17 nazad",
+            "225/40 R18 naprijed + 245/35 R18 nazad"
+          ],
+          "tire_pressure_normal": "2.2 bar / 2.3 bar",
+          "tire_pressure_loaded": "2.4 bar / 2.6 bar"
+        },
+        "ignition_drivetrain": {
+          "glow_or_spark": "4x iridijumska svjećica NGK PLKR7B8E (M271 EVO) / NGK SILZKFR8D7S (M274) | 6x iridijumska svjećica NGK SILZKFR8D7S (M276 3.5 V6 – zamjena na 40.000 km)",
+          "flywheel_type": "Plivajući zamajac DMF (manuelni 6 brzina na 180/200/250); konverter obrtnog momenta (automatik 7G-TRONIC PLUS 722.9 na SLK i 9G-TRONIC 725.0 na SLC)",
+          "transmission_oil": "Manuelni 6 brzina (711.6): ~1.5 L (MB 235.10) | Automatik 7 brzina 7G-TRONIC PLUS (722.9): ~9.0 L (MB 236.15) | Automatik 9 brzina 9G-TRONIC (725.0 SLC): ~9.5–10.0 L (MB 236.17 – preporuka zamjene svakih 60.000 km sa filterom) | Zadnji diferencijal: ~1.1 L (MB 235.7 / 75W-85 GL-5)"
+        },
+        "service_intervals": {
+          "oil_change_km": "7.500–10.000 km / 1 god. (na M271 EVO 1.8 Turbo obavezno kontrolisati jednoredni razvodni lanac i varijatore bregastih oko 100.000–120.000 km)",
+          "timing_drive_key": "timing_chain",
+          "timing_interval": "Razvodni lanac / lanci (M271 / M274 / M276)",
+          "wiper_front": "550 mm / 550 mm (Bosch Aerotwin A931S)",
+          "wiper_rear": "Nema zadnji brisač"
+        }
+      }
+    },
+    {
+      "name": "Mercedes-Benz SLK 55 AMG & Mercedes-AMG SLC 43 (R172) 5.5 V8 / 3.0 V6 Bi-Turbo (270–310 kW / 367–422 KS)",
+      "slug": "petrol-amg-slk55-slc43-r172",
+      "engine_codes": [
+        "M152.980 (SLK 55 AMG 422 KS – ručno sklapani 5.5 V8 atmosferac sa gašenjem cilindara AMG Cylinder Management, zadnji pogon, 2012–2015)",
+        "M276.822 AMG (AMG SLC 43 367 / 390 KS – 3.0 V6 Bi-Turbo, zadnji pogon, 2016–2020)"
+      ],
+      "fuel": "petrol",
+      "specs": {
+        "oil": {
+          "viscosity": "0W-40 / 5W-40 (puna sintetika MB 229.5 0W-40 / 5W-40 – fabrički Mobil 1 New Life / FS 0W-40; kasni SLC 43 2018–2020 sa GPF-om: MB 229.51 / MB 229.52)",
+          "oem_spec": "MB 229.5 (SLK 55 AMG M152 V8 i SLC 43 bez GPF-a) | MB 229.51 / MB 229.52 (kasni SLC 43 sa GPF-om)",
+          "capacity_with_filter": "8.5 L (SLK 55 AMG M152 5.5 V8) | 6.5 L (AMG SLC 43 M276 3.0 V6 Bi-Turbo)",
+          "drain_plug_torque": "25–30 Nm (M14x1.5)",
+          "coolant_spec": "MB 325.0 / Glysantin G48 (plavo-zeleni – do 2013.) | MB 325.6 / G40 (ljubičasto-rozi – 2014–2020, odvojeni krug vodenog intercoolera na SLC 43)",
+          "coolant_capacity": "11.5 L",
+          "ac_gas": "R134a (550 ± 15 g – do 2016.) | R1234yf (500 ± 15 g – 2017–2020)"
+        },
+        "filters": {
+          "oil_filter_type": "Uložak filtera (Cartridge)",
+          "air_filter_type": "Dvostruki sportski panelni filter (2 komada – lijeva i desna kutija)",
+          "cabin_filter_type": "Polen filter sa aktivnim ugljem (ispod suvozačeve kasete)",
+          "fuel_filter_type": "Integrisan u rezervoaru"
+        },
+        "battery": {
+          "type_key": "agm_or_efb",
+          "capacity_ah": "80 Ah AGM (glavni akumulator u motornom prostoru naprijed desno + pomoćni Start-Stop AGM akumulator 12V 12Ah u prtljažniku)",
+          "cca_en": "800 A",
+          "dimensions_mm": "315 x 175 x 190 mm",
+          "polarity_key": "right_plus"
+        },
+        "bulbs": {
+          "headlight_type_key": "led",
+          "low_beam": "SLK 55 AMG: Bi-Xenon / ILS D1S (35W) | AMG SLC 43: LED Intelligent Light System (integrisani LED modul)",
+          "high_beam": "Bi-Xenon: D1S + H7 (55W) | LED ILS: integrisani LED modul",
+          "fog_light": "AMG modeli nemaju zasebne maglenke u braniku",
+          "front_turn": "PSY24W / Integrisani LED",
+          "license_plate": "Fabrički LED modul"
+        },
+        "wheels": {
+          "bolt_pattern": "5x112",
+          "center_bore": "66.6 mm",
+          "lug_torque": "130 Nm (M14x1.5 – sferni/kuglasti šarafi R13)",
+          "rim_sizes": [
+            "8Jx18 ET43 naprijed / 9Jx18 ET42 nazad (serijske 18\" AMG felge – apsolutni minimum za 360 mm perforirane prednje diskove i velike 4-klipne/2-klipne AMG čeljusti)"
+          ],
+          "tire_sizes": [
+            "235/40 R18 naprijed + 255/35 R18 nazad"
+          ],
+          "tire_pressure_normal": "2.4 bar / 2.5 bar",
+          "tire_pressure_loaded": "2.6 bar / 2.8 bar"
+        },
+        "ignition_drivetrain": {
+          "glow_or_spark": "8x hladnija iridijumska svjećica NGK SILZKFR8E7S (SLK 55 AMG M152) | 6x iridijumska svjećica NGK SILZKFR8D7S (AMG SLC 43 M276 – zamjena na 30.000 km)",
+          "flywheel_type": "Konverter obrtnog momenta (automatik 7 brzina AMG SPEEDSHIFT PLUS 7G-TRONIC 722.9 na SLK 55 AMG; automatik 9 brzina 9G-TRONIC 725.0 na AMG SLC 43 + opcioni mehanički AMG LSD šper diferencijal na Handling / Performance paketu)",
+          "transmission_oil": "Automatik 7 brzina AMG SPEEDSHIFT PLUS (722.9 – SLK 55 AMG): ~9.0 L (MB 236.15 – preporuka zamjene svakih 45.000–50.000 km sa filterom) | Automatik 9 brzina 9G-TRONIC (725.0 – AMG SLC 43): ~9.5–10.0 L (MB 236.17) | Zadnji diferencijal: ~1.1 L (MB 235.7 75W-85 GL-5 za otvoreni | Castrol Syntrax Limited Slip 75W-140 / MB 235.61 za AMG LSD šper diferencijal)"
+        },
+        "service_intervals": {
+          "oil_change_km": "6.000–8.000 km / 1 god.",
+          "timing_drive_key": "timing_chain",
+          "timing_interval": "Razvodni lanci (M152.980 5.5 V8 / M276.822 3.0 V6 Bi-Turbo)",
+          "wiper_front": "550 mm / 550 mm (Bosch Aerotwin A931S)",
+          "wiper_rear": "Nema zadnji brisač"
+        }
+      }
+    }
+  ]
+}

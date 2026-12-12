@@ -1,0 +1,290 @@
+{
+  "brand": "Mercedes-Benz",
+  "brand_slug": "mercedes-benz",
+  "model": "ML / GLE-Klasa (W166 / C292) & AMG",
+  "model_slug": "ml-gle-w166-c292",
+  "years": "2011–2019",
+  "engines": [
+    {
+      "name": "ML 250 BlueTEC & GLE 250 d 2.1 4-cilindra Common-Rail (150 kW / 204 KS)",
+      "slug": "diesel-ml-gle-w166-om651",
+      "engine_codes": [
+        "OM651.960 (ML 250 BlueTEC 4MATIC 204 KS 2011–2015 & GLE 250 d / GLE 250 d 4MATIC 204 KS 2015–2019 – 2.1 4-cilindra Bi-Turbo sa AdBlue SCR i DPF)"
+      ],
+      "fuel": "diesel",
+      "specs": {
+        "oil": {
+          "viscosity": "5W-30 / 0W-30 / 5W-40",
+          "oem_spec": "MB 229.51 / MB 229.52 (obavezno low-SAPS ulje za DPF filter čestica i SCR/AdBlue sistem)",
+          "capacity_with_filter": "6.5 L (OM651.960 2.1 Bi-Turbo)",
+          "drain_plug_torque": "25–30 Nm (M14x1.5 – preporuka zamjene bakarne podloške)",
+          "coolant_spec": "MB 325.0 / Glysantin G48 (plavo-zeleni – do 2013.) | MB 325.6 / G40 (ljubičasto-rozi – 2014–2019)",
+          "coolant_capacity": "9.0 L",
+          "ac_gas": "R134a (750 ± 20 g – do 2016.) | R1234yf (700 ± 20 g – 2017–2019; dodati +250 g za 3-zonsku / zadnju klimu)"
+        },
+        "filters": {
+          "oil_filter_type": "Uložak filtera (Cartridge)",
+          "air_filter_type": "Panelni filter",
+          "cabin_filter_type": "2x filter kabine (predfilter u motornom prostoru naprijed desno + glavni polen filter sa aktivnim ugljem ispod suvozačeve kasete)",
+          "fuel_filter_type": "Metalni kanister sa integrisanim grijačem i senzorom vode (samoodzračivanje preko pumpe u rezervoaru davanjem kontakta)"
+        },
+        "battery": {
+          "type_key": "agm_or_efb",
+          "capacity_ah": "95 Ah AGM (glavni akumulator smješten ispod suvozačevog sjedišta + pomoćni Start-Stop AGM akumulator 12V 12Ah u prtljažniku ispod podnice)",
+          "cca_en": "850 A",
+          "dimensions_mm": "353 x 175 x 190 mm",
+          "polarity_key": "right_plus"
+        },
+        "bulbs": {
+          "headlight_type_key": "halogen",
+          "low_beam": "ML W166 (2011–2015): Halogeni H7 (55W) ili Bi-Xenon / ILS D1S (35W) | GLE W166 / C292 (2015–2019): Halogeni H7 (osnovni) ili LED Intelligent Light System (integrisani LED modul)",
+          "high_beam": "Halogeni: H7 (55W) | Bi-Xenon: D1S + H7 (55W) | LED ILS: integrisani LED modul",
+          "fog_light": "W166 / C292 nema zasebne maglenke u braniku (LED dnevna svjetla na ML-u; integrisano svjetlo za loše vrijeme u farovima na GLE-u)",
+          "front_turn": "PY21W / PSY24W (Halogen/Xenon) | Integrisani LED (LED ILS)",
+          "license_plate": "Fabrički LED modul (svi W166 / C292 modeli imaju LED osvjetljenje tablice)"
+        },
+        "wheels": {
+          "bolt_pattern": "5x112",
+          "center_bore": "66.6 mm (standardni Mercedes centralni otvor 66.6 mm)",
+          "lug_torque": "150 Nm (M14x1.5 – sferni/kuglasti šarafi R13)",
+          "rim_sizes": [
+            "7.5Jx17 ET53 (serijske 17\" na ML 250 BlueTEC; GLE W166 kreće od 18\", dok Coupé C292 kreće od 20\"!)",
+            "8Jx18 ET56.5 (serijske 18\" na GLE 250 d SUV)",
+            "8.5Jx19 ET59 / ET62 (19\" felge)",
+            "9Jx20 ET57 (AMG Line 20\" SUV) | 8.5Jx20 ET53 naprijed / 10Jx20 ET29 nazad (Coupé C292 – specifičan duboki zadnji offset ET29!)"
+          ],
+          "tire_sizes": [
+            "235/65 R17",
+            "255/55 R18",
+            "255/50 R19",
+            "265/45 R20 (SUV W166) | 275/50 R20 (Coupé C292)"
+          ],
+          "tire_pressure_normal": "2.2 bar / 2.2 bar (sa 19\"/20\": 2.4 / 2.4 bar)",
+          "tire_pressure_loaded": "2.6 bar / 3.0 bar"
+        },
+        "ignition_drivetrain": {
+          "glow_or_spark": "4x grijač 4.4V (Bosch 0 250 403 008 / Beru GE115)",
+          "flywheel_type": "Konverter obrtnog momenta (svi W166/C292 modeli dolaze isključivo sa automatikom 7G-TRONIC PLUS 722.9 na ML-u 2011–2015 i 9G-TRONIC 725.0 na GLE-u 2015–2019)",
+          "transmission_oil": "Automatik 7 brzina 7G-TRONIC PLUS (722.9): ~9.0 L (MB 236.15 – plavo/zeleno ATF ulje FE – zamjena svakih 60.000 km sa filterom) | Automatik 9 brzina 9G-TRONIC (725.0 GLE): ~9.5–10.0 L (MB 236.17) | Razvodnik pogona (Transfer Case – samo na Off-Road paketu; standardni 4MATIC ima integrisani razvodnik): ~1.5 L (MB 236.14 / MB 236.15) | Prednji i zadnji diferencijal: ~1.1 L naprijed + ~1.1–1.2 L nazad (MB 235.7 / 75W-85 GL-5)"
+        },
+        "service_intervals": {
+          "oil_change_km": "10.000–12.000 km / 1 god. (ASSYST Plus fabrički do 25.000 km; na OM651 pratiti zatezač lanca, plastično kućište filtera goriva/vode i EGR hladnjak)",
+          "timing_drive_key": "timing_chain",
+          "timing_interval": "Razvodni lanac sa zadnje strane motora (OM651.960)",
+          "wiper_front": "650 mm / 580 mm (Bosch Aerotwin A294S – specifični W166/C292 par)",
+          "wiper_rear": "300 mm (W166 SUV – Bosch Rear H301; Coupé C292 nema zadnji brisač)"
+        }
+      }
+    },
+    {
+      "name": "ML 350 BlueTEC & GLE 350 d 4MATIC 3.0 V6 Common-Rail (190 kW / 258 KS)",
+      "slug": "diesel-ml-gle-w166-c292-v6",
+      "engine_codes": [
+        "OM642.826 (ML 350 BlueTEC 4MATIC 258 KS 2011–2015 & GLE 350 d 4MATIC 258 KS SUV & Coupé 2015–2019 – 3.0 V6 Common-Rail sa AdBlue SCR i DPF)"
+      ],
+      "fuel": "diesel",
+      "specs": {
+        "oil": {
+          "viscosity": "5W-30 / 0W-30 / 5W-40",
+          "oem_spec": "MB 229.51 / MB 229.52 (obavezno low-SAPS ulje za DPF filter čestica i SCR/AdBlue sistem)",
+          "capacity_with_filter": "8.0–8.5 L (OM642.826 3.0 V6 – provjeriti šipkom nakon zagrijavanja)",
+          "drain_plug_torque": "25–30 Nm (M14x1.5 – preporuka zamjene bakarne podloške)",
+          "coolant_spec": "MB 325.0 / Glysantin G48 (plavo-zeleni – do 2013.) | MB 325.6 / G40 (ljubičasto-rozi – 2014–2019)",
+          "coolant_capacity": "11.5 L",
+          "ac_gas": "R134a (750 ± 20 g – do 2016.) | R1234yf (700 ± 20 g – 2017–2019)"
+        },
+        "filters": {
+          "oil_filter_type": "Uložak filtera (Cartridge)",
+          "air_filter_type": "Dvostruki panelni filter (2 komada – lijeva i desna strana motora)",
+          "cabin_filter_type": "2x filter kabine (predfilter u motornom prostoru naprijed desno + glavni polen filter sa aktivnim ugljem ispod suvozačeve kasete)",
+          "fuel_filter_type": "Metalni kanister sa integrisanim grijačem i senzorom vode u sredini V-bloka"
+        },
+        "battery": {
+          "type_key": "agm_or_efb",
+          "capacity_ah": "95 Ah AGM (ispod suvozačevog sjedišta + pomoćni Start-Stop AGM akumulator 12V 12Ah u prtljažniku ispod podnice)",
+          "cca_en": "850 A",
+          "dimensions_mm": "353 x 175 x 190 mm",
+          "polarity_key": "right_plus"
+        },
+        "bulbs": {
+          "headlight_type_key": "led",
+          "low_beam": "ML W166: Halogeni H7 ili Bi-Xenon / ILS D1S (35W) | GLE W166 / C292: LED Intelligent Light System (integrisani LED modul)",
+          "high_beam": "Bi-Xenon: D1S + H7 (55W) | LED ILS: integrisani LED modul",
+          "fog_light": "Nema zasebne maglenke u braniku",
+          "front_turn": "PY21W / PSY24W / LED",
+          "license_plate": "Fabrički LED modul"
+        },
+        "wheels": {
+          "bolt_pattern": "5x112",
+          "center_bore": "66.6 mm",
+          "lug_torque": "150 Nm (M14x1.5 – sferni/kuglasti šarafi R13)",
+          "rim_sizes": [
+            "8Jx18 ET56.5 (serijske 18\" na W166 SUV – 330/350 mm prednji diskovi; Coupé C292 kreće od 20\")",
+            "8.5Jx19 ET59 / ET62 (SUV)",
+            "9Jx20 ET57 (SUV) | 8.5Jx20 ET53 naprijed / 10Jx20 ET29 nazad (Coupé C292)"
+          ],
+          "tire_sizes": [
+            "255/55 R18 (SUV)",
+            "255/50 R19 (SUV)",
+            "265/45 R20 (SUV) | 275/50 R20 (Coupé C292)"
+          ],
+          "tire_pressure_normal": "2.3 bar / 2.3 bar (Coupé C292: 2.5 / 2.5 bar)",
+          "tire_pressure_loaded": "2.7 bar / 3.1 bar"
+        },
+        "ignition_drivetrain": {
+          "glow_or_spark": "6x grijač 4.4V (Bosch 0 250 403 008 / Beru GE105)",
+          "flywheel_type": "Konverter obrtnog momenta (automatik 7G-TRONIC PLUS 722.9 na ML 350 BlueTEC 2011–2015; automatik 9G-TRONIC 725.0 na GLE 350 d 2015–2019 + stalni 4MATIC pogon)",
+          "transmission_oil": "Automatik 7G-TRONIC PLUS (722.9): ~9.0 L (MB 236.15) | Automatik 9G-TRONIC (725.0 GLE): ~10.0–10.5 L (MB 236.17 – preporuka zamjene svakih 60.000 km sa karterom/filterom) | Prednji i zadnji diferencijal: ~1.1 L naprijed + ~1.1–1.2 L nazad (MB 235.7 / 75W-85 GL-5)"
+        },
+        "service_intervals": {
+          "oil_change_km": "10.000–12.000 km / 1 god. (poznate slabe tačke OM642 V6: ljubičaste gumice hladnjaka ulja u V-bloku, zaptivka usisa turbine i klapne usisne grane M55)",
+          "timing_drive_key": "timing_chain",
+          "timing_interval": "Dvostruki razvodni lanac (OM642.826 3.0 V6)",
+          "wiper_front": "650 mm / 580 mm (Bosch Aerotwin A294S)",
+          "wiper_rear": "300 mm (W166 SUV; Coupé C292 nema zadnji brisač)"
+        }
+      }
+    },
+    {
+      "name": "ML 350, ML 400, GLE 400, GLE 500, GLE 550 & GLE 500 e PHEV V6 / V8 Benzinci / Hybrid (225–325 kW / 306–442 KS)",
+      "slug": "petrol-hybrid-ml-gle-w166-c292",
+      "engine_codes": [
+        "M276.955 (ML 350 4MATIC 306 KS – 3.5 V6 BlueDIRECT atmosferac, 2011–2015)",
+        "M276.821 (ML 400 / GLE 400 4MATIC 333 KS – 3.0 V6 Bi-Turbo & GLE 500 e 4MATIC Plug-in Hybrid 442 KS – 3.0 V6 Bi-Turbo + 85 kW elektromotor, 2013–2019)",
+        "M278.928 (ML 500 / ML 550 4MATIC 408 KS & GLE 500 / GLE 550 4MATIC 435 / 455 KS – 4.7 V8 Bi-Turbo, 2012–2019)"
+      ],
+      "fuel": "petrol",
+      "specs": {
+        "oil": {
+          "viscosity": "5W-40 / 0W-40 / 5W-30 (preporuka 5W-40 / 0W-40 puna sintetika MB 229.5 na intervalu 7.500–10.000 km)",
+          "oem_spec": "MB 229.5 (najbolji izbor za M276 i M278 motore)",
+          "capacity_with_filter": "6.5 L (M276 3.5 V6 & 3.0 V6 Bi-Turbo) | 8.5 L (M278 4.7 V8 Bi-Turbo)",
+          "drain_plug_torque": "25–30 Nm (M14x1.5)",
+          "coolant_spec": "MB 325.0 / Glysantin G48 (plavo-zeleni – do 2013.) | MB 325.6 / G40 (ljubičasto-rozi – 2014–2019, odvojeni krug za vodeni intercooler i PHEV bateriju)",
+          "coolant_capacity": "11.5 L (V6) | 13.5 L (V8 Bi-Turbo / GLE 500 e PHEV)",
+          "ac_gas": "R134a (750 ± 20 g – do 2016.) | R1234yf (700 ± 20 g – 2017–2019, električni kompresor na GLE 500 e)"
+        },
+        "filters": {
+          "oil_filter_type": "Uložak filtera (Cartridge)",
+          "air_filter_type": "Panelni filter (M276 3.5) | Dvostruki panelni filter (2 komada – M276 Bi-Turbo & M278 V8)",
+          "cabin_filter_type": "2x filter kabine (predfilter u motornom prostoru + glavni polen filter sa aktivnim ugljem ispod suvozačeve kasete)",
+          "fuel_filter_type": "Integrisan u rezervoaru"
+        },
+        "battery": {
+          "type_key": "agm_or_efb",
+          "capacity_ah": "95 Ah AGM (ispod suvozačevog sjedišta + pomoćni Start-Stop AGM akumulator 12V 12Ah u prtljažniku; 8.8 kWh Li-Ion baterija na GLE 500 e PHEV)",
+          "cca_en": "850 A",
+          "dimensions_mm": "353 x 175 x 190 mm",
+          "polarity_key": "right_plus"
+        },
+        "bulbs": {
+          "headlight_type_key": "led",
+          "low_beam": "ML W166: Halogeni H7 ili Bi-Xenon / ILS D1S | GLE W166 / C292: LED Intelligent Light System (integrisani LED modul)",
+          "high_beam": "Bi-Xenon: D1S + H7 (55W) | LED ILS: integrisani LED modul",
+          "fog_light": "Nema zasebne maglenke u braniku",
+          "front_turn": "PY21W / PSY24W / LED",
+          "license_plate": "Fabrički LED modul"
+        },
+        "wheels": {
+          "bolt_pattern": "5x112",
+          "center_bore": "66.6 mm",
+          "lug_torque": "150 Nm (M14x1.5 – sferni/kuglasti šarafi R13)",
+          "rim_sizes": [
+            "8Jx18 ET56.5 (ML 350 / 400; za ML/GLE 500, GLE 500 e i Coupé C292 minimum 19\"/20\" zbog 350/375 mm prednjih diskova)",
+            "8.5Jx19 ET59 / ET62 (SUV)",
+            "9Jx20 ET57 (SUV) | 8.5Jx20 ET53 naprijed / 10Jx20 ET29 nazad (Coupé C292)"
+          ],
+          "tire_sizes": [
+            "255/55 R18 (SUV)",
+            "255/50 R19 (SUV)",
+            "265/45 R20 (SUV) | 275/50 R20 (Coupé C292)"
+          ],
+          "tire_pressure_normal": "2.3 bar / 2.3 bar (V8 / PHEV: 2.5 / 2.5 bar)",
+          "tire_pressure_loaded": "2.7 bar / 3.1 bar"
+        },
+        "ignition_drivetrain": {
+          "glow_or_spark": "6x iridijumska svjećica NGK SILZKFR8D7S (M276) | 8x svjećica NGK SILZKFR8D7S (M278 V8 Bi-Turbo – zamjena na 40.000 km)",
+          "flywheel_type": "Konverter obrtnog momenta (automatik 7G-TRONIC PLUS 722.9 na 2011–2016; automatik 9G-TRONIC 725.0 na kasnim GLE 400 / GLE 500 2016–2019 + stalni 4MATIC pogon)",
+          "transmission_oil": "Automatik 7G-TRONIC PLUS (722.9): ~9.0 L (MB 236.15) | Automatik 9G-TRONIC (725.0): ~10.0–10.5 L (MB 236.17 – preporuka zamjene svakih 60.000 km sa filterom) | Prednji i zadnji diferencijal: ~1.1 L naprijed + ~1.1–1.2 L nazad (MB 235.7 / 75W-85 GL-5)"
+        },
+        "service_intervals": {
+          "oil_change_km": "7.500–10.000 km / 1 god. (na ranim M276 V6 2011–2012 provjeriti nepovratne ventile i zatezače lanaca; na ranim M278 4.7 V8 Bi-Turbo 2012–2013 pratiti cilindarske košuljice i zatezače lanaca)",
+          "timing_drive_key": "timing_chain",
+          "timing_interval": "Razvodni lanci (M276 / M278)",
+          "wiper_front": "650 mm / 580 mm (Bosch Aerotwin A294S)",
+          "wiper_rear": "300 mm (W166 SUV; Coupé C292 nema zadnji brisač)"
+        }
+      }
+    },
+    {
+      "name": "GLE 450 AMG / AMG GLE 43 4MATIC & ML 63 AMG / AMG GLE 63 / GLE 63 S (270–430 kW / 367–585 KS)",
+      "slug": "petrol-amg-gle43-ml63-gle63s-w166-c292",
+      "engine_codes": [
+        "M276.821 AMG (GLE 450 AMG 4MATIC 367 KS 2015–2016 & AMG GLE 43 4MATIC 367 / 390 KS 2016–2019 – 3.0 V6 Bi-Turbo)",
+        "M157.982 (ML 63 AMG 525 / 557 KS 2011–2015 & AMG GLE 63 557 KS / AMG GLE 63 S 4MATIC 585 KS 2015–2019 – ručno sklapani 5.5 V8 Bi-Turbo)"
+      ],
+      "fuel": "petrol",
+      "specs": {
+        "oil": {
+          "viscosity": "0W-40 / 5W-40 (ISKLJUČIVO puna sintetika MB 229.5 0W-40 / 5W-40 – fabrički Mobil 1 New Life / FS 0W-40)",
+          "oem_spec": "MB 229.5 (0W-40 / 5W-40 – obavezno u M157 5.5 V8 Bi-Turbo i preporuka za M276 AMG)",
+          "capacity_with_filter": "6.5 L (GLE 43 3.0 V6 Bi-Turbo) | 8.5 L (ML 63 / GLE 63 / GLE 63 S 5.5 V8 Bi-Turbo – ukupni sistem sa hladnjacima ulja ~9.5 L; provjeriti šipkom na radnoj temperaturi)",
+          "drain_plug_torque": "25–30 Nm (M14x1.5)",
+          "coolant_spec": "MB 325.0 / Glysantin G48 (plavo-zeleni – do 2013.) | MB 325.6 / G40 (ljubičasto-rozi – 2014–2019, odvojeni krug vodenog intercoolera)",
+          "coolant_capacity": "12.5 L (GLE 43) | 14.5 L (ML 63 / GLE 63 S)",
+          "ac_gas": "R134a (750 ± 20 g – do 2016.) | R1234yf (700 ± 20 g – 2017–2019)"
+        },
+        "filters": {
+          "oil_filter_type": "Uložak filtera (Cartridge)",
+          "air_filter_type": "Dvostruki sportski panelni filter (2 komada – lijeva i desna kutija)",
+          "cabin_filter_type": "2x filter kabine (predfilter u motornom prostoru + glavni polen filter sa aktivnim ugljem ispod suvozačeve kasete)",
+          "fuel_filter_type": "Integrisan u rezervoaru"
+        },
+        "battery": {
+          "type_key": "agm_or_efb",
+          "capacity_ah": "95 Ah AGM (ispod suvozačevog sjedišta + pomoćni Start-Stop AGM akumulator 12V 12Ah u prtljažniku ispod podnice)",
+          "cca_en": "850 A",
+          "dimensions_mm": "353 x 175 x 190 mm",
+          "polarity_key": "right_plus"
+        },
+        "bulbs": {
+          "headlight_type_key": "led",
+          "low_beam": "ML 63 AMG: Bi-Xenon / ILS D1S (35W) | GLE 43 / GLE 63 / 63 S: LED Intelligent Light System (integrisani LED modul)",
+          "high_beam": "Bi-Xenon: D1S + H7 (55W) | LED ILS: integrisani LED modul",
+          "fog_light": "AMG modeli nemaju zasebne maglenke u braniku",
+          "front_turn": "PSY24W / Integrisani LED",
+          "license_plate": "Fabrički LED modul"
+        },
+        "wheels": {
+          "bolt_pattern": "5x112",
+          "center_bore": "66.6 mm",
+          "lug_torque": "150 Nm (M14x1.5 – sferni/kuglasti šarafi R13)",
+          "rim_sizes": [
+            "9Jx20 ET41 / ET57 (serijske 20\" AMG na W166 SUV – apsolutni minimum za 375/390 mm perforirane prednje diskove i 6-klipne fiksne čeljusti)",
+            "9Jx21 ET53 (W166 SUV 21\" AMG) | 10Jx21 ET52.5 naprijed / 11Jx21 ET38 nazad (Coupé C292 GLE 43 / GLE 63)",
+            "10Jx22 ET56 naprijed / 11.5Jx22 ET42 nazad (kovane 22\" AMG Cross-Spoke felge na Coupé C292 GLE 63 S)"
+          ],
+          "tire_sizes": [
+            "265/45 R20 (SUV W166) | 275/50 R20 (Coupé C292 GLE 43)",
+            "295/35 R21 (SUV W166) | 275/45 R21 naprijed + 315/40 R21 nazad (Coupé C292)",
+            "285/40 R22 naprijed + 325/35 R22 nazad (Coupé C292 GLE 63 S)"
+          ],
+          "tire_pressure_normal": "2.4 bar / 2.4 bar (Coupé C292 21\"/22\": 2.6 / 2.6 bar)",
+          "tire_pressure_loaded": "2.8 bar / 3.1 bar"
+        },
+        "ignition_drivetrain": {
+          "glow_or_spark": "6x iridijumska svjećica NGK SILZKFR8D7S (GLE 43 – zamjena na 30.000–40.000 km) | 8x hladnija iridijumska svjećica NGK SILZKFR8E7S / Bosch ZR5SI332 (ML 63 / GLE 63 / 63 S – zamjena na 25.000–30.000 km)",
+          "flywheel_type": "Konverter obrtnog momenta (automatik 9 brzina AMG SPEEDSHIFT TCT 9G 725.0 na GLE 43 sa 4MATIC 31:69; automatik 7 brzina AMG SPEEDSHIFT PLUS 7G-TRONIC 722.9 na ML 63 / GLE 63 / 63 S sa stalnim AMG Performance 4MATIC 40:60)",
+          "transmission_oil": "Automatik 7 brzina AMG SPEEDSHIFT PLUS (722.9): ~9.0 L (MB 236.15 – preporuka zamjene svakih 45.000–50.000 km sa filterom) | Automatik 9 brzina AMG SPEEDSHIFT TCT 9G (725.0 – GLE 43): ~10.0–10.5 L (MB 236.17) | Prednji i zadnji diferencijal: ~1.1 L naprijed + ~1.2 L nazad (MB 235.7 / 75W-85 GL-5)"
+        },
+        "service_intervals": {
+          "oil_change_km": "6.000–8.000 km / 1 god. (GLE 43) | 5.000–7.500 km / 1 god. (ML 63 / GLE 63 / 63 S – redovno mijenjati ulje i kontrolisati gumice hladnjaka ulja i zatezače lanaca)",
+          "timing_drive_key": "timing_chain",
+          "timing_interval": "Razvodni lanci (M276.821 / M157.982 5.5 V8 Bi-Turbo)",
+          "wiper_front": "650 mm / 580 mm (Bosch Aerotwin A294S)",
+          "wiper_rear": "300 mm (W166 SUV; Coupé C292 nema zadnji brisač)"
+        }
+      }
+    }
+  ]
+}

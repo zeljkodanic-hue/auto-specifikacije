@@ -1,0 +1,218 @@
+{
+  "brand": "Mercedes-Benz",
+  "brand_slug": "mercedes-benz",
+  "model": "GLK-Klasa (X204)",
+  "model_slug": "glk-x204",
+  "years": "2008–2015",
+  "engines": [
+    {
+      "name": "GLK 200 CDI, GLK 220 CDI & GLK 250 CDI / BlueTEC 2.1 4-cilindra Common-Rail (105–150 kW / 143–204 KS)",
+      "slug": "diesel-glk-x204-om651",
+      "engine_codes": [
+        "OM651.916 / OM651.912 (GLK 200 CDI 143 KS, GLK 220 CDI / BlueTEC 170 KS & GLK 250 CDI / BlueTEC 204 KS – 2.1 4-cilindra sa lancem nazad, zadnji pogon i 4MATIC, 2009–2015)"
+      ],
+      "fuel": "diesel",
+      "specs": {
+        "oil": {
+          "viscosity": "5W-30 / 0W-30 / 5W-40",
+          "oem_spec": "MB 229.51 / MB 229.52 (obavezno low-SAPS ulje za DPF filter čestica i SCR/AdBlue sistem)",
+          "capacity_with_filter": "6.5 L (OM651 2.1 CDI)",
+          "drain_plug_torque": "25–30 Nm (M14x1.5 – preporuka zamjene bakarne podloške)",
+          "coolant_spec": "MB 325.0 / Glysantin G48 (plavo-zeleni – do 2013.) | MB 325.6 / G40 (ljubičasto-rozi – kasni LCI 2013–2015)",
+          "coolant_capacity": "8.5 L",
+          "ac_gas": "R134a (590 ± 15 g)"
+        },
+        "filters": {
+          "oil_filter_type": "Uložak filtera (Cartridge)",
+          "air_filter_type": "Panelni filter",
+          "cabin_filter_type": "Polen filter sa aktivnim ugljem (ispod suvozačeve kasete – 295 x 260 x 45 mm)",
+          "fuel_filter_type": "Metalni kanister sa integrisanim grijačem i senzorom vode (samoodzračivanje preko pumpe u rezervoaru davanjem kontakta)"
+        },
+        "battery": {
+          "type_key": "agm_or_efb",
+          "capacity_ah": "80–95 Ah AGM (glavni akumulator u motornom prostoru naprijed desno + pomoćni Start-Stop AGM akumulator 12V 12Ah u prtljažniku ispod podnice na BlueEFFICIENCY / LCI verzijama)",
+          "cca_en": "800–850 A",
+          "dimensions_mm": "315 x 175 x 190 mm | 353 x 175 x 190 mm",
+          "polarity_key": "right_plus"
+        },
+        "bulbs": {
+          "headlight_type_key": "halogen",
+          "low_beam": "Halogeni: H7 (55W) | Bi-Xenon / ILS (Intelligent Light System): D1S (35W)",
+          "high_beam": "Halogeni: H7 (55W) | Bi-Xenon / ILS: D1S + H7 (55W)",
+          "fog_light": "H11 / H7 (pre-LCI 2008–2012) | LCI (2012–2015) ima LED dnevna svjetla u braniku bez zasebnih maglenki",
+          "front_turn": "PY21W / PSY24W (Halogen) | Integrisani LED (LCI ILS Xenon)",
+          "license_plate": "W5W (2 komada – pre-LCI) | Fabrički LED modul (LCI 2012–2015)"
+        },
+        "wheels": {
+          "bolt_pattern": "5x112",
+          "center_bore": "66.6 mm (standardni Mercedes centralni otvor 66.6 mm)",
+          "lug_torque": "150 Nm (M14x1.5 – sferni/kuglasti šarafi R13; PAŽNJA: iako je GLK X204 baziran na W204 platformi, kao SUV koristi veći moment pritezanja 150 Nm umjesto 130 Nm!)",
+          "rim_sizes": [
+            "7.5Jx17 ET47.5 (serijske 17\" na GLK 200 CDI / 220 CDI – 330 mm prednji kočioni diskovi)",
+            "7.5Jx19 ET47 naprijed / 8.5Jx19 ET52 nazad (Sport / AMG Line – staggered set)",
+            "8.5Jx20 ET45 naprijed / 9.5Jx20 ET57 nazad (AMG Line 20\" – staggered set)"
+          ],
+          "tire_sizes": [
+            "235/60 R17",
+            "235/50 R19 naprijed + 255/45 R19 nazad (ili 235/50 R19 square)",
+            "235/45 R20 naprijed + 255/40 R20 nazad"
+          ],
+          "tire_pressure_normal": "2.3 bar / 2.3 bar (sa 19\"/20\": 2.4 / 2.4 bar)",
+          "tire_pressure_loaded": "2.6 bar / 2.9 bar"
+        },
+        "ignition_drivetrain": {
+          "glow_or_spark": "4x grijač 4.4V (Bosch 0 250 403 008 / Beru GE115)",
+          "flywheel_type": "Plivajući zamajac DMF (manuelni 6 brzina na zadnjem pogonu 200/220 CDI); konverter obrtnog momenta na automatiku 7G-TRONIC / 7G-TRONIC PLUS (722.9 – standard na svim 4MATIC i 250 CDI)",
+          "transmission_oil": "Manuelni 6 brzina (711.6): ~1.5–1.8 L (MB 235.10 / 75W-80 GL-4) | Automatik 7 brzina 7G-TRONIC (722.9 do 2010.): ~9.0 L (MB 236.14 – crveno ATF ulje) | Automatik 7G-TRONIC PLUS (722.9 od 2011+): ~9.0 L (MB 236.15 – plavo/zeleno ATF ulje FE – zamjena svakih 60.000 km sa filterom; kod 4MATIC verzija razvodnik pogona 'transfer case' dijeli ulje sa automatskim mjenjačem!) | Prednji i zadnji diferencijal: ~0.6 L naprijed (4MATIC) + ~1.1 L nazad (MB 235.7 / 75W-85 GL-5)"
+        },
+        "service_intervals": {
+          "oil_change_km": "10.000–12.000 km / 1 god. (ASSYST Plus fabrički do 25.000 km; na OM651 redovno kontrolisati zatezač lanca, plastično kućište filtera goriva/vode i podloške dizni; na 4MATIC verzijama obavezno redovno mijenjati ulje mjenjača jer podmazuje i razvodnik pogona!)",
+          "timing_drive_key": "timing_chain",
+          "timing_interval": "Razvodni lanac sa zadnje strane motora (OM651)",
+          "wiper_front": "550 mm / 475 mm (Bosch Aerotwin A204S – specifični par metlica za GLK X204)",
+          "wiper_rear": "300 mm (Bosch Rear H301)"
+        }
+      }
+    },
+    {
+      "name": "GLK 320 CDI & GLK 350 CDI 3.0 V6 Common-Rail 4MATIC (165–195 kW / 224–265 KS)",
+      "slug": "diesel-glk-x204-v6",
+      "engine_codes": [
+        "OM642.961 / OM642.832 / OM642.835 (GLK 320 CDI 224 KS 2008–2009 & GLK 350 CDI 4MATIC 224 / 231 / 265 KS – 3.0 V6 Common-Rail, 2008–2015)"
+      ],
+      "fuel": "diesel",
+      "specs": {
+        "oil": {
+          "viscosity": "5W-30 / 0W-30 / 5W-40",
+          "oem_spec": "MB 229.51 / MB 229.52 (obavezno low-SAPS ulje za DPF filter čestica)",
+          "capacity_with_filter": "8.0–8.5 L (OM642 3.0 V6 – provjeriti šipkom nakon zagrijavanja)",
+          "drain_plug_torque": "25–30 Nm (M14x1.5 – preporuka zamjene bakarne podloške)",
+          "coolant_spec": "MB 325.0 / Glysantin G48 (plavo-zeleni) ili MB 325.6 / G40 (ljubičasto-rozi od 2013+)",
+          "coolant_capacity": "10.5 L",
+          "ac_gas": "R134a (590 ± 15 g)"
+        },
+        "filters": {
+          "oil_filter_type": "Uložak filtera (Cartridge)",
+          "air_filter_type": "Dvostruki panelni filter (2 komada – lijeva i desna strana motora)",
+          "cabin_filter_type": "Polen filter sa aktivnim ugljem (ispod suvozačeve kasete – 295 x 260 x 45 mm)",
+          "fuel_filter_type": "Metalni kanister sa integrisanim grijačem i senzorom vode u sredini V-bloka"
+        },
+        "battery": {
+          "type_key": "agm_or_efb",
+          "capacity_ah": "95 Ah AGM (glavni akumulator naprijed desno + pomoćni Start-Stop AGM akumulator 12V 12Ah u prtljažniku na LCI verzijama)",
+          "cca_en": "850 A",
+          "dimensions_mm": "353 x 175 x 190 mm",
+          "polarity_key": "right_plus"
+        },
+        "bulbs": {
+          "headlight_type_key": "halogen",
+          "low_beam": "Halogeni: H7 (55W) | Bi-Xenon / ILS: D1S (35W)",
+          "high_beam": "Halogeni: H7 (55W) | Bi-Xenon / ILS: D1S + H7 (55W)",
+          "fog_light": "H11 / H7 (pre-LCI) | LED dnevna svjetla (LCI)",
+          "front_turn": "PY21W / PSY24W / LED",
+          "license_plate": "W5W (pre-LCI) | Fabrički LED modul (LCI)"
+        },
+        "wheels": {
+          "bolt_pattern": "5x112",
+          "center_bore": "66.6 mm",
+          "lug_torque": "150 Nm (M14x1.5 – sferni/kuglasti šarafi R13)",
+          "rim_sizes": [
+            "7.5Jx17 ET47.5 (serijske 17\" – 330 mm prednji kočioni diskovi)",
+            "7.5Jx19 ET47 naprijed / 8.5Jx19 ET52 nazad (Sport / AMG Line)",
+            "8.5Jx20 ET45 naprijed / 9.5Jx20 ET57 nazad (AMG Line 20\")"
+          ],
+          "tire_sizes": [
+            "235/60 R17",
+            "235/50 R19 naprijed + 255/45 R19 nazad",
+            "235/45 R20 naprijed + 255/40 R20 nazad"
+          ],
+          "tire_pressure_normal": "2.4 bar / 2.4 bar",
+          "tire_pressure_loaded": "2.7 bar / 3.0 bar"
+        },
+        "ignition_drivetrain": {
+          "glow_or_spark": "6x grijač 4.4V (Bosch 0 250 403 008 / Beru GE105)",
+          "flywheel_type": "Konverter obrtnog momenta (automatik 7 brzina 7G-TRONIC / 7G-TRONIC PLUS 722.9 sa integrisanim 4MATIC razvodnikom pogona)",
+          "transmission_oil": "Automatik 7 brzina 7G-TRONIC (722.9 do 2010.): ~9.0 L (MB 236.14 – crveno ATF ulje) | Automatik 7G-TRONIC PLUS (722.9 od 2011+): ~9.0 L (MB 236.15 – plavo/zeleno ATF ulje FE – zamjena svakih 60.000 km sa filterom) | Prednji i zadnji diferencijal: ~0.6 L naprijed + ~1.1 L nazad (MB 235.7 / 75W-85 GL-5)"
+        },
+        "service_intervals": {
+          "oil_change_km": "10.000–12.000 km / 1 god. (poznate slabe tačke OM642 V6: ljubičaste gumice hladnjaka ulja u V-bloku, zaptivka usisa turbine i klapne usisne grane M55)",
+          "timing_drive_key": "timing_chain",
+          "timing_interval": "Dvostruki razvodni lanac (OM642 3.0 V6)",
+          "wiper_front": "550 mm / 475 mm (Bosch Aerotwin A204S)",
+          "wiper_rear": "300 mm (Bosch Rear H301)"
+        }
+      }
+    },
+    {
+      "name": "GLK 200, GLK 250, GLK 280, GLK 300 & GLK 350 2.0 Turbo / V6 Benzinci (135–225 kW / 184–306 KS)",
+      "slug": "petrol-glk-x204",
+      "engine_codes": [
+        "M274.920 (GLK 200 184 KS & GLK 250 4MATIC 211 KS – 2.0 4-cilindra Turbo, LCI 2013–2015)",
+        "M272.948 / M272.971 / M272.991 (GLK 280 / GLK 300 4MATIC 3.0 V6 231 KS & GLK 350 4MATIC 3.5 V6 272 KS – pre-LCI 2008–2011)",
+        "M276.957 (GLK 350 / GLK 350 4MATIC 306 KS – 3.5 V6 BlueDIRECT, LCI 2011–2015)"
+      ],
+      "fuel": "petrol",
+      "specs": {
+        "oil": {
+          "viscosity": "5W-40 / 0W-40 / 5W-30 (preporuka 5W-40 / 0W-40 puna sintetika MB 229.5 na intervalu 8.000–10.000 km)",
+          "oem_spec": "MB 229.5 (najbolji izbor za M274, M272 i M276 motore)",
+          "capacity_with_filter": "6.0–6.5 L (M274 2.0 Turbo & M276 3.5 V6) | 8.0 L (M272 3.0 / 3.5 V6)",
+          "drain_plug_torque": "25–30 Nm (M14x1.5)",
+          "coolant_spec": "MB 325.0 / Glysantin G48 (plavo-zeleni) ili MB 325.6 / G40 (ljubičasto-rozi od 2013+)",
+          "coolant_capacity": "8.5 L (4-cil.) | 10.0 L (V6)",
+          "ac_gas": "R134a (590 ± 15 g)"
+        },
+        "filters": {
+          "oil_filter_type": "Uložak filtera (Cartridge)",
+          "air_filter_type": "Panelni filter (1 komad – M274/M276) | Dvostruki panelni filter (2 komada – M272 V6)",
+          "cabin_filter_type": "Polen filter sa aktivnim ugljem (ispod suvozačeve kasete – 295 x 260 x 45 mm)",
+          "fuel_filter_type": "Integrisan u rezervoaru"
+        },
+        "battery": {
+          "type_key": "agm_or_efb",
+          "capacity_ah": "80–95 Ah AGM (glavni akumulator naprijed desno + pomoćni Start-Stop AGM akumulator 12V 12Ah u prtljažniku na LCI verzijama)",
+          "cca_en": "800–850 A",
+          "dimensions_mm": "315 x 175 x 190 mm | 353 x 175 x 190 mm",
+          "polarity_key": "right_plus"
+        },
+        "bulbs": {
+          "headlight_type_key": "halogen",
+          "low_beam": "Halogeni: H7 (55W) | Bi-Xenon / ILS: D1S (35W)",
+          "high_beam": "Halogeni: H7 (55W) | Bi-Xenon / ILS: D1S + H7 (55W)",
+          "fog_light": "H11 / H7 (pre-LCI) | LED dnevna svjetla (LCI)",
+          "front_turn": "PY21W / PSY24W / LED",
+          "license_plate": "W5W (pre-LCI) | Fabrički LED modul (LCI)"
+        },
+        "wheels": {
+          "bolt_pattern": "5x112",
+          "center_bore": "66.6 mm",
+          "lug_torque": "150 Nm (M14x1.5 – sferni/kuglasti šarafi R13)",
+          "rim_sizes": [
+            "7.5Jx17 ET47.5 (serijske 17\" felge)",
+            "7.5Jx19 ET47 naprijed / 8.5Jx19 ET52 nazad (Sport / AMG Line)",
+            "8.5Jx20 ET45 naprijed / 9.5Jx20 ET57 nazad (AMG Line 20\")"
+          ],
+          "tire_sizes": [
+            "235/60 R17",
+            "235/50 R19 naprijed + 255/45 R19 nazad",
+            "235/45 R20 naprijed + 255/40 R20 nazad"
+          ],
+          "tire_pressure_normal": "2.3 bar / 2.3 bar",
+          "tire_pressure_loaded": "2.6 bar / 2.9 bar"
+        },
+        "ignition_drivetrain": {
+          "glow_or_spark": "4x iridijumska svjećica NGK SILZKFR8D7S (M274) | 6x iridijumska svjećica NGK PLKR7A (M272) / NGK SILZKFR8D7S (M276 – zamjena na 50.000 km)",
+          "flywheel_type": "Konverter obrtnog momenta (svi benzinski GLK modeli imaju automatik 7 brzina 7G-TRONIC / 7G-TRONIC PLUS 722.9)",
+          "transmission_oil": "Automatik 7 brzina 7G-TRONIC (722.9 do 2010.): ~9.0 L (MB 236.14 – crveno ATF ulje) | Automatik 7G-TRONIC PLUS (722.9 od 2011+): ~9.0 L (MB 236.15 – plavo/zeleno ATF ulje FE – zamjena svakih 60.000 km sa filterom) | Prednji i zadnji diferencijal: ~0.6 L naprijed (4MATIC) + ~1.1 L nazad (MB 235.7 / 75W-85 GL-5)"
+        },
+        "service_intervals": {
+          "oil_change_km": "8.000–10.000 km / 1 god. (na M272 kontrolisati klapne plastične usisne grane; na ranim M276 V6 provjeriti nepovratne ventile i zatezače lanaca)",
+          "timing_drive_key": "timing_chain",
+          "timing_interval": "Razvodni lanac / lanci (M274 / M272 / M276)",
+          "wiper_front": "550 mm / 475 mm (Bosch Aerotwin A204S)",
+          "wiper_rear": "300 mm (Bosch Rear H301)"
+        }
+      }
+    }
+  ]
+}

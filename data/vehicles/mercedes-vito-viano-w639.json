@@ -1,0 +1,286 @@
+{
+  "brand": "Mercedes-Benz",
+  "brand_slug": "mercedes-benz",
+  "model": "Vito / Viano (W639)",
+  "model_slug": "vito-viano-w639",
+  "years": "2003–2014",
+  "engines": [
+    {
+      "name": "Vito 109 / 111 / 115 CDI & Viano 2.0 / 2.2 CDI OM646 Common-Rail (65–110 kW / 88–150 KS)",
+      "slug": "diesel-vito-viano-w639-om646",
+      "engine_codes": [
+        "OM646.980 / OM646.981 / OM646.982 / OM646.983 (Vito 109 CDI 88 / 95 KS, Vito 111 CDI / Viano 2.0 CDI 109 / 116 KS & Vito 115 CDI / Viano 2.2 CDI 150 KS – 2.15 4-cilindra Common-Rail, zadnji pogon i 4MATIC, pre-LCI 2003–2010)"
+      ],
+      "fuel": "diesel",
+      "specs": {
+        "oil": {
+          "viscosity": "5W-30 / 5W-40 / 0W-40",
+          "oem_spec": "MB 229.51 / MB 229.31 (obavezno low-SAPS ulje za modele sa DPF filterom čestica od 2006+) | MB 229.5 / MB 229.3 (za rane modele 2003–2005 bez DPF-a)",
+          "capacity_with_filter": "8.5–9.0 L (OM646 2.15 CDI u kombi izvedbi ima dublji karter za 8.5–9.0 L ulja!)",
+          "drain_plug_torque": "25–30 Nm (M14x1.5 – preporuka zamjene bakarne podloške)",
+          "coolant_spec": "MB 325.0 / Glysantin G48 (plavo-zeleni koncentrat)",
+          "coolant_capacity": "10.0–11.5 L (zavisno od zadnjeg grijača / 2. isparivača klime)",
+          "ac_gas": "R134a (550 ± 20 g – samo prednja klima) | R134a (830–880 ± 20 g – sa zadnjom klimom)"
+        },
+        "filters": {
+          "oil_filter_type": "Uložak filtera (Cartridge)",
+          "air_filter_type": "Panelni filter",
+          "cabin_filter_type": "Polen filter sa aktivnim ugljem (u motornom prostoru ispod vjetrobrana)",
+          "fuel_filter_type": "Metalni kanister filter goriva sa senzorom vode (obavezno napuniti čistim dizelom ili ozračiti sistem prije prvog paljenja)"
+        },
+        "battery": {
+          "type_key": "agm_or_efb",
+          "capacity_ah": "95–100 Ah standardni / AGM akumulator (smješten ispod vozačevog sjedišta u kutiji sjedišta!)",
+          "cca_en": "800–850 A",
+          "dimensions_mm": "353 x 175 x 190 mm",
+          "polarity_key": "right_plus"
+        },
+        "bulbs": {
+          "headlight_type_key": "halogen",
+          "low_beam": "Halogeni: H7 (55W) | Bi-Xenon (opcija na Vianu): D2S (35W)",
+          "high_beam": "Halogeni: H1 (55W) | Bi-Xenon: D2S + H1 (55W)",
+          "fog_light": "H3 (55W – integrisana u glavnom faru na pre-LCI W639!)",
+          "front_turn": "PY21W (narandžasta sijalica)",
+          "license_plate": "C5W (36 mm – 2 komada)"
+        },
+        "wheels": {
+          "bolt_pattern": "5x112",
+          "center_bore": "66.6 mm (standardni Mercedes centralni otvor 66.6 mm)",
+          "lug_torque": "180 Nm za čelične felge / 170–180 Nm za alu felge (M14x1.5 – sferni/kuglasti šarafi R14; kombi W639 ima veći radijus kugle R14 i veći moment pritezanja od putničkih automobila!)",
+          "rim_sizes": [
+            "6.5Jx16 ET60 (serijske 16\" čelične/alu felge – 300 mm prednji diskovi)",
+            "7Jx17 ET56 (17\" alu felge na Vianu / Sport paketu)",
+            "7.5Jx18 ET56 (opcione 18\" felge na Vianu)"
+          ],
+          "tire_sizes": [
+            "195/65 R16C (104/102T) | 205/65 R16C (107/105T) | 225/60 R16 (Viano)",
+            "225/55 R17 (101V XL / 104H C)",
+            "245/45 R18 (100W XL)"
+          ],
+          "tire_pressure_normal": "3.0 bar / 3.0 bar (teretni Vito C-gume: 3.3 / 3.5 bar; putnički Viano XL: 2.5 / 2.6 bar)",
+          "tire_pressure_loaded": "3.5 bar / 4.2 bar (teretni C) | 2.8 bar / 3.2 bar (Viano XL)"
+        },
+        "ignition_drivetrain": {
+          "glow_or_spark": "4x grijač 11V (Beru GN003 / Bosch 0 250 202 142)",
+          "flywheel_type": "Plivajući zamajac DMF (manuelni 6 brzina ECO Gear 711.651 / 716.6); konverter obrtnog momenta (automatik 5 brzina 5G-TRONIC 722.6 + zadnji pogon ili stalni 4MATIC)",
+          "transmission_oil": "Manuelni 6 brzina (711.651 / 716.6): ~1.5–1.8 L (MB 235.10 / 75W-80 GL-4) | Automatik 5 brzina 5G-TRONIC (722.6): ~8.0–9.0 L (MB 236.14 – zamjena svakih 60.000 km sa filterom i konektorom) | Razvodnik pogona (4MATIC): ~0.8 L (MB 236.12 ATF) | Prednji i zadnji diferencijal: ~1.1 L naprijed (4MATIC) + ~1.6 L nazad (MB 235.7 / 75W-85 GL-5)"
+        },
+        "service_intervals": {
+          "oil_change_km": "10.000–15.000 km / 1 god. (poznate slabe tačke OM646: bakarne podloške dizni 'black death', termostat, plastična usisna grana i zglobovi kardana na dužim međuosovinskim razmacima)",
+          "timing_drive_key": "timing_chain",
+          "timing_interval": "Dvostruki razvodni lanac (OM646)",
+          "wiper_front": "700 mm / 650 mm (Bosch Aerotwin A298S)",
+          "wiper_rear": "400 mm (zadnja vrata)"
+        }
+      }
+    },
+    {
+      "name": "Vito 110 / 113 / 116 CDI & Viano 2.0 / 2.2 CDI OM651 Common-Rail (70–120 kW / 95–163 KS)",
+      "slug": "diesel-vito-viano-w639-om651",
+      "engine_codes": [
+        "OM651.940 (Vito 110 CDI 95 KS, Vito 113 CDI / Viano 2.0 CDI 136 KS & Vito 116 CDI / Viano 2.2 CDI 163 KS – 2.15 4-cilindra sa lancem nazad, zadnji pogon i 4MATIC, LCI 2010–2014)"
+      ],
+      "fuel": "diesel",
+      "specs": {
+        "oil": {
+          "viscosity": "5W-30 / 0W-30 / 5W-40",
+          "oem_spec": "MB 229.51 / MB 229.52 (obavezno low-SAPS ulje za DPF filter čestica)",
+          "capacity_with_filter": "9.0 L (OM651.940 u kombi izvedbi W639 prima 9.0 L ulja – više nego u putničkim modelima!)",
+          "drain_plug_torque": "25–30 Nm (M14x1.5 – preporuka zamjene bakarne podloške)",
+          "coolant_spec": "MB 325.0 / Glysantin G48 (plavo-zeleni – do 2013.) | MB 325.6 / G40 (ljubičasto-rozi – 2014.)",
+          "coolant_capacity": "10.0–11.5 L",
+          "ac_gas": "R134a (550 ± 20 g – prednja) | R134a (830–880 ± 20 g – sa zadnjom klimom)"
+        },
+        "filters": {
+          "oil_filter_type": "Uložak filtera (Cartridge)",
+          "air_filter_type": "Panelni filter",
+          "cabin_filter_type": "Polen filter sa aktivnim ugljem (u motornom prostoru ispod vjetrobrana)",
+          "fuel_filter_type": "Metalni kanister sa integrisanim grijačem i senzorom vode (samoodzračivanje preko pumpe u rezervoaru davanjem kontakta)"
+        },
+        "battery": {
+          "type_key": "agm_or_efb",
+          "capacity_ah": "95–100 Ah AGM (smješten ispod vozačevog sjedišta)",
+          "cca_en": "850 A",
+          "dimensions_mm": "353 x 175 x 190 mm",
+          "polarity_key": "right_plus"
+        },
+        "bulbs": {
+          "headlight_type_key": "halogen",
+          "low_beam": "Halogeni (LCI 2010–2014): H7 (55W) | Bi-Xenon (opcija na Vianu LCI): D1S (35W)",
+          "high_beam": "Halogeni: H1 (55W) | Bi-Xenon: D1S + H1 (55W)",
+          "fog_light": "H11 (55W – LCI 2010–2014)",
+          "front_turn": "PY21W",
+          "license_plate": "C5W (36 mm)"
+        },
+        "wheels": {
+          "bolt_pattern": "5x112",
+          "center_bore": "66.6 mm",
+          "lug_torque": "180 Nm za čelične felge / 170–180 Nm za alu felge (M14x1.5 – sferni/kuglasti šarafi R14)",
+          "rim_sizes": [
+            "6.5Jx16 ET60 (serijske 16\" čelične/alu felge)",
+            "7Jx17 ET56 (17\" alu felge)",
+            "7.5Jx18 ET56 (opcione 18\" felge na Vianu)"
+          ],
+          "tire_sizes": [
+            "205/65 R16C (107/105T) | 225/60 R16 (Viano)",
+            "225/55 R17 (101V XL / 104H C)",
+            "245/45 R18 (100W XL)"
+          ],
+          "tire_pressure_normal": "3.0 bar / 3.0 bar (teretni Vito C-gume: 3.3 / 3.5 bar; putnički Viano XL: 2.5 / 2.6 bar)",
+          "tire_pressure_loaded": "3.5 bar / 4.2 bar (teretni C) | 2.8 bar / 3.2 bar (Viano XL)"
+        },
+        "ignition_drivetrain": {
+          "glow_or_spark": "4x grijač 4.4V (Bosch 0 250 403 008 / Beru GE115)",
+          "flywheel_type": "Plivajući zamajac DMF (manuelni 6 brzina ECO Gear 360 711.680); konverter obrtnog momenta (automatik 5 brzina 5G-TRONIC 722.6 + zadnji pogon ili stalni 4MATIC)",
+          "transmission_oil": "Manuelni 6 brzina ECO Gear (711.680): ~1.8–2.1 L (MB 235.10 / 75W-80 GL-4) | Automatik 5 brzina 5G-TRONIC (722.6): ~8.0–9.0 L (MB 236.14 – zamjena svakih 60.000 km sa filterom i konektorom) | Razvodnik pogona (4MATIC): ~0.8 L (MB 236.12 ATF) | Prednji i zadnji diferencijal: ~1.1 L naprijed + ~1.6 L nazad (MB 235.7 / 75W-85 GL-5)"
+        },
+        "service_intervals": {
+          "oil_change_km": "10.000–15.000 km / 1 god. (na OM651 redovno pratiti zatezač lanca, plastično kućište filtera goriva/vode i EGR hladnjak)",
+          "timing_drive_key": "timing_chain",
+          "timing_interval": "Razvodni lanac sa zadnje strane motora (OM651.940)",
+          "wiper_front": "700 mm / 650 mm (Bosch Aerotwin A298S)",
+          "wiper_rear": "400 mm (zadnja vrata)"
+        }
+      }
+    },
+    {
+      "name": "Vito 120 / 122 CDI & Viano 3.0 CDI 3.0 V6 Common-Rail (150–165 kW / 204–224 KS)",
+      "slug": "diesel-vito-viano-w639-om642",
+      "engine_codes": [
+        "OM642.990 / OM642.890 (Vito 120 CDI / Viano 3.0 CDI 204 KS 2006–2010 & Vito 122 CDI / Viano 3.0 CDI 224 KS LCI 2010–2014 – 3.0 V6 Common-Rail, zadnji pogon)"
+      ],
+      "fuel": "diesel",
+      "specs": {
+        "oil": {
+          "viscosity": "5W-30 / 0W-30 / 5W-40",
+          "oem_spec": "MB 229.51 / MB 229.52 (obavezno low-SAPS ulje za DPF filter čestica)",
+          "capacity_with_filter": "9.5–10.0 L (OM642 V6 u kombi izvedbi W639 ima veći karter od 9.5–10.0 L!)",
+          "drain_plug_torque": "25–30 Nm (M14x1.5)",
+          "coolant_spec": "MB 325.0 / Glysantin G48 (plavo-zeleni – do 2013.) | MB 325.6 / G40 (ljubičasto-rozi – 2014.)",
+          "coolant_capacity": "12.0 L",
+          "ac_gas": "R134a (550 ± 20 g – prednja) | R134a (830–880 ± 20 g – sa zadnjom klimom)"
+        },
+        "filters": {
+          "oil_filter_type": "Uložak filtera (Cartridge)",
+          "air_filter_type": "Dvostruki panelni filter (2 komada – lijeva i desna strana motora)",
+          "cabin_filter_type": "Polen filter sa aktivnim ugljem (u motornom prostoru ispod vjetrobrana)",
+          "fuel_filter_type": "Metalni kanister sa integrisanim grijačem i senzorom vode u sredini V-bloka"
+        },
+        "battery": {
+          "type_key": "agm_or_efb",
+          "capacity_ah": "95–100 Ah AGM (smješten ispod vozačevog sjedišta)",
+          "cca_en": "850 A",
+          "dimensions_mm": "353 x 175 x 190 mm",
+          "polarity_key": "right_plus"
+        },
+        "bulbs": {
+          "headlight_type_key": "halogen",
+          "low_beam": "Halogeni: H7 (55W) | Bi-Xenon: D2S (pre-LCI) / D1S (LCI)",
+          "high_beam": "H1 (55W)",
+          "fog_light": "H3 (pre-LCI) | H11 (LCI)",
+          "front_turn": "PY21W",
+          "license_plate": "C5W (36 mm)"
+        },
+        "wheels": {
+          "bolt_pattern": "5x112",
+          "center_bore": "66.6 mm",
+          "lug_torque": "180 Nm za čelične felge / 170–180 Nm za alu felge (M14x1.5 – sferni/kuglasti šarafi R14)",
+          "rim_sizes": [
+            "6.5Jx16 ET60 (16\" felge)",
+            "7Jx17 ET56 (17\" alu felge)",
+            "7.5Jx18 ET56 (18\" felge)"
+          ],
+          "tire_sizes": [
+            "205/65 R16C (107/105T) | 225/60 R16",
+            "225/55 R17",
+            "245/45 R18"
+          ],
+          "tire_pressure_normal": "3.0 bar / 3.0 bar (Viano XL: 2.6 / 2.7 bar)",
+          "tire_pressure_loaded": "3.5 bar / 4.2 bar (teretni C) | 2.9 bar / 3.3 bar (Viano XL)"
+        },
+        "ignition_drivetrain": {
+          "glow_or_spark": "6x grijač 4.4V (Bosch 0 250 403 008 / Beru GE105)",
+          "flywheel_type": "Konverter obrtnog momenta (svi 3.0 V6 CDI W639 modeli dolaze isključivo sa pojačanim automatikom 5 brzina 5G-TRONIC 722.6 + zadnji pogon)",
+          "transmission_oil": "Automatik 5 brzina 5G-TRONIC (722.6): ~8.0–9.0 L (MB 236.14 – zamjena svakih 60.000 km sa filterom i konektorom) | Zadnji diferencijal: ~1.6 L (MB 235.7 / 75W-85 GL-5)"
+        },
+        "service_intervals": {
+          "oil_change_km": "10.000 km / 1 god. (poznate slabe tačke OM642 V6: ljubičaste gumice hladnjaka ulja u V-bloku, zaptivka usisa turbine i klapne usisne grane M55)",
+          "timing_drive_key": "timing_chain",
+          "timing_interval": "Dvostruki razvodni lanac (OM642 3.0 V6)",
+          "wiper_front": "700 mm / 650 mm (Bosch Aerotwin A298S)",
+          "wiper_rear": "400 mm (zadnja vrata)"
+        }
+      }
+    },
+    {
+      "name": "Vito 119 / 122 / 123 / 126 & Viano 3.2 / 3.5 / 3.7 V6 Benzinci (140–190 kW / 190–258 KS)",
+      "slug": "petrol-vito-viano-w639-v6",
+      "engine_codes": [
+        "M112.951 / M112.976 (Vito 119 / Viano 3.2 V6 190 KS, Vito 122 / Viano 3.2 V6 218 KS & Vito 123 / Viano 3.7 V6 231 KS – 2003–2008)",
+        "M272.978 (Vito 126 / Viano 3.5 V6 258 KS – 2007–2014)"
+      ],
+      "fuel": "petrol",
+      "specs": {
+        "oil": {
+          "viscosity": "0W-40 / 5W-40 / 5W-30 (preporuka 0W-40 / 5W-40 puna sintetika MB 229.5 na intervalu 8.000–10.000 km)",
+          "oem_spec": "MB 229.5 (najbolji izbor za M112 i M272 V6 motore)",
+          "capacity_with_filter": "8.0–8.5 L (M112 & M272 V6)",
+          "drain_plug_torque": "25–30 Nm (M14x1.5)",
+          "coolant_spec": "MB 325.0 / Glysantin G48 (plavo-zeleni)",
+          "coolant_capacity": "11.5 L",
+          "ac_gas": "R134a (550 ± 20 g – prednja) | R134a (830–880 ± 20 g – sa zadnjom klimom)"
+        },
+        "filters": {
+          "oil_filter_type": "Uložak filtera (Cartridge)",
+          "air_filter_type": "Dvostruki panelni filter (2 komada – lijeva i desna strana motora)",
+          "cabin_filter_type": "Polen filter sa aktivnim ugljem (u motornom prostoru ispod vjetrobrana)",
+          "fuel_filter_type": "Integrisan u rezervoaru"
+        },
+        "battery": {
+          "type_key": "agm_or_efb",
+          "capacity_ah": "95–100 Ah AGM (ispod vozačevog sjedišta)",
+          "cca_en": "850 A",
+          "dimensions_mm": "353 x 175 x 190 mm",
+          "polarity_key": "right_plus"
+        },
+        "bulbs": {
+          "headlight_type_key": "halogen",
+          "low_beam": "Halogeni: H7 (55W) | Bi-Xenon: D2S / D1S",
+          "high_beam": "H1 (55W)",
+          "fog_light": "H3 (pre-LCI) | H11 (LCI)",
+          "front_turn": "PY21W",
+          "license_plate": "C5W (36 mm)"
+        },
+        "wheels": {
+          "bolt_pattern": "5x112",
+          "center_bore": "66.6 mm",
+          "lug_torque": "180 Nm za čelične felge / 170–180 Nm za alu felge (M14x1.5 – sferni/kuglasti šarafi R14)",
+          "rim_sizes": [
+            "6.5Jx16 ET60",
+            "7Jx17 ET56",
+            "7.5Jx18 ET56"
+          ],
+          "tire_sizes": [
+            "225/60 R16",
+            "225/55 R17",
+            "245/45 R18"
+          ],
+          "tire_pressure_normal": "2.6 bar / 2.7 bar",
+          "tire_pressure_loaded": "2.9 bar / 3.3 bar"
+        },
+        "ignition_drivetrain": {
+          "glow_or_spark": "12x platinasta svjećica NGK PFR5R-11 (M112 V6 – 2 po cilindru) | 6x iridijumska svjećica NGK PLKR7A (M272 V6)",
+          "flywheel_type": "Konverter obrtnog momenta (svi V6 benzinci dolaze sa automatikom 5 brzina 5G-TRONIC 722.6 + zadnji pogon)",
+          "transmission_oil": "Automatik 5 brzina 5G-TRONIC (722.6): ~8.0–9.0 L (MB 236.14 – zamjena svakih 60.000 km sa filterom i konektorom) | Zadnji diferencijal: ~1.6 L (MB 235.7 / 75W-85 GL-5)"
+        },
+        "service_intervals": {
+          "oil_change_km": "8.000–10.000 km / 1 god.",
+          "timing_drive_key": "timing_chain",
+          "timing_interval": "Dvostruki razvodni lanac (M112 / M272 V6)",
+          "wiper_front": "700 mm / 650 mm (Bosch Aerotwin A298S)",
+          "wiper_rear": "400 mm"
+        }
+      }
+    }
+  ]
+}

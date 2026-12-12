@@ -1,0 +1,218 @@
+{
+  "brand": "Mercedes-Benz",
+  "brand_slug": "mercedes-benz",
+  "model": "S-Klasa (W223 / V223) & AMG / Maybach",
+  "model_slug": "s-class-w223-v223",
+  "years": "2020–danas",
+  "engines": [
+    {
+      "name": "S 350 d, S 400 d & S 450 d 4MATIC 2.9 / 3.0 Redni 6-cilindar Common-Rail (210–270 kW / 286–367 KS)",
+      "slug": "diesel-s-class-w223-om656",
+      "engine_codes": [
+        "OM656.929 (S 350 d / 4MATIC 286 KS & S 400 d 4MATIC 330 KS – 2.9 redni 6-cilindar 'six-in-line' Bi-Turbo dizel sa AdBlue SCR, 2020–2023)",
+        "OM656M.829 (S 450 d 4MATIC 367 + 20 KS – 3.0 redni 6-cilindar Bi-Turbo dizel sa integrisanim 48V ISG starter-generatorom u mjenjaču, 2023–danas)"
+      ],
+      "fuel": "diesel",
+      "specs": {
+        "oil": {
+          "viscosity": "0W-20 / 5W-30 / 0W-30 / 0W-40",
+          "oem_spec": "MB 229.71 / MB 229.72 (0W-20 – fabričko punjenje za OM656/OM656M) | MB 229.52 / MB 229.51 / MB 229.61 (5W-30 / 0W-30 / 0W-40)",
+          "capacity_with_filter": "8.0–9.0 L (OM656 / OM656M R6 – elektronsko mjerenje nivoa ulja preko MBUX ekrana, nema klasične šipke)",
+          "drain_plug_torque": "25 Nm (M14x1.5)",
+          "coolant_spec": "MB 325.6 / MB 326.6 / Glysantin G40 (ljubičasto-rozi koncentrat, bez silikata)",
+          "coolant_capacity": "13.0 L",
+          "ac_gas": "R1234yf (600 ± 15 g – standard; +200 g sa zadnjom klimom; električni kompresor klime na 48V mHEV modelima)"
+        },
+        "filters": {
+          "oil_filter_type": "Uložak filtera (Cartridge)",
+          "air_filter_type": "Panelni filter",
+          "cabin_filter_type": "2x filter kabine (predfilter u motornom prostoru + glavni polen filter sa aktivnim ugljem / ENERGIZING AIR CONTROL HEPA mikrofilter ispod suvozačeve kasete)",
+          "fuel_filter_type": "Metalni kanister filter goriva sa senzorom vode (obavezno ozračiti sistem dijagnostikom XENTRY prije prvog paljenja)"
+        },
+        "battery": {
+          "type_key": "agm_or_efb",
+          "capacity_ah": "95–105 Ah AGM (glavni 12V akumulator u prtljažniku iza zadnjeg sjedišta + 48V Li-Ion baterija na S 450 d – obavezna registracija 12V akumulatora putem XENTRY / dijagnostike)",
+          "cca_en": "850–950 A",
+          "dimensions_mm": "353 x 175 x 190 mm | 393 x 175 x 190 mm",
+          "polarity_key": "right_plus"
+        },
+        "bulbs": {
+          "headlight_type_key": "led",
+          "low_beam": "DIGITAL LIGHT (standard na svim W223 / V223 / Maybach modelima): integrisani LED / mikro-ogledalni modul",
+          "high_beam": "DIGITAL LIGHT: integrisani LED modul",
+          "fog_light": "S-Klasa W223 nema zasebne maglenke u braniku (svjetlo za loše vrijeme integrisano u glavnim DIGITAL LIGHT farovima)",
+          "front_turn": "Integrisani / dinamički LED",
+          "license_plate": "Fabrički LED modul"
+        },
+        "wheels": {
+          "bolt_pattern": "5x112",
+          "center_bore": "66.6 mm (standardni Mercedes centralni otvor 66.6 mm)",
+          "lug_torque": "150 Nm (M14x1.5 – sferni/kuglasti šarafi R13)",
+          "rim_sizes": [
+            "8.5Jx19 ET30.5 (serijske 19\" felge na W223/V223 – minimum 19\" zbog velikih kočionih diskova)",
+            "8.5Jx20 ET30.5 naprijed / 9.5Jx20 ET43.5 nazad (AMG Line / 20\" felge – staggered set)",
+            "9Jx21 ET34 naprijed / 10Jx21 ET46 nazad (21\" felge – staggered set)"
+          ],
+          "tire_sizes": [
+            "255/45 R19",
+            "255/40 R20 naprijed + 285/35 R20 nazad",
+            "255/35 R21 naprijed + 285/30 R21 nazad"
+          ],
+          "tire_pressure_normal": "2.4 bar / 2.5 bar (sa 20\"/21\": 2.6 / 2.7 bar)",
+          "tire_pressure_loaded": "2.8 bar / 3.2 bar"
+        },
+        "ignition_drivetrain": {
+          "glow_or_spark": "6x grijač 4.4V",
+          "flywheel_type": "Konverter obrtnog momenta / integrisani 48V elektromotor ISG (automatik 9 brzina 9G-TRONIC 725.0 / 725.1 + zadnji pogon ili stalni 4MATIC; opcija upravljanja zadnjim točkovima 4WS do 4.5° ili 10°)",
+          "transmission_oil": "Automatik 9 brzina 9G-TRONIC (725.0 / 725.1): ~10.0–10.5 L (MB 236.17 – preporuka zamjene svakih 60.000–80.000 km zajedno sa integrisanim karterom/filterom) | Razvodnik pogona (4MATIC): ~0.7 L (MB 236.15) | Prednji i zadnji diferencijal: ~0.6 L naprijed + ~1.2 L nazad (75W-85 GL-5 MB 239.71 / MB 235.7)"
+        },
+        "service_intervals": {
+          "oil_change_km": "10.000 km / 1 god. (ASSYST Plus fabrički do 25.000 km; AIRMATIC zračni ovjes je standard na svim W223/V223 modelima)",
+          "timing_drive_key": "timing_chain",
+          "timing_interval": "Razvodni lanac (OM656 / OM656M 3.0 R6)",
+          "wiper_front": "630 mm / 550 mm (MAGIC VISION CONTROL sa integrisanim grijanim prskalicama u metlicama)",
+          "wiper_rear": "Nema zadnji brisač"
+        }
+      }
+    },
+    {
+      "name": "S 450, S 500, S 580, S 580 e PHEV & Maybach S 580 / S 680 V12 (270–450 kW / 367–612 KS)",
+      "slug": "petrol-hybrid-s-class-maybach-w223",
+      "engine_codes": [
+        "M256.930 / M256.830 (S 450 / 4MATIC 367 + 22 KS & S 500 4MATIC 435 + 22 KS – 3.0 redni 6-cilindar Turbo + 48V ISG starter-generator, 2020–danas)",
+        "M256.930 + elektromotor 110 kW (S 580 e / 4MATIC Plug-in Hybrid 510 KS – 3.0 R6 Turbo + 28.6 kWh baterija, 2021–danas)",
+        "M176.980 (S 580 4MATIC & Mercedes-Maybach S 580 4MATIC 503 + 22 KS – 4.0 V8 Bi-Turbo sa gašenjem cilindara + 48V ISG, 2020–danas)",
+        "M279.980 Maybach (Mercedes-Maybach S 680 4MATIC 612 KS / 900 Nm – ručno sklapani 6.0 V12 Bi-Turbo, 2021–danas)"
+      ],
+      "fuel": "petrol",
+      "specs": {
+        "oil": {
+          "viscosity": "0W-20 / 0W-40 / 0W-30 / 5W-30 (za M256 R6 mHEV: MB 229.71 / MB 229.72 0W-20 ili MB 229.52/229.61; za S 580 e PHEV: MB 229.51 / MB 229.52 0W-40; za M176 V8 & M279 V12: MB 229.51 / MB 229.52 / MB 229.6)",
+          "oem_spec": "MB 229.71 / MB 229.72 (M256 mHEV) | MB 229.51 / MB 229.52 (S 580 e PHEV & V8/V12)",
+          "capacity_with_filter": "8.5 L (S 450 / S 500 M256 R6) | 7.3–7.8 L (S 580 e PHEV) | 8.5–9.0 L (S 580 / Maybach S 580 M176 V8) | 10.5 L (Maybach S 680 M279 V12)",
+          "drain_plug_torque": "25 Nm (M14x1.5)",
+          "coolant_spec": "MB 325.6 / MB 326.6 / Glysantin G40 (ljubičasto-rozi – odvojeni niskotemperaturni krugovi za intercoolere, e-kompresor i PHEV bateriju)",
+          "coolant_capacity": "13.0 L (R6) | 15.0 L (S 580 e PHEV / V8) | 16.0 L (Maybach S 680 V12)",
+          "ac_gas": "R1234yf (600 ± 15 g – električni kompresor klime)"
+        },
+        "filters": {
+          "oil_filter_type": "Uložak filtera (Cartridge)",
+          "air_filter_type": "Panelni filter (M256 R6) | Dvostruki panelni filter (2 komada – M176 V8 / M279 V12)",
+          "cabin_filter_type": "2x filter kabine (predfilter + glavni polen filter sa aktivnim ugljem / HEPA mikrofilter ispod suvozačeve kasete)",
+          "fuel_filter_type": "Integrisan u rezervoaru"
+        },
+        "battery": {
+          "type_key": "agm_or_efb",
+          "capacity_ah": "95–105 Ah AGM (glavni 12V akumulator u prtljažniku + 48V Li-Ion baterija na mHEV / 28.6 kWh Li-Ion baterija na S 580 e PHEV – obavezna registracija putem XENTRY / dijagnostike)",
+          "cca_en": "850–950 A",
+          "dimensions_mm": "353 x 175 x 190 mm | 393 x 175 x 190 mm",
+          "polarity_key": "right_plus"
+        },
+        "bulbs": {
+          "headlight_type_key": "led",
+          "low_beam": "DIGITAL LIGHT (standard na svim W223 / V223 / Maybach modelima): integrisani LED / mikro-ogledalni modul",
+          "high_beam": "DIGITAL LIGHT: integrisani LED modul",
+          "fog_light": "Nema zasebne maglenke u braniku",
+          "front_turn": "Integrisani / dinamički LED",
+          "license_plate": "Fabrički LED modul"
+        },
+        "wheels": {
+          "bolt_pattern": "5x112",
+          "center_bore": "66.6 mm",
+          "lug_torque": "150 Nm (M14x1.5 – sferni/kuglasti šarafi R13)",
+          "rim_sizes": [
+            "8.5Jx19 ET30.5 (S 450 / S 500; za S 580 i Maybach S 580 / S 680 minimum 19\"/20\" zbog 370/390 mm prednjih diskova)",
+            "8.5Jx20 ET30.5 naprijed / 9.5Jx20 ET43.5 nazad (AMG Line / Maybach 20\")",
+            "9Jx21 ET34 naprijed / 10Jx21 ET46 nazad (21\" felge)"
+          ],
+          "tire_sizes": [
+            "255/45 R19",
+            "255/40 R20 naprijed + 285/35 R20 nazad",
+            "255/35 R21 naprijed + 285/30 R21 nazad"
+          ],
+          "tire_pressure_normal": "2.5 bar / 2.6 bar (Maybach S 580 / S 680: 2.7 / 2.8 bar)",
+          "tire_pressure_loaded": "2.9 bar / 3.2 bar"
+        },
+        "ignition_drivetrain": {
+          "glow_or_spark": "6x iridijumska svjećica (M256 R6) | 8x iridijumska svjećica (M176 V8) | 24x iridijumska svjećica (Maybach S 680 M279 V12 – 24 svjećice, 2 po cilindru)",
+          "flywheel_type": "Konverter obrtnog momenta / integrisani 48V elektromotor ISG (automatik 9 brzina 9G-TRONIC 725.0 / 725.1 + zadnji pogon ili stalni 4MATIC; E-ACTIVE BODY CONTROL 48V aktivni ovjes kao opcija na S 580 i standard na Maybach modelima)",
+          "transmission_oil": "Automatik 9 brzina 9G-TRONIC (725.0 / 725.1): ~10.0–10.5 L (MB 236.17 – preporuka zamjene svakih 60.000–80.000 km zajedno sa integrisanim karterom/filterom) | Razvodnik pogona (4MATIC): ~0.7 L (MB 236.15) | Prednji i zadnji diferencijal: ~0.6 L naprijed + ~1.2 L nazad (75W-85 GL-5 MB 239.71 / MB 235.7)"
+        },
+        "service_intervals": {
+          "oil_change_km": "8.000–10.000 km / 1 god. (na S 680 V12 pratiti bobine/ignition rail V12 motora i termalne krugove)",
+          "timing_drive_key": "timing_chain",
+          "timing_interval": "Razvodni lanac / lanci (M256 R6 / M176 V8 / M279 V12)",
+          "wiper_front": "630 mm / 550 mm (MAGIC VISION CONTROL)",
+          "wiper_rear": "Nema zadnji brisač"
+        }
+      }
+    },
+    {
+      "name": "Mercedes-AMG S 63 E PERFORMANCE 4MATIC+ (W223 / V223) 4.0 V8 Bi-Turbo PHEV (590 kW / 802 KS / 1430 Nm)",
+      "slug": "petrol-hybrid-amg-s63-e-performance-w223",
+      "engine_codes": [
+        "M177.880 + zadnji elektromotor 140 kW (AMG S 63 E PERFORMANCE 4MATIC+ 802 KS – ručno sklapani 4.0 V8 Bi-Turbo + 13.1 kWh AMG HPB baterija i 2-brzinski zadnji e-pogon, 2023–danas)"
+      ],
+      "fuel": "petrol",
+      "specs": {
+        "oil": {
+          "viscosity": "5W-40 / 0W-40 (ISKLJUČIVO puna sintetika MB 229.5 / MB 229.51 / MB 229.52 5W-40 / 0W-40)",
+          "oem_spec": "MB 229.5 / MB 229.51 / MB 229.52",
+          "capacity_with_filter": "9.0 L (M177.880 4.0 V8 Bi-Turbo – elektronsko mjerenje nivoa ulja preko MBUX ekrana)",
+          "drain_plug_torque": "25 Nm (M14x1.5)",
+          "coolant_spec": "MB 325.6 / Glysantin G40 (ljubičasto-rozi – odvojeni niskotemperaturni krugovi za vodene intercoolere i 400V AMG HPB bateriju)",
+          "coolant_capacity": "17.0 L",
+          "ac_gas": "R1234yf (600 ± 15 g – električni kompresor klime)"
+        },
+        "filters": {
+          "oil_filter_type": "Uložak filtera (Cartridge)",
+          "air_filter_type": "Dvostruki sportski panelni filter (2 komada – lijeva i desna kutija)",
+          "cabin_filter_type": "2x filter kabine (predfilter + glavni polen filter sa aktivnim ugljem / HEPA mikrofilter ispod suvozačeve kasete)",
+          "fuel_filter_type": "Integrisan u rezervoaru"
+        },
+        "battery": {
+          "type_key": "agm_or_efb",
+          "capacity_ah": "78–95 Ah Li-Ion / AGM 12V baterija u prtljažniku + 400V 13.1 kWh AMG High Performance baterija sa direktnim hlađenjem ćelija (obavezna registracija 12V baterije putem dijagnostike)",
+          "cca_en": "800–850 A",
+          "dimensions_mm": "315 x 175 x 190 mm | 353 x 175 x 190 mm",
+          "polarity_key": "right_plus"
+        },
+        "bulbs": {
+          "headlight_type_key": "led",
+          "low_beam": "DIGITAL LIGHT (standard na AMG S 63 E Performance): integrisani LED / mikro-ogledalni modul",
+          "high_beam": "DIGITAL LIGHT: integrisani LED modul",
+          "fog_light": "AMG model nema zasebne maglenke u braniku",
+          "front_turn": "Integrisani / dinamički LED",
+          "license_plate": "Fabrički LED modul"
+        },
+        "wheels": {
+          "bolt_pattern": "5x112",
+          "center_bore": "66.6 mm",
+          "lug_torque": "150 Nm (M14x1.5 – sferni/kuglasti šarafi R13)",
+          "rim_sizes": [
+            "9Jx20 ET34 naprijed / 10Jx20 ET46 nazad (serijske 20\" AMG felge – minimum 20\" zbog 400 mm kompozitnih prednjih diskova i 6-klipnih fiksnih AMG čeljusti)",
+            "9Jx21 ET34 naprijed / 10Jx21 ET46 nazad (kovane 21\" AMG Cross-Spoke felge)"
+          ],
+          "tire_sizes": [
+            "255/45 R20 naprijed + 285/40 R20 nazad",
+            "255/40 R21 naprijed + 285/35 R21 nazad"
+          ],
+          "tire_pressure_normal": "2.7 bar / 2.8 bar",
+          "tire_pressure_loaded": "3.0 bar / 3.3 bar"
+        },
+        "ignition_drivetrain": {
+          "glow_or_spark": "8x hladnija iridijumska svjećica (zamjena na 25.000–30.000 km)",
+          "flywheel_type": "Mokro startno kvačilo umjesto konvertera (automatik 9 brzina AMG SPEEDSHIFT MCT 9G + zadnji elektromotor 140 kW sa 2-brzinskim mjenjačem i mehaničkim/elektronskim zadnjim šper diferencijalom + potpuno varijabilni AMG Performance 4MATIC+ pogon i AMG ACTIVE RIDE CONTROL aktivni stabilizatori)",
+          "transmission_oil": "Automatik AMG SPEEDSHIFT MCT 9G: ~10.0–10.5 L (MB 236.17 – preporuka zamjene svakih 45.000–50.000 km sa karterom/filterom) | Prednji diferencijal: ~0.6 L (MB 239.72) | Zadnji EDU / diferencijal: ~1.2 L (MB 235.61 / 75W-140 – obavezan prvi razradni servis na 3.000 km)"
+        },
+        "service_intervals": {
+          "oil_change_km": "5.000–7.500 km / 1 god. (obavezan prvi razradni servis na 3.000 km: zamjena ulja zadnjeg diferencijala/EDU sklopa)",
+          "timing_drive_key": "timing_chain",
+          "timing_interval": "Razvodni lanci (M177.880 4.0 V8 Bi-Turbo)",
+          "wiper_front": "630 mm / 550 mm (MAGIC VISION CONTROL)",
+          "wiper_rear": "Nema zadnji brisač"
+        }
+      }
+    }
+  ]
+}

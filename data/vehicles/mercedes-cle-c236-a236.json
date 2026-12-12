@@ -1,0 +1,216 @@
+{
+  "brand": "Mercedes-Benz",
+  "brand_slug": "mercedes-benz",
+  "model": "CLE-Klasa (C236 / A236) & AMG",
+  "model_slug": "cle-c236-a236",
+  "years": "2023–danas",
+  "engines": [
+    {
+      "name": "CLE 220 d 2.0 Common-Rail 48V Mild-Hybrid (145 + 17 kW / 197 + 23 KS)",
+      "slug": "diesel-cle-c236-a236-om654m",
+      "engine_codes": [
+        "OM654M.820 (CLE 220 d 197 + 23 KS – 2.0 4-cilindra dizel sa integrisanim 48V ISG2 starter-generatorom u mjenjaču, zadnji pogon, Coupé & Cabriolet, 2023–danas)"
+      ],
+      "fuel": "diesel",
+      "specs": {
+        "oil": {
+          "viscosity": "0W-20 / 5W-30 / 0W-30",
+          "oem_spec": "MB 229.71 / MB 229.72 (0W-20 – fabričko punjenje za OM654M) | MB 229.52 (5W-30 / 0W-30)",
+          "capacity_with_filter": "6.0 L (OM654M 2.0 d – elektronsko mjerenje nivoa ulja preko MBUX ekrana, nema klasične šipke)",
+          "drain_plug_torque": "25 Nm (M14x1.5)",
+          "coolant_spec": "MB 325.6 / Glysantin G40 (ljubičasto-rozi koncentrat, bez silikata)",
+          "coolant_capacity": "10.0 L",
+          "ac_gas": "R1234yf (540 ± 15 g – električni kompresor klime sa POE uljem)"
+        },
+        "filters": {
+          "oil_filter_type": "Uložak filtera (Cartridge)",
+          "air_filter_type": "Panelni filter",
+          "cabin_filter_type": "2x filter kabine (predfilter u motornom prostoru iznad akumulatora + glavni polen filter sa aktivnim ugljem / HEPA mikrofilter ispod suvozačeve kasete)",
+          "fuel_filter_type": "Metalni kanister filter goriva sa senzorom vode (obavezno ozračiti sistem dijagnostikom XENTRY prije prvog paljenja)"
+        },
+        "battery": {
+          "type_key": "agm_or_efb",
+          "capacity_ah": "80–95 Ah AGM (12V akumulator u prtljažniku ispod podnice + 48V Li-Ion baterija – obavezna registracija 12V akumulatora putem XENTRY / dijagnostike)",
+          "cca_en": "800–850 A",
+          "dimensions_mm": "315 x 175 x 190 mm | 353 x 175 x 190 mm",
+          "polarity_key": "right_plus"
+        },
+        "bulbs": {
+          "headlight_type_key": "led",
+          "low_beam": "LED High Performance (standard na svim C236/A236) | DIGITAL LIGHT (opcija): integrisani LED modul",
+          "high_beam": "LED High Performance / DIGITAL LIGHT: integrisani LED modul",
+          "fog_light": "CLE C236 / A236 nema zasebne maglenke u braniku (svjetlo za loše vrijeme integrisano u glavnim LED farovima)",
+          "front_turn": "Integrisani / dinamički LED",
+          "license_plate": "Fabrički LED modul"
+        },
+        "wheels": {
+          "bolt_pattern": "5x112",
+          "center_bore": "66.6 mm (standardni Mercedes centralni otvor 66.6 mm)",
+          "lug_torque": "150 Nm (M14x1.5 – sferni/kuglasti šarafi R13)",
+          "rim_sizes": [
+            "8Jx18 ET43 (serijske 18\" felge – CLE C236/A236 kreće od 18\" točkova!)",
+            "8Jx19 ET43 naprijed / 9Jx19 ET49 nazad (AMG Line 19\" – staggered set)",
+            "8Jx20 ET43 naprijed / 9Jx20 ET49 nazad (AMG Line 20\" – staggered set)"
+          ],
+          "tire_sizes": [
+            "245/45 R18 (square)",
+            "245/40 R19 naprijed + 275/35 R19 nazad",
+            "245/35 R20 naprijed + 275/30 R20 nazad"
+          ],
+          "tire_pressure_normal": "2.4 bar / 2.4 bar (sa 19\"/20\": 2.5 / 2.5 bar)",
+          "tire_pressure_loaded": "2.8 bar / 3.0 bar"
+        },
+        "ignition_drivetrain": {
+          "glow_or_spark": "4x grijač 4.4V",
+          "flywheel_type": "Integrisani 48V elektromotor ISG2 (17 kW) između motora i mjenjača (svi CLE modeli dolaze isključivo sa automatikom 9 brzina 9G-TRONIC 725.1)",
+          "transmission_oil": "Automatik 9 brzina 9G-TRONIC (725.1 ISG2): ~9.5–10.0 L (MB 236.17 – preporuka zamjene svakih 60.000–80.000 km zajedno sa integrisanim karterom/filterom) | Zadnji diferencijal: ~1.1 L (75W-85 GL-5 MB 239.71 / MB 235.7)"
+        },
+        "service_intervals": {
+          "oil_change_km": "10.000–12.000 km / 1 god. (ASSYST Plus fabrički do 25.000 km)",
+          "timing_drive_key": "timing_chain",
+          "timing_interval": "Razvodni lanac sa zadnje strane motora (OM654M)",
+          "wiper_front": "600 mm / 550 mm (Bosch Aerotwin A108S)",
+          "wiper_rear": "Nema zadnji brisač"
+        }
+      }
+    },
+    {
+      "name": "CLE 180, CLE 200, CLE 300, CLE 450 & CLE 300 e PHEV 2.0 / 3.0 R6 Benzinci / Hybrid (125–280 kW / 170–381 KS)",
+      "slug": "petrol-hybrid-cle-c236-a236",
+      "engine_codes": [
+        "M254.920 (CLE 180 170 + 23 KS, CLE 200 / 4MATIC 204 + 23 KS & CLE 300 4MATIC 258 + 23 KS – 2.0 4-cilindra TwinScroll Turbo + 48V ISG2, 2023–danas)",
+        "M254.920 + elektromotor 95 kW (CLE 300 e Plug-in Hybrid 313 KS – 2.0 Turbo + 25.4 kWh baterija, 2024–danas)",
+        "M256.830 / M256.930 (CLE 450 4MATIC 381 + 23 KS – 3.0 redni 6-cilindar Turbo + 48V ISG2, 2023–danas)"
+      ],
+      "fuel": "petrol",
+      "specs": {
+        "oil": {
+          "viscosity": "0W-20 / 0W-30 / 5W-30 (ISKLJUČIVO norme odobrene za benzince sa GPF filterom čestica)",
+          "oem_spec": "MB 229.71 / MB 229.72 (0W-20 – fabričko punjenje za M254 i M256) | MB 229.52 / MB 229.51 (0W-30 / 5W-30)",
+          "capacity_with_filter": "6.0 L (M254 2.0 4-cil. & CLE 300 e PHEV) | 8.5 L (M256 3.0 R6 – elektronsko mjerenje nivoa ulja preko MBUX ekrana)",
+          "drain_plug_torque": "25 Nm (M14x1.5)",
+          "coolant_spec": "MB 325.6 / Glysantin G40 (ljubičasto-rozi – odvojeni niskotemperaturni krug za vodeni intercooler i PHEV bateriju)",
+          "coolant_capacity": "10.0 L (4-cil.) | 12.5 L (CLE 450 R6 / CLE 300 e PHEV)",
+          "ac_gas": "R1234yf (540 ± 15 g – električni kompresor klime)"
+        },
+        "filters": {
+          "oil_filter_type": "Uložak filtera (Cartridge)",
+          "air_filter_type": "Panelni filter",
+          "cabin_filter_type": "2x filter kabine (predfilter u motornom prostoru iznad akumulatora + glavni polen filter sa aktivnim ugljem / HEPA mikrofilter ispod suvozačeve kasete)",
+          "fuel_filter_type": "Integrisan u rezervoaru"
+        },
+        "battery": {
+          "type_key": "agm_or_efb",
+          "capacity_ah": "80–95 Ah AGM (12V akumulator u prtljažniku ispod podnice + 48V Li-Ion baterija na mHEV / 25.4 kWh Li-Ion baterija na CLE 300 e – obavezna registracija 12V akumulatora putem XENTRY / dijagnostike)",
+          "cca_en": "800–850 A",
+          "dimensions_mm": "315 x 175 x 190 mm | 353 x 175 x 190 mm",
+          "polarity_key": "right_plus"
+        },
+        "bulbs": {
+          "headlight_type_key": "led",
+          "low_beam": "LED High Performance / DIGITAL LIGHT: integrisani LED modul",
+          "high_beam": "LED High Performance / DIGITAL LIGHT: integrisani LED modul",
+          "fog_light": "Nema zasebne maglenke u braniku",
+          "front_turn": "Integrisani / dinamički LED",
+          "license_plate": "Fabrički LED modul"
+        },
+        "wheels": {
+          "bolt_pattern": "5x112",
+          "center_bore": "66.6 mm",
+          "lug_torque": "150 Nm (M14x1.5 – sferni/kuglasti šarafi R13)",
+          "rim_sizes": [
+            "8Jx18 ET43 (CLE 180 / CLE 200; za CLE 300, CLE 450, CLE 300 e i AMG Line minimum 18\"/19\" zavisno od prednjih kočionih diskova)",
+            "8Jx19 ET43 naprijed / 9Jx19 ET49 nazad (AMG Line 19\")",
+            "8Jx20 ET43 naprijed / 9Jx20 ET49 nazad (AMG Line 20\")"
+          ],
+          "tire_sizes": [
+            "245/45 R18 (square)",
+            "245/40 R19 naprijed + 275/35 R19 nazad",
+            "245/35 R20 naprijed + 275/30 R20 nazad"
+          ],
+          "tire_pressure_normal": "2.4 bar / 2.4 bar (CLE 450 / CLE 300 e: 2.5 / 2.6 bar)",
+          "tire_pressure_loaded": "2.8 bar / 3.0 bar"
+        },
+        "ignition_drivetrain": {
+          "glow_or_spark": "4x iridijumska svjećica (4-cil.) | 6x iridijumska svjećica (CLE 450 M256 – zamjena na 40.000 km)",
+          "flywheel_type": "Integrisani 48V elektromotor ISG2 (17 kW) u mjenjaču (automatik 9 brzina 9G-TRONIC 725.1 + zadnji pogon ili 4MATIC)",
+          "transmission_oil": "Automatik 9 brzina 9G-TRONIC (725.1 ISG2 / 9G-TRONIC PHEV): ~9.5–10.5 L (MB 236.17 – preporuka zamjene svakih 60.000–80.000 km zajedno sa integrisanim karterom/filterom) | Razvodnik pogona (4MATIC): ~0.7 L (MB 236.15) | Prednji diferencijal: ~0.6 L (MB 239.72) | Zadnji diferencijal: ~1.1 L (75W-85 GL-5 MB 239.71 / MB 235.7)"
+        },
+        "service_intervals": {
+          "oil_change_km": "8.000–10.000 km / 1 god.",
+          "timing_drive_key": "timing_chain",
+          "timing_interval": "Razvodni lanac (M254 / M256)",
+          "wiper_front": "600 mm / 550 mm (Bosch Aerotwin A108S)",
+          "wiper_rear": "Nema zadnji brisač"
+        }
+      }
+    },
+    {
+      "name": "Mercedes-AMG CLE 53 4MATIC+ (C236 / A236) 3.0 R6 Turbo 48V Mild-Hybrid (330 + 17 kW / 449 + 23 KS)",
+      "slug": "petrol-amg-cle53-c236-a236",
+      "engine_codes": [
+        "M256.830 / M256M AMG (AMG CLE 53 4MATIC+ 449 + 23 KS – 3.0 redni 6-cilindar sa električnim kompresorom, izduvnom turbinom i 48V ISG2 starter-generatorom, Coupé & Cabriolet, 2023–danas)"
+      ],
+      "fuel": "petrol",
+      "specs": {
+        "oil": {
+          "viscosity": "0W-20 / 0W-30 / 5W-30 (MB 229.71 / MB 229.72 / MB 229.52 – provjeriti tačnu oznaku u servisnoj knjižici za M256M sa GPF-om)",
+          "oem_spec": "MB 229.71 / MB 229.72 (0W-20 – fabričko punjenje) | MB 229.52 (0W-30 / 5W-30)",
+          "capacity_with_filter": "8.0–8.5 L (M256M AMG 3.0 R6 – elektronsko mjerenje nivoa ulja preko MBUX ekrana)",
+          "drain_plug_torque": "25 Nm (M14x1.5)",
+          "coolant_spec": "MB 325.6 / Glysantin G40 (ljubičasto-rozi – dva odvojena rashladna kruga za motor i vodene intercoolere / e-kompresor)",
+          "coolant_capacity": "15.8 L",
+          "ac_gas": "R1234yf (540 ± 15 g – električni kompresor klime)"
+        },
+        "filters": {
+          "oil_filter_type": "Uložak filtera (Cartridge)",
+          "air_filter_type": "Sportski panelni filter visokog protoka",
+          "cabin_filter_type": "2x filter kabine (predfilter u motornom prostoru iznad akumulatora + glavni polen filter sa aktivnim ugljem / HEPA mikrofilter ispod suvozačeve kasete)",
+          "fuel_filter_type": "Integrisan u rezervoaru"
+        },
+        "battery": {
+          "type_key": "agm_or_efb",
+          "capacity_ah": "95 Ah AGM (12V akumulator u prtljažniku ispod podnice + 48V Li-Ion baterija – obavezna registracija 12V akumulatora putem XENTRY / dijagnostike)",
+          "cca_en": "850 A",
+          "dimensions_mm": "353 x 175 x 190 mm",
+          "polarity_key": "right_plus"
+        },
+        "bulbs": {
+          "headlight_type_key": "led",
+          "low_beam": "LED High Performance / DIGITAL LIGHT (standard na AMG CLE 53): integrisani LED modul",
+          "high_beam": "LED High Performance / DIGITAL LIGHT: integrisani LED modul",
+          "fog_light": "AMG model nema zasebne prednje maglenke u braniku",
+          "front_turn": "Integrisani / dinamički LED",
+          "license_plate": "Fabrički LED modul"
+        },
+        "wheels": {
+          "bolt_pattern": "5x112",
+          "center_bore": "66.6 mm",
+          "lug_torque": "150 Nm (M14x1.5 – sferni/kuglasti šarafi R13)",
+          "rim_sizes": [
+            "9.5Jx19 ET20 naprijed / 11Jx19 ET45 nazad (serijske široke 19\" AMG felge – apsolutni minimum za 370 mm perforirane prednje diskove, 4-klipne fiksne čeljusti i proširene blatobrane CLE 53!)",
+            "9.5Jx20 ET20 naprijed / 11Jx20 ET45 nazad (kovane 20\" AMG Y-Spoke / Cross-Spoke felge)"
+          ],
+          "tire_sizes": [
+            "265/40 R19 naprijed + 295/35 R19 nazad",
+            "265/35 R20 naprijed + 295/30 R20 nazad"
+          ],
+          "tire_pressure_normal": "2.6 bar / 2.5 bar",
+          "tire_pressure_loaded": "2.9 bar / 3.1 bar"
+        },
+        "ignition_drivetrain": {
+          "glow_or_spark": "6x iridijumska svjećica (zamjena na 30.000–40.000 km)",
+          "flywheel_type": "Integrisani 48V elektromotor ISG2 (17 kW) + automatik 9 brzina AMG SPEEDSHIFT TCT 9G (725.1) + potpuno varijabilni AMG Performance 4MATIC+ pogon sa Drift Mode funkcijom i aktivnim upravljanjem zadnjim točkovima (4WS)",
+          "transmission_oil": "Automatik AMG SPEEDSHIFT TCT 9G (725.1): ~10.0–10.5 L (MB 236.17 – preporuka zamjene svakih 45.000–50.000 km zajedno sa karterom/filterom) | Prednji diferencijal: ~0.6 L (MB 239.72) | Zadnji diferencijal: ~1.1 L (75W-85 MB 239.71 / MB 235.7 – obavezan prvi razradni servis zadnjeg diferencijala na 3.000 km)"
+        },
+        "service_intervals": {
+          "oil_change_km": "6.000–8.000 km / 1 god. (obavezan prvi razradni servis na 3.000 km: zamjena ulja zadnjeg diferencijala)",
+          "timing_drive_key": "timing_chain",
+          "timing_interval": "Razvodni lanac (M256M AMG 3.0 R6)",
+          "wiper_front": "600 mm / 550 mm (Bosch Aerotwin A108S)",
+          "wiper_rear": "Nema zadnji brisač"
+        }
+      }
+    }
+  ]
+}

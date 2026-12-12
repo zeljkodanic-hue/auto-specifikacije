@@ -1,0 +1,286 @@
+{
+  "brand": "Mercedes-Benz",
+  "brand_slug": "mercedes-benz",
+  "model": "G-Klasa (W463A / W465) & AMG / EQ",
+  "model_slug": "g-class-w463a-w465",
+  "years": "2018–danas",
+  "engines": [
+    {
+      "name": "G 350 d, G 400 d & G 450 d 4MATIC 2.9 / 3.0 Redni 6-cilindar Common-Rail (210–270 kW / 286–367 KS)",
+      "slug": "diesel-g-class-w463a-w465-om656",
+      "engine_codes": [
+        "OM656.929 (G 350 d 4MATIC 286 KS & G 400 d 4MATIC 330 KS – 2.9 redni 6-cilindar 'six-in-line' Bi-Turbo dizel sa AdBlue SCR, W463A 2019–2024)",
+        "OM656M.829 (G 450 d 4MATIC 367 + 20 KS – 3.0 redni 6-cilindar Bi-Turbo dizel sa integrisanim 48V ISG starter-generatorom u mjenjaču, W465 2024–danas)"
+      ],
+      "fuel": "diesel",
+      "specs": {
+        "oil": {
+          "viscosity": "0W-20 / 5W-30 / 0W-30",
+          "oem_spec": "MB 229.71 / MB 229.72 (0W-20 – fabričko punjenje za OM656/OM656M) | MB 229.52 / MB 229.51 (5W-30 / 0W-30)",
+          "capacity_with_filter": "8.0–8.5 L (OM656 / OM656M R6 – elektronsko mjerenje nivoa ulja preko instrument table / MBUX ekrana, nema klasične šipke)",
+          "drain_plug_torque": "25 Nm (M14x1.5)",
+          "coolant_spec": "MB 325.6 / Glysantin G40 (ljubičasto-rozi koncentrat, bez silikata)",
+          "coolant_capacity": "13.5 L",
+          "ac_gas": "R1234yf (650 ± 20 g – električni kompresor klime na W465 48V mHEV modelima)"
+        },
+        "filters": {
+          "oil_filter_type": "Uložak filtera (Cartridge)",
+          "air_filter_type": "Panelni filter",
+          "cabin_filter_type": "2x filter kabine (predfilter u motornom prostoru naprijed desno + glavni polen filter sa aktivnim ugljem ispod suvozačeve kasete)",
+          "fuel_filter_type": "Metalni kanister filter goriva sa senzorom vode (obavezno ozračiti sistem dijagnostikom XENTRY prije prvog paljenja)"
+        },
+        "battery": {
+          "type_key": "agm_or_efb",
+          "capacity_ah": "95–105 Ah AGM (glavni 12V akumulator smješten u prtljažniku ispod podnice + 48V Li-Ion baterija na W465 G 450 d – obavezna registracija 12V akumulatora putem XENTRY / dijagnostike)",
+          "cca_en": "850–950 A",
+          "dimensions_mm": "353 x 175 x 190 mm | 393 x 175 x 190 mm",
+          "polarity_key": "right_plus"
+        },
+        "bulbs": {
+          "headlight_type_key": "led",
+          "low_beam": "LED High Performance (standard) | MULTIBEAM LED (opcija): integrisani LED modul",
+          "high_beam": "LED High Performance / MULTIBEAM LED: integrisani LED modul",
+          "fog_light": "W463A / W465 nema zasebne maglenke u braniku (svjetlo za loše vrijeme integrisano u glavnim LED farovima)",
+          "front_turn": "Integrisani LED pokazivači na prednjim blatobranima",
+          "license_plate": "Fabrički LED modul"
+        },
+        "wheels": {
+          "bolt_pattern": "5x130 (specifični G-Wagen raspon 5x130, NE 5x112!)",
+          "center_bore": "84.1 mm (specifični veliki centralni otvor 84.1 mm)",
+          "lug_torque": "150 Nm (M14x1.5 – sferni/kuglasti šarafi; nova W463A/W465 generacija prelazi na veći moment pritezanja 150 Nm u odnosu na 130 Nm kod starog W463!)",
+          "rim_sizes": [
+            "7.5Jx18 ET43 (serijske 18\" felge – manji offset ET43 zbog šireg traga točkova i nezavisnog prednjeg vješanja)",
+            "8Jx19 ET43 (19\" felge)",
+            "8.5Jx20 ET32 (AMG Line 20\" felge)"
+          ],
+          "tire_sizes": [
+            "265/60 R18",
+            "275/55 R19",
+            "275/50 R20"
+          ],
+          "tire_pressure_normal": "2.3 bar / 2.3 bar",
+          "tire_pressure_loaded": "2.7 bar / 3.0 bar"
+        },
+        "ignition_drivetrain": {
+          "glow_or_spark": "6x grijač 4.4V",
+          "flywheel_type": "Konverter obrtnog momenta / integrisani 48V elektromotor ISG (automatik 9 brzina 9G-TRONIC 725.0 / 725.1 + reduktor transfer mjenjača i 3 elektronski kontrolisane blokade diferencijala)",
+          "transmission_oil": "Automatik 9 brzina 9G-TRONIC (725.0 / 725.1 ISG): ~10.0–10.5 L (MB 236.17 – preporuka zamjene svakih 60.000 km zajedno sa integrisanim karterom/filterom) | Reduktor / Transfer Case (sa LOW RANGE redukcijom): ~2.6–2.8 L (MB 236.15 / MB 236.17) | Prednji diferencijal (nezavisno vješanje): ~1.2 L (75W-85 GL-5 MB 239.72) | Zadnji kruti diferencijal: ~2.8–3.0 L (75W-85 GL-5 MB 239.71 / MB 235.7)"
+        },
+        "service_intervals": {
+          "oil_change_km": "10.000 km / 1 god. (ASSYST Plus fabrički do 25.000 km)",
+          "timing_drive_key": "timing_chain",
+          "timing_interval": "Razvodni lanac (OM656 / OM656M R6)",
+          "wiper_front": "400 mm / 400 mm (klasični metličasti brisači specifični za ravan vjetrobran G-Klase)",
+          "wiper_rear": "350 mm (zadnja vrata)"
+        }
+      }
+    },
+    {
+      "name": "G 500 & G 550 4.0 V8 Bi-Turbo / 3.0 R6 48V Mild-Hybrid Benzinci (310–330 kW / 422–449 KS)",
+      "slug": "petrol-g-class-w463a-w465",
+      "engine_codes": [
+        "M176.980 (G 500 / G 550 422 KS – 4.0 V8 Bi-Turbo sa gašenjem cilindara, W463A 2018–2024)",
+        "M256M.830 (G 500 / G 550 449 + 20 KS – 3.0 redni 6-cilindar sa električnim kompresorom, izduvnom turbinom i 48V ISG starter-generatorom, W465 2024–danas)"
+      ],
+      "fuel": "petrol",
+      "specs": {
+        "oil": {
+          "viscosity": "0W-20 / 0W-30 / 5W-30 / 0W-40 (za M176 V8 sa GPF-om: MB 229.51 / MB 229.52 0W-40 / 5W-30; za M256M R6: MB 229.71 / MB 229.72 0W-20 ili MB 229.52)",
+          "oem_spec": "MB 229.52 / MB 229.51 (M176 V8) | MB 229.71 / MB 229.72 (M256M R6)",
+          "capacity_with_filter": "9.0 L (M176 4.0 V8 Bi-Turbo) | 8.5 L (M256M 3.0 R6 – elektronsko mjerenje nivoa ulja preko MBUX ekrana)",
+          "drain_plug_torque": "25 Nm (M14x1.5)",
+          "coolant_spec": "MB 325.6 / Glysantin G40 (ljubičasto-rozi – odvojeni niskotemperaturni krugovi za intercoolere i e-kompresor)",
+          "coolant_capacity": "14.5 L (V8) | 13.5 L (R6 48V)",
+          "ac_gas": "R1234yf (650 ± 20 g – električni kompresor klime na W465 48V mHEV)"
+        },
+        "filters": {
+          "oil_filter_type": "Uložak filtera (Cartridge)",
+          "air_filter_type": "Dvostruki panelni filter (2 komada – M176 V8) | Panelni filter (M256M R6)",
+          "cabin_filter_type": "2x filter kabine (predfilter u motornom prostoru + glavni polen filter sa aktivnim ugljem ispod suvozačeve kasete)",
+          "fuel_filter_type": "Integrisan u rezervoaru"
+        },
+        "battery": {
+          "type_key": "agm_or_efb",
+          "capacity_ah": "95–105 Ah AGM (u prtljažniku ispod podnice + 48V Li-Ion baterija na W465 G 500 – obavezna registracija 12V akumulatora putem XENTRY / dijagnostike)",
+          "cca_en": "850–950 A",
+          "dimensions_mm": "353 x 175 x 190 mm | 393 x 175 x 190 mm",
+          "polarity_key": "right_plus"
+        },
+        "bulbs": {
+          "headlight_type_key": "led",
+          "low_beam": "LED High Performance / MULTIBEAM LED: integrisani LED modul",
+          "high_beam": "LED High Performance / MULTIBEAM LED: integrisani LED modul",
+          "fog_light": "Nema zasebne maglenke u braniku",
+          "front_turn": "Integrisani LED pokazivači na prednjim blatobranima",
+          "license_plate": "Fabrički LED modul"
+        },
+        "wheels": {
+          "bolt_pattern": "5x130",
+          "center_bore": "84.1 mm",
+          "lug_torque": "150 Nm (M14x1.5 – sferni/kuglasti šarafi)",
+          "rim_sizes": [
+            "7.5Jx18 ET43 (osnovne 18\" felge)",
+            "8Jx19 ET43 (19\" felge)",
+            "8.5Jx20 ET32 (AMG Line 20\" felge)"
+          ],
+          "tire_sizes": [
+            "265/60 R18",
+            "275/55 R19",
+            "275/50 R20"
+          ],
+          "tire_pressure_normal": "2.4 bar / 2.4 bar",
+          "tire_pressure_loaded": "2.7 bar / 3.0 bar"
+        },
+        "ignition_drivetrain": {
+          "glow_or_spark": "8x iridijumska svjećica (M176 V8) | 6x iridijumska svjećica (M256M R6 – zamjena na 30.000–40.000 km)",
+          "flywheel_type": "Konverter obrtnog momenta / integrisani 48V elektromotor ISG (automatik 9 brzina 9G-TRONIC 725.0 / 725.1 + reduktor i 3 blokade diferencijala)",
+          "transmission_oil": "Automatik 9 brzina 9G-TRONIC (725.0 / 725.1): ~10.0–10.5 L (MB 236.17 – preporuka zamjene svakih 60.000 km zajedno sa karterom/filterom) | Reduktor: ~2.6–2.8 L (MB 236.15 / MB 236.17) | Prednji i zadnji diferencijal: ~1.2 L naprijed + ~2.8–3.0 L nazad (75W-85 GL-5 MB 239.71 / MB 235.7)"
+        },
+        "service_intervals": {
+          "oil_change_km": "8.000–10.000 km / 1 god.",
+          "timing_drive_key": "timing_chain",
+          "timing_interval": "Razvodni lanci / lanac (M176 V8 / M256M R6)",
+          "wiper_front": "400 mm / 400 mm",
+          "wiper_rear": "350 mm"
+        }
+      }
+    },
+    {
+      "name": "Mercedes-AMG G 63 & G 63 4x4² (W463A / W465) 4.0 V8 Bi-Turbo / 48V Mild-Hybrid (430 kW / 585 KS)",
+      "slug": "petrol-amg-g63-w463a-w465",
+      "engine_codes": [
+        "M177.980 AMG (AMG G 63 585 KS – ručno sklapani 4.0 V8 Bi-Turbo sa gašenjem cilindara, W463A 2018–2024)",
+        "M177.980 + 48V ISG (AMG G 63 585 + 20 KS – ručno sklapani 4.0 V8 Bi-Turbo sa integrisanim 48V starter-generatorom i AMG ACTIVE RIDE CONTROL hidrauličnim stabilizatorima, W465 2024–danas)"
+      ],
+      "fuel": "petrol",
+      "specs": {
+        "oil": {
+          "viscosity": "0W-40 / 5W-40 (ISKLJUČIVO puna sintetika MB 229.5 / MB 229.51 / MB 229.52 0W-40 / 5W-40)",
+          "oem_spec": "MB 229.5 / MB 229.51 / MB 229.52 (0W-40 / 5W-40 – obavezno u M177 4.0 V8 Bi-Turbo motoru)",
+          "capacity_with_filter": "9.0 L (M177.980 4.0 V8 Bi-Turbo – elektronsko mjerenje nivoa ulja preko instrument table / MBUX ekrana)",
+          "drain_plug_torque": "25 Nm (M14x1.5)",
+          "coolant_spec": "MB 325.6 / Glysantin G40 (ljubičasto-rozi – dva odvojena rashladna kruga za motor i vodene intercoolere)",
+          "coolant_capacity": "16.0 L",
+          "ac_gas": "R1234yf (650 ± 20 g – električni kompresor klime na W465 48V mHEV)"
+        },
+        "filters": {
+          "oil_filter_type": "Uložak filtera (Cartridge)",
+          "air_filter_type": "Dvostruki sportski panelni filter (2 komada – lijeva i desna kutija)",
+          "cabin_filter_type": "2x filter kabine (predfilter u motornom prostoru + glavni polen filter sa aktivnim ugljem ispod suvozačeve kasete)",
+          "fuel_filter_type": "Integrisan u rezervoaru"
+        },
+        "battery": {
+          "type_key": "agm_or_efb",
+          "capacity_ah": "95–105 Ah AGM / Li-Ion 12V baterija (u prtljažniku ispod podnice + 48V Li-Ion baterija na W465 – obavezna registracija 12V akumulatora putem XENTRY / dijagnostike)",
+          "cca_en": "850–950 A",
+          "dimensions_mm": "353 x 175 x 190 mm | 393 x 175 x 190 mm",
+          "polarity_key": "right_plus"
+        },
+        "bulbs": {
+          "headlight_type_key": "led",
+          "low_beam": "MULTIBEAM LED (standard na AMG G 63): integrisani LED modul",
+          "high_beam": "MULTIBEAM LED: integrisani LED modul",
+          "fog_light": "AMG G 63 nema zasebne maglenke u braniku",
+          "front_turn": "Integrisani LED pokazivači na prednjim blatobranima",
+          "license_plate": "Fabrički LED modul"
+        },
+        "wheels": {
+          "bolt_pattern": "5x130",
+          "center_bore": "84.1 mm",
+          "lug_torque": "150 Nm (M14x1.5 – sferni/kuglasti šarafi)",
+          "rim_sizes": [
+            "9.5Jx20 ET35 (serijske 20\" AMG felge – apsolutni minimum za 400 mm perforirane prednje diskove i 6-klipne fiksne AMG čeljusti)",
+            "10Jx21 ET33 (21\" AMG 5-Twin-Spoke felge)",
+            "10Jx22 ET36 (kovane 22\" AMG Cross-Spoke felge; G 63 4x4² koristi portalne osovine i 22\" felge sa 325/55 R22 gumama)"
+          ],
+          "tire_sizes": [
+            "275/50 R20",
+            "285/45 R21",
+            "295/40 R22"
+          ],
+          "tire_pressure_normal": "2.6 bar / 2.6 bar",
+          "tire_pressure_loaded": "2.9 bar / 3.2 bar"
+        },
+        "ignition_drivetrain": {
+          "glow_or_spark": "8x hladnija iridijumska svjećica (zamjena na 25.000–30.000 km)",
+          "flywheel_type": "Konverter obrtnog momenta / integrisani 48V elektromotor ISG (automatik 9 brzina AMG SPEEDSHIFT TCT 9G 725.0 / 725.1 + AMG Performance 4MATIC pogon sa raspodjelom 40:60, reduktorom i 3 elektronski kontrolisane blokade diferencijala)",
+          "transmission_oil": "Automatik AMG SPEEDSHIFT TCT 9G (725.0 / 725.1): ~10.0–10.5 L (MB 236.17 – preporuka zamjene svakih 45.000–50.000 km zajedno sa karterom/filterom) | Reduktor: ~2.6–2.8 L (MB 236.17) | Prednji diferencijal: ~1.2 L (MB 239.72) | Zadnji diferencijal: ~2.8–3.0 L (75W-85 GL-5 MB 239.71 / MB 235.7)"
+        },
+        "service_intervals": {
+          "oil_change_km": "5.000–7.500 km / 1 god. (redovno provjeravati separatore uljnih para na M177 V8 i ulje u prednjem i zadnjem diferencijalu)",
+          "timing_drive_key": "timing_chain",
+          "timing_interval": "Razvodni lanci (M177.980 4.0 V8 Bi-Turbo)",
+          "wiper_front": "400 mm / 400 mm",
+          "wiper_rear": "350 mm"
+        }
+      }
+    },
+    {
+      "name": "Mercedes-Benz G 580 with EQ Technology (W465) 4x Elektromotor (432 kW / 587 KS / 1164 Nm)",
+      "slug": "electric-g580-eq-w465",
+      "engine_codes": [
+        "4x sinhroni elektromotor sa 2-brzinskim mjenjačima (po jedan nezavisni elektromotor za svaki točak – ukupno 432 kW / 587 KS, 116 kWh visokonaponska baterija, 2024–danas)"
+      ],
+      "fuel": "electric",
+      "specs": {
+        "oil": {
+          "viscosity": "Nema motornog ulja (100% električni pogon – 4 nezavisna elektromotora)",
+          "oem_spec": "N/A (4x 2-brzinski reduktor/mjenjač sa integrisanom elektronikom i G-TURN funkcijom okretanja u mjestu)",
+          "capacity_with_filter": "0 L (nema zamjene motornog ulja)",
+          "drain_plug_torque": "N/A",
+          "coolant_spec": "MB 325.6 / Glysantin G40 (ljubičasto-rozi koncentrat niske električne provodljivosti za termalni menadžment 116 kWh baterije i 4 elektromotora)",
+          "coolant_capacity": "18.5 L (krug baterije, invertera i elektromotora)",
+          "ac_gas": "R1234yf (900 ± 20 g – električna toplotna pumpa za kabinu i bateriju)"
+        },
+        "filters": {
+          "oil_filter_type": "Nema filtera motornog ulja",
+          "air_filter_type": "Nema filtera zraka motora",
+          "cabin_filter_type": "2x filter kabine (predfilter + glavni HEPA / aktivni ugalj polen filter ispod suvozačeve kasete)",
+          "fuel_filter_type": "Nema filtera goriva"
+        },
+        "battery": {
+          "type_key": "agm_or_efb",
+          "capacity_ah": "80–95 Ah AGM (12V pomoćni akumulator za elektroniku vozila + 400V 116 kWh iskoristiva Li-Ion pogonska baterija integrisana u šasiju sa karbonsko-kompozitnom zaštitom podvozja)",
+          "cca_en": "800–850 A",
+          "dimensions_mm": "315 x 175 x 190 mm",
+          "polarity_key": "right_plus"
+        },
+        "bulbs": {
+          "headlight_type_key": "led",
+          "low_beam": "MULTIBEAM LED (standard na G 580 EQ): integrisani LED modul",
+          "high_beam": "MULTIBEAM LED: integrisani LED modul",
+          "fog_light": "Nema zasebne maglenke u braniku",
+          "front_turn": "Integrisani LED pokazivači na prednjim blatobranima",
+          "license_plate": "Fabrički LED modul"
+        },
+        "wheels": {
+          "bolt_pattern": "5x130",
+          "center_bore": "84.1 mm",
+          "lug_torque": "150 Nm (M14x1.5 – sferni/kuglasti šarafi)",
+          "rim_sizes": [
+            "7.5Jx18 ET43 (serijske 18\" aerodinamičke felge)",
+            "8.5Jx20 ET32 (AMG Line 20\" felge)"
+          ],
+          "tire_sizes": [
+            "265/60 R18",
+            "275/50 R20"
+          ],
+          "tire_pressure_normal": "2.7 bar / 2.8 bar (povećan pritisak zbog mase vozila od ~3.085 kg)",
+          "tire_pressure_loaded": "3.0 bar / 3.3 bar"
+        },
+        "ignition_drivetrain": {
+          "glow_or_spark": "Nema svjećica ni grijača",
+          "flywheel_type": "4x nezavisni 2-brzinski mjenjač sa mehanički uklopivom LOW RANGE terenskom redukcijom i virtuelnim blokadama diferencijala putem torque vectoringa",
+          "transmission_oil": "4x reduktor/mjenjač elektromotora: doživotno punjenje (preporuka kontrole i zamjene svakih 80.000–100.000 km kod terenske upotrebe – specijalno MB ATF/ulje za e-pogone)"
+        },
+        "service_intervals": {
+          "oil_change_km": "Servisni pregled svakih 25.000 km / 1–2 god. (zamjena filtera kabine, kočione tečnosti DOT 4 LV svake 2 god. i provjera rashladne tečnosti baterije)",
+          "timing_drive_key": "none",
+          "timing_interval": "Nema razvodnog mehanizma (električni pogon)",
+          "wiper_front": "400 mm / 400 mm",
+          "wiper_rear": "350 mm"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,290 @@
+{
+  "brand": "Mercedes-Benz",
+  "brand_slug": "mercedes-benz",
+  "model": "S-Klasa (W222 / C217 / A217) & AMG / Maybach",
+  "model_slug": "s-class-w222-c217",
+  "years": "2013–2020",
+  "engines": [
+    {
+      "name": "S 300 BlueTEC HYBRID & S 300 h 2.1 4-cilindra Common-Rail Hybrid (150 + 20 kW / 204 + 27 KS)",
+      "slug": "diesel-hybrid-s-class-w222-om651",
+      "engine_codes": [
+        "OM651.921 + elektromotor 20 kW (S 300 BlueTEC HYBRID / S 300 h 231 KS – 2.1 4-cilindra dizel + elektromotor, zadnji pogon, pre-LCI 2014–2017)"
+      ],
+      "fuel": "diesel",
+      "specs": {
+        "oil": {
+          "viscosity": "5W-30 / 0W-30 / 5W-40",
+          "oem_spec": "MB 229.51 / MB 229.52 (obavezno low-SAPS ulje za DPF filter čestica i SCR/AdBlue sistem)",
+          "capacity_with_filter": "6.5 L (OM651.921 2.1 dizel)",
+          "drain_plug_torque": "25–30 Nm (M14x1.5)",
+          "coolant_spec": "MB 325.6 / Glysantin G40 (ljubičasto-rozi koncentrat – odvojeni krug za hibridnu elektroniku)",
+          "coolant_capacity": "10.5 L",
+          "ac_gas": "R134a (650 ± 20 g – do 2016.) | R1234yf (600 ± 20 g – 2017.; električni kompresor klime)"
+        },
+        "filters": {
+          "oil_filter_type": "Uložak filtera (Cartridge)",
+          "air_filter_type": "Panelni filter",
+          "cabin_filter_type": "2x filter kabine (predfilter + glavni polen filter sa aktivnim ugljem ispod suvozačeve kasete)",
+          "fuel_filter_type": "Metalni kanister sa integrisanim grijačem i senzorom vode"
+        },
+        "battery": {
+          "type_key": "agm_or_efb",
+          "capacity_ah": "95 Ah AGM (glavni 12V akumulator u prtljažniku + 120V Li-Ion hibridna baterija u motornom prostoru)",
+          "cca_en": "850 A",
+          "dimensions_mm": "353 x 175 x 190 mm",
+          "polarity_key": "right_plus"
+        },
+        "bulbs": {
+          "headlight_type_key": "led",
+          "low_beam": "LED Intelligent Light System / MULTIBEAM LED (svi W222 modeli su 100% Full LED, bez halogenih ili Xenon sijalica)",
+          "high_beam": "LED ILS / MULTIBEAM LED: integrisani LED modul",
+          "fog_light": "W222 / C217 nema zasebne maglenke u braniku",
+          "front_turn": "Integrisani / dinamički LED",
+          "license_plate": "Fabrički LED modul"
+        },
+        "wheels": {
+          "bolt_pattern": "5x112",
+          "center_bore": "66.6 mm (standardni Mercedes centralni otvor 66.6 mm)",
+          "lug_torque": "150 Nm (M14x1.5 – sferni/kuglasti šarafi R13)",
+          "rim_sizes": [
+            "8Jx17 ET41 (serijske 17\" na S 300 h)",
+            "8Jx18 ET41 (square) ili 8.5Jx18 ET36 naprijed / 9.5Jx18 ET43.5 nazad",
+            "8.5Jx19 ET36 naprijed / 9.5Jx19 ET43.5 nazad (AMG Line 19\")"
+          ],
+          "tire_sizes": [
+            "245/55 R17",
+            "245/50 R18 (square) ili 245/50 R18 naprijed + 275/45 R18 nazad",
+            "245/45 R19 naprijed + 275/40 R19 nazad"
+          ],
+          "tire_pressure_normal": "2.4 bar / 2.4 bar",
+          "tire_pressure_loaded": "2.7 bar / 3.0 bar"
+        },
+        "ignition_drivetrain": {
+          "glow_or_spark": "4x grijač 4.4V",
+          "flywheel_type": "Integrisani elektromotor (20 kW) + mokro kvačilo umjesto konvertera (automatik 7 brzina 7G-TRONIC PLUS HYBRID 724.2 + zadnji pogon)",
+          "transmission_oil": "Automatik 7 brzina 7G-TRONIC PLUS HYBRID (724.2): ~9.0–9.5 L (MB 236.15 – zamjena svakih 60.000 km sa filterom) | Zadnji diferencijal: ~1.2 L (MB 235.7 / 75W-85 GL-5)"
+        },
+        "service_intervals": {
+          "oil_change_km": "10.000 km / 1 god. (AIRMATIC zračni ovjes je standard)",
+          "timing_drive_key": "timing_chain",
+          "timing_interval": "Razvodni lanac sa zadnje strane motora (OM651.921)",
+          "wiper_front": "630 mm / 550 mm (MAGIC VISION CONTROL sa integrisanim grijanim prskalicama u metlicama je standard na W222/C217!)",
+          "wiper_rear": "Nema zadnji brisač"
+        }
+      }
+    },
+    {
+      "name": "S 350 BlueTEC / 350 d & S 400 d 3.0 V6 / 2.9 R6 Common-Rail (190–250 kW / 258–340 KS)",
+      "slug": "diesel-s-class-w222-6cil",
+      "engine_codes": [
+        "OM642.861 / OM642.867 (S 350 BlueTEC / S 350 d 258 KS – 3.0 V6 Common-Rail sa AdBlue SCR i DPF, zadnji pogon i 4MATIC, pre-LCI 2013–2017)",
+        "OM656.929 (S 350 d / 4MATIC 286 KS & S 400 d / 4MATIC 340 KS – 2.9 redni 6-cilindar 'six-in-line' Bi-Turbo dizel sa AdBlue SCR, LCI 2017–2020)"
+      ],
+      "fuel": "diesel",
+      "specs": {
+        "oil": {
+          "viscosity": "5W-30 / 0W-30 / 0W-20 (OM642 V6: MB 229.51 / 229.52 5W-30; OM656 R6: MB 229.71 0W-20 ili MB 229.52 5W-30)",
+          "oem_spec": "MB 229.51 / MB 229.52 (OM642 V6) | MB 229.71 / MB 229.52 (OM656 R6)",
+          "capacity_with_filter": "8.0–8.5 L (OM642 3.0 V6 & OM656 2.9 R6 – elektronsko mjerenje preko ekrana na LCI)",
+          "drain_plug_torque": "25 Nm (M14x1.5)",
+          "coolant_spec": "MB 325.6 / Glysantin G40 (ljubičasto-rozi koncentrat)",
+          "coolant_capacity": "12.5 L",
+          "ac_gas": "R134a (650 ± 20 g – do 2016.) | R1234yf (600 ± 20 g – 2017–2020; +200 g sa zadnjom klimom)"
+        },
+        "filters": {
+          "oil_filter_type": "Uložak filtera (Cartridge)",
+          "air_filter_type": "Dvostruki panelni filter (2 komada – OM642 V6) | Panelni filter (OM656 R6)",
+          "cabin_filter_type": "2x filter kabine (predfilter + glavni polen filter sa aktivnim ugljem ispod suvozačeve kasete)",
+          "fuel_filter_type": "Metalni kanister filter goriva sa senzorom vode"
+        },
+        "battery": {
+          "type_key": "agm_or_efb",
+          "capacity_ah": "95 Ah AGM (glavni 12V akumulator u prtljažniku iza zadnjeg sjedišta – obavezna registracija putem XENTRY / dijagnostike)",
+          "cca_en": "850 A",
+          "dimensions_mm": "353 x 175 x 190 mm",
+          "polarity_key": "right_plus"
+        },
+        "bulbs": {
+          "headlight_type_key": "led",
+          "low_beam": "LED ILS / MULTIBEAM LED: integrisani LED modul",
+          "high_beam": "LED ILS / MULTIBEAM LED: integrisani LED modul",
+          "fog_light": "Nema zasebne maglenke u braniku",
+          "front_turn": "Integrisani / dinamički LED",
+          "license_plate": "Fabrički LED modul"
+        },
+        "wheels": {
+          "bolt_pattern": "5x112",
+          "center_bore": "66.6 mm",
+          "lug_torque": "150 Nm (M14x1.5 – sferni/kuglasti šarafi R13)",
+          "rim_sizes": [
+            "8Jx18 ET41 (minimum 18\" na 350 d / 400 d zbog 342/370 mm prednjih kočionih diskova)",
+            "8.5Jx19 ET36 naprijed / 9.5Jx19 ET43.5 nazad (AMG Line 19\")",
+            "8.5Jx20 ET36 naprijed / 9.5Jx20 ET43.5 nazad (AMG Line 20\")"
+          ],
+          "tire_sizes": [
+            "245/50 R18",
+            "245/45 R19 naprijed + 275/40 R19 nazad",
+            "245/40 R20 naprijed + 275/35 R20 nazad"
+          ],
+          "tire_pressure_normal": "2.4 bar / 2.5 bar",
+          "tire_pressure_loaded": "2.7 bar / 3.1 bar"
+        },
+        "ignition_drivetrain": {
+          "glow_or_spark": "6x grijač 4.4V",
+          "flywheel_type": "Konverter obrtnog momenta (automatik 7G-TRONIC PLUS 722.9 na ranom pre-LCI 2013–2015; automatik 9 brzina 9G-TRONIC 725.0 od 2015–2020 + zadnji pogon ili stalni 4MATIC)",
+          "transmission_oil": "Automatik 7G-TRONIC PLUS (722.9): ~9.0 L (MB 236.15) | Automatik 9G-TRONIC (725.0): ~10.0–10.5 L (MB 236.17 – preporuka zamjene svakih 60.000 km sa karterom/filterom) | Razvodnik pogona (4MATIC): ~0.7 L (MB 236.15) | Prednji i zadnji diferencijal: ~0.6 L naprijed + ~1.2 L nazad (MB 239.71 / MB 235.7)"
+        },
+        "service_intervals": {
+          "oil_change_km": "10.000 km / 1 god. (AIRMATIC zračni ovjes je standard)",
+          "timing_drive_key": "timing_chain",
+          "timing_interval": "Razvodni lanac / lanci (OM642 V6 / OM656 R6)",
+          "wiper_front": "630 mm / 550 mm (MAGIC VISION CONTROL)",
+          "wiper_rear": "Nema zadnji brisač"
+        }
+      }
+    },
+    {
+      "name": "S 400, S 450, S 500, S 560, S 600, Maybach & S 500 e / S 560 e PHEV Benzinci / Hybrid (245–390 kW / 333–530 KS)",
+      "slug": "petrol-hybrid-s-class-w222-c217",
+      "engine_codes": [
+        "M276.824 (S 400 / 4MATIC 333 KS 2013–2017 & S 500 e Plug-in Hybrid 442 KS 2014–2017 – 3.0 V6 Bi-Turbo)",
+        "M256.930 (S 450 / 4MATIC 367 + 22 KS & S 500 LCI 435 + 22 KS – 3.0 redni 6-cilindar Turbo + 48V ISG starter-generator, LCI 2017–2020)",
+        "M278.929 (S 500 / S 550 / 4MATIC 455 KS – 4.7 V8 Bi-Turbo, pre-LCI Limuzina, Coupé C217 & Cabrio A217, 2013–2017)",
+        "M176.980 (S 560 / 4MATIC / Maybach S 560 469 KS – 4.0 V8 Bi-Turbo sa gašenjem cilindara, LCI 2017–2020)",
+        "M277.980 (S 600 L & Mercedes-Maybach S 600 530 KS – 6.0 V12 Bi-Turbo, 2014–2017)"
+      ],
+      "fuel": "petrol",
+      "specs": {
+        "oil": {
+          "viscosity": "5W-40 / 0W-40 / 0W-20 / 5W-30 (pre-LCI M276, M278 i M277 V12 bez GPF-a: MB 229.5 0W-40 / 5W-40; LCI M256 R6 i M176 V8 sa GPF filterom čestica: low-SAPS MB 229.71 0W-20 za M256 i MB 229.51 / MB 229.52 0W-40 / 5W-30 za M176)",
+          "oem_spec": "MB 229.5 (pre-LCI bez GPF-a) | MB 229.71 / MB 229.52 / MB 229.51 (LCI sa GPF-om)",
+          "capacity_with_filter": "6.5 L (M276 3.0 V6 Bi-Turbo) | 8.5 L (M256 3.0 R6 48V & M278 4.7 V8 Bi-Turbo) | 9.0 L (M176 4.0 V8 Bi-Turbo & M277 6.0 V12 Bi-Turbo)",
+          "drain_plug_torque": "25 Nm (M14x1.5)",
+          "coolant_spec": "MB 325.6 / Glysantin G40 (ljubičasto-rozi – odvojeni niskotemperaturni krugovi za intercoolere, e-kompresor i PHEV bateriju)",
+          "coolant_capacity": "12.5 L (6-cil.) | 14.5 L (V8) | 16.0 L (V12)",
+          "ac_gas": "R134a (650 ± 20 g – do 2016.) | R1234yf (600 ± 20 g – 2017–2020; +200 g sa zadnjom klimom; električni kompresor na 48V M256 i PHEV modelima)"
+        },
+        "filters": {
+          "oil_filter_type": "Uložak filtera (Cartridge)",
+          "air_filter_type": "Panelni filter (M256 R6) | Dvostruki panelni filter (2 komada – M276 V6 / M278 / M176 / M277)",
+          "cabin_filter_type": "2x filter kabine (predfilter + glavni polen filter sa aktivnim ugljem ispod suvozačeve kasete)",
+          "fuel_filter_type": "Integrisan u rezervoaru"
+        },
+        "battery": {
+          "type_key": "agm_or_efb",
+          "capacity_ah": "95 Ah AGM (glavni 12V akumulator u prtljažniku + 48V Li-Ion baterija na M256 modelima / 8.7 ili 13.5 kWh Li-Ion baterija na S 500 e / S 560 e PHEV – obavezna registracija putem dijagnostike)",
+          "cca_en": "850 A",
+          "dimensions_mm": "353 x 175 x 190 mm",
+          "polarity_key": "right_plus"
+        },
+        "bulbs": {
+          "headlight_type_key": "led",
+          "low_beam": "LED ILS / MULTIBEAM LED (Swarovski kristali opcija na C217/A217): integrisani LED modul",
+          "high_beam": "LED ILS / MULTIBEAM LED: integrisani LED modul",
+          "fog_light": "Nema zasebne maglenke u braniku",
+          "front_turn": "Integrisani / dinamički LED",
+          "license_plate": "Fabrički LED modul"
+        },
+        "wheels": {
+          "bolt_pattern": "5x112",
+          "center_bore": "66.6 mm",
+          "lug_torque": "150 Nm (M14x1.5 – sferni/kuglasti šarafi R13)",
+          "rim_sizes": [
+            "8Jx18 ET41 (S 400 / S 450; za S 500, S 560, S 600 i Coupé C217 minimum 18\"/19\" zbog 370 mm prednjih diskova)",
+            "8.5Jx19 ET36 naprijed / 9.5Jx19 ET43.5 nazad (AMG Line 19\")",
+            "8.5Jx20 ET36 naprijed / 9.5Jx20 ET43.5 nazad (AMG Line / Maybach 20\")"
+          ],
+          "tire_sizes": [
+            "245/50 R18",
+            "245/45 R19 naprijed + 275/40 R19 nazad",
+            "245/40 R20 naprijed + 275/35 R20 nazad"
+          ],
+          "tire_pressure_normal": "2.4 bar / 2.5 bar (V8 / V12 / Maybach: 2.6 / 2.7 bar)",
+          "tire_pressure_loaded": "2.8 bar / 3.2 bar"
+        },
+        "ignition_drivetrain": {
+          "glow_or_spark": "6x iridijumska svjećica (M276 / M256) | 8x iridijumska svjećica (M278 / M176 V8) | 24x iridijumska svjećica (S 600 M277 V12 – 24 svjećice, 2 po cilindru!)",
+          "flywheel_type": "Konverter obrtnog momenta / integrisani 48V elektromotor ISG (automatik 7G-TRONIC PLUS 722.9 na pre-LCI V8 i V12; automatik 9 brzina 9G-TRONIC 725.0 / 725.1 na LCI S 450 / S 500 / S 560)",
+          "transmission_oil": "Automatik 7G-TRONIC PLUS (722.9): ~9.0 L (MB 236.15) | Automatik 9G-TRONIC (725.0 / 725.1): ~10.0–10.5 L (MB 236.17 – preporuka zamjene svakih 60.000 km sa karterom/filterom) | Prednji i zadnji diferencijal: ~0.6 L naprijed (4MATIC) + ~1.2 L nazad (MB 239.71 / MB 235.7)"
+        },
+        "service_intervals": {
+          "oil_change_km": "7.500–10.000 km / 1 god. (MAGIC BODY CONTROL / ABC aktivni hidraulični ovjes sa skeniranjem ceste kao opcija na RWD V8/V12 modelima)",
+          "timing_drive_key": "timing_chain",
+          "timing_interval": "Razvodni lanac / lanci (M276 / M256 / M278 / M176 / M277 V12)",
+          "wiper_front": "630 mm / 550 mm (MAGIC VISION CONTROL)",
+          "wiper_rear": "Nema zadnji brisač"
+        }
+      }
+    },
+    {
+      "name": "Mercedes-AMG S 63 (4MATIC+) & AMG S 65 / Maybach S 650 (W222 / C217 / A217) (430–463 kW / 585–630 KS)",
+      "slug": "petrol-amg-s63-s65-maybach-s650-w222",
+      "engine_codes": [
+        "M157.985 (AMG S 63 / 4MATIC 585 KS – ručno sklapani 5.5 V8 Bi-Turbo, pre-LCI Limuzina, Coupé C217 & Cabrio A217, 2013–2017)",
+        "M177.980 (AMG S 63 4MATIC+ 612 KS – ručno sklapani 4.0 V8 Bi-Turbo sa gašenjem cilindara, LCI Limuzina, Coupé C217 & Cabrio A217, 2017–2020)",
+        "M279.980 (AMG S 65 630 KS / 1000 Nm & Mercedes-Maybach S 650 630 KS – ručno sklapani 6.0 V12 Bi-Turbo, 2014–2020)"
+      ],
+      "fuel": "petrol",
+      "specs": {
+        "oil": {
+          "viscosity": "0W-40 / 5W-40 (ISKLJUČIVO puna sintetika MB 229.5 / MB 229.51 / MB 229.52 0W-40 / 5W-40 – fabrički Mobil 1 FS 0W-40)",
+          "oem_spec": "MB 229.5 / MB 229.51 / MB 229.52 (0W-40 / 5W-40 – obavezno u M157, M177 V8 Bi-Turbo i M279 V12 Bi-Turbo)",
+          "capacity_with_filter": "8.5 L (M157 5.5 V8 Bi-Turbo) | 9.0 L (M177 4.0 V8 Bi-Turbo & M279 6.0 V12 Bi-Turbo)",
+          "drain_plug_torque": "25 Nm (M14x1.5)",
+          "coolant_spec": "MB 325.6 / Glysantin G40 (ljubičasto-rozi – odvojeni niskotemperaturni krug vodenog intercoolera)",
+          "coolant_capacity": "14.5 L (S 63) | 16.5 L (S 65 / Maybach S 650)",
+          "ac_gas": "R134a (650 ± 20 g – do 2016.) | R1234yf (600 ± 20 g – 2017–2020)"
+        },
+        "filters": {
+          "oil_filter_type": "Uložak filtera (Cartridge)",
+          "air_filter_type": "Dvostruki sportski panelni filter (2 komada – lijeva i desna kutija)",
+          "cabin_filter_type": "2x filter kabine (predfilter + glavni polen filter sa aktivnim ugljem ispod suvozačeve kasete)",
+          "fuel_filter_type": "Integrisan u rezervoaru"
+        },
+        "battery": {
+          "type_key": "agm_or_efb",
+          "capacity_ah": "78 Ah Li-Ion 12V baterija (fabrička lagana Li-Ion 12V baterija na AMG modelima u prtljažniku – obavezna registracija putem dijagnostike)",
+          "cca_en": "800 A",
+          "dimensions_mm": "315 x 175 x 190 mm",
+          "polarity_key": "right_plus"
+        },
+        "bulbs": {
+          "headlight_type_key": "led",
+          "low_beam": "LED ILS / MULTIBEAM LED (standard na AMG i Maybach modelima): integrisani LED modul",
+          "high_beam": "LED ILS / MULTIBEAM LED: integrisani LED modul",
+          "fog_light": "AMG modeli nemaju zasebne maglenke u braniku",
+          "front_turn": "Integrisani / dinamički LED",
+          "license_plate": "Fabrički LED modul"
+        },
+        "wheels": {
+          "bolt_pattern": "5x112",
+          "center_bore": "66.6 mm",
+          "lug_torque": "150 Nm (M14x1.5 – sferni/kuglasti šarafi R13)",
+          "rim_sizes": [
+            "8.5Jx19 ET38 naprijed / 9.5Jx19 ET38 nazad (serijske 19\" AMG felge na ranom S 63 – apsolutni minimum za 390/420 mm kompozitne/karbon-keramičke prednje diskove i 6-klipne čeljusti)",
+            "8.5Jx20 ET38 naprijed / 9.5Jx20 ET38 nazad (kovane 20\" AMG felge – standard na LCI S 63 4MATIC+ i S 65)"
+          ],
+          "tire_sizes": [
+            "255/45 R19 naprijed + 285/40 R19 nazad",
+            "255/40 R20 naprijed + 285/35 R20 nazad"
+          ],
+          "tire_pressure_normal": "2.6 bar / 2.6 bar (S 65 V12: 2.7 / 2.7 bar)",
+          "tire_pressure_loaded": "2.9 bar / 3.2 bar"
+        },
+        "ignition_drivetrain": {
+          "glow_or_spark": "8x hladnija iridijumska svjećica (S 63 M157 / M177 – zamjena na 25.000–30.000 km) | 24x iridijumska svjećica (S 65 / Maybach S 650 M279 V12 – 24 svjećice, 2 po cilindru!)",
+          "flywheel_type": "Mokro startno kvačilo umjesto konvertera (automatik 7 brzina AMG SPEEDSHIFT MCT 722.9 na pre-LCI S 63; automatik 9 brzina AMG SPEEDSHIFT MCT 9G 725.0 na LCI S 63 4MATIC+ sa potpuno varijabilnim pogonom na sve točkove i e-LSD diferencijalom) | Konverter obrtnog momenta (automatik 7 brzina AMG SPEEDSHIFT PLUS 7G-TRONIC 722.9 na S 65 V12 zadnji pogon)",
+          "transmission_oil": "Automatik AMG SPEEDSHIFT MCT 7G / 9G (722.9 / 725.0): ~9.0–10.5 L (MB 236.15 na 7G / MB 236.17 na 9G – preporuka zamjene svakih 45.000–50.000 km sa filterom) | Prednji diferencijal (4MATIC / 4MATIC+): ~0.6 L (MB 239.72) | Zadnji diferencijal: ~1.2 L (75W-85 MB 239.71 za otvoreni | 75W-140 MB 235.61 za AMG LSD / e-LSD šper diferencijal – obavezan prvi razradni servis zadnjeg diferencijala na 3.000 km)"
+        },
+        "service_intervals": {
+          "oil_change_km": "5.000–7.500 km / 1 god. (obavezan prvi razradni servis zadnjeg diferencijala na 3.000 km; na S 65 V12 pratiti bobine/ignition rail V12 motora i ABC hidraulični ovjes)",
+          "timing_drive_key": "timing_chain",
+          "timing_interval": "Razvodni lanci (M157 / M177 / M279 V12)",
+          "wiper_front": "630 mm / 550 mm (MAGIC VISION CONTROL)",
+          "wiper_rear": "Nema zadnji brisač"
+        }
+      }
+    }
+  ]
+}

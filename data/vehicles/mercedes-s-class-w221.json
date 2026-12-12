@@ -1,0 +1,357 @@
+{
+  "brand": "Mercedes-Benz",
+  "brand_slug": "mercedes-benz",
+  "model": "S-Klasa (W221) & AMG",
+  "model_slug": "s-class-w221",
+  "years": "2005–2013",
+  "engines": [
+    {
+      "name": "S 250 CDI 2.1 4-cilindra Common-Rail Bi-Turbo (150 kW / 204 KS)",
+      "slug": "diesel-s-class-w221-om651",
+      "engine_codes": [
+        "OM651.961 (S 250 CDI BlueEFFICIENCY 204 KS – prvi 4-cilindrični dizel u S-Klasi, zadnji pogon, LCI 2011–2013)"
+      ],
+      "fuel": "diesel",
+      "specs": {
+        "oil": {
+          "viscosity": "5W-30 / 0W-30 / 5W-40",
+          "oem_spec": "MB 229.51 / MB 229.52 (obavezno low-SAPS ulje za DPF filter čestica)",
+          "capacity_with_filter": "6.5 L (OM651.961 2.1 Bi-Turbo)",
+          "drain_plug_torque": "25–30 Nm (M14x1.5 – preporuka zamjene bakarne podloške)",
+          "coolant_spec": "MB 325.0 / Glysantin G48 (plavo-zeleni)",
+          "coolant_capacity": "9.0 L",
+          "ac_gas": "R134a (950 ± 20 g – standard; +150 g za verzije sa zadnjom klimom)"
+        },
+        "filters": {
+          "oil_filter_type": "Uložak filtera (Cartridge)",
+          "air_filter_type": "Panelni filter",
+          "cabin_filter_type": "2x polen filter sa aktivnim ugljem (ispod suvozačeve kasete u kabini)",
+          "fuel_filter_type": "Metalni kanister sa integrisanim grijačem i senzorom vode (samoodzračivanje preko pumpe u rezervoaru davanjem kontakta)"
+        },
+        "battery": {
+          "type_key": "agm_or_efb",
+          "capacity_ah": "95 Ah AGM (glavni akumulator u motornom prostoru naprijed desno + pomoćni Start-Stop AGM akumulator 12V 12Ah u prtljažniku iza zadnjeg sjedišta)",
+          "cca_en": "850 A",
+          "dimensions_mm": "353 x 175 x 190 mm",
+          "polarity_key": "right_plus"
+        },
+        "bulbs": {
+          "headlight_type_key": "xenon",
+          "low_beam": "Bi-Xenon / ILS (standard na W221): D1S (35W)",
+          "high_beam": "Bi-Xenon / ILS: D1S + H7 / H11 (55W)",
+          "fog_light": "H11 (pre-LCI 2005–2009) | LED dnevna svjetla u braniku bez zasebnih maglenki (LCI 2009–2013)",
+          "front_turn": "PY21W (pre-LCI) | Integrisani LED (LCI 2009–2013)",
+          "license_plate": "W5W (2 komada – pre-LCI) | Fabrički LED modul (LCI 2009–2013)"
+        },
+        "wheels": {
+          "bolt_pattern": "5x112",
+          "center_bore": "66.6 mm (standardni Mercedes centralni otvor 66.6 mm)",
+          "lug_torque": "150 Nm (M14x1.5 – sferni/kuglasti šarafi R13)",
+          "rim_sizes": [
+            "8Jx17 ET43 (serijske 17\" felge na S 250 CDI / S 320 CDI – 335 mm prednji diskovi)",
+            "8.5Jx18 ET43 (square) ili 8.5Jx18 ET43 naprijed / 9.5Jx18 ET43 nazad",
+            "8.5Jx19 ET43 naprijed / 9.5Jx19 ET43 nazad (AMG Line 19\" – staggered set)"
+          ],
+          "tire_sizes": [
+            "235/55 R17",
+            "255/45 R18 (square) ili 255/45 R18 naprijed + 275/45 R18 nazad",
+            "255/40 R19 naprijed + 275/40 R19 nazad"
+          ],
+          "tire_pressure_normal": "2.3 bar / 2.4 bar",
+          "tire_pressure_loaded": "2.6 bar / 3.0 bar"
+        },
+        "ignition_drivetrain": {
+          "glow_or_spark": "4x grijač 4.4V (Bosch 0 250 403 008 / Beru GE115)",
+          "flywheel_type": "Konverter obrtnog momenta (automatik 7 brzina 7G-TRONIC PLUS 722.9 + zadnji pogon)",
+          "transmission_oil": "Automatik 7 brzina 7G-TRONIC PLUS (722.9): ~9.0 L (MB 236.15 – plavo/zeleno ATF ulje FE – zamjena svakih 60.000 km sa filterom) | Zadnji diferencijal: ~1.2 L (MB 235.7 / 75W-85 GL-5)"
+        },
+        "service_intervals": {
+          "oil_change_km": "10.000–12.000 km / 1 god. (na OM651 redovno pratiti zatezač lanca, plastično kućište filtera goriva/vode i EGR hladnjak; AIRMATIC zračni ovjes je standard)",
+          "timing_drive_key": "timing_chain",
+          "timing_interval": "Razvodni lanac sa zadnje strane motora (OM651.961)",
+          "wiper_front": "680 mm / 680 mm (Bosch Aerotwin A293S – specifični par dugih brisača za W221)",
+          "wiper_rear": "Nema zadnji brisač"
+        }
+      }
+    },
+    {
+      "name": "S 320 CDI, S 350 CDI & S 350 BlueTEC 3.0 V6 Common-Rail (173–190 kW / 235–258 KS)",
+      "slug": "diesel-s-class-w221-v6",
+      "engine_codes": [
+        "OM642.930 / OM642.932 (S 320 CDI / S 350 CDI 235 KS – 3.0 V6 Common-Rail, zadnji pogon i 4MATIC, 2006–2010)",
+        "OM642.862 / OM642.868 (S 350 BlueTEC 258 KS – 3.0 V6 Common-Rail sa AdBlue SCR i DPF, zadnji pogon i 4MATIC, LCI 2010–2013)"
+      ],
+      "fuel": "diesel",
+      "specs": {
+        "oil": {
+          "viscosity": "5W-30 / 0W-30 / 5W-40",
+          "oem_spec": "MB 229.51 / MB 229.52 (obavezno low-SAPS ulje za DPF filter čestica i SCR/AdBlue sistem)",
+          "capacity_with_filter": "8.0–8.5 L (OM642 3.0 V6 – provjeriti šipkom nakon zagrijavanja)",
+          "drain_plug_torque": "25–30 Nm (M14x1.5 – preporuka zamjene bakarne podloške)",
+          "coolant_spec": "MB 325.0 / Glysantin G48 (plavo-zeleni)",
+          "coolant_capacity": "11.5 L",
+          "ac_gas": "R134a (950 ± 20 g – standard; +150 g za verzije sa zadnjom klimom)"
+        },
+        "filters": {
+          "oil_filter_type": "Uložak filtera (Cartridge)",
+          "air_filter_type": "Dvostruki panelni filter (2 komada – lijeva i desna strana motora)",
+          "cabin_filter_type": "2x polen filter sa aktivnim ugljem (ispod suvozačeve kasete u kabini)",
+          "fuel_filter_type": "Metalni kanister sa integrisanim grijačem i senzorom vode u sredini V-bloka"
+        },
+        "battery": {
+          "type_key": "agm_or_efb",
+          "capacity_ah": "95 Ah AGM (glavni akumulator u motornom prostoru naprijed desno; na pre-LCI 2005–2009 postoji i dodatni veliki potrošački akumulator 12V 95Ah u prtljažniku iza zadnjeg sjedišta, a na LCI 2009–2013 mali Start-Stop AGM 12Ah)",
+          "cca_en": "850 A",
+          "dimensions_mm": "353 x 175 x 190 mm",
+          "polarity_key": "right_plus"
+        },
+        "bulbs": {
+          "headlight_type_key": "xenon",
+          "low_beam": "Bi-Xenon / ILS (standard): D1S (35W)",
+          "high_beam": "Bi-Xenon / ILS: D1S + H7 / H11 (55W)",
+          "fog_light": "H11 (pre-LCI) | LED dnevna svjetla u braniku (LCI)",
+          "front_turn": "PY21W (pre-LCI) | Integrisani LED (LCI)",
+          "license_plate": "W5W (pre-LCI) | Fabrički LED modul (LCI)"
+        },
+        "wheels": {
+          "bolt_pattern": "5x112",
+          "center_bore": "66.6 mm",
+          "lug_torque": "150 Nm (M14x1.5 – sferni/kuglasti šarafi R13)",
+          "rim_sizes": [
+            "8Jx17 ET43 (serijske 17\" na V6 CDI – 335/350 mm prednji diskovi)",
+            "8.5Jx18 ET43 (square) ili 8.5Jx18 ET43 naprijed / 9.5Jx18 ET43 nazad",
+            "8.5Jx19 ET43 naprijed / 9.5Jx19 ET43 nazad (AMG Line 19\")"
+          ],
+          "tire_sizes": [
+            "235/55 R17",
+            "255/45 R18 (square) ili 255/45 R18 naprijed + 275/45 R18 nazad",
+            "255/40 R19 naprijed + 275/40 R19 nazad"
+          ],
+          "tire_pressure_normal": "2.3 bar / 2.4 bar",
+          "tire_pressure_loaded": "2.6 bar / 3.0 bar"
+        },
+        "ignition_drivetrain": {
+          "glow_or_spark": "6x grijač 4.4V (Bosch 0 250 403 008 / Beru GE105)",
+          "flywheel_type": "Konverter obrtnog momenta (automatik 7 brzina 7G-TRONIC / 7G-TRONIC PLUS 722.9 + zadnji pogon ili stalni 4MATIC)",
+          "transmission_oil": "Automatik 7 brzina 7G-TRONIC (722.9 do 2010.): ~9.0 L (MB 236.14 – crveno ATF ulje) | Automatik 7G-TRONIC PLUS (722.9 od 2011+): ~9.0 L (MB 236.15 – plavo/zeleno ATF ulje FE – zamjena svakih 60.000 km sa filterom) | Prednji i zadnji diferencijal: ~0.6 L naprijed (4MATIC) + ~1.2 L nazad (MB 235.7 / 75W-85 GL-5)"
+        },
+        "service_intervals": {
+          "oil_change_km": "10.000–12.000 km / 1 god. (poznate slabe tačke OM642 V6: ljubičaste gumice hladnjaka ulja u V-bloku, zaptivka usisa turbine i klapne usisne grane M55)",
+          "timing_drive_key": "timing_chain",
+          "timing_interval": "Dvostruki razvodni lanac (OM642 3.0 V6)",
+          "wiper_front": "680 mm / 680 mm (Bosch Aerotwin A293S)",
+          "wiper_rear": "Nema zadnji brisač"
+        }
+      }
+    },
+    {
+      "name": "S 420 CDI & S 450 CDI 4.0 V8 Common-Rail Bi-Turbo (235 kW / 320 KS)",
+      "slug": "diesel-s-class-w221-om629",
+      "engine_codes": [
+        "OM629.911 (S 420 CDI 320 KS 2006–2009 & S 450 CDI 320 KS LCI 2009–2010 – 4.0 V8 Common-Rail Bi-Turbo sa DPF filterom čestica)"
+      ],
+      "fuel": "diesel",
+      "specs": {
+        "oil": {
+          "viscosity": "5W-30 / 0W-30 / 5W-40",
+          "oem_spec": "MB 229.51 / MB 229.52 (obavezno low-SAPS ulje za DPF filter čestica)",
+          "capacity_with_filter": "9.5–10.0 L (OM629.911 4.0 V8 Bi-Turbo)",
+          "drain_plug_torque": "25–30 Nm (M14x1.5)",
+          "coolant_spec": "MB 325.0 / Glysantin G48 (plavo-zeleni)",
+          "coolant_capacity": "13.5 L",
+          "ac_gas": "R134a (950 ± 20 g)"
+        },
+        "filters": {
+          "oil_filter_type": "Uložak filtera (Cartridge)",
+          "air_filter_type": "Dvostruki panelni filter (2 komada – lijeva i desna strana motora)",
+          "cabin_filter_type": "2x polen filter sa aktivnim ugljem (ispod suvozačeve kasete)",
+          "fuel_filter_type": "Metalni kanister filter goriva"
+        },
+        "battery": {
+          "type_key": "agm_or_efb",
+          "capacity_ah": "95 Ah AGM (naprijed desno + pomoćni akumulator u prtljažniku)",
+          "cca_en": "850 A",
+          "dimensions_mm": "353 x 175 x 190 mm",
+          "polarity_key": "right_plus"
+        },
+        "bulbs": {
+          "headlight_type_key": "xenon",
+          "low_beam": "Bi-Xenon / ILS: D1S (35W)",
+          "high_beam": "Bi-Xenon / ILS: D1S + H7 / H11 (55W)",
+          "fog_light": "H11 (pre-LCI) | LED dnevna svjetla (LCI)",
+          "front_turn": "PY21W / LED",
+          "license_plate": "W5W (pre-LCI) | Fabrički LED modul (LCI)"
+        },
+        "wheels": {
+          "bolt_pattern": "5x112",
+          "center_bore": "66.6 mm",
+          "lug_torque": "150 Nm (M14x1.5 – sferni/kuglasti šarafi R13)",
+          "rim_sizes": [
+            "8.5Jx18 ET43 (minimum 18\" zbog 350 mm prednjih kočionih diskova)",
+            "8.5Jx19 ET43 naprijed / 9.5Jx19 ET43 nazad (AMG Line 19\")"
+          ],
+          "tire_sizes": [
+            "255/45 R18",
+            "255/40 R19 naprijed + 275/40 R19 nazad"
+          ],
+          "tire_pressure_normal": "2.4 bar / 2.5 bar",
+          "tire_pressure_loaded": "2.7 bar / 3.0 bar"
+        },
+        "ignition_drivetrain": {
+          "glow_or_spark": "8x grijač 7V",
+          "flywheel_type": "Konverter obrtnog momenta (automatik 7 brzina 7G-TRONIC 722.9 + zadnji pogon)",
+          "transmission_oil": "Automatik 7 brzina 7G-TRONIC (722.9): ~9.0 L (MB 236.14 / MB 236.15 – zamjena svakih 60.000 km sa filterom) | Zadnji diferencijal: ~1.2 L (MB 235.7 / 75W-85 GL-5)"
+        },
+        "service_intervals": {
+          "oil_change_km": "8.000–10.000 km / 1 god. (zahtjevan motor za servisiranje zbog uskog prostora oko dva turbopunjača, EGR ventila i lanca)",
+          "timing_drive_key": "timing_chain",
+          "timing_interval": "Razvodni lanci (OM629 4.0 V8 Bi-Turbo)",
+          "wiper_front": "680 mm / 680 mm (Bosch Aerotwin A293S)",
+          "wiper_rear": "Nema zadnji brisač"
+        }
+      }
+    },
+    {
+      "name": "S 280, S 300, S 350, S 400 HYBRID, S 450, S 500, S 550 & S 600 V6 / V8 / V12 Benzinci (170–380 kW / 231–517 KS)",
+      "slug": "petrol-hybrid-s-class-w221",
+      "engine_codes": [
+        "M272.946 / M272.965 / M272.974 (S 280 / S 300 3.0 V6 231 KS, S 350 / 4MATIC 3.5 V6 272 KS & S 400 HYBRID 299 KS – pre-LCI 2005–2011)",
+        "M276.950 (S 350 / 4MATIC BlueDIRECT 306 KS – 3.5 V6, LCI 2011–2013)",
+        "M273.922 / M273.961 / M273.968 (S 450 / 4MATIC 4.7 V8 340 KS & S 500 / S 550 / 4MATIC 5.5 V8 388 KS – pre-LCI 2005–2011)",
+        "M278.932 (S 500 / S 550 / 4MATIC BlueDIRECT 435 KS – 4.7 V8 Bi-Turbo, LCI 2011–2013)",
+        "M275.953 (S 600 L 517 KS – 5.5 V12 Bi-Turbo, 2006–2013)"
+      ],
+      "fuel": "petrol",
+      "specs": {
+        "oil": {
+          "viscosity": "0W-40 / 5W-40 / 5W-30 (preporuka 0W-40 / 5W-40 puna sintetika MB 229.5 na intervalu 7.500–10.000 km)",
+          "oem_spec": "MB 229.5 (najbolji izbor za M272, M276, M273, M278 i M275 V12 motore)",
+          "capacity_with_filter": "6.5 L (M276 3.5 V6) | 8.0–8.5 L (M272 V6, M273 V8 & M278 4.7 V8 Bi-Turbo) | 9.0 L (M275 5.5 V12 Bi-Turbo)",
+          "drain_plug_torque": "25–30 Nm (M14x1.5)",
+          "coolant_spec": "MB 325.0 / Glysantin G48 (plavo-zeleni – na M278 V8 Bi-Turbo i M275 V12 Bi-Turbo odvojeni krug vodenog intercoolera)",
+          "coolant_capacity": "11.5 L (V6) | 13.5 L (V8 Bi-Turbo) | 15.0 L (V12 Bi-Turbo)",
+          "ac_gas": "R134a (950 ± 20 g – električni kompresor na S 400 HYBRID)"
+        },
+        "filters": {
+          "oil_filter_type": "Uložak filtera (Cartridge)",
+          "air_filter_type": "Panelni filter (M276) | Dvostruki panelni filter (2 komada – M272 / M273 / M278 / M275)",
+          "cabin_filter_type": "2x polen filter sa aktivnim ugljem (ispod suvozačeve kasete)",
+          "fuel_filter_type": "Integrisan u rezervoaru"
+        },
+        "battery": {
+          "type_key": "agm_or_efb",
+          "capacity_ah": "95 Ah AGM (naprijed desno + pomoćni akumulator u prtljažniku; na S 400 HYBRID dodatna 120V Li-Ion hibridna baterija u motornom prostoru)",
+          "cca_en": "850 A",
+          "dimensions_mm": "353 x 175 x 190 mm",
+          "polarity_key": "right_plus"
+        },
+        "bulbs": {
+          "headlight_type_key": "xenon",
+          "low_beam": "Bi-Xenon / ILS: D1S (35W)",
+          "high_beam": "Bi-Xenon / ILS: D1S + H7 / H11 (55W)",
+          "fog_light": "H11 (pre-LCI) | LED dnevna svjetla (LCI)",
+          "front_turn": "PY21W / LED",
+          "license_plate": "W5W (pre-LCI) | Fabrički LED modul (LCI)"
+        },
+        "wheels": {
+          "bolt_pattern": "5x112",
+          "center_bore": "66.6 mm",
+          "lug_torque": "150 Nm (M14x1.5 – sferni/kuglasti šarafi R13)",
+          "rim_sizes": [
+            "8Jx17 ET43 (S 280 / S 300 / S 350; za S 500, S 600 i AMG Line minimum 18\"/19\" zbog 350 mm prednjih diskova)",
+            "8.5Jx18 ET43 (square) ili 8.5Jx18 ET43 naprijed / 9.5Jx18 ET43 nazad",
+            "8.5Jx19 ET43 naprijed / 9.5Jx19 ET43 nazad (AMG Line 19\")"
+          ],
+          "tire_sizes": [
+            "235/55 R17",
+            "255/45 R18 (square) ili 255/45 R18 naprijed + 275/45 R18 nazad",
+            "255/40 R19 naprijed + 275/40 R19 nazad"
+          ],
+          "tire_pressure_normal": "2.3 bar / 2.4 bar (V8/V12: 2.5 / 2.6 bar)",
+          "tire_pressure_loaded": "2.6 bar / 3.0 bar"
+        },
+        "ignition_drivetrain": {
+          "glow_or_spark": "6x / 8x iridijumska svjećica NGK PLKR7A (M272 / M273) / NGK SILZKFR8D7S (M276 / M278) | 24x iridijumska svjećica NGK IFR6Q-G (S 600 M275 V12 – 24 svjećice, 2 po cilindru!)",
+          "flywheel_type": "Konverter obrtnog momenta (automatik 7 brzina 7G-TRONIC / 7G-TRONIC PLUS 722.9 na svim V6/V8 modelima; pojačani automatik 5 brzina 722.6 na S 600 V12 Bi-Turbo)",
+          "transmission_oil": "Automatik 7 brzina 7G-TRONIC (722.9): ~9.0 L (MB 236.14 do 2010. / MB 236.15 od 2011+) | Automatik 5 brzina (722.6 – S 600 V12): ~8.0–9.0 L (MB 236.14 – zamjena svakih 60.000 km sa filterom i konektorom) | Prednji i zadnji diferencijal: ~0.6 L naprijed (4MATIC) + ~1.2 L nazad (MB 235.7 / 75W-85 GL-5)"
+        },
+        "service_intervals": {
+          "oil_change_km": "7.500–10.000 km / 1 god. (na ranim M272/M273 2005–2007 provjeriti lančanik balansne osovine / zupčanik razvoda; na S 600 V12 standardni ABC aktivni hidraulični ovjes koristi Pentosin CHF 11S ulje)",
+          "timing_drive_key": "timing_chain",
+          "timing_interval": "Dvostruki razvodni lanac / lanci (M272 / M276 / M273 / M278 / M275)",
+          "wiper_front": "680 mm / 680 mm (Bosch Aerotwin A293S)",
+          "wiper_rear": "Nema zadnji brisač"
+        }
+      }
+    },
+    {
+      "name": "Mercedes-Benz S 63 AMG & S 65 AMG (W221) 6.2 V8 / 5.5 V8 Bi-Turbo / 6.0 V12 Bi-Turbo (386–463 kW / 525–630 KS)",
+      "slug": "petrol-amg-s63-s65-w221",
+      "engine_codes": [
+        "M156.984 (S 63 AMG 525 KS – ručno sklapani 6.2 V8 atmosferac, pre-LCI 2006–2010)",
+        "M157.980 (S 63 AMG 544 / 571 KS – ručno sklapani 5.5 V8 Bi-Turbo, LCI 2010–2013)",
+        "M275.982 (S 65 AMG 612 / 630 KS / 1000 Nm – ručno sklapani 6.0 V12 Bi-Turbo, 2006–2013)"
+      ],
+      "fuel": "petrol",
+      "specs": {
+        "oil": {
+          "viscosity": "0W-40 / 5W-40 (ISKLJUČIVO puna sintetika MB 229.5 0W-40 / 5W-40 – fabrički Mobil 1 New Life / FS 0W-40)",
+          "oem_spec": "MB 229.5 (0W-40 / 5W-40 – strogo zabranjena 5W-30 C3 ulja sa niskim HTHS-om u M156, M157 i M275 AMG motorima)",
+          "capacity_with_filter": "8.5 L (M156 6.2 V8 & M157 5.5 V8 Bi-Turbo) | 9.0 L (M275 6.0 V12 Bi-Turbo)",
+          "drain_plug_torque": "25–30 Nm (M14x1.5)",
+          "coolant_spec": "MB 325.0 / Glysantin G48 (plavo-zeleni – odvojeni krug vodenog intercoolera na M157 V8 Bi-Turbo i M275 V12 Bi-Turbo)",
+          "coolant_capacity": "13.5 L (S 63 AMG) | 15.0 L (S 65 AMG)",
+          "ac_gas": "R134a (950 ± 20 g)"
+        },
+        "filters": {
+          "oil_filter_type": "Uložak filtera (Cartridge)",
+          "air_filter_type": "Dvostruki sportski panelni filter (2 komada – lijeva i desna kutija)",
+          "cabin_filter_type": "2x polen filter sa aktivnim ugljem (ispod suvozačeve kasete)",
+          "fuel_filter_type": "Integrisan u rezervoaru"
+        },
+        "battery": {
+          "type_key": "agm_or_efb",
+          "capacity_ah": "95 Ah AGM (naprijed desno + pomoćni akumulator u prtljažniku)",
+          "cca_en": "850 A",
+          "dimensions_mm": "353 x 175 x 190 mm",
+          "polarity_key": "right_plus"
+        },
+        "bulbs": {
+          "headlight_type_key": "xenon",
+          "low_beam": "Bi-Xenon / ILS (standard na AMG modelima): D1S (35W)",
+          "high_beam": "Bi-Xenon / ILS: D1S + H7 / H11 (55W)",
+          "fog_light": "H11 (pre-LCI) | LED dnevna svjetla (LCI)",
+          "front_turn": "PY21W (pre-LCI) | Integrisani LED (LCI)",
+          "license_plate": "Fabrički LED modul"
+        },
+        "wheels": {
+          "bolt_pattern": "5x112",
+          "center_bore": "66.6 mm",
+          "lug_torque": "150 Nm (M14x1.5 – sferni/kuglasti šarafi R13)",
+          "rim_sizes": [
+            "8.5Jx19 ET43 naprijed / 9.5Jx19 ET43 nazad (serijske 19\" AMG felge – apsolutni minimum za 390 mm dvodijelne prednje diskove i 6-klipne/2-klipne plivajuće AMG čeljusti)",
+            "8.5Jx20 ET43 naprijed / 9.5Jx20 ET43 nazad (kovane 20\" AMG felge – standard na S 65 AMG)"
+          ],
+          "tire_sizes": [
+            "255/40 R19 naprijed + 275/40 R19 nazad",
+            "255/35 R20 naprijed + 275/35 R20 nazad"
+          ],
+          "tire_pressure_normal": "2.6 bar / 2.6 bar",
+          "tire_pressure_loaded": "2.9 bar / 3.2 bar"
+        },
+        "ignition_drivetrain": {
+          "glow_or_spark": "8x iridijumska svjećica NGK ILZKAR7A10 (S 63 AMG M156) / NGK SILZKFR8E7S (S 63 AMG M157) | 24x iridijumska svjećica NGK IFR6Q-G (S 65 AMG M275 V12 – 24 svjećice, 2 po cilindru!)",
+          "flywheel_type": "Konverter obrtnog momenta (automatik 7G-TRONIC 722.9 na S 63 M156; pojačani automatik 5 brzina AMG SPEEDSHIFT 722.6 na S 65 AMG V12) | Mokro startno kvačilo umjesto konvertera (automatik 7 brzina AMG SPEEDSHIFT MCT 722.9 na LCI S 63 AMG M157)",
+          "transmission_oil": "Automatik 7G-TRONIC / MCT (722.9 – S 63 AMG): ~9.0 L (MB 236.14 / MB 236.15 – zamjena svakih 45.000–50.000 km sa filterom) | Automatik 5 brzina AMG SPEEDSHIFT (722.6 – S 65 AMG): ~8.0–9.0 L (MB 236.14 – zamjena svakih 45.000–50.000 km sa filterom i konektorom) | Zadnji diferencijal: ~1.2 L (MB 235.7 75W-85 GL-5 za otvoreni | Castrol Syntrax Limited Slip 75W-140 / MB 235.61 za AMG LSD šper diferencijal)"
+        },
+        "service_intervals": {
+          "oil_change_km": "5.000–7.500 km / 1 god. (ABC aktivni hidraulični ovjes je standard na AMG modelima — redovno mijenjati Pentosin CHF 11S ulje i filter; na S 65 AMG pratiti bobine/ignition rail V12 motora)",
+          "timing_drive_key": "timing_chain",
+          "timing_interval": "Dvostruki razvodni lanac / lanci (M156 / M157 / M275 V12)",
+          "wiper_front": "680 mm / 680 mm (Bosch Aerotwin A293S)",
+          "wiper_rear": "Nema zadnji brisač"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,288 @@
+{
+  "brand": "Mercedes-Benz",
+  "brand_slug": "mercedes-benz",
+  "model": "E-Klasa (W211 / S211) & AMG",
+  "model_slug": "e-class-w211-s211",
+  "years": "2002–2009",
+  "engines": [
+    {
+      "name": "E 200 CDI, E 220 CDI, E 270 CDI, E 280 CDI, E 300 CDI & E 320 CDI Common-Rail (90–165 kW / 122–224 KS)",
+      "slug": "diesel-e-class-w211-4-5-6cil",
+      "engine_codes": [
+        "OM646.951 / OM646.820 / OM646.821 (E 200 CDI 122 / 136 KS & E 220 CDI 150 / 170 KS – 2.1 4-cilindra Common-Rail, 2002–2009)",
+        "OM647.961 (E 270 CDI 177 KS – 2.7 5-cilindara Common-Rail, 2002–2006)",
+        "OM642.920 / OM642.910 (E 280 CDI 190 KS, E 300 BlueTEC / CDI 211 / 231 KS & E 320 CDI 224 KS – 3.0 V6 Common-Rail, i 4MATIC, 2005–2009)"
+      ],
+      "fuel": "diesel",
+      "specs": {
+        "oil": {
+          "viscosity": "5W-30 / 0W-30 / 5W-40",
+          "oem_spec": "MB 229.51 / MB 229.31 (obavezno low-SAPS ulje za modele sa DPF filterom čestica) | MB 229.5 / MB 229.3 (za starije OM646 / OM647 bez DPF-a)",
+          "capacity_with_filter": "6.5 L (OM646 2.1 4-cil.) | 6.5–7.0 L (OM647 2.7 5-cil.) | 8.0–8.5 L (OM642 3.0 V6)",
+          "drain_plug_torque": "25–30 Nm (M14x1.5 – preporuka zamjene bakarne podloške)",
+          "coolant_spec": "MB 325.0 / Glysantin G48 (plavo-zeleni koncentrat)",
+          "coolant_capacity": "9.0 L (4/5-cil.) | 11.0 L (3.0 V6)",
+          "ac_gas": "R134a (590 ± 15 g)"
+        },
+        "filters": {
+          "oil_filter_type": "Uložak filtera (Cartridge)",
+          "air_filter_type": "Panelni filter (1 komad na 4/5-cil. | 2 komada na OM642 3.0 V6)",
+          "cabin_filter_type": "Polen filter sa aktivnim ugljem (ispod suvozačeve kasete u kabini + opcione 2x dodatne filtracije na nekim verzijama)",
+          "fuel_filter_type": "Metalni kanister filter goriva (obavezno napuniti čistim dizelom ili ozračiti sistem prije prvog paljenja)"
+        },
+        "battery": {
+          "type_key": "agm_or_efb",
+          "capacity_ah": "95–100 Ah standardni / AGM akumulator (smješten u prtljažniku ispod podnice; na ranim pre-LCI W211 2002–2005 sa SBC elektrohidrauličnim kočnicama nalazi se i dodatni pomoćni akumulator u motornom prostoru naprijed desno!)",
+          "cca_en": "800–850 A",
+          "dimensions_mm": "353 x 175 x 190 mm",
+          "polarity_key": "right_plus"
+        },
+        "bulbs": {
+          "headlight_type_key": "halogen",
+          "low_beam": "Halogeni: H7 (55W) | Bi-Xenon (opcija): D2S (35W)",
+          "high_beam": "Halogeni: H7 (55W) | Bi-Xenon: D2S + H7 (55W)",
+          "fog_light": "HB4 / 9006 (51W – pre-LCI) | H11 (55W – LCI 2006–2009)",
+          "front_turn": "PY21W (Halogen/Xenon) | Integrisani LED (LCI Bi-Xenon)",
+          "license_plate": "C5W / festoon (36 mm – pre-LCI) | Fabrički LED modul (LCI 2006–2009)"
+        },
+        "wheels": {
+          "bolt_pattern": "5x112",
+          "center_bore": "66.6 mm (standardni Mercedes centralni otvor 66.6 mm)",
+          "lug_torque": "130 Nm (M14x1.5 – sferni/kuglasti šarafi R13; W211 već koristi M14x1.5 šarafe i 130 Nm moment pritezanja!)",
+          "rim_sizes": [
+            "7.5Jx16 ET42 (serijske 16\" na E 200 / E 220 CDI; za E 320 CDI, Avantgarde i Sport paket minimum 17\" zbog 312/330 mm diskova)",
+            "8Jx17 ET38 (Avantgarde / Elegance)",
+            "8Jx18 ET38 naprijed / 9Jx18 ET39 nazad (Sport paket / AMG dizajn)"
+          ],
+          "tire_sizes": [
+            "205/60 R16 / 225/55 R16",
+            "245/45 R17",
+            "245/40 R18 naprijed + 265/35 R18 nazad"
+          ],
+          "tire_pressure_normal": "2.2 bar / 2.4 bar (E 320 CDI: 2.3 / 2.5 bar)",
+          "tire_pressure_loaded": "2.6 bar / 3.0 bar"
+        },
+        "ignition_drivetrain": {
+          "glow_or_spark": "4x / 5x grijač 11V (OM646 / OM647) | 6x grijač 4.4V (OM642 V6)",
+          "flywheel_type": "Plivajući zamajac DMF (manuelni 6 brzina na E 200/220 CDI); konverter obrtnog momenta na automatiku 5G-TRONIC (722.6) i 7G-TRONIC (722.9 na V6 CDI)",
+          "transmission_oil": "Manuelni 6 brzina (716.6): ~1.5 L (MB 235.10 / 75W-80 GL-4) | Automatik 5 brzina 5G-TRONIC (722.6): ~8.0 L (MB 236.14 – zamjena svakih 60.000 km sa filterom i obavezno zamijeniti električni konektor mjenjača) | Automatik 7 brzina 7G-TRONIC (722.9): ~9.0 L (MB 236.14 / MB 236.15) | Prednji i zadnji diferencijal: ~0.6 L naprijed (4MATIC) + ~1.1–1.2 L nazad (MB 235.7 / 75W-85 GL-5)"
+        },
+        "service_intervals": {
+          "oil_change_km": "10.000–12.000 km / 1 god. (na OM646/OM647 provjeravati podloške dizni i termostat; na OM642 V6 kontrolisati gumice hladnjaka ulja u V-bloku i klapne usisne grane; na S211 Karavan zadnji zračni ovjes AIRMATIC / nivo-regulacija ima sopstvenu pumpu/kompresor)",
+          "timing_drive_key": "timing_chain",
+          "timing_interval": "Dvostruki razvodni lanac (OM646 / OM647 / OM642)",
+          "wiper_front": "650 mm / 650 mm (Bosch Aerotwin A936S – oba brisača iste dužine 650 mm)",
+          "wiper_rear": "350 mm–380 mm (Karavan S211 – Bosch Rear H354; Limuzina W211 nema zadnji brisač)"
+        }
+      }
+    },
+    {
+      "name": "E 400 CDI & E 420 CDI 4.0 V8 Common-Rail Bi-Turbo (191–232 kW / 260–314 KS)",
+      "slug": "diesel-e-class-w211-v8",
+      "engine_codes": [
+        "OM628.961 (E 400 CDI 260 KS – 4.0 V8 Common-Rail Bi-Turbo sa vodenim hlađenjem glava, 2003–2005)",
+        "OM629.910 (E 420 CDI 314 KS – 4.0 V8 Common-Rail Bi-Turbo, 2006–2009)"
+      ],
+      "fuel": "diesel",
+      "specs": {
+        "oil": {
+          "viscosity": "5W-30 / 0W-30 / 5W-40",
+          "oem_spec": "MB 229.51 / MB 229.31 (obavezno low-SAPS ulje za modele sa DPF-om) | MB 229.5 / MB 229.3",
+          "capacity_with_filter": "9.5–10.0 L (OM628 / OM629 4.0 V8 Bi-Turbo)",
+          "drain_plug_torque": "25–30 Nm (M14x1.5)",
+          "coolant_spec": "MB 325.0 / Glysantin G48 (plavo-zeleni)",
+          "coolant_capacity": "13.0 L",
+          "ac_gas": "R134a (590 ± 15 g)"
+        },
+        "filters": {
+          "oil_filter_type": "Uložak filtera (Cartridge)",
+          "air_filter_type": "Dvostruki panelni filter (2 komada – lijeva i desna strana motora)",
+          "cabin_filter_type": "Polen filter sa aktivnim ugljem (ispod suvozačeve kasete)",
+          "fuel_filter_type": "Metalni kanister filter goriva (obavezno napuniti čistim dizelom ili ozračiti sistem prije prvog paljenja)"
+        },
+        "battery": {
+          "type_key": "agm_or_efb",
+          "capacity_ah": "95–100 Ah AGM (u prtljažniku ispod podnice)",
+          "cca_en": "850 A",
+          "dimensions_mm": "353 x 175 x 190 mm",
+          "polarity_key": "right_plus"
+        },
+        "bulbs": {
+          "headlight_type_key": "xenon",
+          "low_beam": "Bi-Xenon: D2S (35W)",
+          "high_beam": "Bi-Xenon: D2S + H7 (55W)",
+          "fog_light": "HB4 (pre-LCI) | H11 (LCI)",
+          "front_turn": "PY21W / LED",
+          "license_plate": "C5W (pre-LCI) | Fabrički LED modul (LCI)"
+        },
+        "wheels": {
+          "bolt_pattern": "5x112",
+          "center_bore": "66.6 mm",
+          "lug_torque": "130 Nm (M14x1.5 – sferni/kuglasti šarafi R13)",
+          "rim_sizes": [
+            "8Jx17 ET38 (minimum 17\" na V8 dizelašima zbog velikih kočnica)",
+            "8Jx18 ET38 naprijed / 9Jx18 ET39 nazad (Sport / AMG dizajn)"
+          ],
+          "tire_sizes": [
+            "245/45 R17",
+            "245/40 R18 naprijed + 265/35 R18 nazad"
+          ],
+          "tire_pressure_normal": "2.4 bar / 2.5 bar",
+          "tire_pressure_loaded": "2.7 bar / 3.0 bar"
+        },
+        "ignition_drivetrain": {
+          "glow_or_spark": "8x grijač 11V / 7V",
+          "flywheel_type": "Konverter obrtnog momenta (automatik 5G-TRONIC 722.6 na E 400 CDI; automatik 7G-TRONIC 722.9 na E 420 CDI)",
+          "transmission_oil": "Automatik 5G-TRONIC (722.6): ~8.0 L (MB 236.14 – zamjena svakih 60.000 km sa filterom i konektorom) | Automatik 7G-TRONIC (722.9): ~9.0 L (MB 236.14 / MB 236.15) | Zadnji diferencijal: ~1.2 L (MB 235.7 / 75W-85 GL-5)"
+        },
+        "service_intervals": {
+          "oil_change_km": "8.000–10.000 km / 1 god. (zahtjevan motor za servisiranje zbog uskog prostora oko dva turbopunjača, EGR ventila i lanca)",
+          "timing_drive_key": "timing_chain",
+          "timing_interval": "Razvodni lanci (OM628 / OM629 4.0 V8 Bi-Turbo)",
+          "wiper_front": "650 mm / 650 mm (Bosch Aerotwin A936S)",
+          "wiper_rear": "350 mm–380 mm (Karavan S211)"
+        }
+      }
+    },
+    {
+      "name": "E 200 Kompressor, E 240, E 280, E 320, E 350, E 500 & E 550 Benzinci (120–285 kW / 163–388 KS)",
+      "slug": "petrol-e-class-w211-s211",
+      "engine_codes": [
+        "M271.941 / M271.956 (E 200 Kompressor 163 KS 2002–2006 & 184 KS LCI 2006–2009 – 1.8 4-cilindra Kompressor)",
+        "M112.913 / M112.949 (E 240 2.6 V6 177 KS & E 320 3.2 V6 224 KS – pre-LCI, i 4MATIC, 2002–2005)",
+        "M272.943 / M272.964 / M272.985 (E 280 3.0 V6 231 KS & E 350 3.5 V6 272 KS – LCI, i 4MATIC, 2005–2009)",
+        "M113.967 (E 500 5.0 V8 306 KS – pre-LCI, i 4MATIC, 2002–2006) & M273.960 (E 500 / E 550 5.5 V8 388 KS – LCI, i 4MATIC, 2006–2009)"
+      ],
+      "fuel": "petrol",
+      "specs": {
+        "oil": {
+          "viscosity": "0W-40 / 5W-40 / 5W-30 (preporuka 0W-40 / 5W-40 puna sintetika MB 229.5 na intervalu 8.000–10.000 km)",
+          "oem_spec": "MB 229.5 (najbolji izbor za M271, M112, M272, M113 i M273 motore)",
+          "capacity_with_filter": "5.5 L (M271 1.8 K) | 8.0 L (M112 V6, M272 V6 & M113 5.0 V8) | 8.5 L (M273 5.5 V8)",
+          "drain_plug_torque": "25–30 Nm (M14x1.5)",
+          "coolant_spec": "MB 325.0 / Glysantin G48 (plavo-zeleni)",
+          "coolant_capacity": "9.5 L (4-cil.) | 11.0 L (V6 / V8)",
+          "ac_gas": "R134a (590 ± 15 g)"
+        },
+        "filters": {
+          "oil_filter_type": "Uložak filtera (Cartridge)",
+          "air_filter_type": "Panelni filter (M271) | Dvostruki panelni filter (2 komada – M112 / M272 / M113 / M273)",
+          "cabin_filter_type": "Polen filter sa aktivnim ugljem (ispod suvozačeve kasete)",
+          "fuel_filter_type": "Linijski metalni filter sa integrisanim regulatorom pritiska (ispod podnice kod zadnjeg lijevog točka)"
+        },
+        "battery": {
+          "type_key": "agm_or_efb",
+          "capacity_ah": "74–100 Ah standardni / AGM akumulator (u prtljažniku ispod podnice; kod ranih SBC verzija 2002–2005 dodatni akumulator naprijed desno)",
+          "cca_en": "680–850 A",
+          "dimensions_mm": "278 x 175 x 190 mm | 353 x 175 x 190 mm",
+          "polarity_key": "right_plus"
+        },
+        "bulbs": {
+          "headlight_type_key": "halogen",
+          "low_beam": "Halogeni: H7 (55W) | Bi-Xenon: D2S (35W)",
+          "high_beam": "Halogeni: H7 (55W) | Bi-Xenon: D2S + H7 (55W)",
+          "fog_light": "HB4 (pre-LCI) | H11 (LCI)",
+          "front_turn": "PY21W / LED",
+          "license_plate": "C5W (pre-LCI) | Fabrički LED modul (LCI)"
+        },
+        "wheels": {
+          "bolt_pattern": "5x112",
+          "center_bore": "66.6 mm",
+          "lug_torque": "130 Nm (M14x1.5 – sferni/kuglasti šarafi R13)",
+          "rim_sizes": [
+            "7.5Jx16 ET42 (E 200 K / E 240 / E 320; za E 350, E 500 i Sport paket minimum 17\" zbog 330 mm diskova)",
+            "8Jx17 ET38 (Avantgarde / Elegance)",
+            "8Jx18 ET38 naprijed / 9Jx18 ET39 nazad (Sport paket / AMG dizajn)"
+          ],
+          "tire_sizes": [
+            "205/60 R16 / 225/55 R16",
+            "245/45 R17",
+            "245/40 R18 naprijed + 265/35 R18 nazad"
+          ],
+          "tire_pressure_normal": "2.2 bar / 2.4 bar (V8: 2.4 / 2.5 bar)",
+          "tire_pressure_loaded": "2.6 bar / 3.0 bar"
+        },
+        "ignition_drivetrain": {
+          "glow_or_spark": "4x iridijumska svjećica NGK IFR6D10 (M271) | 12x / 16x platinasta svjećica NGK PFR5R-11 (M112 V6 = 12; M113 V8 = 16 – 2 po cilindru) | 6x / 8x iridijumska svjećica NGK PLKR7A (M272 V6 = 6; M273 V8 = 8)",
+          "flywheel_type": "Plivajući zamajac DMF (manuelni 6 brzina na E 200 K); konverter obrtnog momenta na automatiku 5G-TRONIC (722.6) i 7G-TRONIC (722.9 na LCI V6 i V8)",
+          "transmission_oil": "Manuelni 6 brzina (716.6): ~1.5 L (MB 235.10) | Automatik 5G-TRONIC (722.6): ~8.0 L (MB 236.14 – zamjena svakih 60.000 km sa filterom i konektorom) | Automatik 7G-TRONIC (722.9): ~9.0 L (MB 236.14 / MB 236.15) | Prednji i zadnji diferencijal: ~0.6 L naprijed (4MATIC) + ~1.1–1.2 L nazad (MB 235.7 / 75W-85 GL-5)"
+        },
+        "service_intervals": {
+          "oil_change_km": "8.000–10.000 km / 1 god. (na M271 kontrolisati jednoredni razvodni lanac i varijatore bregastih oko 100.000–120.000 km; na ranim M272/M273 2005–2007 provjeriti zupčanik balansne osovine / lančanik razvoda)",
+          "timing_drive_key": "timing_chain",
+          "timing_interval": "Razvodni lanac / lanci (M271 jednoredni; M112/M272/M113/M273 dvostruki)",
+          "wiper_front": "650 mm / 650 mm (Bosch Aerotwin A936S)",
+          "wiper_rear": "350 mm–380 mm (Karavan S211)"
+        }
+      }
+    },
+    {
+      "name": "Mercedes-Benz E 55 AMG Kompressor & E 63 AMG 5.4 V8 / 6.2 V8 (350–378 kW / 476–514 KS)",
+      "slug": "petrol-amg-e55-e63-w211-s211",
+      "engine_codes": [
+        "M113.990 (E 55 AMG Kompressor 476 KS – ručno sklapani 5.4 V8 sa mehaničkim kompresorom, Limuzina & Karavan, 2002–2006)",
+        "M156.983 (E 63 AMG 514 KS – ručno sklapani 6.2 V8 atmosferac, Limuzina & Karavan, 2006–2009)"
+      ],
+      "fuel": "petrol",
+      "specs": {
+        "oil": {
+          "viscosity": "0W-40 / 5W-40 (ISKLJUČIVO puna sintetika MB 229.5 0W-40 / 5W-40 – fabrički Mobil 1 New Life / FS 0W-40)",
+          "oem_spec": "MB 229.5 (0W-40 / 5W-40 – obavezno u M113K Kompressor i M156 6.2 V8)",
+          "capacity_with_filter": "8.5 L (M113K 5.4 V8 Kompressor & M156 6.2 V8 – provjeriti šipkom na radnoj temperaturi)",
+          "drain_plug_torque": "25–30 Nm (M14x1.5)",
+          "coolant_spec": "MB 325.0 / Glysantin G48 (plavo-zeleni – odvojeni krug vodenog intercoolera na E 55 AMG)",
+          "coolant_capacity": "13.0 L",
+          "ac_gas": "R134a (590 ± 15 g)"
+        },
+        "filters": {
+          "oil_filter_type": "Uložak filtera (Cartridge)",
+          "air_filter_type": "Dvostruki sportski panelni filter (2 komada – lijeva i desna kutija)",
+          "cabin_filter_type": "Polen filter sa aktivnim ugljem (ispod suvozačeve kasete)",
+          "fuel_filter_type": "Linijski filter (E 55 AMG) | Integrisan u rezervoaru (E 63 AMG)"
+        },
+        "battery": {
+          "type_key": "agm_or_efb",
+          "capacity_ah": "95–100 Ah AGM (u prtljažniku ispod podnice; dodatni SBC akumulator naprijed desno na E 55 AMG)",
+          "cca_en": "850 A",
+          "dimensions_mm": "353 x 175 x 190 mm",
+          "polarity_key": "right_plus"
+        },
+        "bulbs": {
+          "headlight_type_key": "xenon",
+          "low_beam": "Bi-Xenon (standard na AMG modelima): D2S (35W)",
+          "high_beam": "Bi-Xenon: D2S + H7 (55W)",
+          "fog_light": "HB4 (E 55 AMG) | H11 (E 63 AMG)",
+          "front_turn": "PY21W (E 55 AMG) | Integrisani LED (E 63 AMG)",
+          "license_plate": "C5W (E 55 AMG) | Fabrički LED modul (E 63 AMG)"
+        },
+        "wheels": {
+          "bolt_pattern": "5x112",
+          "center_bore": "66.6 mm",
+          "lug_torque": "130 Nm (M14x1.5 – sferni/kuglasti šarafi R13)",
+          "rim_sizes": [
+            "8Jx18 ET30 naprijed / 9Jx18 ET39 nazad (serijske 18\" AMG felge – apsolutni minimum za 360 mm prednje kočione diskove i 8-klipne/6-klipne fiksne AMG čeljusti)",
+            "8Jx19 ET30 naprijed / 9Jx19 ET39 nazad (opcione 19\" AMG felge)"
+          ],
+          "tire_sizes": [
+            "245/40 R18 naprijed + 265/35 R18 nazad",
+            "245/35 R19 naprijed + 275/30 R19 nazad"
+          ],
+          "tire_pressure_normal": "2.5 bar / 2.6 bar",
+          "tire_pressure_loaded": "2.8 bar / 3.1 bar"
+        },
+        "ignition_drivetrain": {
+          "glow_or_spark": "16x iridijumska/platinasta svjećica NGK ILFR6A (E 55 AMG M113K – 2 po cilindru!) | 8x iridijumska svjećica NGK ILZKAR7A10 (E 63 AMG M156)",
+          "flywheel_type": "Konverter obrtnog momenta (automatik 5 brzina AMG SPEEDSHIFT 722.6 na E 55 AMG; automatik 7 brzina AMG SPEEDSHIFT 7G-TRONIC 722.9 na E 63 AMG)",
+          "transmission_oil": "Automatik 5 brzina AMG SPEEDSHIFT (722.6 – E 55 AMG): ~8.0 L (MB 236.14 – zamjena svakih 45.000–50.000 km sa filterom i konektorom) | Automatik 7 brzina AMG SPEEDSHIFT (722.9 – E 63 AMG): ~9.0 L (MB 236.14 / MB 236.15 – zamjena svakih 45.000–50.000 km sa filterom) | Zadnji diferencijal: ~1.2 L (MB 235.7 75W-85 GL-5 za otvoreni | Castrol Syntrax Limited Slip 75W-140 / MB 235.61 za opcioni AMG LSD šper diferencijal)"
+        },
+        "service_intervals": {
+          "oil_change_km": "5.000–7.500 km / 1 god. (na E 55 AMG pratiti pumpu vodenog intercoolera i remen kompresora; na E 63 AMG M156 obavezno provjeriti vijke glave motora 'head bolts' i hidropodizače)",
+          "timing_drive_key": "timing_chain",
+          "timing_interval": "Dvostruki razvodni lanac (M113K / M156 6.2 V8)",
+          "wiper_front": "650 mm / 650 mm (Bosch Aerotwin A936S)",
+          "wiper_rear": "350 mm–380 mm (Karavan S211)"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,146 @@
+{
+  "brand": "Mercedes-Benz",
+  "brand_slug": "mercedes-benz",
+  "model": "AMG SL Roadster (R232)",
+  "model_slug": "amg-sl-r232",
+  "years": "2021–danas",
+  "engines": [
+    {
+      "name": "Mercedes-AMG SL 43 2.0 4-cilindra Electric Exhaust Gas Turbo + 48V (280–310 + 10 kW / 381–422 + 14 KS)",
+      "slug": "petrol-amg-sl43-r232-m139",
+      "engine_codes": [
+        "M139.980 (AMG SL 43 381 + 14 KS 2022–2024 & 422 + 14 KS 2024–danas – ručno sklapani 2.0 4-cilindra sa električnim F1 turbopunjačem i 48V BSG starter-generatorom, zadnji pogon)"
+      ],
+      "fuel": "petrol",
+      "specs": {
+        "oil": {
+          "viscosity": "0W-40 / 5W-40 (ISKLJUČIVO puna sintetika MB 229.5 / MB 229.51 / MB 229.52 0W-40 / 5W-40 – fabrički Mobil 1 FS 0W-40 / ESP X3 0W-40)",
+          "oem_spec": "MB 229.51 / MB 229.52 (obavezno low-SAPS 0W-40 za M139 sa GPF filterom čestica)",
+          "capacity_with_filter": "6.5 L (M139 2.0 Turbo – elektronsko mjerenje nivoa ulja preko MBUX ekrana, nema klasične šipke)",
+          "drain_plug_torque": "25 Nm (M14x1.5)",
+          "coolant_spec": "MB 325.6 / Glysantin G40 (ljubičasto-rozi koncentrat – dva odvojena niskotemperaturna kruga za vodeni intercooler i električni turbopunjač)",
+          "coolant_capacity": "12.0 L",
+          "ac_gas": "R1234yf (550 ± 15 g)"
+        },
+        "filters": {
+          "oil_filter_type": "Uložak filtera (Cartridge)",
+          "air_filter_type": "Sportski panelni filter visokog protoka",
+          "cabin_filter_type": "2x filter kabine (predfilter + glavni polen filter sa aktivnim ugljem / HEPA mikrofilter ispod suvozačeve kasete)",
+          "fuel_filter_type": "Integrisan u rezervoaru"
+        },
+        "battery": {
+          "type_key": "agm_or_efb",
+          "capacity_ah": "78 Ah Li-Ion / 80 Ah AGM 12V baterija u prtljažniku + 48V Li-Ion baterija (obavezna registracija 12V baterije putem XENTRY / dijagnostike)",
+          "cca_en": "800 A",
+          "dimensions_mm": "315 x 175 x 190 mm",
+          "polarity_key": "right_plus"
+        },
+        "bulbs": {
+          "headlight_type_key": "led",
+          "low_beam": "DIGITAL LIGHT (standard na svim R232 AMG SL modelima): integrisani LED / mikro-ogledalni modul",
+          "high_beam": "DIGITAL LIGHT: integrisani LED modul",
+          "fog_light": "R232 nema zasebne maglenke u braniku",
+          "front_turn": "Integrisani / dinamički LED",
+          "license_plate": "Fabrički LED modul"
+        },
+        "wheels": {
+          "bolt_pattern": "5x112",
+          "center_bore": "66.6 mm (standardni Mercedes centralni otvor 66.6 mm)",
+          "lug_torque": "150 Nm (M14x1.5 – sferni/kuglasti šarafi R13; nova R232 MSA platforma koristi 150 Nm moment pritezanja!)",
+          "rim_sizes": [
+            "9Jx19 ET61 naprijed / 10.5Jx19 ET57 nazad (serijske 19\" AMG felge na SL 43 – minimum 19\" zbog 390 mm prednjih diskova i 6-klipnih fiksnih čeljusti)",
+            "9.5Jx20 ET57 naprijed / 11Jx20 ET67 nazad (20\" AMG felge – staggered set)",
+            "9.5Jx21 ET57 naprijed / 11Jx21 ET67 nazad (kovane 21\" AMG Cross-Spoke felge)"
+          ],
+          "tire_sizes": [
+            "255/45 R19 naprijed + 285/40 R19 nazad",
+            "265/40 R20 naprijed + 295/35 R20 nazad",
+            "275/35 R21 naprijed + 305/30 R21 nazad"
+          ],
+          "tire_pressure_normal": "2.4 bar / 2.4 bar",
+          "tire_pressure_loaded": "2.6 bar / 2.8 bar"
+        },
+        "ignition_drivetrain": {
+          "glow_or_spark": "4x hladnija iridijumska svjećica (zamjena na 25.000–30.000 km)",
+          "flywheel_type": "Mokro startno kvačilo umjesto konvertera (automatik 9 brzina AMG SPEEDSHIFT MCT 9G + zadnji pogon)",
+          "transmission_oil": "Automatik AMG SPEEDSHIFT MCT 9G: ~9.5–10.0 L (MB 236.17 – preporuka zamjene svakih 45.000–50.000 km zajedno sa karterom/filterom) | Zadnji diferencijal: ~1.1 L (75W-85 MB 239.71)"
+        },
+        "service_intervals": {
+          "oil_change_km": "6.000–8.000 km / 1 god.",
+          "timing_drive_key": "timing_chain",
+          "timing_interval": "Razvodni lanac (M139.980 2.0 Turbo)",
+          "wiper_front": "650 mm / 550 mm (MAGIC VISION CONTROL kao opcija)",
+          "wiper_rear": "Nema zadnji brisač"
+        }
+      }
+    },
+    {
+      "name": "Mercedes-AMG SL 55 4MATIC+, SL 63 4MATIC+ & SL 63 S E PERFORMANCE 4.0 V8 Bi-Turbo / PHEV (350–600 kW / 476–816 KS)",
+      "slug": "petrol-hybrid-amg-sl55-sl63-r232",
+      "engine_codes": [
+        "M177.980 AMG (AMG SL 55 4MATIC+ 476 KS & AMG SL 63 4MATIC+ 585 KS – ručno sklapani 4.0 V8 Bi-Turbo sa suhim/polusuhim karterom, 2021–danas)",
+        "M177.880 + zadnji elektromotor 150 kW (AMG SL 63 S E PERFORMANCE 4MATIC+ 816 KS / 1420 Nm – ručno sklapani 4.0 V8 Bi-Turbo + 6.1 kWh AMG HPB baterija i 2-brzinski zadnji e-pogon, 2023–danas)"
+      ],
+      "fuel": "petrol",
+      "specs": {
+        "oil": {
+          "viscosity": "5W-40 / 0W-40 (ISKLJUČIVO puna sintetika MB 229.5 / MB 229.51 / MB 229.52 5W-40 / 0W-40 – fabrički Mobil 1 FS 0W-40 / ESP X3 0W-40)",
+          "oem_spec": "MB 229.5 / MB 229.51 / MB 229.52 (0W-40 / 5W-40)",
+          "capacity_with_filter": "9.0 L (M177 4.0 V8 Bi-Turbo – elektronsko mjerenje nivoa ulja preko MBUX ekrana)",
+          "drain_plug_torque": "25 Nm (M14x1.5)",
+          "coolant_spec": "MB 325.6 / Glysantin G40 (ljubičasto-rozi – odvojeni niskotemperaturni krugovi za vodene intercoolere i 400V AMG HPB bateriju na E Performance)",
+          "coolant_capacity": "15.5 L (SL 55 / SL 63) | 17.5 L (SL 63 S E Performance)",
+          "ac_gas": "R1234yf (550 ± 15 g – električni kompresor klime na E Performance)"
+        },
+        "filters": {
+          "oil_filter_type": "Uložak filtera (Cartridge)",
+          "air_filter_type": "Dvostruki sportski panelni filter (2 komada – lijeva i desna kutija)",
+          "cabin_filter_type": "2x filter kabine (predfilter + glavni polen filter sa aktivnim ugljem / HEPA mikrofilter ispod suvozačeve kasete)",
+          "fuel_filter_type": "Integrisan u rezervoaru"
+        },
+        "battery": {
+          "type_key": "agm_or_efb",
+          "capacity_ah": "78 Ah Li-Ion 12V baterija u prtljažniku (+ 400V 6.1 kWh AMG High Performance baterija sa direktnim hlađenjem ćelija na SL 63 S E Performance – obavezna registracija 12V baterije putem dijagnostike)",
+          "cca_en": "800 A",
+          "dimensions_mm": "315 x 175 x 190 mm",
+          "polarity_key": "right_plus"
+        },
+        "bulbs": {
+          "headlight_type_key": "led",
+          "low_beam": "DIGITAL LIGHT (standard): integrisani LED / mikro-ogledalni modul",
+          "high_beam": "DIGITAL LIGHT: integrisani LED modul",
+          "fog_light": "AMG model nema zasebne maglenke u braniku",
+          "front_turn": "Integrisani / dinamički LED",
+          "license_plate": "Fabrički LED modul"
+        },
+        "wheels": {
+          "bolt_pattern": "5x112",
+          "center_bore": "66.6 mm",
+          "lug_torque": "150 Nm (M14x1.5 – sferni/kuglasti šarafi R13)",
+          "rim_sizes": [
+            "9.5Jx20 ET57 naprijed / 11Jx20 ET67 nazad (serijske 20\" AMG felge – minimum 20\" zbog 390/402 mm kompozitnih/karbon-keramičkih prednjih diskova i 6-klipnih čeljusti)",
+            "9.5Jx21 ET57 naprijed / 11Jx21 ET67 nazad (kovane 21\" AMG Cross-Spoke / Multi-Spoke felge)"
+          ],
+          "tire_sizes": [
+            "265/40 R20 naprijed + 295/35 R20 nazad",
+            "275/35 R21 naprijed + 305/30 R21 nazad"
+          ],
+          "tire_pressure_normal": "2.6 bar / 2.6 bar (SL 63 S E Performance: 2.7 / 2.7 bar)",
+          "tire_pressure_loaded": "2.8 bar / 3.0 bar"
+        },
+        "ignition_drivetrain": {
+          "glow_or_spark": "8x hladnija iridijumska svjećica (zamjena na 25.000–30.000 km)",
+          "flywheel_type": "Mokro startno kvačilo umjesto konvertera (automatik 9 brzina AMG SPEEDSHIFT MCT 9G + potpuno varijabilni AMG Performance 4MATIC+ pogon na sve točkove, elektronski kontrolisani zadnji e-LSD šper diferencijal, aktivno upravljanje zadnjim točkovima 4WS i AMG ACTIVE RIDE CONTROL hidraulični stabilizatori na SL 63)",
+          "transmission_oil": "Automatik AMG SPEEDSHIFT MCT 9G: ~10.0–10.5 L (MB 236.17 – preporuka zamjene svakih 45.000–50.000 km zajedno sa karterom/filterom) | Prednji diferencijal: ~0.6 L (MB 239.72) | Zadnji AMG e-LSD diferencijal / EDU: ~1.2 L (75W-140 MB 235.61 – obavezan prvi razradni servis zadnjeg diferencijala na 3.000 km)"
+        },
+        "service_intervals": {
+          "oil_change_km": "5.000–7.500 km / 1 god. (obavezan prvi razradni servis zadnjeg diferencijala na 3.000 km)",
+          "timing_drive_key": "timing_chain",
+          "timing_interval": "Razvodni lanci (M177 4.0 V8 Bi-Turbo)",
+          "wiper_front": "650 mm / 550 mm (MAGIC VISION CONTROL)",
+          "wiper_rear": "Nema zadnji brisač"
+        }
+      }
+    }
+  ]
+}

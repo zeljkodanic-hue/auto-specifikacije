@@ -1,0 +1,152 @@
+{
+  "brand": "Mercedes-Benz",
+  "brand_slug": "mercedes-benz",
+  "model": "SL-Klasa (R230) & AMG",
+  "model_slug": "sl-r230",
+  "years": "2001–2011",
+  "engines": [
+    {
+      "name": "SL 280, SL 300, SL 350, SL 500, SL 550 & SL 600 V6 / V8 / V12 Benzinci (170–380 kW / 231–517 KS)",
+      "slug": "petrol-sl-r230-v6-v8-v12",
+      "engine_codes": [
+        "M112.973 (SL 350 3.7 V6 245 KS – pre-LCI 2003–2006)",
+        "M272.949 / M272.966 / M272.968 (SL 280 / SL 300 3.0 V6 231 KS, SL 350 3.5 V6 272 KS 2006–2008 & SL 350 Sportmotor 3.5 V6 316 KS LCI 2008–2011)",
+        "M113.963 (SL 500 5.0 V8 306 KS – pre-LCI 2001–2006) & M273.965 (SL 500 / SL 550 5.5 V8 388 KS – LCI 2006–2011)",
+        "M275.951 / M275.954 (SL 600 5.5 V12 Bi-Turbo 500 KS 2003–2006 & 517 KS 2006–2011)"
+      ],
+      "fuel": "petrol",
+      "specs": {
+        "oil": {
+          "viscosity": "0W-40 / 5W-40 / 5W-30 (preporuka 0W-40 / 5W-40 puna sintetika MB 229.5 na intervalu 7.500–10.000 km)",
+          "oem_spec": "MB 229.5 (najbolji izbor za M112, M272, M113, M273 i M275 V12 motore)",
+          "capacity_with_filter": "8.0 L (M112 V6, M272 V6 & M113 5.0 V8) | 8.5 L (M273 5.5 V8) | 9.0 L (M275 5.5 V12 Bi-Turbo)",
+          "drain_plug_torque": "25–30 Nm (M14x1.5 – preporuka zamjene bakarne podloške)",
+          "coolant_spec": "MB 325.0 / Glysantin G48 (plavo-zeleni koncentrat – na SL 600 V12 Bi-Turbo odvojeni niskotemperaturni krug vodenog intercoolera)",
+          "coolant_capacity": "10.5 L (V6) | 11.5 L (V8) | 14.5 L (SL 600 V12)",
+          "ac_gas": "R134a (900 ± 20 g)"
+        },
+        "filters": {
+          "oil_filter_type": "Uložak filtera (Cartridge)",
+          "air_filter_type": "Dvostruki panelni filter (2 komada – lijeva i desna strana motora)",
+          "cabin_filter_type": "2x polen filter sa aktivnim ugljem (ispod suvozačeve kasete u kabini)",
+          "fuel_filter_type": "Linijski metalni filter sa integrisanim regulatorom pritiska (ispod podnice kod zadnjeg lijevog točka)"
+        },
+        "battery": {
+          "type_key": "agm_or_efb",
+          "capacity_ah": "70–95 Ah AGM (R230 ima DVA akumulatora: manji 12V 35Ah starterski akumulator u motornom prostoru naprijed desno + glavni veliki 12V 70–95Ah AGM potrošački akumulator u prtljažniku sa desne strane!)",
+          "cca_en": "760–850 A",
+          "dimensions_mm": "278 x 175 x 190 mm | 353 x 175 x 190 mm",
+          "polarity_key": "right_plus"
+        },
+        "bulbs": {
+          "headlight_type_key": "xenon",
+          "low_beam": "Bi-Xenon / ILS (standard na svim R230 modelima): D2S (35W – pre-LCI) / D1S (35W – LCI 2008–2011)",
+          "high_beam": "Bi-Xenon / ILS: D2S/D1S + H7 (55W)",
+          "fog_light": "H7 (55W – pre-LCI) | H11 (55W – LCI 2008–2011)",
+          "front_turn": "PY21W (narandžasta sijalica)",
+          "license_plate": "C5W (36 mm – 2 komada)"
+        },
+        "wheels": {
+          "bolt_pattern": "5x112",
+          "center_bore": "66.6 mm (standardni Mercedes centralni otvor 66.6 mm)",
+          "lug_torque": "130 Nm (M14x1.5 – sferni/kuglasti šarafi R13)",
+          "rim_sizes": [
+            "8.5Jx17 ET35 (serijske 17\" na SL 280 / SL 300 / SL 350 / ranom SL 500 – R230 koristi manji offset ET35/ET30!)",
+            "8.5Jx18 ET35 naprijed / 9.5Jx18 ET40 nazad ili 8.5Jx18 ET30 naprijed / 9.5Jx18 ET33 nazad (AMG paket / SL 600)",
+            "8.5Jx19 ET30 naprijed / 9.5Jx19 ET31 nazad (AMG Line 19\" – staggered set)"
+          ],
+          "tire_sizes": [
+            "255/45 R17",
+            "255/40 R18 naprijed + 285/35 R18 nazad",
+            "255/35 R19 naprijed + 285/30 R19 nazad"
+          ],
+          "tire_pressure_normal": "2.3 bar / 2.4 bar (SL 600 V12: 2.5 / 2.6 bar)",
+          "tire_pressure_loaded": "2.5 bar / 2.7 bar"
+        },
+        "ignition_drivetrain": {
+          "glow_or_spark": "12x / 16x platinasta svjećica NGK PFR5R-11 (M112 V6 = 12; M113 V8 = 16 – 2 po cilindru!) | 6x / 8x iridijumska svjećica NGK PLKR7A (M272 / M273) | 24x iridijumska svjećica NGK IFR6Q-G (SL 600 M275 V12 – 24 svjećice, 2 po cilindru!)",
+          "flywheel_type": "Konverter obrtnog momenta (automatik 5 brzina 5G-TRONIC 722.6 na ranim M112/M113 i svim SL 600 V12; automatik 7 brzina 7G-TRONIC 722.9 od 2004+ na V6 i V8 modelima + zadnji pogon)",
+          "transmission_oil": "Automatik 5 brzina 5G-TRONIC (722.6): ~8.0–9.0 L (MB 236.14 – zamjena svakih 60.000 km sa filterom i konektorom) | Automatik 7 brzina 7G-TRONIC (722.9): ~9.0 L (MB 236.14 / MB 236.15 – zamjena svakih 60.000 km sa filterom) | Zadnji diferencijal: ~1.2 L (MB 235.7 / 75W-85 GL-5)"
+        },
+        "service_intervals": {
+          "oil_change_km": "8.000–10.000 km / 1 god. (ABC aktivni hidraulični ovjes je standard na SL 500 i SL 600, dok SL 350 standardno ima klasične opruge — kod ABC ovjesa redovno mijenjati Pentosin CHF 11S ulje i filter svakih 40.000 km; pratiti brtvu zadnjeg stakla od prodora vode ka PSE pumpi u prtljažniku!)",
+          "timing_drive_key": "timing_chain",
+          "timing_interval": "Dvostruki razvodni lanac (M112 / M272 / M113 / M273 / M275 V12)",
+          "wiper_front": "650 mm / 650 mm (Bosch Aerotwin A937S – oba brisača iste dužine 650 mm)",
+          "wiper_rear": "Nema zadnji brisač"
+        }
+      }
+    },
+    {
+      "name": "Mercedes-Benz SL 55 AMG Kompressor, SL 63 AMG & SL 65 AMG / Black Series (R230) (350–493 kW / 476–670 KS)",
+      "slug": "petrol-amg-sl55-sl63-sl65-r230",
+      "engine_codes": [
+        "M113.992 / M113.995 (SL 55 AMG Kompressor 476 / 500 / 517 KS – ručno sklapani 5.4 V8 sa mehaničkim kompresorom, 2002–2008)",
+        "M156.981 (SL 63 AMG 525 KS – ručno sklapani 6.2 V8 atmosferac, LCI 2008–2011)",
+        "M275.981 / M275.983 (SL 65 AMG 612 KS / 1000 Nm & SL 65 AMG Black Series 670 KS – ručno sklapani 6.0 V12 Bi-Turbo, 2004–2011)"
+      ],
+      "fuel": "petrol",
+      "specs": {
+        "oil": {
+          "viscosity": "0W-40 / 5W-40 (ISKLJUČIVO puna sintetika MB 229.5 0W-40 / 5W-40 – fabrički Mobil 1 New Life / FS 0W-40)",
+          "oem_spec": "MB 229.5 (0W-40 / 5W-40 – strogo zabranjena 5W-30 C3 ulja sa niskim HTHS-om u M113K, M156 i M275 AMG motorima)",
+          "capacity_with_filter": "8.5 L (M113K 5.4 V8 Kompressor & M156 6.2 V8) | 9.0 L (M275 6.0 V12 Bi-Turbo)",
+          "drain_plug_torque": "25–30 Nm (M14x1.5)",
+          "coolant_spec": "MB 325.0 / Glysantin G48 (plavo-zeleni – odvojeni niskotemperaturni krug vodenog intercoolera na SL 55 AMG Kompressor i SL 65 AMG)",
+          "coolant_capacity": "13.0 L (SL 55 / SL 63 AMG) | 15.0 L (SL 65 AMG)",
+          "ac_gas": "R134a (900 ± 20 g)"
+        },
+        "filters": {
+          "oil_filter_type": "Uložak filtera (Cartridge)",
+          "air_filter_type": "Dvostruki sportski panelni filter (2 komada – lijeva i desna kutija)",
+          "cabin_filter_type": "2x polen filter sa aktivnim ugljem (ispod suvozačeve kasete)",
+          "fuel_filter_type": "Linijski metalni filter sa integrisanim regulatorom pritiska"
+        },
+        "battery": {
+          "type_key": "agm_or_efb",
+          "capacity_ah": "70–95 Ah AGM (manji 12V 35Ah starterski akumulator naprijed desno + glavni 12V 70–95Ah AGM akumulator u prtljažniku)",
+          "cca_en": "760–850 A",
+          "dimensions_mm": "278 x 175 x 190 mm | 353 x 175 x 190 mm",
+          "polarity_key": "right_plus"
+        },
+        "bulbs": {
+          "headlight_type_key": "xenon",
+          "low_beam": "Bi-Xenon / ILS (standard na svim AMG modelima): D2S (pre-LCI) / D1S (LCI)",
+          "high_beam": "Bi-Xenon / ILS: D2S/D1S + H7 (55W)",
+          "fog_light": "H7 (pre-LCI) | H11 (LCI)",
+          "front_turn": "PY21W",
+          "license_plate": "C5W (36 mm)"
+        },
+        "wheels": {
+          "bolt_pattern": "5x112",
+          "center_bore": "66.6 mm",
+          "lug_torque": "130 Nm (M14x1.5 – sferni/kuglasti šarafi R13)",
+          "rim_sizes": [
+            "8.5Jx18 ET30 naprijed / 9.5Jx18 ET33 nazad (serijske 18\" AMG felge na SL 55 AMG; za SL 63 AMG i SL 65 AMG apsolutni minimum 19\" zbog 360/390 mm dvodijelnih diskova i 6-klipnih/8-klipnih čeljusti!)",
+            "8.5Jx19 ET30 naprijed / 9.5Jx19 ET31 nazad (kovane 19\" AMG felge – standard na SL 63 / SL 65 AMG)",
+            "9.5Jx19 ET25 naprijed / 11.5Jx20 ET45 nazad (kovane 19\"/20\" felge na SL 65 AMG Black Series)"
+          ],
+          "tire_sizes": [
+            "255/40 R18 naprijed + 285/35 R18 nazad",
+            "255/35 R19 naprijed + 285/30 R19 nazad",
+            "265/35 R19 naprijed + 325/30 R20 nazad (Black Series)"
+          ],
+          "tire_pressure_normal": "2.5 bar / 2.6 bar",
+          "tire_pressure_loaded": "2.7 bar / 2.9 bar"
+        },
+        "ignition_drivetrain": {
+          "glow_or_spark": "16x svjećica NGK ILFR6A (SL 55 AMG M113K – 2 po cilindru!) | 8x iridijumska svjećica NGK ILZKAR7A10 (SL 63 AMG M156) | 24x iridijumska svjećica NGK IFR6Q-G (SL 65 AMG M275 V12 – 24 svjećice, 2 po cilindru!)",
+          "flywheel_type": "Konverter obrtnog momenta (pojačani automatik 5 brzina AMG SPEEDSHIFT 722.6 na SL 55 AMG i SL 65 AMG) | Mokro startno kvačilo umjesto konvertera (automatik 7 brzina AMG SPEEDSHIFT MCT 722.9 na SL 63 AMG LCI)",
+          "transmission_oil": "Automatik 5 brzina AMG SPEEDSHIFT (722.6 – SL 55 / SL 65 AMG): ~8.0–9.0 L (MB 236.14 – zamjena svakih 45.000–50.000 km sa filterom i konektorom) | Automatik 7 brzina AMG SPEEDSHIFT MCT (722.9 – SL 63 AMG): ~9.0 L (MB 236.14 / MB 236.15 – zamjena svakih 45.000–50.000 km sa filterom) | Zadnji diferencijal: ~1.2 L (MB 235.7 75W-85 GL-5 za otvoreni | Castrol Syntrax Limited Slip 75W-140 / MB 235.61 za AMG LSD šper diferencijal)"
+        },
+        "service_intervals": {
+          "oil_change_km": "5.000–7.500 km / 1 god. (ABC aktivni hidraulični ovjes je standard na svim AMG modelima — redovno mijenjati Pentosin CHF 11S ulje i filter; na SL 63 AMG M156 provjeriti vijke glave motora, a na SL 65 V12 pratiti bobine/ignition rail V12 motora)",
+          "timing_drive_key": "timing_chain",
+          "timing_interval": "Dvostruki razvodni lanac (M113K / M156 / M275 V12)",
+          "wiper_front": "650 mm / 650 mm (Bosch Aerotwin A937S)",
+          "wiper_rear": "Nema zadnji brisač"
+        }
+      }
+    }
+  ]
+}

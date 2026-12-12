@@ -1,0 +1,291 @@
+{
+  "brand": "Mercedes-Benz",
+  "brand_slug": "mercedes-benz",
+  "model": "E-Klasa (W214 / S214) & AMG",
+  "model_slug": "e-class-w214-s214",
+  "years": "2023–danas",
+  "engines": [
+    {
+      "name": "E 200 d, E 220 d & E 300 de PHEV 2.0 Common-Rail 48V Mild-Hybrid / Hybrid (145–245 kW / 197–333 KS)",
+      "slug": "diesel-hybrid-e-class-w214-om654m",
+      "engine_codes": [
+        "OM654M.820 (E 200 d 197 + 23 KS & E 220 d / 4MATIC 197 + 23 KS – 2.0 4-cilindra dizel sa integrisanim 48V ISG2 starter-generatorom u mjenjaču, 2023–danas)",
+        "OM654.820 + elektromotor 95 kW (E 300 de / 4MATIC Diesel Plug-in Hybrid 333 KS – 2.0 d + 25.4 kWh baterija, 2023–danas)"
+      ],
+      "fuel": "diesel",
+      "specs": {
+        "oil": {
+          "viscosity": "0W-20 / 5W-30 / 0W-30 / 0W-40 (za E 200 d / E 220 d mHEV: MB 229.71 / MB 229.72 0W-20 ili MB 229.52 / 229.61; za E 300 de PHEV: MB 229.52 / MB 229.51)",
+          "oem_spec": "MB 229.71 / MB 229.72 (mHEV) | MB 229.52 / MB 229.51 (E 300 de PHEV)",
+          "capacity_with_filter": "6.0 L (E 200 d / E 220 d mHEV & E 300 de PHEV – elektronsko mjerenje nivoa ulja preko MBUX ekrana, nema klasične šipke)",
+          "drain_plug_torque": "25 Nm (M14x1.5)",
+          "coolant_spec": "MB 325.6 / MB 326.6 / Glysantin G40 (ljubičasto-rozi koncentrat – odvojeni niskotemperaturni krug za vodeni intercooler i visokonaponsku bateriju na E 300 de)",
+          "coolant_capacity": "10.0 L (48V mHEV) | 13.5 L (E 300 de PHEV)",
+          "ac_gas": "R1234yf (590 ± 15 g – električni kompresor klime sa POE uljem)"
+        },
+        "filters": {
+          "oil_filter_type": "Uložak filtera (Cartridge)",
+          "air_filter_type": "Panelni filter",
+          "cabin_filter_type": "2x filter kabine (predfilter iznad akumulatora + glavni polen filter sa aktivnim ugljem / HEPA mikrofilter ispod suvozačeve kasete)",
+          "fuel_filter_type": "Metalni kanister filter goriva sa senzorom vode (obavezno ozračiti sistem dijagnostikom XENTRY prije prvog paljenja)"
+        },
+        "battery": {
+          "type_key": "agm_or_efb",
+          "capacity_ah": "80–95 Ah AGM (12V akumulator u prtljažniku ispod podnice + 48V Li-Ion baterija na mHEV / 25.4 kWh Li-Ion baterija na E 300 de – obavezna registracija 12V akumulatora putem XENTRY / dijagnostike)",
+          "cca_en": "800–850 A",
+          "dimensions_mm": "315 x 175 x 190 mm | 353 x 175 x 190 mm",
+          "polarity_key": "right_plus"
+        },
+        "bulbs": {
+          "headlight_type_key": "led",
+          "low_beam": "LED High Performance (standard na svim W214/S214) | DIGITAL LIGHT (opcija): integrisani LED modul",
+          "high_beam": "LED High Performance / DIGITAL LIGHT: integrisani LED modul",
+          "fog_light": "W214 / S214 nema zasebne maglenke u braniku (svjetlo za loše vrijeme integrisano u glavnim LED farovima)",
+          "front_turn": "Integrisani / dinamički LED",
+          "license_plate": "Fabrički LED modul"
+        },
+        "wheels": {
+          "bolt_pattern": "5x112",
+          "center_bore": "66.6 mm (standardni Mercedes centralni otvor 66.6 mm)",
+          "lug_torque": "150 Nm (M14x1.5 – sferni/kuglasti šarafi R13; na novijim MRA2 platformama u praksi se koristi 150 Nm, dok neki aftermarket katalogzi navode 130 Nm — uvijek provjeriti na vozilu/servisnoj naljepnici)",
+          "rim_sizes": [
+            "7.5Jx17 ET32 (osnovne 17\" na E 200 d / E 220 d; 225/55 R18 je standard na S214 All-Terrain)",
+            "8Jx18 ET32 (square) ili 8Jx18 ET32 naprijed / 9Jx18 ET45 nazad (Avantgarde / AMG Line)",
+            "8Jx19 ET32 naprijed / 9Jx19 ET45 nazad (AMG Line 19\" – staggered set)",
+            "8.5Jx20 ET35.5 naprijed / 9.5Jx20 ET49.5 nazad (AMG Line 20\" – staggered set)"
+          ],
+          "tire_sizes": [
+            "225/60 R17",
+            "225/55 R18 (square) ili 245/45 R18 naprijed + 275/40 R18 nazad",
+            "245/45 R19 naprijed + 275/40 R19 nazad",
+            "245/40 R20 naprijed + 275/35 R20 nazad"
+          ],
+          "tire_pressure_normal": "2.4 bar / 2.4 bar (E 300 de PHEV: 2.6 / 2.8 bar)",
+          "tire_pressure_loaded": "2.8 bar / 3.1 bar"
+        },
+        "ignition_drivetrain": {
+          "glow_or_spark": "4x grijač 4.4V",
+          "flywheel_type": "Integrisani 48V elektromotor ISG2 (17 kW) između motora i mjenjača (svi W214/S214 modeli dolaze isključivo sa automatikom 9 brzina 9G-TRONIC 725.1)",
+          "transmission_oil": "Automatik 9 brzina 9G-TRONIC (725.1 ISG2 / 9G-TRONIC PHEV): ~9.5–10.5 L (MB 236.17 – preporuka zamjene svakih 60.000–80.000 km zajedno sa integrisanim karterom/filterom) | Razvodnik pogona (4MATIC): ~0.7 L (MB 236.15) | Prednji diferencijal: ~0.6 L (MB 239.72) | Zadnji diferencijal: ~1.1 L (75W-85 GL-5 MB 239.71 / MB 235.7)"
+        },
+        "service_intervals": {
+          "oil_change_km": "10.000–12.000 km / 1 god. (ASSYST Plus fabrički do 25.000 km)",
+          "timing_drive_key": "timing_chain",
+          "timing_interval": "Razvodni lanac sa zadnje strane motora (OM654M)",
+          "wiper_front": "600 mm / 550 mm (Bosch Aerotwin A108S)",
+          "wiper_rear": "330 mm (Karavan S214 – Bosch Rear A332H; Limuzina W214 nema zadnji brisač)"
+        }
+      }
+    },
+    {
+      "name": "E 450 d 4MATIC 3.0 Redni 6-cilindar Common-Rail 48V Mild-Hybrid (270 + 17 kW / 367 + 23 KS)",
+      "slug": "diesel-e-class-w214-om656m",
+      "engine_codes": [
+        "OM656M.829 (E 450 d 4MATIC 367 + 23 KS – 3.0 redni 6-cilindar 'six-in-line' dizel sa 48V ISG starter-generatorom, 2023–danas)"
+      ],
+      "fuel": "diesel",
+      "specs": {
+        "oil": {
+          "viscosity": "0W-20 / 5W-30 / 0W-30",
+          "oem_spec": "MB 229.71 / MB 229.72 (0W-20 – fabričko punjenje) | MB 229.52 / MB 229.61 / ACEA C5",
+          "capacity_with_filter": "8.5 L (OM656M 3.0 R6 – elektronsko mjerenje nivoa ulja preko MBUX ekrana)",
+          "drain_plug_torque": "25 Nm (M14x1.5)",
+          "coolant_spec": "MB 325.6 / MB 326.6 / Glysantin G40 (ljubičasto-rozi koncentrat)",
+          "coolant_capacity": "13.0 L",
+          "ac_gas": "R1234yf (590 ± 15 g – električni kompresor klime)"
+        },
+        "filters": {
+          "oil_filter_type": "Uložak filtera (Cartridge)",
+          "air_filter_type": "Panelni filter",
+          "cabin_filter_type": "2x filter kabine (predfilter iznad akumulatora + glavni polen filter sa aktivnim ugljem / HEPA mikrofilter ispod suvozačeve kasete)",
+          "fuel_filter_type": "Metalni kanister filter goriva sa senzorom vode"
+        },
+        "battery": {
+          "type_key": "agm_or_efb",
+          "capacity_ah": "95 Ah AGM (12V akumulator u prtljažniku ispod podnice + 48V Li-Ion baterija – obavezna registracija 12V akumulatora putem XENTRY / dijagnostike)",
+          "cca_en": "850 A",
+          "dimensions_mm": "353 x 175 x 190 mm",
+          "polarity_key": "right_plus"
+        },
+        "bulbs": {
+          "headlight_type_key": "led",
+          "low_beam": "LED High Performance / DIGITAL LIGHT: integrisani LED modul",
+          "high_beam": "LED High Performance / DIGITAL LIGHT: integrisani LED modul",
+          "fog_light": "Nema zasebne maglenke u braniku",
+          "front_turn": "Integrisani / dinamički LED",
+          "license_plate": "Fabrički LED modul"
+        },
+        "wheels": {
+          "bolt_pattern": "5x112",
+          "center_bore": "66.6 mm",
+          "lug_torque": "150 Nm (M14x1.5 – sferni/kuglasti šarafi R13)",
+          "rim_sizes": [
+            "8Jx18 ET32 (minimum 18\" na E 450 d zbog velikih prednjih kočnica)",
+            "8Jx19 ET32 naprijed / 9Jx19 ET45 nazad (AMG Line)",
+            "8.5Jx20 ET35.5 naprijed / 9.5Jx20 ET49.5 nazad (AMG Line 20\")"
+          ],
+          "tire_sizes": [
+            "245/45 R18 naprijed + 275/40 R18 nazad",
+            "245/45 R19 naprijed + 275/40 R19 nazad",
+            "245/40 R20 naprijed + 275/35 R20 nazad"
+          ],
+          "tire_pressure_normal": "2.5 bar / 2.5 bar",
+          "tire_pressure_loaded": "2.8 bar / 3.1 bar"
+        },
+        "ignition_drivetrain": {
+          "glow_or_spark": "6x grijač 4.4V",
+          "flywheel_type": "Integrisani 48V elektromotor ISG (17 kW) + automatik 9 brzina 9G-TRONIC 725.1 + stalni 4MATIC pogon",
+          "transmission_oil": "Automatik 9 brzina 9G-TRONIC (725.1 ISG): ~10.0–10.5 L (MB 236.17 – preporuka zamjene svakih 60.000 km zajedno sa integrisanim karterom/filterom) | Razvodnik pogona (4MATIC): ~0.7 L (MB 236.15) | Prednji diferencijal: ~0.6 L (MB 239.72) | Zadnji diferencijal: ~1.1 L (75W-85 GL-5 MB 239.71 / MB 235.7)"
+        },
+        "service_intervals": {
+          "oil_change_km": "10.000 km / 1 god.",
+          "timing_drive_key": "timing_chain",
+          "timing_interval": "Razvodni lanac (OM656M 3.0 R6)",
+          "wiper_front": "600 mm / 550 mm (Bosch Aerotwin A108S)",
+          "wiper_rear": "330 mm (Karavan S214)"
+        }
+      }
+    },
+    {
+      "name": "E 200, E 300, E 300 e & E 400 e PHEV 2.0 Turbo 48V Mild-Hybrid / Hybrid (150–280 kW / 204–381 KS)",
+      "slug": "petrol-hybrid-e-class-w214-m254",
+      "engine_codes": [
+        "M254.920 (E 200 / 4MATIC 204 + 23 KS & E 300 4MATIC 258 + 23 KS – 2.0 4-cilindra TwinScroll Turbo + 48V ISG2, 2023–danas)",
+        "M254.920 + elektromotor 95 kW (E 300 e / 4MATIC 313 KS & E 400 e 4MATIC 381 KS Plug-in Hybrid – 2.0 Turbo + 25.4 kWh baterija, 2023–danas)"
+      ],
+      "fuel": "petrol",
+      "specs": {
+        "oil": {
+          "viscosity": "0W-20 / 0W-40 / 0W-30 / 5W-30 (za mHEV E 200 / E 300: isključivo SAE 0W-20 MB 229.71 / MB 229.72 ili MB 229.51/229.52/229.61/ACEA C5; za PHEV E 300 e / E 400 e: MB 229.51 / MB 229.52 0W-40)",
+          "oem_spec": "MB 229.71 / MB 229.72 (mHEV) | MB 229.51 / MB 229.52 (PHEV)",
+          "capacity_with_filter": "6.0 L (mHEV) | 5.3 L (PHEV – elektronsko mjerenje nivoa ulja preko MBUX ekrana)",
+          "drain_plug_torque": "25 Nm (M14x1.5)",
+          "coolant_spec": "MB 325.6 / MB 326.6 / Glysantin G40 (ljubičasto-rozi – odvojeni niskotemperaturni krug za vodeni intercooler i PHEV bateriju)",
+          "coolant_capacity": "10.0 L (48V mHEV) | 13.5 L (PHEV)",
+          "ac_gas": "R1234yf (590 ± 15 g – električni kompresor klime)"
+        },
+        "filters": {
+          "oil_filter_type": "Uložak filtera (Cartridge)",
+          "air_filter_type": "Panelni filter",
+          "cabin_filter_type": "2x filter kabine (predfilter iznad akumulatora + glavni polen filter sa aktivnim ugljem / HEPA mikrofilter ispod suvozačeve kasete)",
+          "fuel_filter_type": "Integrisan u rezervoaru"
+        },
+        "battery": {
+          "type_key": "agm_or_efb",
+          "capacity_ah": "80–95 Ah AGM (12V akumulator u prtljažniku ispod podnice + 48V Li-Ion baterija na mHEV / 25.4 kWh Li-Ion baterija na PHEV – obavezna registracija 12V akumulatora putem XENTRY / dijagnostike)",
+          "cca_en": "800–850 A",
+          "dimensions_mm": "315 x 175 x 190 mm | 353 x 175 x 190 mm",
+          "polarity_key": "right_plus"
+        },
+        "bulbs": {
+          "headlight_type_key": "led",
+          "low_beam": "LED High Performance / DIGITAL LIGHT: integrisani LED modul",
+          "high_beam": "LED High Performance / DIGITAL LIGHT: integrisani LED modul",
+          "fog_light": "Nema zasebne maglenke u braniku",
+          "front_turn": "Integrisani / dinamički LED",
+          "license_plate": "Fabrički LED modul"
+        },
+        "wheels": {
+          "bolt_pattern": "5x112",
+          "center_bore": "66.6 mm",
+          "lug_torque": "150 Nm (M14x1.5 – sferni/kuglasti šarafi R13)",
+          "rim_sizes": [
+            "7.5Jx17 ET32 (E 200; za E 300, PHEV i AMG Line minimum 18\"/19\" zavisno od kočionih diskova)",
+            "8Jx18 ET32 (square) ili 8Jx18 ET32 naprijed / 9Jx18 ET45 nazad",
+            "8Jx19 ET32 naprijed / 9Jx19 ET45 nazad (AMG Line 19\")",
+            "8.5Jx20 ET35.5 naprijed / 9.5Jx20 ET49.5 nazad (AMG Line 20\")"
+          ],
+          "tire_sizes": [
+            "225/60 R17",
+            "225/55 R18 (square) ili 245/45 R18 naprijed + 275/40 R18 nazad",
+            "245/45 R19 naprijed + 275/40 R19 nazad",
+            "245/40 R20 naprijed + 275/35 R20 nazad"
+          ],
+          "tire_pressure_normal": "2.4 bar / 2.4 bar (PHEV: 2.6 / 2.8 bar)",
+          "tire_pressure_loaded": "2.8 bar / 3.1 bar"
+        },
+        "ignition_drivetrain": {
+          "glow_or_spark": "4x iridijumska svjećica (zamjena na 40.000 km)",
+          "flywheel_type": "Integrisani 48V elektromotor ISG2 (17 kW) u mjenjaču (automatik 9 brzina 9G-TRONIC 725.1 + 4MATIC pogon)",
+          "transmission_oil": "Automatik 9 brzina 9G-TRONIC (725.1 ISG2 / 9G-TRONIC PHEV): ~9.5–10.5 L (MB 236.17 – preporuka zamjene svakih 60.000–80.000 km zajedno sa integrisanim karterom/filterom) | Razvodnik pogona (4MATIC): ~0.7 L (MB 236.15) | Prednji diferencijal: ~0.6 L (MB 239.72) | Zadnji diferencijal: ~1.1 L (75W-85 GL-5 MB 239.71 / MB 235.7)"
+        },
+        "service_intervals": {
+          "oil_change_km": "8.000–10.000 km / 1 god.",
+          "timing_drive_key": "timing_chain",
+          "timing_interval": "Razvodni lanac (M254)",
+          "wiper_front": "600 mm / 550 mm (Bosch Aerotwin A108S)",
+          "wiper_rear": "330 mm (Karavan S214)"
+        }
+      }
+    },
+    {
+      "name": "Mercedes-AMG E 53 HYBRID 4MATIC+ (W214 / S214) 3.0 R6 Turbo Plug-in Hybrid (330–450 kW / 449–612 KS)",
+      "slug": "petrol-hybrid-amg-e53-w214",
+      "engine_codes": [
+        "M256M + elektromotor 120 kW (AMG E 53 HYBRID 4MATIC+ 585 KS / 612 KS sa RACE START boostom – 3.0 redni 6-cilindar sa električnim kompresorom i izduvnom turbinom + 21.2 kWh / 28.6 kWh baterija, 2024–danas)"
+      ],
+      "fuel": "petrol",
+      "specs": {
+        "oil": {
+          "viscosity": "0W-40 / 0W-30 / 5W-30 (MB 229.51 / MB 229.52 / MB 229.71 / MB 229.72 – provjeriti tačnu oznaku u servisnoj knjižici za M256M PHEV sa GPF-om)",
+          "oem_spec": "MB 229.51 / MB 229.52 / MB 229.71 / MB 229.72",
+          "capacity_with_filter": "6.5–8.5 L (elektronsko mjerenje nivoa ulja preko MBUX ekrana)",
+          "drain_plug_torque": "25 Nm (M14x1.5)",
+          "coolant_spec": "MB 325.6 / MB 326.6 / Glysantin G40 (ljubičasto-rozi – odvojeni niskotemperaturni krugovi za vodeni intercooler, e-kompresor i visokonaponsku hibridnu bateriju)",
+          "coolant_capacity": "14.5 L",
+          "ac_gas": "R1234yf (590 ± 15 g – električni kompresor klime)"
+        },
+        "filters": {
+          "oil_filter_type": "Uložak filtera (Cartridge)",
+          "air_filter_type": "Sportski panelni filter visokog protoka",
+          "cabin_filter_type": "2x filter kabine (predfilter iznad akumulatora + glavni polen filter sa aktivnim ugljem / HEPA mikrofilter ispod suvozačeve kasete)",
+          "fuel_filter_type": "Integrisan u rezervoaru"
+        },
+        "battery": {
+          "type_key": "agm_or_efb",
+          "capacity_ah": "80–95 Ah AGM / Li-Ion 12V baterija u prtljažniku + visokonaponska PHEV baterija (obavezna registracija 12V baterije putem XENTRY / dijagnostike)",
+          "cca_en": "800–850 A",
+          "dimensions_mm": "315 x 175 x 190 mm | 353 x 175 x 190 mm",
+          "polarity_key": "right_plus"
+        },
+        "bulbs": {
+          "headlight_type_key": "led",
+          "low_beam": "LED High Performance / DIGITAL LIGHT: integrisani LED modul",
+          "high_beam": "LED High Performance / DIGITAL LIGHT: integrisani LED modul",
+          "fog_light": "AMG model nema zasebne prednje maglenke u braniku",
+          "front_turn": "Integrisani / dinamički LED",
+          "license_plate": "Fabrički LED modul"
+        },
+        "wheels": {
+          "bolt_pattern": "5x112",
+          "center_bore": "66.6 mm",
+          "lug_torque": "150 Nm (M14x1.5 – sferni/kuglasti šarafi R13)",
+          "rim_sizes": [
+            "8Jx19 ET32 naprijed / 9.5Jx19 ET46 nazad (serijske 19\" AMG felge – minimum za 370 mm prednje kočione diskove i 4-klipne fiksne AMG čeljusti)",
+            "8.5Jx20 ET35.5 naprijed / 9.5Jx20 ET49.5 nazad (20\" AMG felge)",
+            "9.5Jx21 ET34 naprijed / 10Jx21 ET46 nazad (kovane 21\" AMG felge – na AMG DYNAMIC PLUS paketu sa 390 mm prednjim diskovima i 6-klipnim čeljustima)"
+          ],
+          "tire_sizes": [
+            "245/45 R19 naprijed + 275/40 R19 nazad",
+            "245/40 R20 naprijed + 275/35 R20 nazad",
+            "265/35 R21 naprijed + 295/30 R21 nazad"
+          ],
+          "tire_pressure_normal": "2.6 bar / 2.8 bar",
+          "tire_pressure_loaded": "2.9 bar / 3.2 bar"
+        },
+        "ignition_drivetrain": {
+          "glow_or_spark": "6x iridijumska svjećica (zamjena na 30.000–40.000 km)",
+          "flywheel_type": "Automatik 9 brzina AMG SPEEDSHIFT TCT 9G + integrisani elektromotor (120 kW) + stalni AMG Performance 4MATIC+ pogon sa elektronski kontrolisanim zadnjim e-LSD diferencijalom i aktivnim upravljanjem zadnjim točkovima (4WS)",
+          "transmission_oil": "Automatik AMG SPEEDSHIFT TCT 9G: ~9.5–10.5 L (MB 236.17 – preporuka zamjene svakih 45.000–50.000 km zajedno sa karterom/filterom) | Prednji diferencijal: ~0.6 L (MB 239.72) | Zadnji AMG e-LSD diferencijal: ~1.1–1.2 L (MB 235.61 / 75W-85 / 75W-140 – obavezan prvi razradni servis zadnjeg diferencijala na 3.000 km)"
+        },
+        "service_intervals": {
+          "oil_change_km": "6.000–8.000 km / 1 god. (obavezan prvi razradni servis na 3.000 km: zamjena ulja zadnjeg diferencijala)",
+          "timing_drive_key": "timing_chain",
+          "timing_interval": "Razvodni lanac (M256M 3.0 R6)",
+          "wiper_front": "600 mm / 550 mm (Bosch Aerotwin A108S)",
+          "wiper_rear": "330 mm (Karavan S214)"
+        }
+      }
+    }
+  ]
+}
