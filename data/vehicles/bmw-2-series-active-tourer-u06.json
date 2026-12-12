@@ -1,0 +1,222 @@
+{
+  "brand": "BMW",
+  "brand_slug": "bmw",
+  "model": "Serija 2 Active Tourer (U06)",
+  "model_slug": "serija-2-active-tourer-u06",
+  "years": "2021–danas",
+  "engines": [
+    {
+      "name": "218d & 220d 48V Mild-Hybrid TwinPower Turbo (110 kW / 150 KS & 120 kW / 163 KS)",
+      "slug": "diesel-218d-220d",
+      "engine_codes": [
+        "B47C20B (218d 150 KS – 2.0 4-cilindra TwinPower Turbo)",
+        "B47C20B (220d 163 KS – 2.0 4-cilindra + 48V Mild-Hybrid sistem)"
+      ],
+      "fuel": "diesel",
+      "specs": {
+        "oil": {
+          "viscosity": "0W-30 / 5W-30 / 0W-20 (BMW LL-12 FE / LL-04 / LL-19 FE)",
+          "oem_spec": "BMW Longlife-12 FE (0W-30 – fabričko punjenje za B47 sa DPF/SCR sistemom) | BMW Longlife-04 (LL-04)",
+          "capacity_with_filter": "5.0 L (servisna zamjena sa filterom; ~5.3 L ukupno punjenje)",
+          "drain_plug_torque": "25 Nm (M12x1.5)",
+          "coolant_spec": "BMW LC-18 / HT-12 (zeleni – kompatibilan sa G12evo)",
+          "coolant_capacity": "8.0 L",
+          "ac_gas": "R1234yf (460 ± 10 g)"
+        },
+        "filters": {
+          "oil_filter_type": "Uložak filtera (Cartridge)",
+          "air_filter_type": "Panelni filter (u lijevom kućištu)",
+          "cabin_filter_type": "Polen filter sa aktivnim ugljem / mikrofilter (2-dijelni uložak ispod suvozačeve kasete)",
+          "fuel_filter_type": "Linijski metalni filter ispod podnice vozila (obavezna odzračna procedura dijagnostikom ISTA nakon zamjene)"
+        },
+        "battery": {
+          "type_key": "agm_or_efb",
+          "capacity_ah": "70–80 Ah AGM (12V akumulator u motornom prostoru + 48V Li-Ion baterija kod 220d mHEV – obavezna registracija novog akumulatora putem ISTA / BimmerLink!)",
+          "cca_en": "760–800 A",
+          "dimensions_mm": "278 x 175 x 190 mm | 315 x 175 x 190 mm",
+          "polarity_key": "right_plus"
+        },
+        "bulbs": {
+          "headlight_type_key": "led",
+          "low_beam": "Full LED / Adaptive LED (svi U06 modeli imaju fabričke LED farove!)",
+          "high_beam": "Full LED / Adaptive LED: integrisani LED modul",
+          "fog_light": "Integrisano svjetlo za loše vrijeme u glavnim LED farovima (U06 nema zasebne maglenke u braniku)",
+          "front_turn": "Integrisani LED",
+          "license_plate": "Fabrički LED modul"
+        },
+        "wheels": {
+          "bolt_pattern": "5x112 (FAAR / UKL2 platforma – 5x112 raspon šarafa)",
+          "center_bore": "66.6 mm (centralna rupa 66.6 mm)",
+          "lug_torque": "140 Nm (M14x1.25 – konusni šarafi 60°)",
+          "rim_sizes": [
+            "6.5Jx16 ET41 / 7Jx17 ET41 (serijske 16\"/17\" felge)",
+            "7.5Jx18 ET45 / 8Jx18 ET45 (Luxury Line / M Sport)",
+            "8Jx19 ET45 (BMW Individual / M Sport)"
+          ],
+          "tire_sizes": [
+            "205/65 R16",
+            "205/60 R17",
+            "225/50 R18",
+            "225/45 R19"
+          ],
+          "tire_pressure_normal": "2.4 bar / 2.2 bar",
+          "tire_pressure_loaded": "2.7 bar / 3.0 bar"
+        },
+        "ignition_drivetrain": {
+          "glow_or_spark": "4x grijač 4.4V (sa senzorom pritiska)",
+          "flywheel_type": "Plivajući zamajac DMF + integrisani 48V elektromotor u mjenjaču kod 220d (svi U06 modeli dolaze isključivo sa automatikom Steptronic 7 brzina DCT!)",
+          "transmission_oil": "Automatik Steptronic 7 brzina sa dvostrukim kvačilom (Magna 7DCT300 / 7DCT300 hybrid): ~5.0–5.5 L (BMW DCTF-2 – preporuka zamjene svakih 60.000 km)"
+        },
+        "service_intervals": {
+          "oil_change_km": "10.000–15.000 km / 1 god. (LongLife fabrički 30.000 km)",
+          "timing_drive_key": "timing_chain",
+          "timing_interval": "Razvodni lanac sa zadnje strane motora",
+          "wiper_front": "650 mm / 475 mm (Bosch Aerotwin A994S)",
+          "wiper_rear": "330 mm (Bosch Rear A332H)"
+        }
+      }
+    },
+    {
+      "name": "216i, 218i, 220i 48V Mild-Hybrid & 223i xDrive 48V Mild-Hybrid (90–160 kW / 122–218 KS)",
+      "slug": "petrol-216i-223i",
+      "engine_codes": [
+        "B38A15P (216i 122 KS & 218i 136 KS – 1.5 3-cilindra TwinPower Turbo)",
+        "B38A15P (220i 170 KS – 1.5 3-cilindra + 48V Mild-Hybrid sistem)",
+        "B48A20P (223i xDrive 218 KS – 2.0 4-cilindra + 48V Mild-Hybrid sistem)"
+      ],
+      "fuel": "petrol",
+      "specs": {
+        "oil": {
+          "viscosity": "0W-20 / 0W-12 (BMW LL-17 FE+ 0W-20 ili BMW LL-22 FE++ 0W-12 za najnovije B38/B48 motore sa GPF filterom – provjeriti po VIN-u!)",
+          "oem_spec": "BMW Longlife-17 FE+ (0W-20) | BMW Longlife-22 FE++ (0W-12)",
+          "capacity_with_filter": "4.25 L (216i / 218i / 220i B38 1.5) | 5.25 L (223i xDrive B48 2.0)",
+          "drain_plug_torque": "25 Nm (M12x1.5)",
+          "coolant_spec": "BMW LC-18 / HT-12 (zeleni)",
+          "coolant_capacity": "8.0 L",
+          "ac_gas": "R1234yf (460 ± 10 g)"
+        },
+        "filters": {
+          "oil_filter_type": "Uložak filtera (Cartridge)",
+          "air_filter_type": "Panelni filter",
+          "cabin_filter_type": "Polen filter sa aktivnim ugljem / mikrofilter (2-dijelni uložak ispod suvozačeve kasete)",
+          "fuel_filter_type": "Integrisan u rezervoaru"
+        },
+        "battery": {
+          "type_key": "agm_or_efb",
+          "capacity_ah": "70–80 Ah AGM (12V akumulator u motornom prostoru + 48V Li-Ion baterija kod 220i i 223i xDrive mHEV – obavezna registracija putem ISTA / BimmerLink)",
+          "cca_en": "720–800 A",
+          "dimensions_mm": "278 x 175 x 190 mm | 315 x 175 x 190 mm",
+          "polarity_key": "right_plus"
+        },
+        "bulbs": {
+          "headlight_type_key": "led",
+          "low_beam": "Full LED / Adaptive LED: integrisani LED modul",
+          "high_beam": "Full LED / Adaptive LED: integrisani LED modul",
+          "fog_light": "Integrisano u glavnim LED farovima",
+          "front_turn": "Integrisani LED",
+          "license_plate": "Fabrički LED modul"
+        },
+        "wheels": {
+          "bolt_pattern": "5x112",
+          "center_bore": "66.6 mm",
+          "lug_torque": "140 Nm (M14x1.25 – konusni šarafi 60°)",
+          "rim_sizes": [
+            "6.5Jx16 ET41 / 7Jx17 ET41",
+            "7.5Jx18 ET45 / 8Jx18 ET45 (Luxury Line / M Sport)",
+            "8Jx19 ET45 (BMW Individual / M Sport)"
+          ],
+          "tire_sizes": [
+            "205/65 R16",
+            "205/60 R17",
+            "225/50 R18",
+            "225/45 R19"
+          ],
+          "tire_pressure_normal": "2.4 bar / 2.2 bar",
+          "tire_pressure_loaded": "2.7 bar / 3.0 bar"
+        },
+        "ignition_drivetrain": {
+          "glow_or_spark": "3x / 4x iridijumska svjećica NGK SILZKGR8B8S / Champion RERX4ZWYPB (zamjena na 45.000–60.000 km)",
+          "flywheel_type": "Plivajući zamajac DMF + integrisani 48V elektromotor u mjenjaču kod 220i i 223i xDrive (isključivo automatik Steptronic 7 brzina DCT)",
+          "transmission_oil": "Automatik Steptronic 7 brzina sa dvostrukim kvačilom (Magna 7DCT300 / 7DCT300 hybrid): ~5.0–5.5 L (BMW DCTF-2 – zamjena svakih 60.000 km) | xDrive prednji ugaoni prenos (PTU) + zadnja spojnica/diferencijal (223i xDrive): ~0.5 L PTU (BMW Hypoid Axle Oil G2) + ~0.7 L zadnji diferencijal"
+        },
+        "service_intervals": {
+          "oil_change_km": "8.000–10.000 km / 1 god.",
+          "timing_drive_key": "timing_chain",
+          "timing_interval": "Razvodni lanac (B38 / B48)",
+          "wiper_front": "650 mm / 475 mm (Bosch Aerotwin A994S)",
+          "wiper_rear": "330 mm (Bosch Rear A332H)"
+        }
+      }
+    },
+    {
+      "name": "225e xDrive & 230e xDrive Plug-in Hybrid (180 kW / 245 KS & 240 kW / 326 KS)",
+      "slug": "hybrid-225e-230e-xdrive",
+      "engine_codes": [
+        "B38A15P + elektromotor (225e xDrive 245 KS – 1.5 3-cil. naprijed + 80 kW elektromotor nazad, 14.2 kWh neto baterija)",
+        "B38A15P + elektromotor (230e xDrive 326 KS – 1.5 3-cil. naprijed + 130 kW elektromotor nazad, 14.2 kWh neto baterija)"
+      ],
+      "fuel": "petrol",
+      "specs": {
+        "oil": {
+          "viscosity": "0W-20 / 0W-12 (ISKLJUČIVO norme odobrene za hibridni pogon sa čestim hladnim startovima i GPF filterom!)",
+          "oem_spec": "BMW Longlife-17 FE+ (0W-20) | BMW Longlife-22 FE++ (0W-12)",
+          "capacity_with_filter": "4.25 L",
+          "drain_plug_torque": "25 Nm (M12x1.5)",
+          "coolant_spec": "BMW LC-18 / HT-12 (zeleni – poseban rashladni krug za visokonaponsku bateriju 14.2 kWh i eDrive)",
+          "coolant_capacity": "10.5 L",
+          "ac_gas": "R1234yf (540 ± 10 g – električni kompresor klime sa POE uljem)"
+        },
+        "filters": {
+          "oil_filter_type": "Uložak filtera (Cartridge)",
+          "air_filter_type": "Panelni filter",
+          "cabin_filter_type": "Polen filter sa aktivnim ugljem / mikrofilter (2-dijelni uložak ispod suvozačeve kasete)",
+          "fuel_filter_type": "Integrisan u rezervoaru pod pritiskom (zatvoreni PHEV sistem)"
+        },
+        "battery": {
+          "type_key": "agm_or_efb",
+          "capacity_ah": "60–70 Ah AGM (12V pomoćni akumulator u motornom prostoru – obavezna registracija putem ISTA / BimmerLink)",
+          "cca_en": "640–720 A",
+          "dimensions_mm": "242 x 175 x 190 mm | 278 x 175 x 190 mm",
+          "polarity_key": "right_plus"
+        },
+        "bulbs": {
+          "headlight_type_key": "led",
+          "low_beam": "Full LED / Adaptive LED: integrisani LED modul",
+          "high_beam": "Full LED / Adaptive LED: integrisani LED modul",
+          "fog_light": "Integrisano u glavnim LED farovima",
+          "front_turn": "Integrisani LED",
+          "license_plate": "Fabrički LED modul"
+        },
+        "wheels": {
+          "bolt_pattern": "5x112",
+          "center_bore": "66.6 mm",
+          "lug_torque": "140 Nm (M14x1.25 – konusni šarafi 60°)",
+          "rim_sizes": [
+            "7Jx17 ET41 (minimum za 225e / 230e xDrive zbog veće mase baterije i 330 mm prednjih diskova!)",
+            "7.5Jx18 ET45 / 8Jx18 ET45 (Luxury Line / M Sport)",
+            "8Jx19 ET45 (BMW Individual / M Sport)"
+          ],
+          "tire_sizes": [
+            "205/60 R17",
+            "225/50 R18",
+            "225/45 R19"
+          ],
+          "tire_pressure_normal": "2.6 bar / 2.5 bar",
+          "tire_pressure_loaded": "2.8 bar / 3.1 bar"
+        },
+        "ignition_drivetrain": {
+          "glow_or_spark": "3x iridijumska svjećica NGK SILZKGR8B8S / Champion RERX4ZWYPB (zamjena na 45.000–60.000 km)",
+          "flywheel_type": "Plivajući zamajac DMF naprijed (automatik Steptronic 7 brzina DCT za 1.5 benzinski motor) + nezavisni elektromotor sa reduktorom na zadnjoj osovini (e-AWD)",
+          "transmission_oil": "Automatik Steptronic 7 brzina DCT naprijed (Magna 7DCT300): ~5.0–5.5 L (BMW DCTF-2 – zamjena svakih 60.000 km) | Zadnji eDrive reduktor elektromotora: ~0.7 L (BMW Hypoid Axle Oil G2 / ATF – preporuka zamjene na 60.000 km)"
+        },
+        "service_intervals": {
+          "oil_change_km": "10.000–15.000 km / 1 god. (obavezna godišnja zamjena ulja zbog kondenzacije kod gradske vožnje na struju)",
+          "timing_drive_key": "timing_chain",
+          "timing_interval": "Razvodni lanac (B38A15P)",
+          "wiper_front": "650 mm / 475 mm (Bosch Aerotwin A994S)",
+          "wiper_rear": "330 mm (Bosch Rear A332H)"
+        }
+      }
+    }
+  ]
+}

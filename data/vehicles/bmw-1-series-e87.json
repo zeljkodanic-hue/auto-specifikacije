@@ -1,0 +1,290 @@
+{
+  "brand": "BMW",
+  "brand_slug": "bmw",
+  "model": "Serija 1 (E81 / E82 / E87 / E88)",
+  "model_slug": "serija-1-e87",
+  "years": "2004–2013",
+  "engines": [
+    {
+      "name": "116d, 118d, 120d & 123d Bi-Turbo (85–150 kW / 116–204 KS)",
+      "slug": "diesel-116d-123d",
+      "engine_codes": [
+        "M47D20TÜ2 (118d 122 KS & 120d 163 KS – 2004–2007, razvodni lanac naprijed)",
+        "N47D20A / N47D20C (116d 116 KS, 118d 143 KS, 120d 177 KS – facelift LCI 2007–2013, razvodni lanac nazad)",
+        "N47D20B / N47D20D (123d Bi-Turbo 204 KS – 2007–2013)"
+      ],
+      "fuel": "diesel",
+      "specs": {
+        "oil": {
+          "viscosity": "5W-30 / 0W-30 / 5W-40",
+          "oem_spec": "BMW Longlife-04 (LL-04 – obavezno za DPF filter; na M47 bez DPF-a može i LL-01)",
+          "capacity_with_filter": "5.5 L (M47D20) | 5.2 L (N47D20 – 116d/118d/120d/123d)",
+          "drain_plug_torque": "25 Nm (M12x1.5)",
+          "coolant_spec": "BMW LC-87 / Glysantin G48 (plavo-zeleni, bez silikata/nitrita)",
+          "coolant_capacity": "7.5 L",
+          "ac_gas": "R134a (500 ± 10 g)"
+        },
+        "filters": {
+          "oil_filter_type": "Uložak filtera (Cartridge)",
+          "air_filter_type": "Cilindrični uložak filtera (M47 – ispod poklopca motora) | Panelni filter (N47 – u lijevom kućištu)",
+          "cabin_filter_type": "Polen filter sa aktivnim ugljem (830 x 133 x 30 mm – u motornom prostoru ispod šoferšajbne)",
+          "fuel_filter_type": "Linijski metalni filter ispod podnice vozila (obavezna odzračna procedura dijagnostikom ISTA/INPA nakon zamjene)"
+        },
+        "battery": {
+          "type_key": "agm_or_efb",
+          "capacity_ah": "80–90 Ah AGM (smješten u prtljažniku ispod podnice – obavezna registracija novog akumulatora putem ISTA / BimmerLink / Carly!)",
+          "cca_en": "800–850 A",
+          "dimensions_mm": "315 x 175 x 190 mm | 353 x 175 x 190 mm",
+          "polarity_key": "right_plus"
+        },
+        "bulbs": {
+          "headlight_type_key": "halogen",
+          "low_beam": "Halogeni (najčešći): H7 (55W) | Bi-Xenon: D1S (35W) | Angel Eyes pozicija: H8 (35W – LCI) / 10W BA9s (pre-LCI)",
+          "high_beam": "Halogeni: H7 (55W) | Bi-Xenon: D1S + H7 (55W)",
+          "fog_light": "H11 (55W – 2004–2007) | H8 (35W – LCI 2007–2013)",
+          "front_turn": "PY21W (halogen) | PSY24W (Xenon LCI)",
+          "license_plate": "C5W (36 mm – 2 komada) | Fabrički LED modul (LCI 2007+)"
+        },
+        "wheels": {
+          "bolt_pattern": "5x120",
+          "center_bore": "72.6 mm (standardni BMW hub 72.6 mm)",
+          "lug_torque": "120 Nm (M12x1.5 – konusni šarafi 60°; BMW E-serija koristi M12x1.5 šarafe!)",
+          "rim_sizes": [
+            "6.5Jx16 ET42 / 7Jx16 ET44 (standard za 116d/118d/120d)",
+            "7Jx17 ET47 / 7.5Jx17 ET47 (minimum za 123d zbog 330 mm prednjih diskova!)",
+            "7.5Jx18 ET49 naprijed / 8Jx18 ET49 nazad (M Sport – staggered set)"
+          ],
+          "tire_sizes": [
+            "195/55 R16 / 205/55 R16",
+            "205/50 R17 / 225/45 R17",
+            "205/45 R18 naprijed + 225/40 R18 nazad (ili 215/40 R18 + 245/35 R18)"
+          ],
+          "tire_pressure_normal": "2.1 bar / 2.3 bar (RunFlat: 2.2 / 2.5 bar)",
+          "tire_pressure_loaded": "2.5 bar / 2.9 bar"
+        },
+        "ignition_drivetrain": {
+          "glow_or_spark": "4x grijač 5V (M47 – Beru GE102) | 4x grijač 4.4V (N47 – Bosch 0 250 403 009)",
+          "flywheel_type": "Plivajući zamajac DMF (manuelni 6 brzina Getrag GS6-17DG / ZF GS6-37DZ na 120d/123d; konverter obrtnog momenta na automatiku ZF 6HP19 / 6HP21)",
+          "transmission_oil": "Manuelni 6 brzina (GS6-17DG / GS6-37DZ): 1.3–1.6 L (BMW MTF LT-3) | Automatik 6 brzina (ZF 6HP19 / 6HP21): ~8.5–9.0 L (ZF LifeguardFluid 6 – preporuka zamjene svakih 60.000–80.000 km zajedno sa plastičnim karterom/filterom) | Zadnji diferencijal: 0.8–1.0 L (75W-90 GL-5 / Castrol Syntrax Longlife)"
+        },
+        "service_intervals": {
+          "oil_change_km": "10.000–15.000 km / 1 god. (na M47 obavezno ukloniti/provjeriti klapne usisne grane 'swirl flaps' i separator uljnih para; na N47 kontrolisati zategnutost razvodnog lanca nazad!)",
+          "timing_drive_key": "timing_chain",
+          "timing_interval": "Razvodni lanac (M47 naprijed – vrlo izdržljiv | N47 sa zadnje strane do mjenjača – preventivna zamjena na 180.000–220.000 km)",
+          "wiper_front": "500 mm / 500 mm (Bosch Aerotwin A295S – oba brisača su 500 mm)",
+          "wiper_rear": "300 mm (Bosch Rear H301 – E81/E87 hatchback; E82 Coupé i E88 Cabrio nemaju zadnji brisač)"
+        }
+      }
+    },
+    {
+      "name": "116i, 118i & 120i 4-cilindra (85–125 kW / 115–170 KS)",
+      "slug": "petrol-116i-120i",
+      "engine_codes": [
+        "N45B16 (116i 115 KS – 2004–2007)",
+        "N46B20 (118i 129 KS & 120i 150 KS – Valvetronic 2004–2007)",
+        "N43B16 / N43B20 (116i 122 KS, 118i 143 KS & 120i 170 KS – direktno ubrizgavanje LCI 2007–2013)",
+        "N45B20S (120si 173 KS – ograničena serija)"
+      ],
+      "fuel": "petrol",
+      "specs": {
+        "oil": {
+          "viscosity": "5W-30 / 0W-30 / 5W-40 (preporuka 5W-30 / 5W-40 puna sintetika sa fiksnim intervalom 8.000–10.000 km)",
+          "oem_spec": "BMW Longlife-01 (LL-01) ili BMW Longlife-04 (LL-04)",
+          "capacity_with_filter": "4.25 L (svi 4-cilindrični N43 / N45 / N46 motori)",
+          "drain_plug_torque": "25 Nm (M12x1.5)",
+          "coolant_spec": "BMW LC-87 / Glysantin G48 (plavo-zeleni)",
+          "coolant_capacity": "7.2 L",
+          "ac_gas": "R134a (500 ± 10 g)"
+        },
+        "filters": {
+          "oil_filter_type": "Uložak filtera (Cartridge)",
+          "air_filter_type": "Panelni filter",
+          "cabin_filter_type": "Polen filter sa aktivnim ugljem (830 x 133 x 30 mm)",
+          "fuel_filter_type": "Integrisan u modulu pumpe goriva u rezervoaru"
+        },
+        "battery": {
+          "type_key": "agm_or_efb",
+          "capacity_ah": "70–80 Ah (obavezno AGM kod modela sa Start-Stop sistemom od 2007+ – smješten u prtljažniku ispod podnice; obavezna registracija putem dijagnostike)",
+          "cca_en": "640–800 A",
+          "dimensions_mm": "278 x 175 x 190 mm | 315 x 175 x 190 mm",
+          "polarity_key": "right_plus"
+        },
+        "bulbs": {
+          "headlight_type_key": "halogen",
+          "low_beam": "Halogeni: H7 (55W) | Bi-Xenon: D1S (35W)",
+          "high_beam": "Halogeni: H7 (55W) | Bi-Xenon: D1S + H7 (55W)",
+          "fog_light": "H11 (55W – 2004–2007) | H8 (35W – LCI 2007–2013)",
+          "front_turn": "PY21W / PSY24W",
+          "license_plate": "C5W (36 mm) | Fabrički LED modul (LCI)"
+        },
+        "wheels": {
+          "bolt_pattern": "5x120",
+          "center_bore": "72.6 mm",
+          "lug_torque": "120 Nm (M12x1.5)",
+          "rim_sizes": [
+            "6.5Jx16 ET42 / 7Jx16 ET44",
+            "7Jx17 ET47",
+            "7.5Jx18 ET49 naprijed / 8Jx18 ET49 nazad (M Sport)"
+          ],
+          "tire_sizes": [
+            "195/55 R16 / 205/55 R16",
+            "205/50 R17 / 225/45 R17",
+            "205/45 R18 + 225/40 R18"
+          ],
+          "tire_pressure_normal": "2.0 bar / 2.2 bar",
+          "tire_pressure_loaded": "2.4 bar / 2.8 bar"
+        },
+        "ignition_drivetrain": {
+          "glow_or_spark": "4x iridijumska/platinasta svjećica NGK IZFR6H11 (N45/N46 – 60.000 km) | NGK ZKBR7A-HTU (N43 – stroga zamjena na 40.000 km zbog osjetljivih bobina i piezo dizni!)",
+          "flywheel_type": "Plivajući zamajac DMF (manuelni 6 brzina Getrag GS6-17BG; konverter obrtnog momenta na automatiku ZF 6HP19 / GM 6L45)",
+          "transmission_oil": "Manuelni 6 brzina (GS6-17BG): 1.3–1.5 L (BMW MTF LT-3) | Automatik 6 brzina (ZF 6HP19 / GM 6L45): ~8.5 L ATF (preporuka zamjene svakih 60.000–80.000 km) | Zadnji diferencijal: 0.8–1.0 L (75W-90 GL-5)"
+        },
+        "service_intervals": {
+          "oil_change_km": "8.000–10.000 km / 1 god. (na N46 kontrola gumica ventila i Valvetronic motora; na N43 kontrola plastičnih vodilica razvodnog lanca i NOx senzora)",
+          "timing_drive_key": "timing_chain",
+          "timing_interval": "Razvodni lanac (na N43/N46 obratiti pažnju na plastične klizače lanca oko 130.000–160.000 km)",
+          "wiper_front": "500 mm / 500 mm (Bosch Aerotwin A295S)",
+          "wiper_rear": "300 mm (E81/E87 hatchback)"
+        }
+      }
+    },
+    {
+      "name": "125i, 128i & 130i 3.0 6-cilindara Atmosferac (160–195 kW / 218–265 KS)",
+      "slug": "petrol-125i-130i-n52",
+      "engine_codes": [
+        "N52B30 (125i Coupé/Cabrio 218 KS – 2007–2013)",
+        "N52B30 (128i US-Spec 230 KS – 2008–2013)",
+        "N52B30 (130i 265 / 258 KS – 2005–2012)"
+      ],
+      "fuel": "petrol",
+      "specs": {
+        "oil": {
+          "viscosity": "5W-30 / 0W-40 / 5W-40 (preporuka 5W-40 / 0W-40 puna sintetika sa fiksnim intervalom 8.000–10.000 km)",
+          "oem_spec": "BMW Longlife-01 (LL-01 – najbolji izbor za N52 atmosferac) ili BMW Longlife-04 (LL-04)",
+          "capacity_with_filter": "6.5 L (N52B30 – elektronsko mjerenje nivoa ulja preko iDrive / bord kompjutera, nema klasičnu šipku!)",
+          "drain_plug_torque": "25 Nm (M12x1.5)",
+          "coolant_spec": "BMW LC-87 / Glysantin G48 (plavo-zeleni – električna vodena pumpa!)",
+          "coolant_capacity": "8.5 L",
+          "ac_gas": "R134a (500 ± 10 g)"
+        },
+        "filters": {
+          "oil_filter_type": "Uložak filtera (Cartridge – gore na kućištu ulja)",
+          "air_filter_type": "Cilindrični / panelni filter",
+          "cabin_filter_type": "Polen filter sa aktivnim ugljem (830 x 133 x 30 mm)",
+          "fuel_filter_type": "Integrisan u rezervoaru (sa regulatorom pritiska)"
+        },
+        "battery": {
+          "type_key": "agm_or_efb",
+          "capacity_ah": "80–90 Ah AGM (smješten u prtljažniku ispod podnice – obavezna registracija putem dijagnostike)",
+          "cca_en": "800–850 A",
+          "dimensions_mm": "315 x 175 x 190 mm | 353 x 175 x 190 mm",
+          "polarity_key": "right_plus"
+        },
+        "bulbs": {
+          "headlight_type_key": "xenon",
+          "low_beam": "Bi-Xenon Plus LED/Halo DRL: D1S (35W) | Halogeni (osnovni): H7 (55W)",
+          "high_beam": "Bi-Xenon Plus: D1S + H7 (55W)",
+          "fog_light": "H11 / H8",
+          "front_turn": "PY21W / PSY24W",
+          "license_plate": "C5W (36 mm) | Fabrički LED modul (LCI)"
+        },
+        "wheels": {
+          "bolt_pattern": "5x120",
+          "center_bore": "72.6 mm",
+          "lug_torque": "120 Nm (M12x1.5)",
+          "rim_sizes": [
+            "7Jx17 ET47 / 7.5Jx17 ET47 (apsolutni minimum za 125i/130i zbog 330 mm prednjih kočionih diskova!)",
+            "7.5Jx18 ET49 naprijed / 8.5Jx18 ET52 nazad (M Sport)"
+          ],
+          "tire_sizes": [
+            "205/50 R17 / 225/45 R17",
+            "215/40 R18 naprijed + 245/35 R18 nazad"
+          ],
+          "tire_pressure_normal": "2.2 bar / 2.4 bar",
+          "tire_pressure_loaded": "2.5 bar / 2.9 bar"
+        },
+        "ignition_drivetrain": {
+          "glow_or_spark": "6x iridijumska svjećica NGK ILZFR6D11 (zamjena na 60.000 km)",
+          "flywheel_type": "Plivajući zamajac DMF (manuelni 6 brzina ZF GS6-37BZ; konverter obrtnog momenta na automatiku ZF 6HP19 / 6HP21)",
+          "transmission_oil": "Manuelni 6 brzina (ZF GS6-37BZ): 1.6 L (BMW MTF LT-3) | Automatik 6 brzina (ZF 6HP19 / 6HP21): ~8.5–9.0 L (ZF LifeguardFluid 6 – preporuka zamjene na 60.000–80.000 km) | Zadnji diferencijal: 1.0 L (75W-90 GL-5)"
+        },
+        "service_intervals": {
+          "oil_change_km": "8.000–10.000 km / 1 god. (na N52 kontrola električne vodene pumpe na ~120.000–150.000 km, DISA klapni i dihtunga poklopca ventila/kućišta filtera ulja)",
+          "timing_drive_key": "timing_chain",
+          "timing_interval": "Razvodni lanac (N52B30 – izuzetno pouzdan razvodni sistem)",
+          "wiper_front": "500 mm / 500 mm (Bosch Aerotwin A295S)",
+          "wiper_rear": "300 mm (E81/E87 hatchback; E82/E88 nema)"
+        }
+      }
+    },
+    {
+      "name": "135i & BMW 1M Coupé 3.0 6-cilindara Bi-Turbo / TwinPower Turbo (225–250 kW / 306–340 KS)",
+      "slug": "petrol-135i-1m-coupe",
+      "engine_codes": [
+        "N54B30 (135i 306 KS Bi-Turbo – E82/E88 2007–2010)",
+        "N55B30 (135i 306 KS TwinScroll Turbo – E82/E88 LCI 2010–2013)",
+        "N54B30TO (BMW 1 Series M Coupé 340 KS Bi-Turbo – E82 2011–2012)"
+      ],
+      "fuel": "petrol",
+      "specs": {
+        "oil": {
+          "viscosity": "5W-40 / 0W-40 (preporuka 5W-40 puna sintetika sa fiksnim intervalom 6.000–8.000 km za N54/N55/1M!)",
+          "oem_spec": "BMW Longlife-01 (LL-01 – najbolji izbor za N54, N55 i 1M Coupé)",
+          "capacity_with_filter": "6.5 L (elektronsko mjerenje nivoa ulja preko bord kompjutera)",
+          "drain_plug_torque": "25 Nm (M12x1.5)",
+          "coolant_spec": "BMW LC-87 / Glysantin G48 (plavo-zeleni – električna vodena pumpa)",
+          "coolant_capacity": "9.0 L",
+          "ac_gas": "R134a (500 ± 10 g)"
+        },
+        "filters": {
+          "oil_filter_type": "Uložak filtera (Cartridge – gore na kućištu ulja)",
+          "air_filter_type": "Sportski panelni / cilindrični filter",
+          "cabin_filter_type": "Polen filter sa aktivnim ugljem (830 x 133 x 30 mm)",
+          "fuel_filter_type": "Integrisan u rezervoaru"
+        },
+        "battery": {
+          "type_key": "agm_or_efb",
+          "capacity_ah": "80–90 Ah AGM (smješten u prtljažniku – obavezna registracija putem dijagnostike)",
+          "cca_en": "800–850 A",
+          "dimensions_mm": "315 x 175 x 190 mm | 353 x 175 x 190 mm",
+          "polarity_key": "right_plus"
+        },
+        "bulbs": {
+          "headlight_type_key": "xenon",
+          "low_beam": "Bi-Xenon Plus LED DRL (standard na 135i / 1M): D1S (35W)",
+          "high_beam": "Bi-Xenon Plus: D1S + H7 (55W)",
+          "fog_light": "H8 (35W – 135i) | 1M Coupé nema prednje maglenke (usisnici za hlađenje kočnica i ulja)",
+          "front_turn": "PY21W / PSY24W / LED",
+          "license_plate": "Fabrički LED modul"
+        },
+        "wheels": {
+          "bolt_pattern": "5x120",
+          "center_bore": "72.6 mm",
+          "lug_torque": "120 Nm (M12x1.5)",
+          "rim_sizes": [
+            "7.5Jx18 ET49 naprijed / 8.5Jx18 ET52 nazad (serijske za 135i – apsolutni minimum zbog 338 mm diskova i 6-klipnih fiksnih čeljusti!)",
+            "9Jx19 ET31 naprijed / 10Jx19 ET25 nazad (serijske Y-Spoke 359M felge na 1M Coupé zbog M3 360 mm kočionih diskova i proširenih blatobrana!)"
+          ],
+          "tire_sizes": [
+            "215/40 R18 naprijed + 245/35 R18 nazad (135i)",
+            "245/35 R19 naprijed + 265/35 R19 nazad (1M Coupé)"
+          ],
+          "tire_pressure_normal": "2.4 bar / 2.6 bar (1M Coupé: 2.4 / 2.4 bar)",
+          "tire_pressure_loaded": "2.7 bar / 3.0 bar"
+        },
+        "ignition_drivetrain": {
+          "glow_or_spark": "6x iridijumska svjećica NGK ZKBR7A-HTU (N54 / 1M – zamjena na 30.000 km) | NGK SILZKBR8D8S (N55 – zamjena na 30.000–40.000 km)",
+          "flywheel_type": "Plivajući zamajac DMF (manuelni 6 brzina ZF GS6-45BZ / GS6-53BZ i automatik DCT 7 brzina Getrag GS7D36SG na 135i LCI; konverter obrtnog momenta na ZF 6HP21 2007–2010)",
+          "transmission_oil": "Manuelni 6 brzina (ZF GS6-45BZ / GS6-53BZ): 1.6 L (BMW MTF LT-3 / LT-5) | Automatik 6 brzina (ZF 6HP21): ~9.0 L (ZF LifeguardFluid 6 – svakih 60.000 km) | Automatik DCT 7 brzina (Getrag GS7D36SG – 135i LCI): ~7.5 L (Pentosin FFL-4 / BMW DCTF-1 – zamjena svakih 60.000 km) | Zadnji diferencijal: 1.0–1.2 L (75W-90 GL-5 na 135i | Castrol SAF-XJ 75W-140 za M LSD diferencijal na 1M Coupé!)"
+        },
+        "service_intervals": {
+          "oil_change_km": "6.000–8.000 km / 1 god. (na N54/N55 obavezna kontrola kućišta filtera ulja OFHG kako ulje ne bi kapalo na PK kaiš, te zamjena plastičnog 'charge pipe' crijeva!)",
+          "timing_drive_key": "timing_chain",
+          "timing_interval": "Razvodni lanac (N54 / N55)",
+          "wiper_front": "500 mm / 500 mm (Bosch Aerotwin A295S)",
+          "wiper_rear": "Nema zadnji brisač (E82 Coupé / E88 Cabrio)"
+        }
+      }
+    }
+  ]
+}

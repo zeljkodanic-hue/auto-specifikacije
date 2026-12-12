@@ -1,0 +1,359 @@
+{
+  "brand": "BMW",
+  "brand_slug": "bmw",
+  "model": "Serija 4 (G22 / G23 / G26 Gran Coupé) & M4 (G82 / G83)",
+  "model_slug": "serija-4-g22-g82",
+  "years": "2020–danas",
+  "engines": [
+    {
+      "name": "420d / xDrive 48V Mild-Hybrid TwinPower Turbo (140 kW / 190 KS)",
+      "slug": "diesel-420d",
+      "engine_codes": [
+        "B47D20B (420d 190 KS – i xDrive + 48V Mild-Hybrid sistem, 2.0 4-cilindra)"
+      ],
+      "fuel": "diesel",
+      "specs": {
+        "oil": {
+          "viscosity": "0W-30 / 5W-30 / 0W-20 (BMW LL-12 FE / LL-04 / LL-19 FE)",
+          "oem_spec": "BMW Longlife-12 FE (0W-30 – fabričko punjenje za B47 sa DPF/SCR sistemom) | BMW Longlife-04 (LL-04)",
+          "capacity_with_filter": "5.0 L (servisna zamjena sa filterom; ~5.3 L ukupno punjenje)",
+          "drain_plug_torque": "25 Nm (M12x1.5)",
+          "coolant_spec": "BMW LC-18 / HT-12 (zeleni – kompatibilan sa G12evo)",
+          "coolant_capacity": "8.2 L",
+          "ac_gas": "R1234yf (490 ± 10 g)"
+        },
+        "filters": {
+          "oil_filter_type": "Uložak filtera (Cartridge)",
+          "air_filter_type": "Panelni filter (u lijevom kućištu)",
+          "cabin_filter_type": "Polen filter sa aktivnim ugljem / mikrofilter (ispod suvozačeve kasete)",
+          "fuel_filter_type": "Linijski metalni filter ispod podnice vozila (obavezna odzračna procedura dijagnostikom ISTA/BimmerLink nakon zamjene)"
+        },
+        "battery": {
+          "type_key": "agm_or_efb",
+          "capacity_ah": "90–95 Ah AGM (12V akumulator u prtljažniku ispod podnice + 48V Li-Ion baterija u motornom prostoru – obavezna registracija novog akumulatora putem ISTA / BimmerLink!)",
+          "cca_en": "850–900 A",
+          "dimensions_mm": "353 x 175 x 190 mm",
+          "polarity_key": "right_plus"
+        },
+        "bulbs": {
+          "headlight_type_key": "led",
+          "low_beam": "Full LED / Adaptive LED / BMW Laserlight (svi G22/G23/G26 modeli imaju fabričke LED farove!)",
+          "high_beam": "Full LED / Adaptive LED / BMW Laserlight: integrisani LED modul",
+          "fog_light": "LED maglenke (2020–2024 pre-LCI bazni branik) | M Sport i LCI (2024–danas) nemaju zasebne maglenke",
+          "front_turn": "Integrisani / dinamički LED",
+          "license_plate": "Fabrički LED modul"
+        },
+        "wheels": {
+          "bolt_pattern": "5x112 (CLAR platforma – G22/G23/G26 prelazi sa 5x120 na 5x112 raspon šarafa!)",
+          "center_bore": "66.6 mm (centralna rupa 66.6 mm)",
+          "lug_torque": "140 Nm (M14x1.25 – konusni šarafi 60°)",
+          "rim_sizes": [
+            "7.5Jx17 ET30 (serijske 17\" felge na 420d bez M Sport kočnica – 330 mm diskovi)",
+            "7.5Jx18 ET25 naprijed / 8.5Jx18 ET40 nazad (M Sport – minimum sa M Sport 348 mm kočnicama!)",
+            "8Jx19 ET27 naprijed / 8.5Jx19 ET40 nazad (BMW Individual / M Sport)",
+            "8Jx20 ET27 naprijed / 8.5Jx20 ET40 nazad (M Performance)"
+          ],
+          "tire_sizes": [
+            "225/50 R17",
+            "225/45 R18 naprijed + 255/40 R18 nazad",
+            "225/40 R19 naprijed + 255/35 R19 nazad",
+            "225/35 R20 naprijed + 255/30 R20 nazad"
+          ],
+          "tire_pressure_normal": "2.3 bar / 2.5 bar (Cabrio G23 / Gran Coupé G26: 2.4 / 2.7 bar)",
+          "tire_pressure_loaded": "2.7 bar / 3.1 bar"
+        },
+        "ignition_drivetrain": {
+          "glow_or_spark": "4x grijač 4.4V (sa senzorom pritiska)",
+          "flywheel_type": "Konverter obrtnog momenta + 48V remenski starter-generator (svi G22/G23/G26 modeli dolaze isključivo sa automatikom Steptronic 8 brzina ZF 8HP50 / 8HP51!)",
+          "transmission_oil": "Automatik Steptronic 8 brzina (ZF 8HP50 / 8HP51): ~8.5–9.0 L (ZF LifeguardFluid 8 – preporuka zamjene na 60.000–80.000 km zajedno sa karterom/filterom) | xDrive razvodnik pogona (ATC13-1): ~0.6 L (BMW DTF-1 – zamjena svakih 60.000 km) | Prednji i zadnji diferencijal: ~0.6 L naprijed + ~0.9–1.0 L nazad (BMW Hypoid Axle Oil G2 / G5)"
+        },
+        "service_intervals": {
+          "oil_change_km": "10.000–15.000 km / 1 god. (LongLife fabrički 30.000 km)",
+          "timing_drive_key": "timing_chain",
+          "timing_interval": "Razvodni lanac sa zadnje strane motora",
+          "wiper_front": "600 mm / 475 mm (Bosch Aerotwin A307S)",
+          "wiper_rear": "Nema zadnji brisač (Coupé / Cabrio / Gran Coupé)"
+        }
+      }
+    },
+    {
+      "name": "430d xDrive & M440d xDrive 3.0 6-cilindara 48V Mild-Hybrid (210 kW / 286 KS & 250 kW / 340 KS)",
+      "slug": "diesel-430d-m440d-6cil",
+      "engine_codes": [
+        "B57D30O2 (430d xDrive 286 KS + 48V Mild-Hybrid sistem)",
+        "B57D30T2 (M440d xDrive Bi-Turbo 340 KS + 48V Mild-Hybrid sistem)"
+      ],
+      "fuel": "diesel",
+      "specs": {
+        "oil": {
+          "viscosity": "0W-30 / 5W-30 / 0W-20 (BMW LL-12 FE / LL-04 / LL-19 FE)",
+          "oem_spec": "BMW Longlife-12 FE (0W-30 – fabričko punjenje za B57 sa DPF/SCR sistemom) | BMW Longlife-04 (LL-04)",
+          "capacity_with_filter": "6.5 L (B57 3.0 6-cilindara)",
+          "drain_plug_torque": "25 Nm (M12x1.5)",
+          "coolant_spec": "BMW LC-18 / HT-12 (zeleni)",
+          "coolant_capacity": "9.5 L",
+          "ac_gas": "R1234yf (490 ± 10 g)"
+        },
+        "filters": {
+          "oil_filter_type": "Uložak filtera (Cartridge)",
+          "air_filter_type": "Panelni filter",
+          "cabin_filter_type": "Polen filter sa aktivnim ugljem / mikrofilter (ispod suvozačeve kasete)",
+          "fuel_filter_type": "Linijski metalni filter ispod podnice vozila (obavezna odzračna procedura dijagnostikom ISTA/BimmerLink)"
+        },
+        "battery": {
+          "type_key": "agm_or_efb",
+          "capacity_ah": "95–105 Ah AGM (12V akumulator u prtljažniku ispod podnice + 48V Li-Ion baterija u motornom prostoru – obavezna registracija putem ISTA / BimmerLink)",
+          "cca_en": "850–950 A",
+          "dimensions_mm": "353 x 175 x 190 mm | 393 x 175 x 190 mm",
+          "polarity_key": "right_plus"
+        },
+        "bulbs": {
+          "headlight_type_key": "led",
+          "low_beam": "Full LED / Adaptive LED / BMW Laserlight (standard na M440d): integrisani LED modul",
+          "high_beam": "Full LED / Adaptive LED / BMW Laserlight: integrisani LED modul",
+          "fog_light": "M440d i svi M Sport / LCI modeli nemaju zasebne maglenke",
+          "front_turn": "Integrisani / dinamički LED",
+          "license_plate": "Fabrički LED modul"
+        },
+        "wheels": {
+          "bolt_pattern": "5x112",
+          "center_bore": "66.6 mm",
+          "lug_torque": "140 Nm (M14x1.25 – konusni šarafi 60°)",
+          "rim_sizes": [
+            "7.5Jx17 ET30 (430d bez M Sport kočnica – 348 mm diskovi)",
+            "7.5Jx18 ET25 naprijed / 8.5Jx18 ET40 nazad (serijske na M440d xDrive – apsolutni minimum zbog 348/374 mm M Sport kočnica i 4-klipnih fiksnih čeljusti!)",
+            "8Jx19 ET27 naprijed / 8.5Jx19 ET40 nazad (BMW Individual / M Performance)",
+            "8Jx20 ET27 naprijed / 8.5Jx20 ET40 nazad (M Performance)"
+          ],
+          "tire_sizes": [
+            "225/50 R17 (430d)",
+            "225/45 R18 naprijed + 255/40 R18 nazad",
+            "225/40 R19 naprijed + 255/35 R19 nazad",
+            "225/35 R20 naprijed + 255/30 R20 nazad"
+          ],
+          "tire_pressure_normal": "2.4 bar / 2.6 bar",
+          "tire_pressure_loaded": "2.8 bar / 3.2 bar"
+        },
+        "ignition_drivetrain": {
+          "glow_or_spark": "6x grijač 4.4V (sa senzorom pritiska)",
+          "flywheel_type": "Konverter obrtnog momenta + 48V remenski starter-generator (isključivo ojačani automatik Steptronic Sport 8 brzina ZF 8HP75 / 8HP76 + M Sport LSD diferencijal na M440d xDrive)",
+          "transmission_oil": "Automatik Steptronic Sport 8 brzina (ZF 8HP75 / 8HP76): ~9.0 L (ZF LifeguardFluid 8 – preporuka zamjene na 60.000–80.000 km) | xDrive razvodnik pogona (ATC13-1): ~0.6 L (BMW DTF-1 – svakih 60.000 km) | Prednji i zadnji diferencijal: ~0.6 L naprijed (BMW Hypoid Axle Oil G2) + ~0.9–1.0 L nazad (BMW Hypoid Axle Oil G4 / G5 za M Sport LSD diferencijal)"
+        },
+        "service_intervals": {
+          "oil_change_km": "10.000–12.000 km / 1 god. (LongLife fabrički 30.000 km)",
+          "timing_drive_key": "timing_chain",
+          "timing_interval": "Razvodni lanac sa zadnje strane motora (B57D30)",
+          "wiper_front": "600 mm / 475 mm (Bosch Aerotwin A307S)",
+          "wiper_rear": "Nema zadnji brisač"
+        }
+      }
+    },
+    {
+      "name": "420i & 430i / xDrive 2.0 TwinPower Turbo (135 kW / 184 KS & 180–190 kW / 245–258 KS)",
+      "slug": "petrol-420i-430i",
+      "engine_codes": [
+        "B48B20B (420i 184 KS & 430i 258 / 245 KS – i xDrive 2.0 4-cilindra TwinPower Turbo)"
+      ],
+      "fuel": "petrol",
+      "specs": {
+        "oil": {
+          "viscosity": "0W-20 / 0W-30 / 5W-30 (ISKLJUČIVO norme odobrene za B48 sa GPF filterom čestica!)",
+          "oem_spec": "BMW Longlife-17 FE+ (0W-20 – fabričko punjenje) | BMW Longlife-12 FE (0W-30) | BMW Longlife-04 (0W-30 / 5W-30)",
+          "capacity_with_filter": "5.25 L (svi 420i/430i modeli koriste 2.0 B48 4-cilindra)",
+          "drain_plug_torque": "25 Nm (M12x1.5)",
+          "coolant_spec": "BMW LC-18 / HT-12 (zeleni – odvojeni niskotemperaturni krug za vodeni intercooler!)",
+          "coolant_capacity": "8.8 L",
+          "ac_gas": "R1234yf (490 ± 10 g)"
+        },
+        "filters": {
+          "oil_filter_type": "Uložak filtera (Cartridge)",
+          "air_filter_type": "Panelni filter",
+          "cabin_filter_type": "Polen filter sa aktivnim ugljem / mikrofilter (ispod suvozačeve kasete)",
+          "fuel_filter_type": "Integrisan u rezervoaru"
+        },
+        "battery": {
+          "type_key": "agm_or_efb",
+          "capacity_ah": "80–90 Ah AGM (smješten u prtljažniku ispod podnice – obavezna registracija putem ISTA / BimmerLink)",
+          "cca_en": "800–850 A",
+          "dimensions_mm": "315 x 175 x 190 mm | 353 x 175 x 190 mm",
+          "polarity_key": "right_plus"
+        },
+        "bulbs": {
+          "headlight_type_key": "led",
+          "low_beam": "Full LED / Adaptive LED / BMW Laserlight: integrisani LED modul",
+          "high_beam": "Full LED / Adaptive LED / BMW Laserlight: integrisani LED modul",
+          "fog_light": "LED maglenke (2020–2024 bazni branik) | M Sport i LCI nemaju zasebne maglenke",
+          "front_turn": "Integrisani / dinamički LED",
+          "license_plate": "Fabrički LED modul"
+        },
+        "wheels": {
+          "bolt_pattern": "5x112",
+          "center_bore": "66.6 mm",
+          "lug_torque": "140 Nm (M14x1.25 – konusni šarafi 60°)",
+          "rim_sizes": [
+            "7.5Jx17 ET30 (420i/430i bez M Sport kočnica – 330 mm diskovi)",
+            "7.5Jx18 ET25 naprijed / 8.5Jx18 ET40 nazad (M Sport – minimum sa M Sport 348 mm kočnicama!)",
+            "8Jx19 ET27 naprijed / 8.5Jx19 ET40 nazad (BMW Individual / M Sport)",
+            "8Jx20 ET27 naprijed / 8.5Jx20 ET40 nazad (M Performance)"
+          ],
+          "tire_sizes": [
+            "225/50 R17",
+            "225/45 R18 naprijed + 255/40 R18 nazad",
+            "225/40 R19 naprijed + 255/35 R19 nazad",
+            "225/35 R20 naprijed + 255/30 R20 nazad"
+          ],
+          "tire_pressure_normal": "2.3 bar / 2.5 bar",
+          "tire_pressure_loaded": "2.6 bar / 3.0 bar"
+        },
+        "ignition_drivetrain": {
+          "glow_or_spark": "4x iridijumska svjećica NGK SILZKGR8B8S / Champion RERX4ZWYPB (zamjena na 45.000–60.000 km)",
+          "flywheel_type": "Konverter obrtnog momenta (isključivo automatik Steptronic 8 brzina ZF 8HP50 / 8HP51)",
+          "transmission_oil": "Automatik Steptronic 8 brzina (ZF 8HP50 / 8HP51): ~8.5–9.0 L (ZF LifeguardFluid 8 – preporuka zamjene na 60.000–80.000 km) | xDrive razvodnik pogona (ATC13-1): ~0.6 L (BMW DTF-1 – svakih 60.000 km) | Prednji i zadnji diferencijal: ~0.6 L naprijed + ~0.9–1.0 L nazad (BMW Hypoid Axle Oil G2 / G5; M Sport LSD na 430i: G4 / G5)"
+        },
+        "service_intervals": {
+          "oil_change_km": "8.000–10.000 km / 1 god.",
+          "timing_drive_key": "timing_chain",
+          "timing_interval": "Razvodni lanac sa zadnje strane motora (B48B20)",
+          "wiper_front": "600 mm / 475 mm (Bosch Aerotwin A307S)",
+          "wiper_rear": "Nema zadnji brisač"
+        }
+      }
+    },
+    {
+      "name": "M440i & M440i xDrive 3.0 6-cilindara 48V Mild-Hybrid (275–285 kW / 374–387 KS)",
+      "slug": "petrol-m440i-xdrive",
+      "engine_codes": [
+        "B58B30O1 (M440i RWD & M440i xDrive 374 KS EU-Spec / 387 KS US-Spec + 48V Mild-Hybrid sistem)"
+      ],
+      "fuel": "petrol",
+      "specs": {
+        "oil": {
+          "viscosity": "0W-20 / 0W-30 / 5W-30 (ISKLJUČIVO norme odobrene za B58 sa GPF filterom čestica!)",
+          "oem_spec": "BMW Longlife-17 FE+ (0W-20) | BMW Longlife-12 FE (0W-30) | BMW Longlife-04 (0W-30 / 5W-30 – preporuka za oštriju vožnju)",
+          "capacity_with_filter": "6.5 L (elektronsko mjerenje nivoa ulja preko iDrive ekrana)",
+          "drain_plug_torque": "25 Nm (M12x1.5)",
+          "coolant_spec": "BMW LC-18 / HT-12 (zeleni – dva odvojena rashladna kruga za motor i vodeni intercooler)",
+          "coolant_capacity": "11.5 L",
+          "ac_gas": "R1234yf (490 ± 10 g)"
+        },
+        "filters": {
+          "oil_filter_type": "Uložak filtera (Cartridge)",
+          "air_filter_type": "Sportski panelni filter",
+          "cabin_filter_type": "Polen filter sa aktivnim ugljem / mikrofilter (ispod suvozačeve kasete)",
+          "fuel_filter_type": "Integrisan u rezervoaru"
+        },
+        "battery": {
+          "type_key": "agm_or_efb",
+          "capacity_ah": "90–95 Ah AGM (12V akumulator u prtljažniku ispod podnice + 48V Li-Ion baterija – obavezna registracija putem ISTA / BimmerLink)",
+          "cca_en": "850–900 A",
+          "dimensions_mm": "353 x 175 x 190 mm",
+          "polarity_key": "right_plus"
+        },
+        "bulbs": {
+          "headlight_type_key": "led",
+          "low_beam": "Adaptive LED / BMW Laserlight (standard na M440i): integrisani LED modul",
+          "high_beam": "Adaptive LED / BMW Laserlight: integrisani LED modul",
+          "fog_light": "M440i nema prednje maglenke (usisnici za hlađenje kočnica i dodatnih hladnjaka)",
+          "front_turn": "Integrisani / dinamički LED",
+          "license_plate": "Fabrički LED modul"
+        },
+        "wheels": {
+          "bolt_pattern": "5x112",
+          "center_bore": "66.6 mm",
+          "lug_torque": "140 Nm (M14x1.25 – konusni šarafi 60°)",
+          "rim_sizes": [
+            "7.5Jx18 ET25 naprijed / 8.5Jx18 ET40 nazad (serijske M Sport felge – apsolutni minimum za M440i zbog 348/374 mm M Sport kočionih diskova i 4-klipnih fiksnih čeljusti!)",
+            "8Jx19 ET27 naprijed / 8.5Jx19 ET40 nazad (BMW Individual / M Performance)",
+            "8Jx20 ET27 naprijed / 8.5Jx20 ET40 nazad (M Performance)"
+          ],
+          "tire_sizes": [
+            "225/45 R18 naprijed + 255/40 R18 nazad",
+            "225/40 R19 naprijed + 255/35 R19 nazad",
+            "225/35 R20 naprijed + 255/30 R20 nazad"
+          ],
+          "tire_pressure_normal": "2.4 bar / 2.6 bar",
+          "tire_pressure_loaded": "2.8 bar / 3.2 bar"
+        },
+        "ignition_drivetrain": {
+          "glow_or_spark": "6x iridijumska svjećica NGK SILZKGR8B8S / Champion RERX4ZWYPB (zamjena na 30.000–45.000 km)",
+          "flywheel_type": "Konverter obrtnog momenta + 48V remenski starter-generator (isključivo sportski automatik Steptronic Sport 8 brzina ZF 8HP51 + M Sport LSD diferencijal)",
+          "transmission_oil": "Automatik Steptronic Sport 8 brzina (ZF 8HP51): ~8.5–9.0 L (ZF LifeguardFluid 8 – preporuka zamjene na 60.000 km) | xDrive razvodnik pogona (ATC13-1): ~0.6 L (BMW DTF-1 – svakih 60.000 km) | Prednji i zadnji M Sport diferencijal: ~0.6 L naprijed (BMW Hypoid Axle Oil G2) + ~0.9 L nazad (BMW Hypoid Axle Oil G4 / G5)"
+        },
+        "service_intervals": {
+          "oil_change_km": "7.500–10.000 km / 1 god.",
+          "timing_drive_key": "timing_chain",
+          "timing_interval": "Razvodni lanac sa zadnje strane motora (B58B30O1)",
+          "wiper_front": "600 mm / 475 mm (Bosch Aerotwin A307S)",
+          "wiper_rear": "Nema zadnji brisač"
+        }
+      }
+    },
+    {
+      "name": "BMW M4 (G82 / G83), M4 Competition, M4 CS & M4 CSL 3.0 Bi-Turbo (353–405 kW / 480–551 KS)",
+      "slug": "petrol-bmw-m4-g82-g83",
+      "engine_codes": [
+        "S58B30T0 (M4 480 KS RWD manual, M4 Competition 510 / 530 KS RWD/xDrive & M4 CS / CSL 551 KS – Bi-Turbo sa GPF-om)"
+      ],
+      "fuel": "petrol",
+      "specs": {
+        "oil": {
+          "viscosity": "0W-30 / 5W-30 (ISKLJUČIVO BMW LL-04 / LL-12 FE / LL-19 FE odobrene norme za S58 sa GPF filterom čestica!)",
+          "oem_spec": "BMW Longlife-12 FE (0W-30 – fabričko punjenje) | BMW Longlife-04 (0W-30 / 5W-30 – preporuka za stazu i oštriju vožnju)",
+          "capacity_with_filter": "6.5 L (servisna zamjena sa filterom; 7.0 L ukupno sa hladnjakom ulja – elektronsko mjerenje preko iDrive ekrana)",
+          "drain_plug_torque": "25 Nm (M12x1.5)",
+          "coolant_spec": "BMW LC-18 / HT-12 (zeleni – dva odvojena rashladna kruga za motor i vodeni intercooler)",
+          "coolant_capacity": "13.0 L",
+          "ac_gas": "R1234yf (490 ± 10 g)"
+        },
+        "filters": {
+          "oil_filter_type": "Uložak filtera (Cartridge)",
+          "air_filter_type": "Dvostruki sportski panelni filter (2 komada – lijeva i desna kutija)",
+          "cabin_filter_type": "Polen filter sa aktivnim ugljem / mikrofilter (ispod suvozačeve kasete)",
+          "fuel_filter_type": "Integrisan u rezervoaru"
+        },
+        "battery": {
+          "type_key": "agm_or_efb",
+          "capacity_ah": "70 Ah Li-Ion baterija (fabrička M lagana Li-Ion baterija u prtljažniku – NE zamjenjivati običnim olovnim/AGM akumulatorom bez kodiranja!)",
+          "cca_en": "750 A",
+          "dimensions_mm": "278 x 175 x 190 mm",
+          "polarity_key": "right_plus"
+        },
+        "bulbs": {
+          "headlight_type_key": "led",
+          "low_beam": "Adaptive LED / BMW Laserlight (standard na M4 G82/G83): integrisani LED modul",
+          "high_beam": "Adaptive LED / BMW Laserlight: integrisani LED modul",
+          "fog_light": "M4 G82/G83 nema prednje maglenke (veliki usisnici za hlađenje kočnica, ulja i intercoolera)",
+          "front_turn": "Integrisani / dinamički LED",
+          "license_plate": "Fabrički LED modul"
+        },
+        "wheels": {
+          "bolt_pattern": "5x112",
+          "center_bore": "66.6 mm",
+          "lug_torque": "140 Nm (M14x1.25 – konusni šarafi 60°)",
+          "rim_sizes": [
+            "9.5Jx18 ET20 naprijed / 10.5Jx19 ET20 nazad (osnovni M4 480 KS – 18\" naprijed / 19\" nazad za 380 mm čelične diskove; za 400 mm M Carbon-Ceramic kočnice isključivo 19\"/20\"!)",
+            "9.5Jx19 ET20 naprijed / 10.5Jx20 ET20 nazad (serijski staggered set na M4 Competition / M4 CS / M4 CSL)"
+          ],
+          "tire_sizes": [
+            "275/40 R18 naprijed + 285/35 R19 nazad (osnovni M4)",
+            "275/35 R19 naprijed + 285/30 R20 nazad (Competition / CS / CSL)"
+          ],
+          "tire_pressure_normal": "2.2 bar / 2.2 bar",
+          "tire_pressure_loaded": "2.5 bar / 2.7 bar"
+        },
+        "ignition_drivetrain": {
+          "glow_or_spark": "6x iridijumska svjećica NGK SILZKGR8B8S / Champion RERX4ZWYPB (zamjena na 30.000 km)",
+          "flywheel_type": "Plivajući zamajac DMF (manuelni 6 brzina ZF GS6-53BZ na osnovnom M4) | Konverter obrtnog momenta (automatik M Steptronic 8 brzina ZF 8HP76 + M xDrive sa 4WD/4WD Sport/2WD modovima i Active M LSD diferencijalom)",
+          "transmission_oil": "Manuelni 6 brzina (ZF GS6-53BZ): 1.6 L (BMW MTF LT-5) | Automatik M Steptronic 8 brzina (ZF 8HP76): ~9.0 L (ZF LifeguardFluid 8 – preporuka zamjene na 50.000–60.000 km) | M xDrive razvodnik pogona (ATC13-1): ~0.6 L (BMW DTF-1 – svakih 45.000–60.000 km) | Prednji diferencijal + Active M LSD zadnji diferencijal: ~0.6 L naprijed (BMW Hypoid Axle Oil G2) + ~1.1 L nazad (BMW Hypoid Axle Oil G4 / G5 – obavezan prvi razradni servis na 2.000 km!)"
+        },
+        "service_intervals": {
+          "oil_change_km": "6.000–8.000 km / 1 god. (obavezan prvi razradni servis na 2.000 km: motorno ulje + ulje Active M diferencijala!)",
+          "timing_drive_key": "timing_chain",
+          "timing_interval": "Razvodni lanac sa zadnje strane motora (S58B30T0)",
+          "wiper_front": "600 mm / 475 mm (Bosch Aerotwin A307S)",
+          "wiper_rear": "Nema zadnji brisač"
+        }
+      }
+    }
+  ]
+}

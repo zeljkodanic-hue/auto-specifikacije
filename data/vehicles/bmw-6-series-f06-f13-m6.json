@@ -1,0 +1,288 @@
+{
+  "brand": "BMW",
+  "brand_slug": "bmw",
+  "model": "Serija 6 (F06 Gran Coupé / F12 Cabrio / F13 Coupé) & M6",
+  "model_slug": "serija-6-f06-f13",
+  "years": "2011–2018",
+  "engines": [
+    {
+      "name": "640d & 640d xDrive 3.0 6-cilindara TwinPower Turbo (230 kW / 313 KS)",
+      "slug": "diesel-640d-xdrive",
+      "engine_codes": [
+        "N57D30T1 (640d RWD & 640d xDrive 313 KS – 3.0 6-cilindara Bi-Turbo)"
+      ],
+      "fuel": "diesel",
+      "specs": {
+        "oil": {
+          "viscosity": "5W-30 / 0W-30",
+          "oem_spec": "BMW Longlife-04 (LL-04 – obavezno za DPF filter)",
+          "capacity_with_filter": "6.5 L (N57D30T1)",
+          "drain_plug_torque": "25 Nm (M12x1.5)",
+          "coolant_spec": "BMW LC-87 / Glysantin G48 (plavo-zeleni, bez silikata/nitrita)",
+          "coolant_capacity": "9.5 L",
+          "ac_gas": "R134a (700 ± 10 g)"
+        },
+        "filters": {
+          "oil_filter_type": "Uložak filtera (Cartridge)",
+          "air_filter_type": "Panelni filter (u lijevom kućištu)",
+          "cabin_filter_type": "2x polen filter sa aktivnim ugljem (lijevo i desno kućište kod šoferšajbne – 296 x 173 x 25 mm)",
+          "fuel_filter_type": "Linijski metalni filter ispod podnice vozila (obavezna odzračna procedura dijagnostikom ISTA/BimmerLink nakon zamjene)"
+        },
+        "battery": {
+          "type_key": "agm_or_efb",
+          "capacity_ah": "95–105 Ah AGM (smješten u prtljažniku – obavezna registracija novog akumulatora putem ISTA / BimmerLink / Carly!)",
+          "cca_en": "850–950 A",
+          "dimensions_mm": "353 x 175 x 190 mm | 393 x 175 x 190 mm",
+          "polarity_key": "right_plus"
+        },
+        "bulbs": {
+          "headlight_type_key": "xenon",
+          "low_beam": "Bi-Xenon (pre-LCI 2011–2015): D1S (35W) | Full LED / Adaptive LED (standard na LCI 2015–2018): integrisani LED modul",
+          "high_beam": "Bi-Xenon: D1S | Full LED: integrisani LED modul",
+          "fog_light": "LED maglenke (svi F06/F12/F13 modeli imaju fabričke LED maglenke!)",
+          "front_turn": "PSY24W (Xenon) | Integrisani / dinamički LED (Full LED)",
+          "license_plate": "Fabrički LED modul"
+        },
+        "wheels": {
+          "bolt_pattern": "5x120",
+          "center_bore": "72.6 mm (F06/F12/F13 koristi 5x120 i 72.6 mm centralnu rupu)",
+          "lug_torque": "140 Nm (M14x1.25 – konusni šarafi 60°)",
+          "rim_sizes": [
+            "8Jx17 ET30 / 8Jx18 ET30 (minimum zbog 348 mm prednjih kočionih diskova)",
+            "8.5Jx18 ET30 naprijed / 9Jx18 ET44 nazad (staggered set)",
+            "8.5Jx19 ET33 naprijed / 9Jx19 ET44 nazad (M Sport / BMW Individual)",
+            "8.5Jx20 ET33 naprijed / 9Jx20 ET44 nazad (M Sport / M Performance)"
+          ],
+          "tire_sizes": [
+            "225/55 R17 / 245/45 R18",
+            "245/45 R18 naprijed + 275/40 R18 nazad",
+            "245/40 R19 naprijed + 275/35 R19 nazad",
+            "245/35 R20 naprijed + 275/30 R20 nazad"
+          ],
+          "tire_pressure_normal": "2.3 bar / 2.5 bar (F06 Gran Coupé / F12 Cabrio: 2.4 / 2.7 bar)",
+          "tire_pressure_loaded": "2.7 bar / 3.1 bar"
+        },
+        "ignition_drivetrain": {
+          "glow_or_spark": "6x grijač 4.4V (Bosch 0 250 403 009)",
+          "flywheel_type": "Konverter obrtnog momenta (svi F06/F12/F13 modeli dolaze isključivo sa ojačanim automatikom Steptronic 8 brzina ZF 8HP70!)",
+          "transmission_oil": "Automatik 8 brzina (ZF 8HP70): ~9.0 L (ZF LifeguardFluid 8 – preporuka zamjene svakih 60.000–80.000 km zajedno sa karterom/filterom) | xDrive razvodnik pogona (ATC35L): 0.5–0.6 L (BMW DTF-1 – zamjena svakih 60.000 km) | Prednji i zadnji diferencijal: ~0.6 L naprijed + ~1.0–1.2 L nazad (BMW Hypoid Axle Oil G1 / G2)"
+        },
+        "service_intervals": {
+          "oil_change_km": "10.000–12.000 km / 1 god. (obavezna kontrola/opoziv za EGR hladnjak i redovna zamjena ulja zbog razvodnog lanca i ležajeva radilice na N57D30T1!)",
+          "timing_drive_key": "timing_chain",
+          "timing_interval": "Razvodni lanac sa zadnje strane motora (N57D30T1)",
+          "wiper_front": "650 mm / 450 mm (Bosch Aerotwin A938S)",
+          "wiper_rear": "Nema zadnji brisač (Coupé / Cabrio / Gran Coupé)"
+        }
+      }
+    },
+    {
+      "name": "640i & 640i xDrive 3.0 6-cilindara TwinPower Turbo (235 kW / 320 KS)",
+      "slug": "petrol-640i-xdrive",
+      "engine_codes": [
+        "N55B30 (640i RWD & 640i xDrive 320 KS – 3.0 6-cilindara TwinScroll Turbo)"
+      ],
+      "fuel": "petrol",
+      "specs": {
+        "oil": {
+          "viscosity": "5W-40 / 0W-40 / 5W-30 (preporuka 5W-40 / 0W-40 puna sintetika sa fiksnim intervalom 7.500–10.000 km)",
+          "oem_spec": "BMW Longlife-01 (LL-01 – najbolji izbor za N55) ili BMW Longlife-04 (LL-04)",
+          "capacity_with_filter": "6.5 L (N55B30 – elektronsko mjerenje nivoa ulja preko iDrive ekrana)",
+          "drain_plug_torque": "25 Nm (M12x1.5)",
+          "coolant_spec": "BMW LC-87 / Glysantin G48 (plavo-zeleni – električna vodena pumpa)",
+          "coolant_capacity": "9.5 L",
+          "ac_gas": "R134a (700 ± 10 g)"
+        },
+        "filters": {
+          "oil_filter_type": "Uložak filtera (Cartridge)",
+          "air_filter_type": "Panelni filter",
+          "cabin_filter_type": "2x polen filter sa aktivnim ugljem (lijevo i desno kućište kod šoferšajbne – 296 x 173 x 25 mm)",
+          "fuel_filter_type": "Integrisan u rezervoaru"
+        },
+        "battery": {
+          "type_key": "agm_or_efb",
+          "capacity_ah": "95–105 Ah AGM (smješten u prtljažniku – obavezna registracija putem ISTA / BimmerLink)",
+          "cca_en": "850–950 A",
+          "dimensions_mm": "353 x 175 x 190 mm | 393 x 175 x 190 mm",
+          "polarity_key": "right_plus"
+        },
+        "bulbs": {
+          "headlight_type_key": "led",
+          "low_beam": "Bi-Xenon (pre-LCI): D1S (35W) | Full LED / Adaptive LED (LCI 2015–2018): integrisani LED modul",
+          "high_beam": "Bi-Xenon: D1S | Full LED: integrisani LED modul",
+          "fog_light": "LED maglenke",
+          "front_turn": "PSY24W / Dinamički LED",
+          "license_plate": "Fabrički LED modul"
+        },
+        "wheels": {
+          "bolt_pattern": "5x120",
+          "center_bore": "72.6 mm",
+          "lug_torque": "140 Nm (M14x1.25 – konusni šarafi 60°)",
+          "rim_sizes": [
+            "8Jx17 ET30 / 8Jx18 ET30 (minimum zbog 348 mm prednjih diskova)",
+            "8.5Jx18 ET30 naprijed / 9Jx18 ET44 nazad",
+            "8.5Jx19 ET33 naprijed / 9Jx19 ET44 nazad (M Sport)",
+            "8.5Jx20 ET33 naprijed / 9Jx20 ET44 nazad (M Performance)"
+          ],
+          "tire_sizes": [
+            "225/55 R17 / 245/45 R18",
+            "245/45 R18 naprijed + 275/40 R18 nazad",
+            "245/40 R19 naprijed + 275/35 R19 nazad",
+            "245/35 R20 naprijed + 275/30 R20 nazad"
+          ],
+          "tire_pressure_normal": "2.2 bar / 2.5 bar",
+          "tire_pressure_loaded": "2.6 bar / 3.0 bar"
+        },
+        "ignition_drivetrain": {
+          "glow_or_spark": "6x iridijumska svjećica NGK SILZKBR8D8S (zamjena na 30.000–40.000 km)",
+          "flywheel_type": "Konverter obrtnog momenta (isključivo automatik Steptronic 8 brzina ZF 8HP45 / 8HP50)",
+          "transmission_oil": "Automatik 8 brzina (ZF 8HP45 / 8HP50): ~8.5–9.0 L (ZF LifeguardFluid 8 – preporuka zamjene na 60.000–80.000 km) | xDrive razvodnik pogona (ATC35L): 0.5–0.6 L (BMW DTF-1) | Prednji i zadnji diferencijal: ~0.6 L naprijed + ~0.9–1.0 L nazad (BMW Hypoid Axle Oil G1 / G2)"
+        },
+        "service_intervals": {
+          "oil_change_km": "7.500–10.000 km / 1 god. (kontrola kućišta filtera ulja OFHG kako ulje ne bi kapalo na PK kaiš, te zamjena plastičnog 'charge pipe' crijeva)",
+          "timing_drive_key": "timing_chain",
+          "timing_interval": "Razvodni lanac (N55B30)",
+          "wiper_front": "650 mm / 450 mm (Bosch Aerotwin A938S)",
+          "wiper_rear": "Nema zadnji brisač"
+        }
+      }
+    },
+    {
+      "name": "650i & 650i xDrive 4.4 V8 Bi-Turbo (300 kW / 408 KS & 330 kW / 449 KS)",
+      "slug": "petrol-650i-v8-xdrive",
+      "engine_codes": [
+        "N63B44 (650i 408 KS – i xDrive 2011–2012)",
+        "N63B44TÜ (650i 449 KS – i xDrive 2012–2018, sa Valvetronic sistemom)"
+      ],
+      "fuel": "petrol",
+      "specs": {
+        "oil": {
+          "viscosity": "5W-40 / 0W-40 / 5W-30 (preporuka 5W-40 / 0W-40 puna sintetika sa kratkim intervalom 5.000–7.500 km za N63 V8 Bi-Turbo zbog visoke toplote u V-bloku!)",
+          "oem_spec": "BMW Longlife-01 (LL-01) ili BMW Longlife-04 (LL-04)",
+          "capacity_with_filter": "8.5 L (N63 V8 Bi-Turbo – elektronsko mjerenje nivoa preko iDrive ekrana)",
+          "drain_plug_torque": "25 Nm (M12x1.5)",
+          "coolant_spec": "BMW LC-87 / Glysantin G48 (plavo-zeleni – odvojeni niskotemperaturni krug za vodene intercoolere)",
+          "coolant_capacity": "14.5 L",
+          "ac_gas": "R134a (700 ± 10 g)"
+        },
+        "filters": {
+          "oil_filter_type": "Uložak filtera (Cartridge)",
+          "air_filter_type": "Dvostruki panelni filter (2 komada – lijeva i desna strana)",
+          "cabin_filter_type": "2x polen filter sa aktivnim ugljem (lijevo i desno kućište kod šoferšajbne – 296 x 173 x 25 mm)",
+          "fuel_filter_type": "Integrisan u rezervoaru"
+        },
+        "battery": {
+          "type_key": "agm_or_efb",
+          "capacity_ah": "95–105 Ah AGM (smješten u prtljažniku – obavezna registracija putem ISTA / BimmerLink)",
+          "cca_en": "850–950 A",
+          "dimensions_mm": "353 x 175 x 190 mm | 393 x 175 x 190 mm",
+          "polarity_key": "right_plus"
+        },
+        "bulbs": {
+          "headlight_type_key": "led",
+          "low_beam": "Bi-Xenon (pre-LCI): D1S (35W) | Full LED / Adaptive LED (LCI): integrisani LED modul",
+          "high_beam": "Bi-Xenon: D1S | Full LED: integrisani LED modul",
+          "fog_light": "LED maglenke",
+          "front_turn": "PSY24W / Dinamički LED",
+          "license_plate": "Fabrički LED modul"
+        },
+        "wheels": {
+          "bolt_pattern": "5x120",
+          "center_bore": "72.6 mm",
+          "lug_torque": "140 Nm (M14x1.25 – konusni šarafi 60°)",
+          "rim_sizes": [
+            "8Jx18 ET30 naprijed / 9Jx18 ET44 nazad (minimum za 650i zbog 374 mm prednjih diskova)",
+            "8.5Jx19 ET33 naprijed / 9Jx19 ET44 nazad (M Sport)",
+            "8.5Jx20 ET33 naprijed / 9Jx20 ET44 nazad (M Sport / M Performance)"
+          ],
+          "tire_sizes": [
+            "245/45 R18 naprijed + 275/40 R18 nazad",
+            "245/40 R19 naprijed + 275/35 R19 nazad",
+            "245/35 R20 naprijed + 275/30 R20 nazad"
+          ],
+          "tire_pressure_normal": "2.4 bar / 2.7 bar",
+          "tire_pressure_loaded": "2.8 bar / 3.2 bar"
+        },
+        "ignition_drivetrain": {
+          "glow_or_spark": "8x iridijumska svjećica NGK SILZKBR8D8S (zamjena na 30.000–40.000 km)",
+          "flywheel_type": "Konverter obrtnog momenta (isključivo ojačani automatik Steptronic 8 brzina ZF 8HP70)",
+          "transmission_oil": "Automatik 8 brzina (ZF 8HP70): ~9.0 L (ZF LifeguardFluid 8 – preporuka zamjene svakih 60.000 km) | xDrive razvodnik pogona (ATC35L – 650i xDrive): 0.5–0.6 L (BMW DTF-1) | Prednji i zadnji diferencijal: ~0.6 L naprijed + ~1.0–1.2 L nazad (BMW Hypoid Axle Oil G1 / G2)"
+        },
+        "service_intervals": {
+          "oil_change_km": "5.000–7.500 km / 1 god. (na N63 obavezno redovno čistiti/mijenjati PCV ventile, provjeravati dizne, gumice ventila i pumpe intercoolera)",
+          "timing_drive_key": "timing_chain",
+          "timing_interval": "Razvodni lanac (N63 V8)",
+          "wiper_front": "650 mm / 450 mm (Bosch Aerotwin A938S)",
+          "wiper_rear": "Nema zadnji brisač"
+        }
+      }
+    },
+    {
+      "name": "BMW M6 (F06 Gran Coupé / F12 Cabrio / F13 Coupé) & M6 Competition 4.4 V8 Bi-Turbo (412–441 kW / 560–600 KS)",
+      "slug": "petrol-bmw-m6-f06-f13-v8",
+      "engine_codes": [
+        "S63B44TÜ (M6 560 KS & M6 Competition 575 / 600 KS – 4.4 V8 M TwinPower Turbo, RWD 2012–2018)"
+      ],
+      "fuel": "petrol",
+      "specs": {
+        "oil": {
+          "viscosity": "0W-40 / 5W-40 / 0W-30 / 5W-30 (BMW LL-01 / LL-04 – preporuka 0W-40 / 5W-40 puna sintetika na fiksnom intervalu 5.000–7.500 km)",
+          "oem_spec": "BMW Longlife-01 (LL-01) | BMW Longlife-04 (LL-04)",
+          "capacity_with_filter": "9.5 L (S63B44TÜ V8 Bi-Turbo – elektronsko mjerenje nivoa ulja preko iDrive ekrana)",
+          "drain_plug_torque": "25 Nm (M12x1.5)",
+          "coolant_spec": "BMW LC-87 / Glysantin G48 (plavo-zeleni – dva odvojena rashladna kruga za motor i vodene intercoolere)",
+          "coolant_capacity": "15.0 L",
+          "ac_gas": "R134a (700 ± 10 g)"
+        },
+        "filters": {
+          "oil_filter_type": "Uložak filtera (Cartridge)",
+          "air_filter_type": "Dvostruki sportski panelni filter (2 komada – lijeva i desna strana)",
+          "cabin_filter_type": "2x polen filter sa aktivnim ugljem (lijevo i desno kućište kod šoferšajbne – 296 x 173 x 25 mm)",
+          "fuel_filter_type": "Integrisan u rezervoaru"
+        },
+        "battery": {
+          "type_key": "agm_or_efb",
+          "capacity_ah": "95–105 Ah AGM (smješten u prtljažniku – obavezna registracija putem ISTA / BimmerLink)",
+          "cca_en": "850–950 A",
+          "dimensions_mm": "353 x 175 x 190 mm | 393 x 175 x 190 mm",
+          "polarity_key": "right_plus"
+        },
+        "bulbs": {
+          "headlight_type_key": "led",
+          "low_beam": "Adaptive LED (standard na M6 F06/F12/F13): integrisani LED modul",
+          "high_beam": "Adaptive LED: integrisani LED modul",
+          "fog_light": "M6 nema prednje maglenke (usisnici za hlađenje kočnica, ulja i intercoolera)",
+          "front_turn": "Integrisani / dinamički LED",
+          "license_plate": "Fabrički LED modul"
+        },
+        "wheels": {
+          "bolt_pattern": "5x120",
+          "center_bore": "72.6 mm",
+          "lug_torque": "140 Nm (M14x1.25 – konusni šarafi 60°)",
+          "rim_sizes": [
+            "9.5Jx19 ET31 naprijed / 10.5Jx19 ET19 nazad (serijske Style 345M 19\" – minimum za 400 mm prednje diskove i 6-klipne čeljusti)",
+            "9.5Jx20 ET31 naprijed / 10.5Jx20 ET19 nazad (Style 343M / 433M / 601M 20\" – standard na Competition)"
+          ],
+          "tire_sizes": [
+            "265/40 R19 naprijed + 295/35 R19 nazad (serijske 19\")",
+            "265/35 R20 naprijed + 295/30 R20 nazad (serijske 20\")"
+          ],
+          "tire_pressure_normal": "2.4 bar / 2.5 bar",
+          "tire_pressure_loaded": "2.7 bar / 3.0 bar"
+        },
+        "ignition_drivetrain": {
+          "glow_or_spark": "8x iridijumska svjećica NGK SILZKBR8D8S (zamjena na 30.000 km)",
+          "flywheel_type": "Plivajući zamajac DMF + dvostruko mokro kvačilo na M-DCT 7-brzinskom mjenjaču Getrag GS7D47SG + elektronski Active M LSD diferencijal",
+          "transmission_oil": "Automatik M-DCT 7 brzina (Getrag GS7D47SG): ~8.0–8.5 L (BMW DCTF-1 / Pentosin FFL-4 – preporuka zamjene svakih 50.000–60.000 km) | Active M LSD zadnji diferencijal: ~1.2 L (BMW Hypoid Axle Oil G3 / Castrol SAF-XJ 75W-140 – obavezan prvi razradni servis na 2.000 km i svakih 45.000–60.000 km!)"
+        },
+        "service_intervals": {
+          "oil_change_km": "5.000–7.500 km / 1 god. (obavezna kontrola pumpi za vodu intercoolera, uljnih vodova turbina i nivoa tečnosti u oba kruga)",
+          "timing_drive_key": "timing_chain",
+          "timing_interval": "Razvodni lanac (S63B44TÜ V8)",
+          "wiper_front": "650 mm / 450 mm (Bosch Aerotwin A938S)",
+          "wiper_rear": "Nema zadnji brisač"
+        }
+      }
+    }
+  ]
+}

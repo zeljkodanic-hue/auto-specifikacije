@@ -1,0 +1,368 @@
+{
+  "brand": "BMW",
+  "brand_slug": "bmw",
+  "model": "Serija 5 (F10 / F11 / F07 GT) & M5 (F10)",
+  "model_slug": "serija-5-f10",
+  "years": "2010–2017",
+  "engines": [
+    {
+      "name": "518d, 520d & 525d / xDrive 4-cilindra (105–160 kW / 143–218 KS)",
+      "slug": "diesel-518d-525d",
+      "engine_codes": [
+        "N47D20C / B47D20A (518d 143 / 150 KS & 520d 184 / 190 KS / EfficientDynamics 163 KS – i xDrive)",
+        "N47D20D / B47D20B (525d Bi-Turbo 218 KS – i xDrive)"
+      ],
+      "fuel": "diesel",
+      "specs": {
+        "oil": {
+          "viscosity": "5W-30 / 0W-30 (N47 2010–2014: LL-04 5W-30 / 0W-30 | B47 2014–2017: LL-04 5W-30 / 0W-30 ili LL-12 FE 0W-30)",
+          "oem_spec": "BMW Longlife-04 (LL-04 – obavezno za DPF filter) | BMW Longlife-12 FE (za B47 od 2014+)",
+          "capacity_with_filter": "5.2 L (N47D20) | 5.0 L (B47D20)",
+          "drain_plug_torque": "25 Nm (M12x1.5)",
+          "coolant_spec": "BMW LC-87 / Glysantin G48 (plavo-zeleni, bez silikata/nitrita)",
+          "coolant_capacity": "8.0 L",
+          "ac_gas": "R134a (700 ± 10 g – F10/F11) | R134a (600 ± 10 g – F07 GT)"
+        },
+        "filters": {
+          "oil_filter_type": "Uložak filtera (Cartridge)",
+          "air_filter_type": "Panelni filter (u lijevom kućištu)",
+          "cabin_filter_type": "2x polen filter sa aktivnim ugljem (lijevo i desno kućište kod šoferšajbne – 296 x 173 x 25 mm)",
+          "fuel_filter_type": "Linijski metalni filter ispod podnice vozila (obavezna odzračna procedura dijagnostikom ISTA/BimmerLink nakon zamjene!)"
+        },
+        "battery": {
+          "type_key": "agm_or_efb",
+          "capacity_ah": "90–105 Ah AGM (smješten u prtljažniku sa desne strane – obavezna registracija novog akumulatora putem ISTA / BimmerLink / Carly!)",
+          "cca_en": "850–950 A",
+          "dimensions_mm": "353 x 175 x 190 mm | 393 x 175 x 190 mm",
+          "polarity_key": "right_plus"
+        },
+        "bulbs": {
+          "headlight_type_key": "xenon",
+          "low_beam": "Bi-Xenon (najčešći na F10/F11/F07): D1S (35W) | Full LED / Adaptive LED (LCI 2013–2017): integrisani LED modul | Halogeni (rijetki osnovni F10/F11): H7 (55W)",
+          "high_beam": "Bi-Xenon: D1S + H7 (55W) | Full LED: integrisani LED modul | Halogeni: H7 (55W)",
+          "fog_light": "H8 (35W) | LED maglenke (LCI)",
+          "front_turn": "PSY24W / PY21W / Integrisani LED",
+          "license_plate": "Fabrički LED modul (svi F10/F11/F07 modeli imaju LED osvjetljenje tablice)"
+        },
+        "wheels": {
+          "bolt_pattern": "5x120",
+          "center_bore": "72.6 mm (F10/F11/F07 zadržava 5x120 i 72.6 mm centralnu rupu – tek G30 prelazi na 5x112!)",
+          "lug_torque": "140 Nm (M14x1.25 – konusni šarafi 60°; F10 serija prelazi na M14x1.25 šarafe i 140 Nm!)",
+          "rim_sizes": [
+            "8Jx17 ET30 (F10/F11 518d/520d – 330 mm diskovi; F07 GT koristi minimum 18\" zbog veće mase i 348 mm diskova!)",
+            "8Jx18 ET30 (F10/F11/F07 – minimum za 525d i M Sport kočnice)",
+            "8Jx18 ET30 naprijed / 9Jx18 ET44 nazad (M Sport – staggered set)",
+            "8.5Jx19 ET33 naprijed / 9Jx19 ET44 nazad (M Sport / BMW Individual)",
+            "8.5Jx20 ET33 naprijed / 9.5Jx20 ET44 nazad (M Performance / F07 GT)"
+          ],
+          "tire_sizes": [
+            "225/55 R17 (F10/F11)",
+            "245/45 R18 (F07 GT: 245/50 R18)",
+            "245/45 R18 naprijed + 275/40 R18 nazad",
+            "245/40 R19 naprijed + 275/35 R19 nazad (F07 GT: 245/45 R19 + 275/40 R19)",
+            "245/35 R20 naprijed + 275/30 R20 nazad (F07 GT: 245/40 R20 + 275/35 R20)"
+          ],
+          "tire_pressure_normal": "2.2 bar / 2.4 bar (Touring F11 / GT F07: 2.3 / 2.7 bar)",
+          "tire_pressure_loaded": "2.6 bar / 3.1 bar"
+        },
+        "ignition_drivetrain": {
+          "glow_or_spark": "4x grijač 4.4V (Bosch 0 250 403 009 / BorgWarner)",
+          "flywheel_type": "Plivajući zamajac DMF (manuelni 6 brzina ZF GS6-37DZ na 518d/520d; konverter obrtnog momenta na automatiku ZF 8 brzina 8HP45 / 8HP70)",
+          "transmission_oil": "Manuelni 6 brzina (ZF GS6-37DZ): 1.6 L (BMW MTF LT-3 / LT-5) | Automatik 8 brzina (ZF 8HP45 / 8HP70): ~8.5–9.0 L (ZF LifeguardFluid 8 – preporuka zamjene na 60.000–80.000 km zajedno sa plastičnim karterom/filterom) | xDrive razvodnik pogona (ATC35L): 0.5–0.6 L (BMW DTF-1 – zamjena svakih 60.000 km) | Prednji i zadnji diferencijal: ~0.6 L naprijed + ~0.9–1.0 L nazad (BMW Hypoid Axle Oil G1 / G2)"
+        },
+        "service_intervals": {
+          "oil_change_km": "10.000–15.000 km / 1 god. (LongLife fabrički 30.000 km; na N47 kontrolisati zategnutost razvodnog lanca nazad, a na B47 kontrolisati opoziv za EGR hladnjak!)",
+          "timing_drive_key": "timing_chain",
+          "timing_interval": "Razvodni lanac sa zadnje strane motora do mjenjača (N47 & B47 – B47 ima znatno pouzdaniji lanac od N47)",
+          "wiper_front": "650 mm / 450 mm (Bosch Aerotwin A938S)",
+          "wiper_rear": "350 mm (F11 Touring – Bosch Rear H354) | 380 mm (F07 GT – Bosch Rear A380H) | F10 Limuzina nema zadnji brisač"
+        }
+      }
+    },
+    {
+      "name": "525d, 530d, 535d & M550d xDrive 3.0 6-cilindara (150–280 kW / 204–381 KS)",
+      "slug": "diesel-525d-m550d-6cil",
+      "engine_codes": [
+        "N57D30O1 (525d 6-cil. 218 KS & 530d 258 KS – i xDrive 2010–2017)",
+        "N57D30T1 (535d 313 KS – i xDrive 2010–2017)",
+        "N57D30S1 (M550d xDrive Tri-Turbo 381 KS – 2012–2016)"
+      ],
+      "fuel": "diesel",
+      "specs": {
+        "oil": {
+          "viscosity": "5W-30 / 0W-30",
+          "oem_spec": "BMW Longlife-04 (LL-04 – obavezno za DPF filter)",
+          "capacity_with_filter": "6.5 L (N57D30O1 / T1 / S1 – 6-cilindara)",
+          "drain_plug_torque": "25 Nm (M12x1.5)",
+          "coolant_spec": "BMW LC-87 / Glysantin G48 (plavo-zeleni)",
+          "coolant_capacity": "9.5 L",
+          "ac_gas": "R134a (700 ± 10 g – F10/F11) | R134a (600 ± 10 g – F07 GT)"
+        },
+        "filters": {
+          "oil_filter_type": "Uložak filtera (Cartridge)",
+          "air_filter_type": "Panelni filter",
+          "cabin_filter_type": "2x polen filter sa aktivnim ugljem (lijevo i desno kućište kod šoferšajbne – 296 x 173 x 25 mm)",
+          "fuel_filter_type": "Linijski metalni filter ispod podnice vozila (obavezna odzračna procedura dijagnostikom ISTA/BimmerLink)"
+        },
+        "battery": {
+          "type_key": "agm_or_efb",
+          "capacity_ah": "95–105 Ah AGM (smješten u prtljažniku sa desne strane – obavezna registracija putem ISTA / BimmerLink)",
+          "cca_en": "850–950 A",
+          "dimensions_mm": "353 x 175 x 190 mm | 393 x 175 x 190 mm",
+          "polarity_key": "right_plus"
+        },
+        "bulbs": {
+          "headlight_type_key": "xenon",
+          "low_beam": "Bi-Xenon (pre-LCI): D1S (35W) | Full LED / Adaptive LED (LCI & M550d): integrisani LED modul",
+          "high_beam": "Bi-Xenon: D1S + H7 (55W) | Full LED: integrisani LED modul",
+          "fog_light": "H8 (35W) | LED maglenke (LCI; M550d nema maglenke zbog dodatnih hladnjaka)",
+          "front_turn": "PSY24W / Dinamički LED",
+          "license_plate": "Fabrički LED modul"
+        },
+        "wheels": {
+          "bolt_pattern": "5x120",
+          "center_bore": "72.6 mm",
+          "lug_torque": "140 Nm (M14x1.25 – konusni šarafi 60°)",
+          "rim_sizes": [
+            "8Jx17 ET30 (530d F10/F11 bez M Sport kočnica – 348 mm diskovi; za 535d i M550d minimum 18\" zbog 348/374 mm kočnica!)",
+            "8Jx18 ET30 naprijed / 9Jx18 ET44 nazad (M Sport / M550d)",
+            "8.5Jx19 ET33 naprijed / 9Jx19 ET44 nazad (M Sport / M550d)",
+            "8.5Jx20 ET33 naprijed / 9.5Jx20 ET44 nazad (M Performance / M550d)"
+          ],
+          "tire_sizes": [
+            "225/55 R17 (530d F10/F11)",
+            "245/45 R18 (F07 GT: 245/50 R18)",
+            "245/45 R18 naprijed + 275/40 R18 nazad",
+            "245/40 R19 naprijed + 275/35 R19 nazad",
+            "245/35 R20 naprijed + 275/30 R20 nazad"
+          ],
+          "tire_pressure_normal": "2.4 bar / 2.6 bar (M550d: 2.5 / 2.8 bar)",
+          "tire_pressure_loaded": "2.8 bar / 3.2 bar"
+        },
+        "ignition_drivetrain": {
+          "glow_or_spark": "6x grijač 4.4V (Bosch 0 250 403 009)",
+          "flywheel_type": "Konverter obrtnog momenta (svi 530d, 535d i M550d dolaze isključivo sa ojačanim automatikom ZF 8 brzina 8HP70 / 8HP75!)",
+          "transmission_oil": "Automatik 8 brzina (ZF 8HP70 / 8HP75): ~9.0 L (ZF LifeguardFluid 8 – preporuka zamjene na 60.000–80.000 km) | xDrive razvodnik pogona (ATC35L): 0.5–0.6 L (BMW DTF-1 – zamjena svakih 60.000 km) | Prednji i zadnji diferencijal: ~0.6 L naprijed + ~1.0–1.2 L nazad (BMW Hypoid Axle Oil G1 / G2)"
+        },
+        "service_intervals": {
+          "oil_change_km": "10.000–12.000 km / 1 god. (na N57 3.0 6-cil. obavezna kontrola/opoziv za EGR hladnjak i redovna zamjena ulja zbog razvodnog lanca i ležajeva radilice!)",
+          "timing_drive_key": "timing_chain",
+          "timing_interval": "Razvodni lanac sa zadnje strane motora (N57D30)",
+          "wiper_front": "650 mm / 450 mm (Bosch Aerotwin A938S)",
+          "wiper_rear": "350 mm (F11 Touring) | 380 mm (F07 GT)"
+        }
+      }
+    },
+    {
+      "name": "520i, 523i, 528i, 530i & 535i Benzinci / xDrive (135–225 kW / 184–306 KS)",
+      "slug": "petrol-520i-535i",
+      "engine_codes": [
+        "N53B30 (523i 204 KS & 528i 258 KS – 3.0 6-cil. atmosferac direktno ubrizgavanje 2010–2011)",
+        "N20B20 (520i 184 KS & 528i 245 KS – i xDrive 2.0 4-cil. TwinScroll Turbo 2011–2016)",
+        "B48B20 (520i 184 KS & 530i 252 KS – i xDrive 2.0 4-cil. TwinPower Turbo LCI 2016–2017)",
+        "N55B30 (535i 306 KS – i xDrive 3.0 6-cil. TwinScroll Turbo 2010–2017)"
+      ],
+      "fuel": "petrol",
+      "specs": {
+        "oil": {
+          "viscosity": "5W-30 / 0W-40 / 5W-40 (N53 / N20 / N55: LL-01 / LL-04 5W-30 ili 5W-40 na 8.000–10.000 km | B48 LCI 2016–2017: LL-04 / LL-17 FE+ 0W-20 / 0W-30 / 5W-30)",
+          "oem_spec": "BMW Longlife-01 (LL-01) | BMW Longlife-04 (LL-04) | BMW Longlife-17 FE+ (za B48)",
+          "capacity_with_filter": "5.0 L (N20 2.0) | 5.25 L (B48 2.0) | 6.5 L (N53 & N55 3.0 6-cil. – elektronsko mjerenje preko iDrive)",
+          "drain_plug_torque": "25 Nm (M12x1.5)",
+          "coolant_spec": "BMW LC-87 / Glysantin G48 (plavo-zeleni)",
+          "coolant_capacity": "9.0 L",
+          "ac_gas": "R134a (700 ± 10 g – F10/F11) | R134a (600 ± 10 g – F07 GT)"
+        },
+        "filters": {
+          "oil_filter_type": "Uložak filtera (Cartridge)",
+          "air_filter_type": "Panelni filter",
+          "cabin_filter_type": "2x polen filter sa aktivnim ugljem (lijevo i desno kućište kod šoferšajbne – 296 x 173 x 25 mm)",
+          "fuel_filter_type": "Integrisan u rezervoaru"
+        },
+        "battery": {
+          "type_key": "agm_or_efb",
+          "capacity_ah": "90–95 Ah AGM (smješten u prtljažniku sa desne strane – obavezna registracija putem ISTA / BimmerLink)",
+          "cca_en": "850–900 A",
+          "dimensions_mm": "353 x 175 x 190 mm",
+          "polarity_key": "right_plus"
+        },
+        "bulbs": {
+          "headlight_type_key": "xenon",
+          "low_beam": "Bi-Xenon: D1S (35W) | Full LED / Adaptive LED (LCI): integrisani LED modul | Halogeni (osnovni): H7 (55W)",
+          "high_beam": "Bi-Xenon: D1S + H7 (55W) | Full LED: integrisani LED modul",
+          "fog_light": "H8 (35W) | LED maglenke (LCI)",
+          "front_turn": "PSY24W / LED",
+          "license_plate": "Fabrički LED modul"
+        },
+        "wheels": {
+          "bolt_pattern": "5x120",
+          "center_bore": "72.6 mm",
+          "lug_torque": "140 Nm (M14x1.25 – konusni šarafi 60°)",
+          "rim_sizes": [
+            "8Jx17 ET30 (520i–530i F10/F11; za 535i minimum 17\"/18\" zbog 348 mm diskova)",
+            "8Jx18 ET30 naprijed / 9Jx18 ET44 nazad (M Sport)",
+            "8.5Jx19 ET33 naprijed / 9Jx19 ET44 nazad (M Sport / BMW Individual)",
+            "8.5Jx20 ET33 naprijed / 9.5Jx20 ET44 nazad (M Performance)"
+          ],
+          "tire_sizes": [
+            "225/55 R17",
+            "245/45 R18 naprijed + 275/40 R18 nazad",
+            "245/40 R19 naprijed + 275/35 R19 nazad",
+            "245/35 R20 naprijed + 275/30 R20 nazad"
+          ],
+          "tire_pressure_normal": "2.2 bar / 2.5 bar",
+          "tire_pressure_loaded": "2.6 bar / 3.1 bar"
+        },
+        "ignition_drivetrain": {
+          "glow_or_spark": "4x iridijumska svjećica NGK SILZKBR8D8S (N20 – 40.000 km) / NGK SILZKGR8B8S (B48 – 45.000–60.000 km) | 6x NGK ZKBR7A-HTU (N53 – 40.000 km) / NGK SILZKBR8D8S (N55 – 30.000–40.000 km)",
+          "flywheel_type": "Plivajući zamajac DMF (manuelni 6 brzina ZF GS6-37BZ / GS6-45BZ; konverter obrtnog momenta na automatiku ZF 8 brzina 8HP45 / 8HP70)",
+          "transmission_oil": "Manuelni 6 brzina (ZF GS6-37BZ / GS6-45BZ): 1.6 L (BMW MTF LT-3 / LT-5) | Automatik 8 brzina (ZF 8HP45 / 8HP70): ~8.5–9.0 L (ZF LifeguardFluid 8 – preporuka zamjene na 60.000–80.000 km) | xDrive razvodnik pogona (ATC35L): 0.5–0.6 L (BMW DTF-1) | Prednji i zadnji diferencijal: ~0.6 L naprijed + ~0.9–1.0 L nazad (BMW Hypoid Axle Oil G1 / G2)"
+        },
+        "service_intervals": {
+          "oil_change_km": "8.000–10.000 km / 1 god. (na N20 preventivna zamjena razvodnog lanca i lanca uljne pumpe na 110.000–130.000 km; na N55 kontrola kućišta filtera ulja OFHG i 'charge pipe' crijeva)",
+          "timing_drive_key": "timing_chain",
+          "timing_interval": "Razvodni lanac (N20/N55 naprijed | B48 sa zadnje strane motora)",
+          "wiper_front": "650 mm / 450 mm (Bosch Aerotwin A938S)",
+          "wiper_rear": "350 mm (F11 Touring) | 380 mm (F07 GT)"
+        }
+      }
+    },
+    {
+      "name": "550i V8 Bi-Turbo & ActiveHybrid 5 (250–330 kW / 340–449 KS)",
+      "slug": "petrol-550i-v8-activehybrid5",
+      "engine_codes": [
+        "N63B44 / N63B44TÜ (550i 4.4 V8 Bi-Turbo 408 / 449 KS – i xDrive 2010–2017)",
+        "N55B30 + elektromotor (ActiveHybrid 5 340 KS – 3.0 6-cil. + 40 kW elektromotor, RWD 2012–2016)"
+      ],
+      "fuel": "petrol",
+      "specs": {
+        "oil": {
+          "viscosity": "5W-40 / 0W-40 / 5W-30 (preporuka 5W-40 / 0W-40 puna sintetika sa kratkim intervalom 5.000–7.500 km za N63 V8 Bi-Turbo zbog visoke toplote u V-bloku!)",
+          "oem_spec": "BMW Longlife-01 (LL-01) ili BMW Longlife-04 (LL-04)",
+          "capacity_with_filter": "8.5 L (N63 V8 Bi-Turbo) | 6.5 L (ActiveHybrid 5 N55)",
+          "drain_plug_torque": "25 Nm (M12x1.5)",
+          "coolant_spec": "BMW LC-87 / Glysantin G48 (plavo-zeleni – odvojeni niskotemperaturni krug za intercoolere)",
+          "coolant_capacity": "14.5 L (550i) | 10.5 L (ActiveHybrid 5)",
+          "ac_gas": "R134a (700 ± 10 g – F10) | R134a (600 ± 10 g – F07 GT)"
+        },
+        "filters": {
+          "oil_filter_type": "Uložak filtera (Cartridge)",
+          "air_filter_type": "Dvostruki panelni filter (2 komada – lijeva i desna strana)",
+          "cabin_filter_type": "2x polen filter sa aktivnim ugljem (lijevo i desno kućište kod šoferšajbne – 296 x 173 x 25 mm)",
+          "fuel_filter_type": "Integrisan u rezervoaru"
+        },
+        "battery": {
+          "type_key": "agm_or_efb",
+          "capacity_ah": "95–105 Ah AGM (smješten u prtljažniku sa desne strane – obavezna registracija putem dijagnostike)",
+          "cca_en": "850–950 A",
+          "dimensions_mm": "353 x 175 x 190 mm | 393 x 175 x 190 mm",
+          "polarity_key": "right_plus"
+        },
+        "bulbs": {
+          "headlight_type_key": "xenon",
+          "low_beam": "Bi-Xenon: D1S (35W) | Full LED / Adaptive LED (LCI): integrisani LED modul",
+          "high_beam": "Bi-Xenon: D1S + H7 (55W) | Full LED: integrisani LED modul",
+          "fog_light": "H8 (35W) | LED maglenke (LCI)",
+          "front_turn": "PSY24W / LED",
+          "license_plate": "Fabrički LED modul"
+        },
+        "wheels": {
+          "bolt_pattern": "5x120",
+          "center_bore": "72.6 mm",
+          "lug_torque": "140 Nm (M14x1.25 – konusni šarafi 60°)",
+          "rim_sizes": [
+            "8Jx18 ET30 naprijed / 9Jx18 ET44 nazad (minimum za 550i zbog 348/374 mm diskova)",
+            "8.5Jx19 ET33 naprijed / 9Jx19 ET44 nazad (M Sport)",
+            "8.5Jx20 ET33 naprijed / 9.5Jx20 ET44 nazad (M Performance)"
+          ],
+          "tire_sizes": [
+            "245/45 R18 naprijed + 275/40 R18 nazad",
+            "245/40 R19 naprijed + 275/35 R19 nazad",
+            "245/35 R20 naprijed + 275/30 R20 nazad"
+          ],
+          "tire_pressure_normal": "2.4 bar / 2.7 bar",
+          "tire_pressure_loaded": "2.8 bar / 3.2 bar"
+        },
+        "ignition_drivetrain": {
+          "glow_or_spark": "8x iridijumska svjećica NGK SILZKBR8D8S (550i N63 – zamjena na 30.000–40.000 km) | 6x NGK SILZKBR8D8S (ActiveHybrid 5)",
+          "flywheel_type": "Konverter obrtnog momenta (automatik ZF 8 brzina 8HP70 na 550i; ZF 8P75H sa integrisanim elektromotorom na ActiveHybrid 5)",
+          "transmission_oil": "Automatik 8 brzina (ZF 8HP70 / 8P75H): ~9.0 L (ZF LifeguardFluid 8 – preporuka zamjene svakih 60.000 km) | xDrive razvodnik pogona (ATC35L – 550i xDrive): 0.5–0.6 L (BMW DTF-1) | Prednji i zadnji diferencijal: ~0.6 L naprijed + ~1.0–1.2 L nazad (BMW Hypoid Axle Oil G1 / G2)"
+        },
+        "service_intervals": {
+          "oil_change_km": "5.000–7.500 km / 1 god. (na N63 obavezno redovno čistiti/mijenjati PCV ventile, provjeravati dizne, lanac i vodene pumpe intercoolera)",
+          "timing_drive_key": "timing_chain",
+          "timing_interval": "Razvodni lanac (N63 V8 / N55)",
+          "wiper_front": "650 mm / 450 mm (Bosch Aerotwin A938S)",
+          "wiper_rear": "350 mm (F11 Touring) | 380 mm (F07 GT)"
+        }
+      }
+    },
+    {
+      "name": "BMW M5 (F10) & M5 Competition 4.4 V8 M TwinPower Turbo (412–441 kW / 560–600 KS)",
+      "slug": "petrol-bmw-m5-f10-v8",
+      "engine_codes": [
+        "S63B44TÜ (M5 560 KS & M5 Competition / 30 Jahre M5 575–600 KS – 4.4 V8 Bi-Turbo sa cross-bank izduvnom granom, RWD 2011–2016)"
+      ],
+      "fuel": "petrol",
+      "specs": {
+        "oil": {
+          "viscosity": "0W-40 / 5W-40 / 0W-30 / 5W-30 (BMW LL-01 / LL-04 – preporuka 0W-40 / 5W-40 puna sintetika na fiksnom intervalu 5.000–7.500 km)",
+          "oem_spec": "BMW Longlife-01 (LL-01) | BMW Longlife-04 (LL-04)",
+          "capacity_with_filter": "9.5 L (S63B44TÜ V8 Bi-Turbo – elektronsko mjerenje nivoa ulja preko iDrive ekrana)",
+          "drain_plug_torque": "25 Nm (M12x1.5)",
+          "coolant_spec": "BMW LC-87 / Glysantin G48 (plavo-zeleni – dva odvojena rashladna kruga za motor i vodene intercoolere)",
+          "coolant_capacity": "15.0 L",
+          "ac_gas": "R134a (700 ± 10 g)"
+        },
+        "filters": {
+          "oil_filter_type": "Uložak filtera (Cartridge)",
+          "air_filter_type": "Dvostruki sportski panelni filter (2 komada – lijeva i desna strana)",
+          "cabin_filter_type": "2x polen filter sa aktivnim ugljem (lijevo i desno kućište kod šoferšajbne – 296 x 173 x 25 mm)",
+          "fuel_filter_type": "Integrisan u rezervoaru"
+        },
+        "battery": {
+          "type_key": "agm_or_efb",
+          "capacity_ah": "95–105 Ah AGM (smješten u prtljažniku sa desne strane – obavezna registracija putem ISTA / BimmerLink)",
+          "cca_en": "850–950 A",
+          "dimensions_mm": "353 x 175 x 190 mm | 393 x 175 x 190 mm",
+          "polarity_key": "right_plus"
+        },
+        "bulbs": {
+          "headlight_type_key": "led",
+          "low_beam": "Bi-Xenon Plus (2011–2013): D1S (35W) | Adaptive LED (LCI 2013–2016): integrisani LED modul",
+          "high_beam": "Bi-Xenon Plus: D1S + H7 (55W) | Adaptive LED: integrisani LED modul",
+          "fog_light": "M5 F10 nema prednje maglenke (usisnici za hlađenje kočnica, ulja i intercoolera)",
+          "front_turn": "PSY24W / Dinamički LED",
+          "license_plate": "Fabrički LED modul"
+        },
+        "wheels": {
+          "bolt_pattern": "5x120",
+          "center_bore": "72.6 mm",
+          "lug_torque": "140 Nm (M14x1.25 – konusni šarafi 60°)",
+          "rim_sizes": [
+            "9Jx19 ET32 naprijed / 10Jx19 ET34 nazad (serijske Style 343M 19\" – minimum za 400 mm prednje diskove i 6-klipne čeljusti)",
+            "9Jx20 ET32 naprijed / 10Jx20 ET34 nazad (Style 343M / 601M 20\" – standard na Competition / 30 Jahre)"
+          ],
+          "tire_sizes": [
+            "265/40 R19 naprijed + 295/35 R19 nazad (serijske 19\")",
+            "265/35 R20 naprijed + 295/30 R20 nazad (serijske 20\")"
+          ],
+          "tire_pressure_normal": "2.4 bar / 2.5 bar",
+          "tire_pressure_loaded": "2.7 bar / 3.0 bar"
+        },
+        "ignition_drivetrain": {
+          "glow_or_spark": "8x iridijumska svjećica NGK SILZKBR8D8S (zamjena na 30.000 km)",
+          "flywheel_type": "Plivajući zamajac DMF + dvostruko mokro kvačilo na M-DCT 7-brzinskom mjenjaču Getrag GS7D47SG + elektronski Active M LSD diferencijal",
+          "transmission_oil": "Automatik M-DCT 7 brzina (Getrag GS7D47SG): ~8.0–8.5 L (BMW DCTF-1 / Pentosin FFL-4 – preporuka zamjene svakih 50.000–60.000 km) | Active M LSD zadnji diferencijal: ~1.2 L (BMW Hypoid Axle Oil G3 / Castrol SAF-XJ 75W-140 – obavezan prvi razradni servis na 2.000 km i svakih 45.000–60.000 km!)"
+        },
+        "service_intervals": {
+          "oil_change_km": "5.000–7.500 km / 1 god. (obavezna kontrola pumpi za vodu intercoolera, uljnih vodova turbina i nivoa tečnosti u oba kruga)",
+          "timing_drive_key": "timing_chain",
+          "timing_interval": "Razvodni lanac (S63B44TÜ V8)",
+          "wiper_front": "650 mm / 450 mm (Bosch Aerotwin A938S)",
+          "wiper_rear": "Nema zadnji brisač"
+        }
+      }
+    }
+  ]
+}

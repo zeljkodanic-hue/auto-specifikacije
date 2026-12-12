@@ -1,0 +1,299 @@
+{
+  "brand": "BMW",
+  "brand_slug": "bmw",
+  "model": "Serija 7 (F01 / F02)",
+  "model_slug": "serija-7-f01-f02",
+  "years": "2008–2015",
+  "engines": [
+    {
+      "name": "730d, 740d & 750d xDrive 3.0 6-cilindara (180–280 kW / 245–381 KS)",
+      "slug": "diesel-730d-750d-xdrive",
+      "engine_codes": [
+        "N57D30O0 / N57D30O1 (730d 245 KS 2008–2012 & 258 KS LCI 2012–2015 – i xDrive)",
+        "N57D30T0 / N57D30T1 (740d Bi-Turbo 306 KS 2009–2012 & 313 KS LCI 2012–2015 – i xDrive)",
+        "N57D30S1 (750d xDrive Tri-Turbo 381 KS – LCI 2012–2015)"
+      ],
+      "fuel": "diesel",
+      "specs": {
+        "oil": {
+          "viscosity": "5W-30 / 0W-30",
+          "oem_spec": "BMW Longlife-04 (LL-04 – obavezno za DPF filter)",
+          "capacity_with_filter": "7.2 L (N57D30O0 – 245 KS 2008–2012) | 6.5 L (N57D30O1 / T1 / S1 – LCI 2012–2015)",
+          "drain_plug_torque": "25 Nm (M12x1.5)",
+          "coolant_spec": "BMW LC-87 / Glysantin G48 (plavo-zeleni, bez silikata/nitrita)",
+          "coolant_capacity": "10.2 L",
+          "ac_gas": "R134a (700 ± 10 g – 2-zonska klima) | R134a (850 ± 10 g – 4-zonska klima sa zadnjim isparivačem)"
+        },
+        "filters": {
+          "oil_filter_type": "Uložak filtera (Cartridge)",
+          "air_filter_type": "Panelni filter (u lijevom kućištu)",
+          "cabin_filter_type": "2x polen filter sa aktivnim ugljem (2-dijelni uložak ispod suvozačeve kasete – 245 x 205 x 32 mm)",
+          "fuel_filter_type": "Linijski metalni filter ispod podnice vozila (obavezna odzračna procedura dijagnostikom ISTA/BimmerLink nakon zamjene!)"
+        },
+        "battery": {
+          "type_key": "agm_or_efb",
+          "capacity_ah": "95–105 Ah AGM (smješten u prtljažniku ispod podnice – obavezna registracija novog akumulatora putem ISTA / BimmerLink / Carly!)",
+          "cca_en": "850–950 A",
+          "dimensions_mm": "353 x 175 x 190 mm | 393 x 175 x 190 mm",
+          "polarity_key": "right_plus"
+        },
+        "bulbs": {
+          "headlight_type_key": "xenon",
+          "low_beam": "Bi-Xenon (standard na F01/F02): D1S (35W) | Adaptive Full LED (opcija na LCI 2012–2015): integrisani LED modul",
+          "high_beam": "Bi-Xenon: D1S + H7 (55W) | Adaptive Full LED: integrisani LED modul",
+          "fog_light": "H8 (35W – pre-LCI) | LED maglenke (LCI 2012–2015)",
+          "front_turn": "PSY24W (Xenon) | Integrisani / dinamički LED (Full LED)",
+          "license_plate": "Fabrički LED modul (svi F01/F02 modeli imaju LED osvjetljenje tablice)"
+        },
+        "wheels": {
+          "bolt_pattern": "5x120",
+          "center_bore": "72.6 mm (F01/F02 koristi 5x120 i 72.6 mm centralnu rupu – tek G11 prelazi na 5x112!)",
+          "lug_torque": "140 Nm (M14x1.25 – F01/F02 koristi M14x1.25 šarafe i 140 Nm moment pritezanja!)",
+          "rim_sizes": [
+            "8Jx17 ET30 (730d – 348 mm diskovi; 740d i 750d xDrive zahtijevaju minimum 18\" zbog 374 mm prednjih kočionih diskova!)",
+            "8Jx18 ET30 (serijske 18\" felge)",
+            "8.5Jx19 ET25 naprijed / 9.5Jx19 ET39 nazad (staggered set)",
+            "8.5Jx20 ET25 naprijed / 10Jx20 ET41 nazad (M Sport / BMW Individual)",
+            "8.5Jx21 ET25 naprijed / 10Jx21 ET41 nazad (BMW Individual / Alpina B7)"
+          ],
+          "tire_sizes": [
+            "245/55 R17 (730d)",
+            "245/50 R18",
+            "245/45 R19 naprijed + 275/40 R19 nazad",
+            "245/40 R20 naprijed + 275/35 R20 nazad",
+            "245/35 R21 naprijed + 275/30 R21 nazad"
+          ],
+          "tire_pressure_normal": "2.3 bar / 2.6 bar",
+          "tire_pressure_loaded": "2.7 bar / 3.2 bar"
+        },
+        "ignition_drivetrain": {
+          "glow_or_spark": "6x grijač 4.4V (Bosch 0 250 403 009)",
+          "flywheel_type": "Konverter obrtnog momenta (automatik ZF 6 brzina 6HP26 / 6HP28 na ranim 730d/740d 2008–2012 i ZF 8 brzina 8HP70 / 8HP75 na LCI 2012–2015 i svim 750d xDrive)",
+          "transmission_oil": "Automatik 6 brzina (ZF 6HP26 / 6HP28 – 2008–2012): ~9.0–9.5 L (ZF LifeguardFluid 6) | Automatik 8 brzina (ZF 8HP70 / 8HP75 – LCI 2012–2015): ~9.0 L (ZF LifeguardFluid 8 – preporuka zamjene svakih 60.000–80.000 km zajedno sa karterom/filterom) | xDrive razvodnik pogona (ATC35L): 0.5–0.6 L (BMW DTF-1 – svakih 60.000 km) | Prednji i zadnji diferencijal: ~0.6 L naprijed + ~1.0–1.2 L nazad (BMW Hypoid Axle Oil G1 / G2)"
+        },
+        "service_intervals": {
+          "oil_change_km": "10.000–12.000 km / 1 god. (obavezna kontrola/opoziv za EGR hladnjak i redovna zamjena ulja zbog razvodnog lanca i ležajeva radilice na N57; na 750d Tri-Turbo strogi interval 8.000–10.000 km)",
+          "timing_drive_key": "timing_chain",
+          "timing_interval": "Razvodni lanac sa zadnje strane motora (N57D30)",
+          "wiper_front": "650 mm / 475 mm (Bosch Aerotwin A298S)",
+          "wiper_rear": "Nema zadnji brisač (Limuzina)"
+        }
+      }
+    },
+    {
+      "name": "730i & 740i / xDrive 3.0 6-cilindara (190–240 kW / 258–326 KS)",
+      "slug": "petrol-730i-740i",
+      "engine_codes": [
+        "N52B30 (730i 258 KS – 3.0 6-cil. atmosferac, tržišta van EU 2009–2015)",
+        "N54B30 (740i 326 KS – 3.0 6-cil. Bi-Turbo 2008–2012)",
+        "N55B30 (740i 320 KS – i xDrive 3.0 6-cil. TwinScroll Turbo LCI 2012–2015)"
+      ],
+      "fuel": "petrol",
+      "specs": {
+        "oil": {
+          "viscosity": "5W-40 / 0W-40 / 5W-30 (preporuka 5W-40 / 0W-40 puna sintetika sa fiksnim intervalom 7.500–10.000 km)",
+          "oem_spec": "BMW Longlife-01 (LL-01 – najbolji izbor za N52, N54 i N55) ili BMW Longlife-04 (LL-04)",
+          "capacity_with_filter": "6.5 L (elektronsko mjerenje nivoa ulja preko iDrive ekrana)",
+          "drain_plug_torque": "25 Nm (M12x1.5)",
+          "coolant_spec": "BMW LC-87 / Glysantin G48 (plavo-zeleni – električna vodena pumpa)",
+          "coolant_capacity": "9.8 L",
+          "ac_gas": "R134a (700 ± 10 g) | R134a (850 ± 10 g – 4-zonska klima)"
+        },
+        "filters": {
+          "oil_filter_type": "Uložak filtera (Cartridge)",
+          "air_filter_type": "Panelni filter",
+          "cabin_filter_type": "2x polen filter sa aktivnim ugljem (2-dijelni uložak ispod suvozačeve kasete – 245 x 205 x 32 mm)",
+          "fuel_filter_type": "Integrisan u rezervoaru"
+        },
+        "battery": {
+          "type_key": "agm_or_efb",
+          "capacity_ah": "95–105 Ah AGM (smješten u prtljažniku ispod podnice – obavezna registracija putem dijagnostike)",
+          "cca_en": "850–950 A",
+          "dimensions_mm": "353 x 175 x 190 mm | 393 x 175 x 190 mm",
+          "polarity_key": "right_plus"
+        },
+        "bulbs": {
+          "headlight_type_key": "xenon",
+          "low_beam": "Bi-Xenon: D1S (35W) | Adaptive Full LED (LCI): integrisani LED modul",
+          "high_beam": "Bi-Xenon: D1S + H7 (55W) | Adaptive Full LED: integrisani LED modul",
+          "fog_light": "H8 (pre-LCI) | LED maglenke (LCI)",
+          "front_turn": "PSY24W / LED",
+          "license_plate": "Fabrički LED modul"
+        },
+        "wheels": {
+          "bolt_pattern": "5x120",
+          "center_bore": "72.6 mm",
+          "lug_torque": "140 Nm (M14x1.25)",
+          "rim_sizes": [
+            "8Jx17 ET30 (730i; 740i koristi minimum 18\" zbog 348/374 mm prednjih diskova)",
+            "8Jx18 ET30",
+            "8.5Jx19 ET25 naprijed / 9.5Jx19 ET39 nazad",
+            "8.5Jx20 ET25 naprijed / 10Jx20 ET41 nazad"
+          ],
+          "tire_sizes": [
+            "245/55 R17",
+            "245/50 R18",
+            "245/45 R19 naprijed + 275/40 R19 nazad",
+            "245/40 R20 naprijed + 275/35 R20 nazad"
+          ],
+          "tire_pressure_normal": "2.2 bar / 2.5 bar",
+          "tire_pressure_loaded": "2.6 bar / 3.1 bar"
+        },
+        "ignition_drivetrain": {
+          "glow_or_spark": "6x iridijumska svjećica NGK ILZFR6D11 (N52 – 60.000 km) | NGK ZKBR7A-HTU (N54 – zamjena na 30.000 km) | NGK SILZKBR8D8S (N55 – zamjena na 30.000–40.000 km)",
+          "flywheel_type": "Konverter obrtnog momenta (automatik ZF 6 brzina 6HP19/6HP21 na 2008–2012 i ZF 8 brzina 8HP45 / 8HP50 na LCI 2012–2015)",
+          "transmission_oil": "Automatik ZF 6HP / 8HP: ~8.5–9.0 L (ZF LifeguardFluid 6 / 8 – preporuka zamjene na 60.000–80.000 km) | xDrive razvodnik pogona (ATC35L): 0.5–0.6 L (BMW DTF-1) | Prednji i zadnji diferencijal: ~0.6 L naprijed + ~1.0 L nazad (BMW Hypoid Axle Oil G1 / G2)"
+        },
+        "service_intervals": {
+          "oil_change_km": "7.500–10.000 km / 1 god. (na N54/N55 kontrola kućišta filtera ulja OFHG, električne vodene pumpe i plastičnog 'charge pipe' crijeva)",
+          "timing_drive_key": "timing_chain",
+          "timing_interval": "Razvodni lanac (N52 / N54 / N55)",
+          "wiper_front": "650 mm / 475 mm (Bosch Aerotwin A298S)",
+          "wiper_rear": "Nema zadnji brisač"
+        }
+      }
+    },
+    {
+      "name": "750i & 750i xDrive 4.4 V8 Bi-Turbo & ActiveHybrid 7 (300–342 kW / 408–465 KS)",
+      "slug": "petrol-750i-v8-activehybrid7",
+      "engine_codes": [
+        "N63B44 (750i / 750Li 408 KS – i xDrive 2008–2012)",
+        "N63B44TÜ (750i / 750Li 449 KS – i xDrive LCI 2012–2015, sa Valvetronic sistemom)",
+        "N63B44 + elektromotor (ActiveHybrid 7 F04 465 KS 4.4 V8 2010–2012) | N55B30 + elektromotor (ActiveHybrid 7 LCI 354 KS 3.0 6-cil. 2012–2015)"
+      ],
+      "fuel": "petrol",
+      "specs": {
+        "oil": {
+          "viscosity": "5W-40 / 0W-40 / 5W-30 (preporuka 5W-40 / 0W-40 puna sintetika sa kratkim intervalom 5.000–7.500 km za N63 V8 Bi-Turbo zbog visoke toplote u V-bloku!)",
+          "oem_spec": "BMW Longlife-01 (LL-01) ili BMW Longlife-04 (LL-04)",
+          "capacity_with_filter": "8.5 L (N63 V8 Bi-Turbo) | 6.5 L (ActiveHybrid 7 LCI N55)",
+          "drain_plug_torque": "25 Nm (M12x1.5)",
+          "coolant_spec": "BMW LC-87 / Glysantin G48 (plavo-zeleni – odvojeni niskotemperaturni krug za vodene intercoolere)",
+          "coolant_capacity": "15.0 L",
+          "ac_gas": "R134a (700 ± 10 g) | R134a (850 ± 10 g – 4-zonska klima; električni kompresor na ActiveHybrid 7)"
+        },
+        "filters": {
+          "oil_filter_type": "Uložak filtera (Cartridge)",
+          "air_filter_type": "Dvostruki panelni filter (2 komada – lijeva i desna strana na V8)",
+          "cabin_filter_type": "2x polen filter sa aktivnim ugljem (2-dijelni uložak ispod suvozačeve kasete – 245 x 205 x 32 mm)",
+          "fuel_filter_type": "Integrisan u rezervoaru"
+        },
+        "battery": {
+          "type_key": "agm_or_efb",
+          "capacity_ah": "95–105 Ah AGM (smješten u prtljažniku – obavezna registracija putem ISTA / BimmerLink)",
+          "cca_en": "850–950 A",
+          "dimensions_mm": "353 x 175 x 190 mm | 393 x 175 x 190 mm",
+          "polarity_key": "right_plus"
+        },
+        "bulbs": {
+          "headlight_type_key": "led",
+          "low_beam": "Bi-Xenon (pre-LCI): D1S (35W) | Adaptive Full LED (LCI): integrisani LED modul",
+          "high_beam": "Bi-Xenon: D1S + H7 (55W) | Adaptive Full LED: integrisani LED modul",
+          "fog_light": "H8 (pre-LCI) | LED maglenke (LCI)",
+          "front_turn": "PSY24W / Dinamički LED",
+          "license_plate": "Fabrički LED modul"
+        },
+        "wheels": {
+          "bolt_pattern": "5x120",
+          "center_bore": "72.6 mm",
+          "lug_torque": "140 Nm (M14x1.25)",
+          "rim_sizes": [
+            "8Jx18 ET30 (minimum za 750i zbog 374 mm prednjih diskova)",
+            "8.5Jx19 ET25 naprijed / 9.5Jx19 ET39 nazad",
+            "8.5Jx20 ET25 naprijed / 10Jx20 ET41 nazad (M Sport / BMW Individual)",
+            "8.5Jx21 ET25 naprijed / 10Jx21 ET41 nazad (BMW Individual)"
+          ],
+          "tire_sizes": [
+            "245/50 R18",
+            "245/45 R19 naprijed + 275/40 R19 nazad",
+            "245/40 R20 naprijed + 275/35 R20 nazad",
+            "245/35 R21 naprijed + 275/30 R21 nazad"
+          ],
+          "tire_pressure_normal": "2.4 bar / 2.7 bar",
+          "tire_pressure_loaded": "2.8 bar / 3.2 bar"
+        },
+        "ignition_drivetrain": {
+          "glow_or_spark": "8x iridijumska svjećica NGK SILZKBR8D8S (zamjena na 30.000–40.000 km)",
+          "flywheel_type": "Konverter obrtnog momenta (automatik ZF 6 brzina 6HP26/6HP28 na 2008–2012, ZF 8 brzina 8HP70 na LCI 2012–2015 i ZF 8P75H na ActiveHybrid 7)",
+          "transmission_oil": "Automatik ZF 6HP / 8HP: ~9.0–9.5 L (ZF LifeguardFluid 6 / 8 – preporuka zamjene svakih 60.000 km) | xDrive razvodnik pogona (ATC35L): 0.5–0.6 L (BMW DTF-1) | Prednji i zadnji diferencijal: ~0.6 L naprijed + ~1.0–1.2 L nazad (BMW Hypoid Axle Oil G1 / G2)"
+        },
+        "service_intervals": {
+          "oil_change_km": "5.000–7.500 km / 1 god. (na N63 obavezno redovno čistiti/mijenjati PCV ventile, provjeravati dizne, gumice ventila i pumpe intercoolera)",
+          "timing_drive_key": "timing_chain",
+          "timing_interval": "Razvodni lanac (N63 V8 / N55)",
+          "wiper_front": "650 mm / 475 mm (Bosch Aerotwin A298S)",
+          "wiper_rear": "Nema zadnji brisač"
+        }
+      }
+    },
+    {
+      "name": "760i & 760Li 6.0 V12 Bi-Turbo (400 kW / 544 KS)",
+      "slug": "petrol-760i-760li-v12-biturbo",
+      "engine_codes": [
+        "N74B60 (760i & 760Li 6.0 V12 TwinPower Turbo 544 KS – 2009–2015)"
+      ],
+      "fuel": "petrol",
+      "specs": {
+        "oil": {
+          "viscosity": "5W-40 / 0W-40 / 5W-30 (preporuka 5W-40 / 0W-40 puna sintetika sa fiksnim intervalom 6.000–7.500 km)",
+          "oem_spec": "BMW Longlife-01 (LL-01) ili BMW Longlife-04 (LL-04)",
+          "capacity_with_filter": "10.5 L (N74 6.0 V12 Bi-Turbo – elektronsko mjerenje nivoa preko iDrive ekrana)",
+          "drain_plug_torque": "25 Nm (M12x1.5)",
+          "coolant_spec": "BMW LC-87 / Glysantin G48 (plavo-zeleni – odvojeni niskotemperaturni krug za vodene intercoolere)",
+          "coolant_capacity": "16.5 L",
+          "ac_gas": "R134a (850 ± 10 g – standardna 4-zonska klima)"
+        },
+        "filters": {
+          "oil_filter_type": "Uložak filtera (Cartridge)",
+          "air_filter_type": "Dvostruki panelni filter (2 komada – lijeva i desna strana V12 motora)",
+          "cabin_filter_type": "2x polen filter sa aktivnim ugljem (2-dijelni uložak ispod suvozačeve kasete – 245 x 205 x 32 mm)",
+          "fuel_filter_type": "Integrisan u rezervoaru"
+        },
+        "battery": {
+          "type_key": "agm_or_efb",
+          "capacity_ah": "105 Ah AGM (smješten u prtljažniku ispod podnice – obavezna registracija putem dijagnostike)",
+          "cca_en": "950 A",
+          "dimensions_mm": "393 x 175 x 190 mm",
+          "polarity_key": "right_plus"
+        },
+        "bulbs": {
+          "headlight_type_key": "led",
+          "low_beam": "Adaptive Bi-Xenon (pre-LCI): D1S (35W) | Adaptive Full LED (standard na LCI 760i/760Li): integrisani LED modul",
+          "high_beam": "Adaptive Bi-Xenon: D1S + H7 (55W) | Adaptive Full LED: integrisani LED modul",
+          "fog_light": "H8 (pre-LCI) | LED maglenke (LCI)",
+          "front_turn": "PSY24W / Dinamički LED",
+          "license_plate": "Fabrički LED modul"
+        },
+        "wheels": {
+          "bolt_pattern": "5x120",
+          "center_bore": "72.6 mm",
+          "lug_torque": "140 Nm (M14x1.25)",
+          "rim_sizes": [
+            "8.5Jx19 ET25 naprijed / 9.5Jx19 ET39 nazad (serijske 19\" felge – minimum zbog 374 mm prednjih diskova i mase V12 motora)",
+            "8.5Jx20 ET25 naprijed / 10Jx20 ET41 nazad (BMW Individual)",
+            "8.5Jx21 ET25 naprijed / 10Jx21 ET41 nazad (BMW Individual)"
+          ],
+          "tire_sizes": [
+            "245/45 R19 naprijed + 275/40 R19 nazad",
+            "245/40 R20 naprijed + 275/35 R20 nazad",
+            "245/35 R21 naprijed + 275/30 R21 nazad"
+          ],
+          "tire_pressure_normal": "2.5 bar / 2.8 bar",
+          "tire_pressure_loaded": "2.9 bar / 3.3 bar"
+        },
+        "ignition_drivetrain": {
+          "glow_or_spark": "12x iridijumska svjećica NGK SILZKBR8D8S (zamjena na 30.000–40.000 km)",
+          "flywheel_type": "Konverter obrtnog momenta (isključivo ojačani automatik ZF 8 brzina 8HP90 – F01/F02 760i je bio prvi BMW sa ZF 8-brzinskim automatikom!)",
+          "transmission_oil": "Automatik 8 brzina (ZF 8HP90): ~9.5 L (ZF LifeguardFluid 8 – preporuka zamjene svakih 60.000 km) | Zadnji diferencijal: ~1.3 L (BMW Hypoid Axle Oil G1 / G2)"
+        },
+        "service_intervals": {
+          "oil_change_km": "6.000–7.500 km / 1 god. (redovna kontrola dvije visokopritisne pumpe goriva HPFP, vakuum pumpi i uljnih vodova turbina)",
+          "timing_drive_key": "timing_chain",
+          "timing_interval": "Dvostruki razvodni lanac (N74B60 V12)",
+          "wiper_front": "650 mm / 475 mm (Bosch Aerotwin A298S)",
+          "wiper_rear": "Nema zadnji brisač"
+        }
+      }
+    }
+  ]
+}

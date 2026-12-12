@@ -1,0 +1,221 @@
+{
+  "brand": "BMW",
+  "brand_slug": "bmw",
+  "model": "X2 (U10)",
+  "model_slug": "x2-u10",
+  "years": "2023–danas",
+  "engines": [
+    {
+      "name": "sDrive18d, sDrive20d & xDrive20d 48V Mild-Hybrid (110–120 kW / 150–163 KS)",
+      "slug": "diesel-x2-u10",
+      "engine_codes": [
+        "B47C20B (sDrive18d 150 KS – 2.0 4-cilindra FWD)",
+        "B47C20B + 48V mHEV (sDrive20d & xDrive20d 163 KS – 2.0 4-cilindra + 14 kW 48V Mild-Hybrid sistem)"
+      ],
+      "fuel": "diesel",
+      "specs": {
+        "oil": {
+          "viscosity": "0W-30 / 5W-30 / 0W-20 (BMW LL-12 FE / LL-04 / LL-19 FE)",
+          "oem_spec": "BMW Longlife-12 FE (0W-30 – fabričko punjenje za B47 sa DPF/SCR sistemom) | BMW Longlife-04 (LL-04)",
+          "capacity_with_filter": "5.0 L (servisna zamjena sa filterom; ~5.3 L ukupno punjenje)",
+          "drain_plug_torque": "25 Nm (M12x1.5)",
+          "coolant_spec": "BMW LC-18 / HT-12 (zeleni – kompatibilan sa G12evo)",
+          "coolant_capacity": "8.5 L",
+          "ac_gas": "R1234yf (490 ± 10 g)"
+        },
+        "filters": {
+          "oil_filter_type": "Uložak filtera (Cartridge)",
+          "air_filter_type": "Panelni filter (u lijevom kućištu)",
+          "cabin_filter_type": "Polen filter sa aktivnim ugljem / mikrofilter (ispod suvozačeve kasete)",
+          "fuel_filter_type": "Linijski metalni filter ispod podnice vozila (obavezna odzračna procedura dijagnostikom ISTA nakon zamjene)"
+        },
+        "battery": {
+          "type_key": "agm_or_efb",
+          "capacity_ah": "70–80 Ah AGM (12V akumulator u motornom prostoru + 48V Li-Ion baterija kod 20d – obavezna registracija novog akumulatora putem ISTA / BimmerLink!)",
+          "cca_en": "760–800 A",
+          "dimensions_mm": "278 x 175 x 190 mm | 315 x 175 x 190 mm",
+          "polarity_key": "right_plus"
+        },
+        "bulbs": {
+          "headlight_type_key": "led",
+          "low_beam": "Full LED / Adaptive LED (svi U10 modeli imaju fabričke LED farove)",
+          "high_beam": "Full LED / Adaptive LED: integrisani LED modul",
+          "fog_light": "Integrisano svjetlo za loše vrijeme u glavnim LED farovima (U10 nema zasebne maglenke u braniku)",
+          "front_turn": "Integrisani / dinamički LED",
+          "license_plate": "Fabrički LED modul"
+        },
+        "wheels": {
+          "bolt_pattern": "5x112 (FAAR platforma – 5x112 raspon šarafa)",
+          "center_bore": "66.6 mm (centralna rupa 66.6 mm)",
+          "lug_torque": "140 Nm (M14x1.25 – konusni šarafi 60°)",
+          "rim_sizes": [
+            "7Jx17 ET41 (serijske 17\" felge – U10 koristi viši profil guma 205/65 R17 / 225/55 R18)",
+            "7.5Jx18 ET50 (M Sport / standard)",
+            "8Jx19 ET46 (M Sport / BMW Individual)",
+            "8Jx20 ET46 (M Sport / BMW Individual)"
+          ],
+          "tire_sizes": [
+            "205/65 R17",
+            "225/55 R18",
+            "245/45 R19",
+            "245/40 R20"
+          ],
+          "tire_pressure_normal": "2.3 bar / 2.1 bar (xDrive: 2.4 / 2.2 bar)",
+          "tire_pressure_loaded": "2.7 bar / 2.9 bar"
+        },
+        "ignition_drivetrain": {
+          "glow_or_spark": "4x grijač 4.4V (sa senzorom pritiska)",
+          "flywheel_type": "Plivajući zamajac DMF (svi U10 modeli dolaze isključivo sa automatikom Steptronic 7 brzina sa dvostrukim kvačilom Magna 7DCT300 / 7DCT300-48V sa integrisanim 48V elektromotorom!)",
+          "transmission_oil": "Automatik Steptronic 7 brzina DCT (Magna 7DCT300): ~5.0–5.5 L (BMW DCTF-2 – preporuka zamjene svakih 60.000 km) | xDrive prednji ugaoni prenos (PTU) + zadnja elektro-hidraulična spojnica/diferencijal: ~0.5 L PTU (BMW Hypoid Axle Oil G2) + ~0.7 L zadnji sklop (BMW G2 / Haldex ulje – zamjena svakih 60.000 km)"
+        },
+        "service_intervals": {
+          "oil_change_km": "10.000–15.000 km / 1 god. (LongLife fabrički 30.000 km)",
+          "timing_drive_key": "timing_chain",
+          "timing_interval": "Razvodni lanac sa strane mjenjača (B47C20B)",
+          "wiper_front": "650 mm / 450 mm",
+          "wiper_rear": "Nema zadnji brisač (SUV Coupé)"
+        }
+      }
+    },
+    {
+      "name": "sDrive20i 1.5 3-cilindra 48V Mild-Hybrid (125 kW / 170 KS)",
+      "slug": "petrol-x2-u10-sdrive20i",
+      "engine_codes": [
+        "B38A15P + 48V mHEV (sDrive20i 170 KS – 1.5 3-cilindra TwinPower Turbo + 14 kW 48V Mild-Hybrid)"
+      ],
+      "fuel": "petrol",
+      "specs": {
+        "oil": {
+          "viscosity": "0W-20 / 0W-12 / 0W-30 (ISKLJUČIVO norme odobrene za B38 sa GPF filterom čestica!)",
+          "oem_spec": "BMW Longlife-17 FE+ (0W-20 – fabričko punjenje) | BMW Longlife-22 FE++ (0W-12) | BMW Longlife-12 FE (0W-30) | BMW Longlife-04",
+          "capacity_with_filter": "4.25 L (B38A15P 1.5 3-cilindra)",
+          "drain_plug_torque": "25 Nm (M12x1.5)",
+          "coolant_spec": "BMW LC-18 / HT-12 (zeleni)",
+          "coolant_capacity": "8.0 L",
+          "ac_gas": "R1234yf (490 ± 10 g)"
+        },
+        "filters": {
+          "oil_filter_type": "Uložak filtera (Cartridge)",
+          "air_filter_type": "Panelni filter",
+          "cabin_filter_type": "Polen filter sa aktivnim ugljem / mikrofilter (ispod suvozačeve kasete)",
+          "fuel_filter_type": "Integrisan u rezervoaru"
+        },
+        "battery": {
+          "type_key": "agm_or_efb",
+          "capacity_ah": "70–80 Ah AGM (12V akumulator u motornom prostoru + 48V Li-Ion baterija – obavezna registracija putem ISTA / BimmerLink)",
+          "cca_en": "720–800 A",
+          "dimensions_mm": "278 x 175 x 190 mm | 315 x 175 x 190 mm",
+          "polarity_key": "right_plus"
+        },
+        "bulbs": {
+          "headlight_type_key": "led",
+          "low_beam": "Full LED / Adaptive LED: integrisani LED modul",
+          "high_beam": "Full LED / Adaptive LED: integrisani LED modul",
+          "fog_light": "Integrisano u glavnim LED farovima",
+          "front_turn": "Integrisani / dinamički LED",
+          "license_plate": "Fabrički LED modul"
+        },
+        "wheels": {
+          "bolt_pattern": "5x112",
+          "center_bore": "66.6 mm",
+          "lug_torque": "140 Nm (M14x1.25 – konusni šarafi 60°)",
+          "rim_sizes": [
+            "7Jx17 ET41",
+            "7.5Jx18 ET50",
+            "8Jx19 ET46",
+            "8Jx20 ET46"
+          ],
+          "tire_sizes": [
+            "205/65 R17",
+            "225/55 R18",
+            "245/45 R19",
+            "245/40 R20"
+          ],
+          "tire_pressure_normal": "2.3 bar / 2.1 bar",
+          "tire_pressure_loaded": "2.7 bar / 2.9 bar"
+        },
+        "ignition_drivetrain": {
+          "glow_or_spark": "3x iridijumska svjećica NGK SILZKGR8B8S / Champion RERX4ZWYPB (zamjena na 45.000–60.000 km)",
+          "flywheel_type": "Plivajući zamajac DMF (automatik Steptronic 7 brzina DCT Magna 7DCT300-48V sa integrisanim 48V elektromotorom)",
+          "transmission_oil": "Automatik Steptronic 7 brzina DCT (Magna 7DCT300-48V): ~5.0–5.5 L (BMW DCTF-2 – preporuka zamjene svakih 60.000 km)"
+        },
+        "service_intervals": {
+          "oil_change_km": "8.000–10.000 km / 1 god.",
+          "timing_drive_key": "timing_chain",
+          "timing_interval": "Razvodni lanac (B38A15P)",
+          "wiper_front": "650 mm / 450 mm",
+          "wiper_rear": "Nema zadnji brisač (SUV Coupé)"
+        }
+      }
+    },
+    {
+      "name": "BMW X2 M35i xDrive 2.0 TwinPower Turbo (221 kW / 300 KS EU-Spec & 233 kW / 317 KS US-Spec)",
+      "slug": "petrol-bmw-x2-m35i-u10",
+      "engine_codes": [
+        "B48A20T2 (X2 M35i xDrive 300 KS EU-Spec / 317 KS US-Spec – 2.0 4-cilindra sa mehaničkim Torsen LSD diferencijalom naprijed)"
+      ],
+      "fuel": "petrol",
+      "specs": {
+        "oil": {
+          "viscosity": "0W-20 / 0W-30 / 5W-30 (ISKLJUČIVO BMW LL-04 / LL-12 FE / LL-17 FE+ odobrene norme za B48 sa GPF filterom čestica!)",
+          "oem_spec": "BMW Longlife-12 FE (0W-30) | BMW Longlife-04 (0W-30 / 5W-30 – preporuka za oštriju vožnju) | BMW Longlife-17 FE+",
+          "capacity_with_filter": "5.25 L (B48A20T2 2.0 4-cilindra)",
+          "drain_plug_torque": "25 Nm (M12x1.5)",
+          "coolant_spec": "BMW LC-18 / HT-12 (zeleni)",
+          "coolant_capacity": "9.2 L",
+          "ac_gas": "R1234yf (490 ± 10 g)"
+        },
+        "filters": {
+          "oil_filter_type": "Uložak filtera (Cartridge)",
+          "air_filter_type": "Sportski panelni filter",
+          "cabin_filter_type": "Polen filter sa aktivnim ugljem / mikrofilter (ispod suvozačeve kasete)",
+          "fuel_filter_type": "Integrisan u rezervoaru"
+        },
+        "battery": {
+          "type_key": "agm_or_efb",
+          "capacity_ah": "80 Ah AGM (smješten u motornom prostoru – obavezna registracija putem ISTA / BimmerLink)",
+          "cca_en": "800 A",
+          "dimensions_mm": "315 x 175 x 190 mm",
+          "polarity_key": "right_plus"
+        },
+        "bulbs": {
+          "headlight_type_key": "led",
+          "low_beam": "Adaptive LED sa M Shadow Line (standard na M35i): integrisani LED modul",
+          "high_beam": "Adaptive LED: integrisani LED modul",
+          "fog_light": "M35i nema prednje maglenke (usisnici za hlađenje kočnica i dodatnih hladnjaka)",
+          "front_turn": "Integrisani / dinamički LED",
+          "license_plate": "Fabrički LED modul"
+        },
+        "wheels": {
+          "bolt_pattern": "5x112",
+          "center_bore": "66.6 mm",
+          "lug_torque": "140 Nm (M14x1.25 – konusni šarafi 60°)",
+          "rim_sizes": [
+            "8Jx19 ET46 (serijske 19\" M felge – apsolutni minimum za X2 M35i zbog 385 mm prednjih M Compound kočionih diskova i 4-klipnih fiksnih čeljusti!)",
+            "8Jx20 ET46 (M Sport / BMW Individual)",
+            "8Jx21 ET46 (M Performance)"
+          ],
+          "tire_sizes": [
+            "245/45 R19",
+            "245/40 R20",
+            "245/35 R21"
+          ],
+          "tire_pressure_normal": "2.5 bar / 2.3 bar",
+          "tire_pressure_loaded": "2.8 bar / 3.0 bar"
+        },
+        "ignition_drivetrain": {
+          "glow_or_spark": "4x iridijumska svjećica NGK SILZKGR8B8S / Champion RERX4ZWYPB (zamjena na 30.000–40.000 km)",
+          "flywheel_type": "Plivajući zamajac DMF (sportski automatik Steptronic 7 brzina sa dvostrukim kvačilom Magna 7DCT300 + mehanički Torsen LSD diferencijal integrisan u mjenjaču + xDrive)",
+          "transmission_oil": "Sportski automatik 7 brzina DCT sa integrisanim Torsen LSD diferencijalom (Magna 7DCT300): ~5.5 L (BMW DCTF-2 – preporuka zamjene svakih 45.000–60.000 km) | xDrive prednji PTU + zadnja spojnica/diferencijal: ~0.5 L PTU + ~0.7 L zadnji sklop (BMW Hypoid Axle Oil G2 – svakih 60.000 km)"
+        },
+        "service_intervals": {
+          "oil_change_km": "7.500–10.000 km / 1 god.",
+          "timing_drive_key": "timing_chain",
+          "timing_interval": "Razvodni lanac (B48A20T2)",
+          "wiper_front": "650 mm / 450 mm",
+          "wiper_rear": "Nema zadnji brisač (SUV Coupé)"
+        }
+      }
+    }
+  ]
+}
