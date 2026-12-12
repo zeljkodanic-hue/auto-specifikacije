@@ -1,0 +1,150 @@
+{
+  "brand": "BMW",
+  "brand_slug": "bmw",
+  "model": "Z4 (G29)",
+  "model_slug": "z4-g29",
+  "years": "2018–danas",
+  "engines": [
+    {
+      "name": "sDrive20i & sDrive30i 2.0 4-cilindra TwinPower Turbo (145 kW / 197 KS & 190 kW / 258 KS)",
+      "slug": "petrol-z4-g29-20i-30i",
+      "engine_codes": [
+        "B48B20B (sDrive20i 197 KS & sDrive30i 258 KS – 2.0 4-cilindra TwinPower Turbo, 2018–danas)"
+      ],
+      "fuel": "petrol",
+      "specs": {
+        "oil": {
+          "viscosity": "0W-20 / 0W-30 / 5W-30 (ISKLJUČIVO BMW LL-17 FE+ / LL-12 FE / LL-04 odobrene norme za B48 sa GPF filterom čestica!)",
+          "oem_spec": "BMW Longlife-17 FE+ (0W-20 – fabričko punjenje) | BMW Longlife-12 FE (0W-30) | BMW Longlife-04 (0W-30 / 5W-30)",
+          "capacity_with_filter": "5.25 L (B48B20B 2.0 4-cilindra – elektronsko mjerenje nivoa ulja preko iDrive ekrana)",
+          "drain_plug_torque": "25 Nm (M12x1.5)",
+          "coolant_spec": "BMW LC-18 / HT-12 (zeleni – kompatibilan sa G12evo, odvojeni niskotemperaturni krug za vodeni intercooler)",
+          "coolant_capacity": "9.0 L",
+          "ac_gas": "R1234yf (540 ± 10 g)"
+        },
+        "filters": {
+          "oil_filter_type": "Uložak filtera (Cartridge)",
+          "air_filter_type": "Panelni filter",
+          "cabin_filter_type": "Polen filter sa aktivnim ugljem / mikrofilter (ispod suvozačeve kasete – 287 x 215 x 42 mm)",
+          "fuel_filter_type": "Integrisan u rezervoaru"
+        },
+        "battery": {
+          "type_key": "agm_or_efb",
+          "capacity_ah": "70–80 Ah AGM (smješten u prtljažniku ispod podnice – obavezna registracija novog akumulatora putem ISTA / BimmerLink / Carly!)",
+          "cca_en": "760–800 A",
+          "dimensions_mm": "278 x 175 x 190 mm | 315 x 175 x 190 mm",
+          "polarity_key": "right_plus"
+        },
+        "bulbs": {
+          "headlight_type_key": "led",
+          "low_beam": "Full LED / Adaptive LED (svi G29 modeli imaju fabričke LED farove): integrisani LED modul",
+          "high_beam": "Full LED / Adaptive LED: integrisani LED modul",
+          "fog_light": "G29 Z4 nema prednje maglenke u braniku",
+          "front_turn": "Integrisani / dinamički LED",
+          "license_plate": "Fabrički LED modul"
+        },
+        "wheels": {
+          "bolt_pattern": "5x112 (CLAR platforma – G29 prelazi sa 5x120 na 5x112 raspon šarafa!)",
+          "center_bore": "66.6 mm (centralna rupa 66.6 mm)",
+          "lug_torque": "140 Nm (M14x1.25 – konusni šarafi 60°; G29 prelazi na M14x1.25 šarafe i 140 Nm!)",
+          "rim_sizes": [
+            "8Jx17 ET25 naprijed / 9Jx17 ET32 nazad (serijske 17\" felge na sDrive20i – staggered set; modeli sa M Sport kočnicama 348/374 mm zahtijevaju minimum 18\"!)",
+            "8Jx18 ET25 naprijed / 9Jx18 ET32 nazad (serijske 18\" na sDrive30i / M Sport)",
+            "9Jx19 ET32 naprijed / 10Jx19 ET40 nazad (M Sport / Style 799M / 800M)",
+            "9Jx19 ET32 naprijed / 10Jx20 ET40 nazad (Handschalter / Pure Impulse 19\" naprijed + 20\" nazad)"
+          ],
+          "tire_sizes": [
+            "225/50 R17 naprijed + 255/45 R17 nazad",
+            "225/45 R18 naprijed + 255/40 R18 nazad",
+            "255/35 R19 naprijed + 275/35 R19 nazad",
+            "255/35 R19 naprijed + 285/30 R20 nazad"
+          ],
+          "tire_pressure_normal": "2.2 bar / 2.4 bar",
+          "tire_pressure_loaded": "2.5 bar / 2.8 bar"
+        },
+        "ignition_drivetrain": {
+          "glow_or_spark": "4x iridijumska svjećica NGK SILZKGR8B8S / Champion RERX4ZWYPB (zamjena na 40.000–50.000 km)",
+          "flywheel_type": "Plivajući zamajac DMF (rijetki rani manuelni 6 brzina ZF GS6-45BZ na sDrive20i; konverter obrtnog momenta na automatiku Steptronic Sport 8 brzina ZF 8HP51)",
+          "transmission_oil": "Manuelni 6 brzina (ZF GS6-45BZ): 1.6 L (BMW MTF LT-5) | Automatik Steptronic Sport 8 brzina (ZF 8HP51): ~8.5–9.0 L (ZF LifeguardFluid 8 – preporuka zamjene na 60.000–80.000 km zajedno sa karterom/filterom) | Zadnji diferencijal: ~0.9–1.0 L (BMW Hypoid Axle Oil G2 / G5)"
+        },
+        "service_intervals": {
+          "oil_change_km": "8.000–10.000 km / 1 god. (LongLife fabrički 30.000 km)",
+          "timing_drive_key": "timing_chain",
+          "timing_interval": "Razvodni lanac sa zadnje strane motora (B48B20B)",
+          "wiper_front": "550 mm / 500 mm (Bosch Aerotwin A294S / specifični G29 set)",
+          "wiper_rear": "Nema zadnji brisač"
+        }
+      }
+    },
+    {
+      "name": "BMW Z4 M40i & Z4 M40i Pure Impulse 3.0 6-cilindara (250–285 kW / 340–387 KS)",
+      "slug": "petrol-bmw-z4-m40i-g29",
+      "engine_codes": [
+        "B58B30M1 (Z4 M40i EU-Spec sa GPF-om 340 KS – 3.0 6-cilindra TwinScroll Turbo, 2018–danas)",
+        "B58B30O1 (Z4 M40i US/RoW-Spec 387 KS & Z4 M40i Pure Impulse / Handschalter 6MT – 3.0 6-cilindra, 2020–danas)"
+      ],
+      "fuel": "petrol",
+      "specs": {
+        "oil": {
+          "viscosity": "0W-20 / 0W-30 / 5W-30 (ISKLJUČIVO BMW LL-17 FE+ / LL-12 FE / LL-04 odobrene norme za B58 sa GPF filterom čestica!)",
+          "oem_spec": "BMW Longlife-17 FE+ (0W-20 – fabričko punjenje) | BMW Longlife-12 FE (0W-30) | BMW Longlife-04 (0W-30 / 5W-30 – preporuka za oštriju vožnju gdje je odobreno po VIN-u)",
+          "capacity_with_filter": "6.5 L (B58B30 3.0 6-cilindra – elektronsko mjerenje nivoa ulja preko iDrive ekrana)",
+          "drain_plug_torque": "25 Nm (M12x1.5)",
+          "coolant_spec": "BMW LC-18 / HT-12 (zeleni – odvojeni niskotemperaturni rashladni krug za vodeni intercooler)",
+          "coolant_capacity": "11.5 L",
+          "ac_gas": "R1234yf (540 ± 10 g)"
+        },
+        "filters": {
+          "oil_filter_type": "Uložak filtera (Cartridge)",
+          "air_filter_type": "Panelni filter visokog protoka",
+          "cabin_filter_type": "Polen filter sa aktivnim ugljem / mikrofilter (ispod suvozačeve kasete – 287 x 215 x 42 mm)",
+          "fuel_filter_type": "Integrisan u rezervoaru"
+        },
+        "battery": {
+          "type_key": "agm_or_efb",
+          "capacity_ah": "80–90 Ah AGM (smješten u prtljažniku ispod podnice – obavezna registracija putem ISTA / BimmerLink)",
+          "cca_en": "800–850 A",
+          "dimensions_mm": "315 x 175 x 190 mm | 353 x 175 x 190 mm",
+          "polarity_key": "right_plus"
+        },
+        "bulbs": {
+          "headlight_type_key": "led",
+          "low_beam": "Adaptive LED (standard na Z4 M40i): integrisani LED modul",
+          "high_beam": "Adaptive LED: integrisani LED modul",
+          "fog_light": "Z4 M40i nema prednje maglenke (usisnici za hlađenje kočnica i dodatnih hladnjaka)",
+          "front_turn": "Integrisani / dinamički LED",
+          "license_plate": "Fabrički LED modul"
+        },
+        "wheels": {
+          "bolt_pattern": "5x112",
+          "center_bore": "66.6 mm",
+          "lug_torque": "140 Nm (M14x1.25 – konusni šarafi 60°)",
+          "rim_sizes": [
+            "9Jx18 ET25 naprijed / 10Jx18 ET32 nazad (serijske 18\" felge na osnovnom M40i – minimum za 348/374 mm M Sport kočione diskove i 4-klipne fiksne čeljusti!)",
+            "9Jx19 ET32 naprijed / 10Jx19 ET40 nazad (M Sport Style 799M / 800M)",
+            "9Jx19 ET32 naprijed / 10Jx20 ET40 nazad (serijske 19\" naprijed + 20\" nazad na Z4 M40i Pure Impulse / Handschalter 6MT!)"
+          ],
+          "tire_sizes": [
+            "255/40 R18 naprijed + 275/40 R18 nazad (serijske 18\" M40i)",
+            "255/35 R19 naprijed + 275/35 R19 nazad (serijske 19\")",
+            "255/35 R19 naprijed + 285/30 R20 nazad (Pure Impulse Edition)"
+          ],
+          "tire_pressure_normal": "2.3 bar / 2.5 bar",
+          "tire_pressure_loaded": "2.6 bar / 2.9 bar"
+        },
+        "ignition_drivetrain": {
+          "glow_or_spark": "6x iridijumska svjećica NGK SILZKGR8B8S / Champion RERX4ZWYPB (zamjena na 30.000–40.000 km)",
+          "flywheel_type": "Konverter obrtnog momenta (automatik Steptronic Sport 8 brzina ZF 8HP51) | Plivajući zamajac DMF (manuelni 6 brzina ZF GS6-45BZ na Pure Impulse / Handschalter ediciji od 2024+) + elektronski kontrolisani M Sport LSD diferencijal",
+          "transmission_oil": "Automatik Steptronic Sport 8 brzina (ZF 8HP51): ~8.5–9.0 L (ZF LifeguardFluid 8 – preporuka zamjene svakih 60.000 km) | Manuelni 6 brzina (ZF GS6-45BZ Pure Impulse): 1.6 L (BMW MTF LT-5) | Zadnji M Sport LSD diferencijal: ~1.0–1.2 L (BMW Hypoid Axle Oil G4 / G5)"
+        },
+        "service_intervals": {
+          "oil_change_km": "7.500–10.000 km / 1 god.",
+          "timing_drive_key": "timing_chain",
+          "timing_interval": "Razvodni lanac sa zadnje strane motora (B58B30)",
+          "wiper_front": "550 mm / 500 mm (Bosch Aerotwin A294S / specifični G29 set)",
+          "wiper_rear": "Nema zadnji brisač"
+        }
+      }
+    }
+  ]
+}

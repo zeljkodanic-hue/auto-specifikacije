@@ -1,0 +1,148 @@
+{
+  "brand": "BMW",
+  "brand_slug": "bmw",
+  "model": "XM (G09)",
+  "model_slug": "xm-g09",
+  "years": "2022–danas",
+  "engines": [
+    {
+      "name": "BMW XM 50e 3.0 6-cilindra M Hybrid (350 kW / 476 KS)",
+      "slug": "hybrid-bmw-xm-50e",
+      "engine_codes": [
+        "B58B30M2 + elektromotor 145 kW (XM 50e 476 KS – 3.0 6-cilindra TwinPower Turbo + 25.7 kWh neto baterija, 2023–danas)"
+      ],
+      "fuel": "petrol",
+      "specs": {
+        "oil": {
+          "viscosity": "0W-12 / 0W-20 / 0W-30 (ISKLJUČIVO BMW LL-22 FE++ / LL-17 FE+ / LL-12 FE odobrene norme za B58TU2 PHEV sa GPF filterom čestica!)",
+          "oem_spec": "BMW Longlife-22 FE++ (0W-12 – fabričko punjenje) | BMW Longlife-12 FE (0W-30) | BMW Longlife-17 FE+ (0W-20)",
+          "capacity_with_filter": "6.8 L (B58B30M2 3.0 6-cilindra – elektronsko mjerenje preko iDrive ekrana)",
+          "drain_plug_torque": "25 Nm (M12x1.5)",
+          "coolant_spec": "BMW LC-18 / HT-12 (zeleni – odvojeni niskotemperaturni rashladni krug za visokonaponsku bateriju 25.7 kWh i M Hybrid elektroniku)",
+          "coolant_capacity": "15.0 L",
+          "ac_gas": "R1234yf (900 ± 10 g – 4-zonska automatska klima, električni kompresor klime sa POE uljem)"
+        },
+        "filters": {
+          "oil_filter_type": "Uložak filtera (Cartridge)",
+          "air_filter_type": "Panelni filter (u lijevom kućištu)",
+          "cabin_filter_type": "2x polen filter sa aktivnim ugljem / HEPA mikrofilter (ispod suvozačeve kasete)",
+          "fuel_filter_type": "Integrisan u rezervoaru pod pritiskom (zatvoreni PHEV sistem)"
+        },
+        "battery": {
+          "type_key": "agm_or_efb",
+          "capacity_ah": "95–105 Ah AGM (12V pomoćni akumulator u prtljažniku ispod podnice + 25.7 kWh neto Li-Ion PHEV baterija – obavezna registracija 12V akumulatora putem ISTA / BimmerLink!)",
+          "cca_en": "850–950 A",
+          "dimensions_mm": "353 x 175 x 190 mm | 393 x 175 x 190 mm",
+          "polarity_key": "right_plus"
+        },
+        "bulbs": {
+          "headlight_type_key": "led",
+          "low_beam": "Split Adaptive LED (standard na svim XM modelima): integrisani LED modul",
+          "high_beam": "Split Adaptive LED: integrisani LED modul",
+          "fog_light": "XM G09 nema prednje maglenke (usisnici za hlađenje kočnica i dodatnih hladnjaka)",
+          "front_turn": "Integrisani / dinamički LED",
+          "license_plate": "Fabrički LED modul"
+        },
+        "wheels": {
+          "bolt_pattern": "5x112 (CLAR platforma – 5x112 raspon šarafa)",
+          "center_bore": "66.6 mm (centralna rupa 66.6 mm)",
+          "lug_torque": "140 Nm (M14x1.25 – konusni šarafi 60°)",
+          "rim_sizes": [
+            "9.5Jx21 ET37 naprijed / 10.5Jx21 ET43 nazad (serijske 21\" M felge – apsolutni minimum za XM zbog 395 mm prednjih kočionih diskova i 6-klipnih fiksnih čeljusti!)",
+            "9.5Jx22 ET32 naprijed / 10.5Jx22 ET43 nazad (M Sport / M Performance)",
+            "10Jx23 ET35 naprijed / 11Jx23 ET43 nazad (kovane 23\" felge)"
+          ],
+          "tire_sizes": [
+            "275/45 R21 naprijed + 315/40 R21 nazad (serijske 21\" – povišeni SUV profil za XM)",
+            "275/40 R22 naprijed + 315/35 R22 nazad",
+            "275/35 R23 naprijed + 315/30 R23 nazad"
+          ],
+          "tire_pressure_normal": "2.6 bar / 2.8 bar",
+          "tire_pressure_loaded": "2.9 bar / 3.3 bar"
+        },
+        "ignition_drivetrain": {
+          "glow_or_spark": "6x iridijumska svjećica NGK SILZKGR8B8S / Champion RERX4ZWYPB (zamjena na 40.000 km)",
+          "flywheel_type": "Integrisani 145 kW elektromotor sa pred-reduktorom u mjenjaču (isključivo ojačani sportski automatik M Steptronic 8 brzina za hibride ZF 8P82H + M xDrive + M Sport LSD diferencijal)",
+          "transmission_oil": "Automatik M Steptronic 8 brzina za hibride (ZF 8P82H): ~9.0 L (ZF LifeguardFluid 8 – preporuka zamjene svakih 60.000 km) | M xDrive razvodnik pogona (ATC13-1): ~0.6 L (BMW DTF-1 – svakih 60.000 km) | Prednji i zadnji M Sport diferencijal: ~0.6 L naprijed (BMW Hypoid Axle Oil G2) + ~1.2 L nazad (BMW Hypoid Axle Oil G4 / G5)"
+        },
+        "service_intervals": {
+          "oil_change_km": "8.000–10.000 km / 1 god. (obavezna godišnja zamjena ulja zbog kondenzacije kod gradske vožnje na struju)",
+          "timing_drive_key": "timing_chain",
+          "timing_interval": "Razvodni lanac sa zadnje strane motora (B58B30M2)",
+          "wiper_front": "650 mm / 500 mm (Bosch Aerotwin A620S)",
+          "wiper_rear": "300 mm (Bosch Rear A300H)"
+        }
+      }
+    },
+    {
+      "name": "BMW XM & BMW XM Label / Label Red 4.4 V8 M Hybrid (480 kW / 653 KS & 550 kW / 748 KS)",
+      "slug": "hybrid-bmw-xm-v8-label",
+      "engine_codes": [
+        "S68B44T0 + elektromotor 145 kW (BMW XM 653 KS – 4.4 V8 M TwinPower Turbo + 25.7 kWh neto baterija, 2022–danas)",
+        "S68B44T0 + elektromotor 145 kW (BMW XM Label / Label Red 748 KS – najjači serijski BMW ikada, 2023–danas)"
+      ],
+      "fuel": "petrol",
+      "specs": {
+        "oil": {
+          "viscosity": "0W-12 / 0W-30 / 5W-30 (ISKLJUČIVO BMW LL-22 FE++ / LL-12 FE / LL-04 odobrene norme za S68 PHEV sa GPF filterom čestica!)",
+          "oem_spec": "BMW Longlife-22 FE++ (0W-12 – fabričko punjenje S68) | BMW Longlife-12 FE (0W-30) | BMW Longlife-04 (0W-30 / 5W-30 – gdje je odobreno po VIN-u)",
+          "capacity_with_filter": "9.5 L (S68B44T0 4.4 V8 Bi-Turbo – elektronsko mjerenje preko iDrive ekrana)",
+          "drain_plug_torque": "25 Nm (M12x1.5)",
+          "coolant_spec": "BMW LC-18 / HT-12 (zeleni – odvojeni niskotemperaturni rashladni krugovi za vodene intercoolere, visokonaponsku bateriju 25.7 kWh i eDrive)",
+          "coolant_capacity": "18.5 L",
+          "ac_gas": "R1234yf (900 ± 10 g – 4-zonska automatska klima, električni kompresor klime sa POE uljem)"
+        },
+        "filters": {
+          "oil_filter_type": "Uložak filtera (Cartridge)",
+          "air_filter_type": "Dvostruki sportski panelni filter (2 komada – lijeva i desna kutija)",
+          "cabin_filter_type": "2x polen filter sa aktivnim ugljem / HEPA mikrofilter (ispod suvozačeve kasete)",
+          "fuel_filter_type": "Integrisan u rezervoaru pod pritiskom (zatvoreni PHEV sistem)"
+        },
+        "battery": {
+          "type_key": "agm_or_efb",
+          "capacity_ah": "70 Ah Li-Ion 12V baterija (fabrička M lagana Li-Ion 12V baterija + 25.7 kWh neto visokonaponska Li-Ion baterija – NE zamjenjivati običnim olovnim/AGM akumulatorom bez kodiranja!)",
+          "cca_en": "750 A",
+          "dimensions_mm": "278 x 175 x 190 mm",
+          "polarity_key": "right_plus"
+        },
+        "bulbs": {
+          "headlight_type_key": "led",
+          "low_beam": "Split Adaptive LED: integrisani LED modul",
+          "high_beam": "Split Adaptive LED: integrisani LED modul",
+          "fog_light": "XM / XM Label nema prednje maglenke (veliki usisnici za hlađenje kočnica, ulja i intercoolera)",
+          "front_turn": "Integrisani / dinamički LED",
+          "license_plate": "Fabrički LED modul"
+        },
+        "wheels": {
+          "bolt_pattern": "5x112",
+          "center_bore": "66.6 mm",
+          "lug_torque": "140 Nm (M14x1.25 – konusni šarafi 60°)",
+          "rim_sizes": [
+            "9.5Jx21 ET37 naprijed / 10.5Jx21 ET43 nazad (serijske 21\" na osnovnom XM i zimski set – minimum za 395 mm prednje M Compound kočione diskove i 6-klipne čeljusti!)",
+            "9.5Jx22 ET32 naprijed / 10.5Jx22 ET43 nazad (kovane 22\" M felge)",
+            "10Jx23 ET35 naprijed / 11Jx23 ET43 nazad (kovane Style 923M 23\" felge na XM Label)"
+          ],
+          "tire_sizes": [
+            "275/45 R21 naprijed + 315/40 R21 nazad (serijske 21\")",
+            "275/40 R22 naprijed + 315/35 R22 nazad",
+            "275/35 R23 naprijed + 315/30 R23 nazad (serijske na XM Label)"
+          ],
+          "tire_pressure_normal": "2.6 bar / 2.8 bar",
+          "tire_pressure_loaded": "2.9 bar / 3.3 bar"
+        },
+        "ignition_drivetrain": {
+          "glow_or_spark": "8x iridijumska svjećica NGK SILZKGR8B8S / Champion RERX4ZWYPB (zamjena na 30.000 km)",
+          "flywheel_type": "Integrisani 145 kW elektromotor sa patentiranim pred-reduktorom (745 Nm na ulazu mjenjača) u sportskom automatiku M Steptronic 8 brzina ZF 8P82H + M xDrive (4WD / 4WD Sport / 4WD Sand) + Active M LSD diferencijal",
+          "transmission_oil": "Automatik M Steptronic 8 brzina za hibride (ZF 8P82H): ~9.0 L (ZF LifeguardFluid 8 – preporuka zamjene svakih 50.000–60.000 km) | M xDrive razvodnik pogona (ATC13-1): ~0.6 L (BMW DTF-1 – svakih 45.000–60.000 km) | Prednji diferencijal + Active M LSD zadnji diferencijal: ~0.6 L naprijed (BMW Hypoid Axle Oil G2) + ~1.2 L nazad (BMW Hypoid Axle Oil G4 / G5 – obavezan prvi razradni servis na 2.000 km!)"
+        },
+        "service_intervals": {
+          "oil_change_km": "5.000–7.500 km / 1 god. (obavezan prvi razradni servis na 2.000 km: motorno ulje + ulje Active M diferencijala!)",
+          "timing_drive_key": "timing_chain",
+          "timing_interval": "Razvodni lanac (S68B44T0 V8)",
+          "wiper_front": "650 mm / 500 mm (Bosch Aerotwin A620S)",
+          "wiper_rear": "300 mm (Bosch Rear A300H)"
+        }
+      }
+    }
+  ]
+}

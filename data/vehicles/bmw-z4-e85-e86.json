@@ -1,0 +1,217 @@
+{
+  "brand": "BMW",
+  "brand_slug": "bmw",
+  "model": "Z4 (E85 / E86) & Z4 M",
+  "model_slug": "z4-e85-e86",
+  "years": "2002–2008",
+  "engines": [
+    {
+      "name": "2.0i 16V Atmosferac (110 kW / 150 KS)",
+      "slug": "petrol-z4-e85-20i",
+      "engine_codes": [
+        "N46B20 (2.0i 150 KS – 2.0 4-cilindra Valvetronic, 2005–2008)"
+      ],
+      "fuel": "petrol",
+      "specs": {
+        "oil": {
+          "viscosity": "5W-40 / 5W-30 / 0W-40 (preporuka 5W-40 puna sintetika sa fiksnim intervalom 8.000–10.000 km)",
+          "oem_spec": "BMW Longlife-01 (LL-01 – najbolji izbor za N46) ili BMW Longlife-04 (LL-04)",
+          "capacity_with_filter": "4.25 L (N46B20)",
+          "drain_plug_torque": "25 Nm (M12x1.5)",
+          "coolant_spec": "BMW LC-87 / Glysantin G48 (plavo-zeleni, bez silikata/nitrita)",
+          "coolant_capacity": "7.2 L",
+          "ac_gas": "R134a (740 ± 10 g)"
+        },
+        "filters": {
+          "oil_filter_type": "Uložak filtera (Cartridge)",
+          "air_filter_type": "Panelni filter",
+          "cabin_filter_type": "Polen filter sa aktivnim ugljem (ispod suvozačeve kasete – 305 x 195 x 30 mm)",
+          "fuel_filter_type": "Linijski filter ispod podnice vozila"
+        },
+        "battery": {
+          "type_key": "agm_or_efb",
+          "capacity_ah": "70–80 Ah standardni / AGM akumulator (smješten u prtljažniku ispod podnice)",
+          "cca_en": "720–800 A",
+          "dimensions_mm": "278 x 175 x 190 mm | 315 x 175 x 190 mm",
+          "polarity_key": "right_plus"
+        },
+        "bulbs": {
+          "headlight_type_key": "halogen",
+          "low_beam": "Halogeni: H7 (55W) | Bi-Xenon: D2S (35W) | Angel Eyes pozicija (LCI 2006–2008): 10W BA9s",
+          "high_beam": "Halogeni: H7 (55W) | Bi-Xenon: D2S + H7 (55W)",
+          "fog_light": "H11 (55W – pre-LCI) | H11 / HB4 (LCI)",
+          "front_turn": "PY21W",
+          "license_plate": "C5W (36 mm – 2 komada)"
+        },
+        "wheels": {
+          "bolt_pattern": "5x120",
+          "center_bore": "72.6 mm (standardni BMW hub 72.6 mm)",
+          "lug_torque": "120 Nm (M12x1.5 – konusni šarafi 60°; E85/E86 Z4 koristi M12x1.5 šarafe i 120 Nm!)",
+          "rim_sizes": [
+            "7Jx16 ET47 (serijske 16\" felge na 2.0i – 286 mm prednji kočioni diskovi)",
+            "8Jx17 ET47 (serijske 17\" felge)",
+            "8Jx18 ET47 naprijed / 8.5Jx18 ET50 nazad (M Sport – staggered set)",
+            "8Jx19 ET47 naprijed / 9Jx19 ET39 nazad (BMW Individual)"
+          ],
+          "tire_sizes": [
+            "205/55 R16 / 225/50 R16",
+            "225/45 R17",
+            "225/40 R18 naprijed + 255/35 R18 nazad",
+            "225/35 R19 naprijed + 255/30 R19 nazad"
+          ],
+          "tire_pressure_normal": "2.1 bar / 2.3 bar",
+          "tire_pressure_loaded": "2.4 bar / 2.7 bar"
+        },
+        "ignition_drivetrain": {
+          "glow_or_spark": "4x iridijumska svjećica NGK IZFR6H11 (zamjena na 60.000 km)",
+          "flywheel_type": "Plivajući zamajac DMF (manuelni 6 brzina Getrag GS6-17BG)",
+          "transmission_oil": "Manuelni 6 brzina (Getrag GS6-17BG): 1.3–1.5 L (BMW MTF LT-3) | Zadnji diferencijal: ~0.9 L (75W-90 GL-5)"
+        },
+        "service_intervals": {
+          "oil_change_km": "8.000–10.000 km / 1 god. (poznate slabe tačke N46: gumice ventila, Valvetronic ekscentrična osovina i dihtung poklopca ventila)",
+          "timing_drive_key": "timing_chain",
+          "timing_interval": "Razvodni lanac (N46B20)",
+          "wiper_front": "530 mm / 500 mm (klasični U-hook nosač – Bosch Aerotwin AR532S)",
+          "wiper_rear": "Nema zadnji brisač"
+        }
+      }
+    },
+    {
+      "name": "2.2i, 2.5i, 3.0i, 2.5si & 3.0si 6-cilindara Atmosferci (125–195 kW / 170–265 KS)",
+      "slug": "petrol-z4-e85-e86-6cil",
+      "engine_codes": [
+        "M54B22 / M54B25 / M54B30 (2.2i 170 KS, 2.5i 192 KS & 3.0i 231 KS – 6-cilindara 2002–2005)",
+        "N52B25 / N52B30 (2.5i 177 KS, 2.5si 218 KS & 3.0si 265 KS – 6-cilindara LCI Roadster & Coupé 2006–2008)"
+      ],
+      "fuel": "petrol",
+      "specs": {
+        "oil": {
+          "viscosity": "5W-40 / 0W-40 / 5W-30 (preporuka 5W-40 / 0W-40 puna sintetika sa fiksnim intervalom 8.000–10.000 km)",
+          "oem_spec": "BMW Longlife-01 (LL-01 – najbolji izbor za M54 i N52) ili BMW Longlife-04 (LL-04)",
+          "capacity_with_filter": "6.5 L (M54 ima klasičnu šipku za mjerenje ulja; N52 ima elektronsko mjerenje preko bord kompjutera!)",
+          "drain_plug_torque": "25 Nm (M12x1.5)",
+          "coolant_spec": "BMW LC-87 / Glysantin G48 (plavo-zeleni – električna vodena pumpa na N52)",
+          "coolant_capacity": "8.4 L",
+          "ac_gas": "R134a (740 ± 10 g)"
+        },
+        "filters": {
+          "oil_filter_type": "Uložak filtera (Cartridge)",
+          "air_filter_type": "Panelni filter",
+          "cabin_filter_type": "Polen filter sa aktivnim ugljem (ispod suvozačeve kasete – 305 x 195 x 30 mm)",
+          "fuel_filter_type": "Linijski filter ispod podnice (M54) | Integrisan u rezervoaru (N52)"
+        },
+        "battery": {
+          "type_key": "agm_or_efb",
+          "capacity_ah": "70–80 Ah standardni / AGM akumulator (smješten u prtljažniku ispod podnice)",
+          "cca_en": "720–800 A",
+          "dimensions_mm": "278 x 175 x 190 mm | 315 x 175 x 190 mm",
+          "polarity_key": "right_plus"
+        },
+        "bulbs": {
+          "headlight_type_key": "halogen",
+          "low_beam": "Halogeni: H7 (55W) | Bi-Xenon: D2S (35W)",
+          "high_beam": "Halogeni: H7 (55W) | Bi-Xenon: D2S + H7 (55W)",
+          "fog_light": "H11 (55W – pre-LCI) | H11 / HB4 (LCI)",
+          "front_turn": "PY21W",
+          "license_plate": "C5W (36 mm – 2 komada)"
+        },
+        "wheels": {
+          "bolt_pattern": "5x120",
+          "center_bore": "72.6 mm",
+          "lug_torque": "120 Nm (M12x1.5 – konusni šarafi 60°)",
+          "rim_sizes": [
+            "7Jx16 ET47 (2.2i / 2.5i; 3.0i/3.0si zahtijevaju minimum 17\" zbog 300/325 mm prednjih kočionih diskova!)",
+            "8Jx17 ET47 (serijske 17\" na 3.0i / 3.0si)",
+            "8Jx18 ET47 naprijed / 8.5Jx18 ET50 nazad (M Sport)",
+            "8Jx19 ET47 naprijed / 9Jx19 ET39 nazad (BMW Individual)"
+          ],
+          "tire_sizes": [
+            "205/55 R16 / 225/50 R16",
+            "225/45 R17",
+            "225/40 R18 naprijed + 255/35 R18 nazad",
+            "225/35 R19 naprijed + 255/30 R19 nazad"
+          ],
+          "tire_pressure_normal": "2.2 bar / 2.4 bar",
+          "tire_pressure_loaded": "2.5 bar / 2.8 bar"
+        },
+        "ignition_drivetrain": {
+          "glow_or_spark": "6x platinasta/iridijumska svjećica NGK BKR6EQUP (M54 – 60.000 km) | NGK ILZFR6D11 (N52 – 60.000 km)",
+          "flywheel_type": "Plivajući zamajac DMF (manuelni 5/6 brzina Getrag / ZF GS6-37BZ i SMG 6 brzina robotizovani manuelni; konverter obrtnog momenta na automatiku ZF 5HP19 na M54 i ZF 6HP19 na N52)",
+          "transmission_oil": "Manuelni 5/6 brzina i SMG (GS6-37BZ): 1.5–1.6 L (BMW MTF LT-2 / LT-3) | Automatik 5 brzina (ZF 5HP19): ~8.5 L (ZF LifeguardFluid 5 / Esso LT 71141) | Automatik 6 brzina (ZF 6HP19): ~8.5–9.0 L (ZF LifeguardFluid 6 – zamjena svakih 60.000–80.000 km) | Zadnji diferencijal: ~1.0 L (75W-90 GL-5)"
+        },
+        "service_intervals": {
+          "oil_change_km": "8.000–10.000 km / 1 god. (na M54 kontrola DISA klapne, CCV separatora ulja i vanos gumica; na N52 kontrola električne vodene pumpe, DISA klapni i hidropodizača)",
+          "timing_drive_key": "timing_chain",
+          "timing_interval": "Razvodni lanac (M54 / N52)",
+          "wiper_front": "530 mm / 500 mm (Bosch Aerotwin AR532S)",
+          "wiper_rear": "Nema zadnji brisač"
+        }
+      }
+    },
+    {
+      "name": "BMW Z4 M Roadster & Z4 M Coupé (E85 / E86) 3.2 6-cilindara (252 kW / 343 KS)",
+      "slug": "petrol-bmw-z4-m-e85-e86",
+      "engine_codes": [
+        "S54B32 (Z4 M Roadster & Z4 M Coupé 343 KS – 3.2 6-cilindara atmosferac 8.000 o/min, 2006–2008)"
+      ],
+      "fuel": "petrol",
+      "specs": {
+        "oil": {
+          "viscosity": "10W-60 (ISKLJUČIVO puna sintetika 10W-60 za BMW M S54 motore – Castrol Edge Supercar 10W-60 / BMW M TwinPower Turbo 10W-60!)",
+          "oem_spec": "BMW M 10W-60 (ACEA A3/B4 – strogo zabranjena 5W-30/0W-30 ulja u S54 motoru!)",
+          "capacity_with_filter": "5.5 L (S54B32 – klasična šipka za mjerenje ulja)",
+          "drain_plug_torque": "25 Nm (M12x1.5)",
+          "coolant_spec": "BMW LC-87 / Glysantin G48 (plavo-zeleni)",
+          "coolant_capacity": "9.0 L",
+          "ac_gas": "R134a (740 ± 10 g)"
+        },
+        "filters": {
+          "oil_filter_type": "Uložak filtera (Cartridge – specifični M filter za S54)",
+          "air_filter_type": "Panelni filter visokog protoka",
+          "cabin_filter_type": "Polen filter sa aktivnim ugljem (ispod suvozačeve kasete – 305 x 195 x 30 mm)",
+          "fuel_filter_type": "Linijski metalni filter ispod podnice vozila (sa integrisanim regulatorom pritiska 5.0 bar)"
+        },
+        "battery": {
+          "type_key": "agm_or_efb",
+          "capacity_ah": "70–80 Ah AGM / standardni akumulator (smješten u prtljažniku ispod podnice)",
+          "cca_en": "720–800 A",
+          "dimensions_mm": "278 x 175 x 190 mm | 315 x 175 x 190 mm",
+          "polarity_key": "right_plus"
+        },
+        "bulbs": {
+          "headlight_type_key": "xenon",
+          "low_beam": "Bi-Xenon (standard na Z4 M): D2S (35W)",
+          "high_beam": "Bi-Xenon: D2S + H7 (55W)",
+          "fog_light": "Z4 M nema prednje maglenke (usisnici u braniku služe za hlađenje kočnica i ulja!)",
+          "front_turn": "PY21W",
+          "license_plate": "C5W (36 mm – 2 komada)"
+        },
+        "wheels": {
+          "bolt_pattern": "5x120",
+          "center_bore": "72.6 mm",
+          "lug_torque": "120 Nm (M12x1.5 – konusni šarafi 60°)",
+          "rim_sizes": [
+            "8Jx18 ET42 naprijed / 9Jx18 ET30 nazad (serijske Style 224M 18\" felge – specifičan duboki zadnji offset ET30 zbog šire M3 E46 zadnje osovine! Minimum 18\" zbog 345 mm M3 CSL kočionih diskova!)"
+          ],
+          "tire_sizes": [
+            "225/45 R18 naprijed + 255/40 R18 nazad (serijske – povišeni M profil u odnosu na standardni Z4)"
+          ],
+          "tire_pressure_normal": "2.2 bar / 2.4 bar",
+          "tire_pressure_loaded": "2.5 bar / 2.8 bar"
+        },
+        "ignition_drivetrain": {
+          "glow_or_spark": "6x iridijumska svjećica NGK DCPR8EKP (zamjena na 30.000–40.000 km)",
+          "flywheel_type": "Plivajući zamajac DMF (svi Z4 M E85/E86 dolaze isključivo sa manuelnim mjenjačem 6 brzina ZF GS6-37BZ Type D + varijabilni M LSD diferencijal)",
+          "transmission_oil": "Manuelni 6 brzina (ZF GS6-37BZ): 1.6 L (BMW MTF LT-2 / LT-3 – zamjena svakih 45.000–60.000 km) | Zadnji varijabilni M LSD diferencijal: ~1.1 L (Castrol Syntrax Limited Slip 75W-140 + FM Booster / BMW MSP/A ulje za M šper diferencijale!)"
+        },
+        "service_intervals": {
+          "oil_change_km": "6.000–8.000 km / 1 god. (obavezne stavke na S54: preventivna zamjena letećih ležajeva radilice 'rod bearings' na 100.000–130.000 km, štelovanje zazora ventila svakih 40.000–50.000 km i servis VANOS jedinice)",
+          "timing_drive_key": "timing_chain",
+          "timing_interval": "Dvostruki razvodni lanac (S54B32)",
+          "wiper_front": "530 mm / 500 mm (Bosch Aerotwin AR532S)",
+          "wiper_rear": "Nema zadnji brisač"
+        }
+      }
+    }
+  ]
+}

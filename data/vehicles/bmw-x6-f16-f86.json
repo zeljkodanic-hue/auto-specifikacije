@@ -1,0 +1,221 @@
+{
+  "brand": "BMW",
+  "brand_slug": "bmw",
+  "model": "X6 (F16) & X6 M (F86)",
+  "model_slug": "x6-f16-f86",
+  "years": "2014–2019",
+  "engines": [
+    {
+      "name": "xDrive30d, xDrive40d & M50d xDrive 3.0 6-cilindara (190–280 kW / 258–381 KS)",
+      "slug": "diesel-x6-f16",
+      "engine_codes": [
+        "N57D30O1 (xDrive30d 258 KS – 3.0 6-cilindara 2014–2019)",
+        "N57D30T1 (xDrive40d Bi-Turbo 313 KS – 3.0 6-cilindara 2014–2019)",
+        "N57D30S1 (M50d xDrive Tri-Turbo 381 KS – 3.0 6-cilindara 2014–2019)"
+      ],
+      "fuel": "diesel",
+      "specs": {
+        "oil": {
+          "viscosity": "5W-30 / 0W-30",
+          "oem_spec": "BMW Longlife-04 (LL-04 – obavezno za DPF filter)",
+          "capacity_with_filter": "6.5 L (N57D30O1 / T1 / S1 3.0 6-cilindara)",
+          "drain_plug_torque": "25 Nm (M12x1.5)",
+          "coolant_spec": "BMW LC-87 / Glysantin G48 (plavo-zeleni, bez silikata/nitrita)",
+          "coolant_capacity": "10.2 L",
+          "ac_gas": "R134a (650 ± 10 g – 2-zonska klima) | R134a (850 ± 10 g – 4-zonska klima)"
+        },
+        "filters": {
+          "oil_filter_type": "Uložak filtera (Cartridge)",
+          "air_filter_type": "Panelni filter (u lijevom kućištu)",
+          "cabin_filter_type": "2x polen filter sa aktivnim ugljem (2-dijelni uložak ispod suvozačeve kasete – 295 x 145 x 32 mm)",
+          "fuel_filter_type": "Linijski metalni filter ispod podnice vozila (obavezna odzračna procedura dijagnostikom ISTA/BimmerLink nakon zamjene!)"
+        },
+        "battery": {
+          "type_key": "agm_or_efb",
+          "capacity_ah": "95–105 Ah AGM (smješten u prtljažniku ispod podnice – obavezna registracija novog akumulatora putem ISTA / BimmerLink / Carly!)",
+          "cca_en": "850–950 A",
+          "dimensions_mm": "353 x 175 x 190 mm | 393 x 175 x 190 mm",
+          "polarity_key": "right_plus"
+        },
+        "bulbs": {
+          "headlight_type_key": "xenon",
+          "low_beam": "Bi-Xenon (standard na 30d/40d): D1S (35W) | Adaptive Full LED (standard na M50d): integrisani LED modul",
+          "high_beam": "Bi-Xenon: D1S | Adaptive Full LED: integrisani LED modul",
+          "fog_light": "LED maglenke (M50d nema prednje maglenke zbog dodatnih hladnjaka)",
+          "front_turn": "PSY24W (Xenon) | Integrisani LED (Full LED)",
+          "license_plate": "Fabrički LED modul (svi F16 modeli imaju LED osvjetljenje tablice)"
+        },
+        "wheels": {
+          "bolt_pattern": "5x120",
+          "center_bore": "74.1 mm (standardni F16 ima 74.1 mm naprijed i nazad; modeli sa opcionim Dynamic Performance Control DPC diferencijalom imaju 74.1 mm naprijed / 72.6 mm nazad, dok su fabričke felge 74.1 mm!)",
+          "lug_torque": "140 Nm (M14x1.25 – konusni šarafi 60°)",
+          "rim_sizes": [
+            "9Jx19 ET48 (serijske 19\" felge – minimum za F16 X6 zbog 348/365/385 mm prednjih kočionih diskova!)",
+            "9Jx19 ET48 naprijed / 10Jx19 ET21 nazad (staggered set)",
+            "10Jx20 ET40 naprijed / 11Jx20 ET37 nazad (M Sport / M50d / Style 469M / 599M)",
+            "10Jx21 ET40 naprijed / 11.5Jx21 ET38 nazad (BMW Individual / M Performance)"
+          ],
+          "tire_sizes": [
+            "255/50 R19 (square)",
+            "255/50 R19 naprijed + 285/45 R19 nazad",
+            "275/40 R20 naprijed + 315/35 R20 nazad",
+            "285/35 R21 naprijed + 325/30 R21 nazad"
+          ],
+          "tire_pressure_normal": "2.3 bar / 2.5 bar",
+          "tire_pressure_loaded": "2.7 bar / 3.1 bar"
+        },
+        "ignition_drivetrain": {
+          "glow_or_spark": "6x grijač 4.4V (Bosch 0 250 403 009)",
+          "flywheel_type": "Konverter obrtnog momenta (svi F16 X6 modeli dolaze isključivo sa ojačanim automatikom Steptronic 8 brzina ZF 8HP70 / 8HP75 + xDrive!)",
+          "transmission_oil": "Automatik 8 brzina (ZF 8HP70 / 8HP75): ~9.0 L (ZF LifeguardFluid 8 – preporuka zamjene na 60.000–80.000 km zajedno sa plastičnim karterom/filterom) | xDrive razvodnik pogona (ATC45L): ~0.7 L (BMW DTF-1 – zamjena svakih 60.000 km) | Prednji i zadnji diferencijal: ~0.6 L naprijed + ~1.1 L nazad (BMW Hypoid Axle Oil G1 / G2; kod opcionog DPC zadnjeg diferencijala ~0.9 L centralno + ~0.5 L po bočnoj komori)"
+        },
+        "service_intervals": {
+          "oil_change_km": "10.000–12.000 km / 1 god. (obavezna kontrola/opoziv za EGR hladnjak i redovna zamjena ulja zbog razvodnog lanca i ležajeva radilice na N57D30; na M50d Tri-Turbo strogi interval 8.000 km)",
+          "timing_drive_key": "timing_chain",
+          "timing_interval": "Razvodni lanac sa zadnje strane motora (N57D30)",
+          "wiper_front": "600 mm / 500 mm (Bosch Aerotwin A959S)",
+          "wiper_rear": "Nema zadnji brisač (SUV Coupé)"
+        }
+      }
+    },
+    {
+      "name": "xDrive35i 3.0 6-cilindara & xDrive50i 4.4 V8 Bi-Turbo (225 kW / 306 KS & 330 kW / 449 KS)",
+      "slug": "petrol-x6-f16",
+      "engine_codes": [
+        "N55B30 (xDrive35i 306 KS – 3.0 6-cilindra TwinScroll Turbo 2014–2019)",
+        "N63B44TÜ (xDrive50i 449 KS – 4.4 V8 Bi-Turbo 2014–2019)"
+      ],
+      "fuel": "petrol",
+      "specs": {
+        "oil": {
+          "viscosity": "5W-30 / 0W-40 / 5W-40 (preporuka 5W-30 / 5W-40 puna sintetika sa fiksnim intervalom 7.500–10.000 km na 35i, odnosno 5.000–7.500 km na 50i V8!)",
+          "oem_spec": "BMW Longlife-01 (LL-01) ili BMW Longlife-04 (LL-04)",
+          "capacity_with_filter": "6.5 L (xDrive35i N55) | 8.5 L (xDrive50i N63 V8 – elektronsko mjerenje preko iDrive ekrana)",
+          "drain_plug_torque": "25 Nm (M12x1.5)",
+          "coolant_spec": "BMW LC-87 / Glysantin G48 (plavo-zeleni – odvojeni rashladni krug za intercoolere na 50i V8)",
+          "coolant_capacity": "9.8 L (35i) | 15.0 L (50i)",
+          "ac_gas": "R134a (650 ± 10 g) | R134a (850 ± 10 g – 4-zonska klima)"
+        },
+        "filters": {
+          "oil_filter_type": "Uložak filtera (Cartridge)",
+          "air_filter_type": "Panelni filter (1 komad na 35i | 2 komada na 50i V8)",
+          "cabin_filter_type": "2x polen filter sa aktivnim ugljem (2-dijelni uložak ispod suvozačeve kasete – 295 x 145 x 32 mm)",
+          "fuel_filter_type": "Integrisan u rezervoaru"
+        },
+        "battery": {
+          "type_key": "agm_or_efb",
+          "capacity_ah": "95–105 Ah AGM (smješten u prtljažniku ispod podnice – obavezna registracija putem ISTA / BimmerLink)",
+          "cca_en": "850–950 A",
+          "dimensions_mm": "353 x 175 x 190 mm | 393 x 175 x 190 mm",
+          "polarity_key": "right_plus"
+        },
+        "bulbs": {
+          "headlight_type_key": "xenon",
+          "low_beam": "Bi-Xenon: D1S (35W) | Adaptive Full LED: integrisani LED modul",
+          "high_beam": "Bi-Xenon: D1S | Adaptive Full LED: integrisani LED modul",
+          "fog_light": "LED maglenke",
+          "front_turn": "PSY24W / Integrisani LED",
+          "license_plate": "Fabrički LED modul"
+        },
+        "wheels": {
+          "bolt_pattern": "5x120",
+          "center_bore": "74.1 mm",
+          "lug_torque": "140 Nm (M14x1.25 – konusni šarafi 60°)",
+          "rim_sizes": [
+            "9Jx19 ET48 (serijske 19\" felge – 35i koristi 348/365 mm diskove; 50i koristi 385 mm prednje kočione diskove)",
+            "9Jx19 ET48 naprijed / 10Jx19 ET21 nazad",
+            "10Jx20 ET40 naprijed / 11Jx20 ET37 nazad (M Sport)",
+            "10Jx21 ET40 naprijed / 11.5Jx21 ET38 nazad (M Performance)"
+          ],
+          "tire_sizes": [
+            "255/50 R19",
+            "255/50 R19 naprijed + 285/45 R19 nazad",
+            "275/40 R20 naprijed + 315/35 R20 nazad",
+            "285/35 R21 naprijed + 325/30 R21 nazad"
+          ],
+          "tire_pressure_normal": "2.3 bar / 2.5 bar (50i: 2.4 / 2.7 bar)",
+          "tire_pressure_loaded": "2.7 bar / 3.1 bar"
+        },
+        "ignition_drivetrain": {
+          "glow_or_spark": "6x / 8x iridijumska svjećica NGK SILZKBR8D8S (zamjena na 30.000–40.000 km)",
+          "flywheel_type": "Konverter obrtnog momenta (isključivo automatik Steptronic 8 brzina ZF 8HP45/8HP50 na 35i i ZF 8HP70 na 50i V8)",
+          "transmission_oil": "Automatik 8 brzina (ZF 8HP45 / 8HP50 / 8HP70): ~8.5–9.0 L (ZF LifeguardFluid 8 – preporuka zamjene svakih 60.000 km) | xDrive razvodnik pogona (ATC45L): ~0.7 L (BMW DTF-1 – svakih 60.000 km) | Prednji i zadnji diferencijal: ~0.6 L naprijed + ~1.1 L nazad (BMW Hypoid Axle Oil G1 / G2)"
+        },
+        "service_intervals": {
+          "oil_change_km": "7.500–10.000 km / 1 god. (5.000–7.500 km na 50i V8 – kontrola PCV ventila, dizni i pumpi intercoolera)",
+          "timing_drive_key": "timing_chain",
+          "timing_interval": "Razvodni lanac (N55 / N63 V8)",
+          "wiper_front": "600 mm / 500 mm (Bosch Aerotwin A959S)",
+          "wiper_rear": "Nema zadnji brisač"
+        }
+      }
+    },
+    {
+      "name": "BMW X6 M (F86) 4.4 V8 M TwinPower Turbo (423 kW / 575 KS)",
+      "slug": "petrol-bmw-x6-m-f86",
+      "engine_codes": [
+        "S63B44TÜ (X6 M F86 575 KS – 4.4 V8 Bi-Turbo sa xDrive i Dynamic Performance Control zadnjim diferencijalom, 2015–2019)"
+      ],
+      "fuel": "petrol",
+      "specs": {
+        "oil": {
+          "viscosity": "0W-40 / 5W-40 / 0W-30 / 5W-30 (BMW LL-01 / LL-04 – preporuka 0W-40 / 5W-40 puna sintetika na fiksnom intervalu 5.000–7.500 km)",
+          "oem_spec": "BMW Longlife-01 (LL-01) | BMW Longlife-04 (LL-04)",
+          "capacity_with_filter": "9.5 L (S63B44TÜ V8 Bi-Turbo – elektronsko mjerenje nivoa preko iDrive ekrana)",
+          "drain_plug_torque": "25 Nm (M12x1.5)",
+          "coolant_spec": "BMW LC-87 / Glysantin G48 (plavo-zeleni – dva odvojena rashladna kruga za motor i vodene intercoolere)",
+          "coolant_capacity": "15.5 L",
+          "ac_gas": "R134a (650 ± 10 g)"
+        },
+        "filters": {
+          "oil_filter_type": "Uložak filtera (Cartridge)",
+          "air_filter_type": "Dvostruki sportski panelni filter (2 komada – lijeva i desna kutija)",
+          "cabin_filter_type": "2x polen filter sa aktivnim ugljem (2-dijelni uložak ispod suvozačeve kasete – 295 x 145 x 32 mm)",
+          "fuel_filter_type": "Integrisan u rezervoaru"
+        },
+        "battery": {
+          "type_key": "agm_or_efb",
+          "capacity_ah": "95–105 Ah AGM (smješten u prtljažniku ispod podnice – obavezna registracija putem ISTA / BimmerLink)",
+          "cca_en": "850–950 A",
+          "dimensions_mm": "353 x 175 x 190 mm | 393 x 175 x 190 mm",
+          "polarity_key": "right_plus"
+        },
+        "bulbs": {
+          "headlight_type_key": "led",
+          "low_beam": "Adaptive Full LED (standard na X6 M F86): integrisani LED modul",
+          "high_beam": "Adaptive Full LED: integrisani LED modul",
+          "fog_light": "X6 M F86 nema prednje maglenke (veliki usisnici za hlađenje kočnica, ulja i intercoolera)",
+          "front_turn": "Integrisani / dinamički LED",
+          "license_plate": "Fabrički LED modul"
+        },
+        "wheels": {
+          "bolt_pattern": "5x120",
+          "center_bore": "74.1 mm naprijed / 72.6 mm nazad (PAŽNJA: kao i E71 X6 M, F86 X6 M ima 74.1 mm glavčinu naprijed i 72.6 mm glavčinu nazad zbog DPC aktivnog diferencijala!)",
+          "lug_torque": "140 Nm (M14x1.25 – konusni šarafi 60°)",
+          "rim_sizes": [
+            "10Jx20 ET40 naprijed (74.1 mm CB) / 11.5Jx20 ET38 nazad (72.6 mm CB – serijske Style 611M 20\" felge – minimum za 395 mm prednje diskove i 6-klipne čeljusti!)",
+            "10Jx21 ET40 naprijed (74.1 mm CB) / 11.5Jx21 ET38 nazad (72.6 mm CB – kovane Style 612M 21\" felge)"
+          ],
+          "tire_sizes": [
+            "285/40 R20 naprijed + 325/35 R20 nazad (serijske 20\")",
+            "285/35 R21 naprijed + 325/30 R21 nazad (serijske 21\")"
+          ],
+          "tire_pressure_normal": "2.4 bar / 2.4 bar",
+          "tire_pressure_loaded": "2.8 bar / 3.1 bar"
+        },
+        "ignition_drivetrain": {
+          "glow_or_spark": "8x iridijumska svjećica NGK SILZKBR8D8S (zamjena na 30.000 km)",
+          "flywheel_type": "Konverter obrtnog momenta (isključivo ojačani sportski automatik M Steptronic 8 brzina ZF 8HP75 + xDrive + aktivni zadnji diferencijal Dynamic Performance Control DPC)",
+          "transmission_oil": "Automatik M Steptronic 8 brzina (ZF 8HP75): ~9.0 L (ZF LifeguardFluid 8 – preporuka zamjene svakih 50.000–60.000 km) | xDrive razvodnik pogona (ATC45L): ~0.7 L (BMW DTF-1 – svakih 45.000–60.000 km) | Prednji diferencijal: ~0.6 L (BMW Hypoid Axle Oil G1) | Zadnji DPC aktivni diferencijal (3 komore): ~0.9 L u centralnom dijelu + ~0.5 L po svakoj bočnoj komori (BMW Hypoid Axle Oil G1 / G3 – obavezan prvi razradni servis na 2.000 km!)"
+        },
+        "service_intervals": {
+          "oil_change_km": "5.000–7.500 km / 1 god. (obavezan prvi razradni servis na 2.000 km: motorno ulje + ulje DPC zadnjeg diferencijala)",
+          "timing_drive_key": "timing_chain",
+          "timing_interval": "Razvodni lanac (S63B44TÜ V8)",
+          "wiper_front": "600 mm / 500 mm (Bosch Aerotwin A959S)",
+          "wiper_rear": "Nema zadnji brisač"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,155 @@
+{
+  "brand": "BMW",
+  "brand_slug": "bmw",
+  "model": "X7 (G07)",
+  "model_slug": "x7-g07",
+  "years": "2019–danas",
+  "engines": [
+    {
+      "name": "xDrive30d, xDrive40d & M50d xDrive 3.0 6-cilindara / 48V Mild-Hybrid (195–294 kW / 265–400 KS)",
+      "slug": "diesel-x7-g07",
+      "engine_codes": [
+        "B57D30O0 / B57D30O2 (xDrive30d 265 KS 2019–2020 & 286 KS + 48V mHEV 2020–2022 – 3.0 6-cilindara)",
+        "B57D30T2 / B57D30B (xDrive40d Bi-Turbo + 48V mHEV 340 KS 2020–2022 & 352 KS LCI 2022–danas – 3.0 6-cilindara)",
+        "B57D30S0 (M50d xDrive Quad-Turbo 400 KS – 3.0 6-cilindara 2019–2020)"
+      ],
+      "fuel": "diesel",
+      "specs": {
+        "oil": {
+          "viscosity": "0W-30 / 5W-30 / 0W-20 (BMW LL-12 FE / LL-04 / LL-19 FE)",
+          "oem_spec": "BMW Longlife-12 FE (0W-30 – fabričko punjenje za B57 sa DPF/SCR sistemom) | BMW Longlife-04 (LL-04)",
+          "capacity_with_filter": "6.5 L (B57 2019–2022) | 7.0 L (B57D30B LCI 2022–danas)",
+          "drain_plug_torque": "25 Nm (M12x1.5)",
+          "coolant_spec": "BMW LC-18 / HT-12 (zeleni – kompatibilan sa G12evo)",
+          "coolant_capacity": "11.5 L",
+          "ac_gas": "R1234yf (860 ± 10 g – 4-zonska / 5-zonska automatska klima za 3 reda sjedišta)"
+        },
+        "filters": {
+          "oil_filter_type": "Uložak filtera (Cartridge)",
+          "air_filter_type": "Panelni filter (u lijevom kućištu)",
+          "cabin_filter_type": "2x polen filter sa aktivnim ugljem / HEPA mikrofilter (ispod suvozačeve kasete)",
+          "fuel_filter_type": "Linijski metalni filter ispod podnice vozila (obavezna odzračna procedura dijagnostikom ISTA/BimmerLink nakon zamjene)"
+        },
+        "battery": {
+          "type_key": "agm_or_efb",
+          "capacity_ah": "105 Ah AGM (12V akumulator u prtljažniku ispod podnice + 48V Li-Ion baterija od 2020+ – obavezna registracija novog akumulatora putem ISTA / BimmerLink)",
+          "cca_en": "950 A",
+          "dimensions_mm": "393 x 175 x 190 mm",
+          "polarity_key": "right_plus"
+        },
+        "bulbs": {
+          "headlight_type_key": "led",
+          "low_beam": "Adaptive LED / BMW Laserlight (pre-LCI 2019–2022) | Split Adaptive LED (LCI 2022–danas – svi X7 modeli imaju fabričke LED/Laser farove)",
+          "high_beam": "Adaptive LED / BMW Laserlight: integrisani LED/Laser modul",
+          "fog_light": "LED maglenke (pre-LCI 2019–2022 na xDrive30d/40d) | M50d i svi LCI modeli (2022–danas) nemaju zasebne maglenke",
+          "front_turn": "Integrisani / dinamički LED",
+          "license_plate": "Fabrički LED modul"
+        },
+        "wheels": {
+          "bolt_pattern": "5x112 (CLAR platforma – 5x112 raspon šarafa)",
+          "center_bore": "66.6 mm (centralna rupa 66.6 mm)",
+          "lug_torque": "140 Nm (M14x1.25 – konusni šarafi 60°)",
+          "rim_sizes": [
+            "8.5Jx20 ET35 (serijske 20\" felge – X7 kreće od 20\" zbog velike mase i 374/395 mm prednjih kočionih diskova)",
+            "9.5Jx21 ET36 (square set 285/45 R21 – najčešća dimenzija na X7)",
+            "9.5Jx22 ET32 naprijed / 10.5Jx22 ET43 nazad (M Sport / BMW Individual – staggered set)",
+            "9.5Jx23 ET32 naprijed / 10.5Jx23 ET43 nazad (LCI BMW Individual 23\" felge)"
+          ],
+          "tire_sizes": [
+            "275/50 R20 (square)",
+            "285/45 R21 (square)",
+            "275/40 R22 naprijed + 315/35 R22 nazad",
+            "275/35 R23 naprijed + 315/30 R23 nazad"
+          ],
+          "tire_pressure_normal": "2.4 bar / 2.6 bar (sa 22\"/23\": 2.5 / 2.8 bar)",
+          "tire_pressure_loaded": "2.8 bar / 3.3 bar"
+        },
+        "ignition_drivetrain": {
+          "glow_or_spark": "6x grijač 4.4V (sa senzorom pritiska)",
+          "flywheel_type": "Konverter obrtnog momenta + 48V remenski starter-generator (2020–2022) / integrisani 48V elektromotor u mjenjaču (LCI 2022–danas) – isključivo ojačani automatik Steptronic 8 brzina ZF 8HP75 / 8HP76 + xDrive",
+          "transmission_oil": "Automatik Steptronic 8 brzina (ZF 8HP75 / 8HP76): ~9.0 L (ZF LifeguardFluid 8 – preporuka zamjene na 60.000–80.000 km zajedno sa karterom/filterom) | xDrive razvodnik pogona (ATC13-1): ~0.6 L (BMW DTF-1 – zamjena svakih 60.000 km) | Prednji i zadnji diferencijal: ~0.6 L naprijed (BMW Hypoid Axle Oil G2) + ~1.0–1.2 L nazad (BMW Hypoid Axle Oil G4 / G5 – M Sport LSD diferencijal na M50d)"
+        },
+        "service_intervals": {
+          "oil_change_km": "10.000–12.000 km / 1 god. (LongLife fabrički 30.000 km; na M50d Quad-Turbo strogi interval 8.000 km)",
+          "timing_drive_key": "timing_chain",
+          "timing_interval": "Razvodni lanac sa zadnje strane motora (B57D30)",
+          "wiper_front": "650 mm / 500 mm (Bosch Aerotwin A620S)",
+          "wiper_rear": "330 mm (Bosch Rear A332H)"
+        }
+      }
+    },
+    {
+      "name": "xDrive40i, xDrive50i, M50i, M60i xDrive & Alpina XB7 (245–470 kW / 333–639 KS)",
+      "slug": "petrol-x7-g07",
+      "engine_codes": [
+        "B58B30M1 / B58B30M2 (xDrive40i 340 KS 2019–2020, 333 KS + 48V mHEV 2020–2022 & 381 KS + 48V mHEV LCI 2022–danas – 3.0 6-cilindra)",
+        "N63B44T3 (xDrive50i 462 KS 2019–2020 & M50i xDrive 530 KS 2019–2022 – 4.4 V8 Bi-Turbo)",
+        "S68B44T0 (M60i xDrive 530 KS & Alpina XB7 621 / 639 KS – 4.4 V8 M TwinPower Turbo + 48V Mild-Hybrid LCI 2022–danas)"
+      ],
+      "fuel": "petrol",
+      "specs": {
+        "oil": {
+          "viscosity": "0W-20 / 0W-30 / 0W-12 / 5W-30 (ISKLJUČIVO BMW LL-17 FE+ / LL-12 FE / LL-04 / LL-22 FE++ odobrene norme za B58/N63/S68 sa GPF filterom čestica)",
+          "oem_spec": "BMW Longlife-17 FE+ (0W-20) | BMW Longlife-12 FE (0W-30) | BMW Longlife-22 FE++ (0W-12 – LCI B58TU2/S68) | BMW Longlife-04 (samo gdje je odobreno po VIN-u)",
+          "capacity_with_filter": "6.5–6.8 L (xDrive40i B58 3.0) | 9.5 L (xDrive50i / M50i / M60i / XB7 4.4 V8 – elektronsko mjerenje preko iDrive ekrana)",
+          "drain_plug_torque": "25 Nm (M12x1.5)",
+          "coolant_spec": "BMW LC-18 / HT-12 (zeleni – odvojeni niskotemperaturni krug za vodene intercoolere)",
+          "coolant_capacity": "12.5 L (40i) | 16.5 L (V8 modeli)",
+          "ac_gas": "R1234yf (860 ± 10 g – 4-zonska / 5-zonska klima)"
+        },
+        "filters": {
+          "oil_filter_type": "Uložak filtera (Cartridge)",
+          "air_filter_type": "Panelni filter (1 komad na 40i | 2 komada na V8)",
+          "cabin_filter_type": "2x polen filter sa aktivnim ugljem / HEPA mikrofilter (ispod suvozačeve kasete)",
+          "fuel_filter_type": "Integrisan u rezervoaru"
+        },
+        "battery": {
+          "type_key": "agm_or_efb",
+          "capacity_ah": "105 Ah AGM (12V akumulator u prtljažniku ispod podnice + 48V Li-Ion baterija od 2020+ – obavezna registracija putem ISTA / BimmerLink)",
+          "cca_en": "950 A",
+          "dimensions_mm": "393 x 175 x 190 mm",
+          "polarity_key": "right_plus"
+        },
+        "bulbs": {
+          "headlight_type_key": "led",
+          "low_beam": "Adaptive LED / BMW Laserlight (pre-LCI) | Split Adaptive LED (LCI 2022–danas): integrisani LED/Laser modul",
+          "high_beam": "Adaptive LED / BMW Laserlight / Split Adaptive LED: integrisani LED/Laser modul",
+          "fog_light": "LED maglenke (pre-LCI 40i/50i) | M50i, M60i, XB7 i svi LCI modeli nemaju zasebne maglenke",
+          "front_turn": "Integrisani / dinamički LED",
+          "license_plate": "Fabrički LED modul"
+        },
+        "wheels": {
+          "bolt_pattern": "5x112",
+          "center_bore": "66.6 mm",
+          "lug_torque": "140 Nm (M14x1.25 – konusni šarafi 60°)",
+          "rim_sizes": [
+            "8.5Jx20 ET35 (xDrive40i; M50i/M60i zahtijevaju minimum 21\" zbog 395 mm M Sport kočionih diskova i 4-klipnih fiksnih čeljusti)",
+            "9.5Jx21 ET36 (square set 285/45 R21 – minimum za M50i / M60i)",
+            "9.5Jx22 ET32 naprijed / 10.5Jx22 ET43 nazad (M Sport / BMW Individual)",
+            "9.5Jx23 ET32 naprijed / 10.5Jx23 ET43 nazad (LCI BMW Individual / Alpina XB7)"
+          ],
+          "tire_sizes": [
+            "275/50 R20 (square)",
+            "285/45 R21 (square)",
+            "275/40 R22 naprijed + 315/35 R22 nazad",
+            "275/35 R23 naprijed + 315/30 R23 nazad (285/35 R23 + 325/30 R23 na Alpina XB7)"
+          ],
+          "tire_pressure_normal": "2.4 bar / 2.6 bar (V8 modeli: 2.6 / 2.9 bar)",
+          "tire_pressure_loaded": "2.8 bar / 3.3 bar"
+        },
+        "ignition_drivetrain": {
+          "glow_or_spark": "6x / 8x iridijumska svjećica NGK SILZKGR8B8S / Champion RERX4ZWYPB (zamjena na 30.000–45.000 km)",
+          "flywheel_type": "Konverter obrtnog momenta + 48V starter-generator (automatik Steptronic 8 brzina ZF 8HP76 + xDrive + M Sport LSD diferencijal na M50i / M60i / XB7)",
+          "transmission_oil": "Automatik Steptronic 8 brzina (ZF 8HP76): ~9.0 L (ZF LifeguardFluid 8 – preporuka zamjene svakih 60.000–80.000 km) | xDrive razvodnik pogona (ATC13-1): ~0.6 L (BMW DTF-1 – svakih 60.000 km) | Prednji i zadnji diferencijal: ~0.6 L naprijed (BMW Hypoid Axle Oil G2) + ~1.2 L nazad (BMW Hypoid Axle Oil G4 / G5)"
+        },
+        "service_intervals": {
+          "oil_change_km": "7.500–10.000 km / 1 god. (5.000–7.500 km na V8 Bi-Turbo modelima)",
+          "timing_drive_key": "timing_chain",
+          "timing_interval": "Razvodni lanac (B58 / N63 / S68)",
+          "wiper_front": "650 mm / 500 mm (Bosch Aerotwin A620S)",
+          "wiper_rear": "330 mm (Bosch Rear A332H)"
+        }
+      }
+    }
+  ]
+}

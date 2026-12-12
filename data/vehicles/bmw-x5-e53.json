@@ -1,0 +1,224 @@
+{
+  "brand": "BMW",
+  "brand_slug": "bmw",
+  "model": "X5 (E53)",
+  "model_slug": "x5-e53",
+  "years": "1999–2006",
+  "engines": [
+    {
+      "name": "3.0d 6-cilindara Common-Rail (135 kW / 184 KS & 160 kW / 218 KS)",
+      "slug": "diesel-x5-e53-30d",
+      "engine_codes": [
+        "M57D30 (3.0d 184 KS – pre-LCI 2001–2003, stalni 4x4 pogon 38:62)",
+        "M57D30TÜ (3.0d 218 KS – LCI 2003–2006, xDrive sistem)"
+      ],
+      "fuel": "diesel",
+      "specs": {
+        "oil": {
+          "viscosity": "5W-30 / 5W-40 / 0W-40",
+          "oem_spec": "BMW Longlife-01 (LL-01 – modeli 2001–2004 bez DPF-a) | BMW Longlife-04 (LL-04 – obavezno za LCI 2004–2006 sa DPF filterom)",
+          "capacity_with_filter": "6.5 L (M57D30 184 KS) | 7.5 L (M57D30TÜ 218 KS)",
+          "drain_plug_torque": "25 Nm (M12x1.5)",
+          "coolant_spec": "BMW LC-87 / Glysantin G48 (plavo-zeleni, bez silikata/nitrita)",
+          "coolant_capacity": "10.0 L",
+          "ac_gas": "R134a (440 ± 10 g)"
+        },
+        "filters": {
+          "oil_filter_type": "Uložak filtera (Cartridge)",
+          "air_filter_type": "Cilindrični uložak filtera (ispod poklopca motora)",
+          "cabin_filter_type": "Polen filter sa aktivnim ugljem (u motornom prostoru ispod poklopca kod šoferšajbne – 535 x 220 x 35 mm)",
+          "fuel_filter_type": "Metalni kanister u motornom prostoru (pre-LCI 184 KS) | Linijski metalni filter ispod podnice vozila (LCI 218 KS – obavezna odzračna procedura dijagnostikom ISTA/INPA)"
+        },
+        "battery": {
+          "type_key": "agm_or_efb",
+          "capacity_ah": "95–105 Ah standardni / AGM akumulator (smješten u prtljažniku ispod rezervnog točka)",
+          "cca_en": "850–950 A",
+          "dimensions_mm": "353 x 175 x 190 mm | 393 x 175 x 190 mm",
+          "polarity_key": "right_plus"
+        },
+        "bulbs": {
+          "headlight_type_key": "halogen",
+          "low_beam": "Halogeni: H7 (55W) | Xenon (pre-LCI 1999–2003): D2S (35W) | Bi-Xenon (LCI 2003–2006): D2S (35W) | Angel Eyes pozicija (LCI): 10W BA9s",
+          "high_beam": "Halogeni: HB3 / 9005 (60W – pre-LCI) / H7 (55W – LCI) | Bi-Xenon: D2S + H7 (55W)",
+          "fog_light": "H3 (55W – pre-LCI) | H11 (55W – LCI)",
+          "front_turn": "PY21W",
+          "license_plate": "C5W (36 mm – 2 komada)"
+        },
+        "wheels": {
+          "bolt_pattern": "5x120",
+          "center_bore": "72.6 mm (standardni BMW hub 72.6 mm – E53 koristi 72.6 mm, za razliku od kasnijeg E70 koji prelazi na 74.1 mm!)",
+          "lug_torque": "140 Nm (M14x1.5 – E53 koristi M14x1.5 šarafe i 140 Nm moment pritezanja!)",
+          "rim_sizes": [
+            "7.5Jx17 ET40 (serijske 17\" felge – 332 mm prednji kočioni diskovi)",
+            "8.5Jx18 ET48 (Sport / Style 69 / Style 131)",
+            "9Jx19 ET48 naprijed / 10Jx19 ET45 nazad (Sport paket – staggered set)",
+            "9.5Jx20 ET45 naprijed / 10.5Jx20 ET30 nazad (4.6is / 4.8is / BMW Individual)"
+          ],
+          "tire_sizes": [
+            "235/65 R17",
+            "255/55 R18",
+            "255/50 R19 naprijed + 285/45 R19 nazad",
+            "275/40 R20 naprijed + 315/35 R20 nazad"
+          ],
+          "tire_pressure_normal": "2.2 bar / 2.2 bar",
+          "tire_pressure_loaded": "2.6 bar / 3.0 bar"
+        },
+        "ignition_drivetrain": {
+          "glow_or_spark": "6x grijač 11V (M57 184 KS – Beru GN024) | 6x grijač 5V (M57TÜ 218 KS – Beru GE102)",
+          "flywheel_type": "Plivajući zamajac DMF (manuelni 5 brzina ZF S5D-390G na 184 KS i manuelni 6 brzina ZF GS6-53DZ na 218 KS; konverter obrtnog momenta na automatiku GM 5L40-E 5 brzina na 184 KS i ZF 6HP26 6 brzina na LCI 218 KS)",
+          "transmission_oil": "Manuelni 5/6 brzina (ZF): 1.6 L (BMW MTF LT-2 / LT-3) | Automatik 5 brzina (GM 5L40-E – 184 KS): ~8.5 L Dexron VI (preporuka zamjene svakih 60.000 km) | Automatik 6 brzina (ZF 6HP26 – 218 KS): ~9.0–9.5 L (ZF LifeguardFluid 6 – zamjena svakih 60.000–80.000 km) | Razvodnik pogona (NV125 bez lanca 1999–2003): ~0.8 L Dexron III | xDrive razvodnik pogona (ATC500 2003–2006): ~0.85 L (BMW TF 0870 / DTF-1 – zamjena svakih 60.000 km + reset adaptacija dijagnostikom!) | Prednji i zadnji diferencijal: ~0.7 L naprijed + ~1.2 L nazad (75W-90 GL-5)"
+        },
+        "service_intervals": {
+          "oil_change_km": "10.000–12.000 km / 1 god. (obavezno ukloniti/provjeriti klapne usisne grane 'swirl flaps' na automatiku, zamijeniti separator uljnih para/odzračnik i provjeriti oba termostata)",
+          "timing_drive_key": "timing_chain",
+          "timing_interval": "Razvodni lanac sa prednje strane motora (M57 – izuzetno dugovječan)",
+          "wiper_front": "600 mm / 550 mm (klasični U-hook nosač – Bosch Aerotwin AR601S)",
+          "wiper_rear": "450 mm (Bosch Rear H450)"
+        }
+      }
+    },
+    {
+      "name": "3.0i 6-cilindara Atmosferac (170 kW / 231 KS)",
+      "slug": "petrol-x5-e53-30i",
+      "engine_codes": [
+        "M54B30 (3.0i 231 KS – 3.0 6-cilindara, 2000–2006)"
+      ],
+      "fuel": "petrol",
+      "specs": {
+        "oil": {
+          "viscosity": "5W-40 / 0W-40 / 5W-30 (preporuka 5W-40 puna sintetika sa fiksnim intervalom 8.000–10.000 km)",
+          "oem_spec": "BMW Longlife-01 (LL-01 – najbolji izbor za M54) ili BMW Longlife-04 (LL-04)",
+          "capacity_with_filter": "6.5 L (M54B30 – klasična šipka za mjerenje ulja)",
+          "drain_plug_torque": "25 Nm (M12x1.5)",
+          "coolant_spec": "BMW LC-87 / Glysantin G48 (plavo-zeleni)",
+          "coolant_capacity": "10.5 L",
+          "ac_gas": "R134a (440 ± 10 g)"
+        },
+        "filters": {
+          "oil_filter_type": "Uložak filtera (Cartridge)",
+          "air_filter_type": "Panelni filter",
+          "cabin_filter_type": "Polen filter sa aktivnim ugljem (u motornom prostoru ispod poklopca kod šoferšajbne – 535 x 220 x 35 mm)",
+          "fuel_filter_type": "Linijski metalni filter ispod podnice vozila (sa integrisanim regulatorom pritiska)"
+        },
+        "battery": {
+          "type_key": "agm_or_efb",
+          "capacity_ah": "90–95 Ah standardni / AGM akumulator (smješten u prtljažniku ispod rezervnog točka)",
+          "cca_en": "850–900 A",
+          "dimensions_mm": "353 x 175 x 190 mm",
+          "polarity_key": "right_plus"
+        },
+        "bulbs": {
+          "headlight_type_key": "halogen",
+          "low_beam": "Halogeni: H7 (55W) | Xenon / Bi-Xenon: D2S (35W)",
+          "high_beam": "Halogeni: HB3 / H7 | Bi-Xenon: D2S + H7",
+          "fog_light": "H3 (pre-LCI) | H11 (LCI)",
+          "front_turn": "PY21W",
+          "license_plate": "C5W (36 mm)"
+        },
+        "wheels": {
+          "bolt_pattern": "5x120",
+          "center_bore": "72.6 mm",
+          "lug_torque": "140 Nm (M14x1.5)",
+          "rim_sizes": [
+            "7.5Jx17 ET40",
+            "8.5Jx18 ET48",
+            "9Jx19 ET48 naprijed / 10Jx19 ET45 nazad",
+            "9.5Jx20 ET45 naprijed / 10.5Jx20 ET30 nazad"
+          ],
+          "tire_sizes": [
+            "235/65 R17",
+            "255/55 R18",
+            "255/50 R19 naprijed + 285/45 R19 nazad",
+            "275/40 R20 naprijed + 315/35 R20 nazad"
+          ],
+          "tire_pressure_normal": "2.2 bar / 2.2 bar",
+          "tire_pressure_loaded": "2.6 bar / 3.0 bar"
+        },
+        "ignition_drivetrain": {
+          "glow_or_spark": "6x platinasta svjećica NGK BKR6EQUP (zamjena na 60.000 km)",
+          "flywheel_type": "Plivajući zamajac DMF (manuelni 5 brzina ZF S5D-320Z i manuelni 6 brzina ZF GS6-37BZ; konverter obrtnog momenta na automatiku GM 5L40-E 5 brzina)",
+          "transmission_oil": "Manuelni 5/6 brzina (ZF): 1.6 L (BMW MTF LT-2 / LT-3) | Automatik 5 brzina (GM 5L40-E): ~8.5 L Dexron VI (preporuka zamjene svakih 60.000 km) | Razvodnik pogona (NV125 2000–2003): ~0.8 L Dexron III | xDrive razvodnik pogona (ATC500 2003–2006): ~0.85 L (BMW TF 0870 / DTF-1) | Prednji i zadnji diferencijal: ~0.7 L naprijed + ~1.2 L nazad (75W-90 GL-5)"
+        },
+        "service_intervals": {
+          "oil_change_km": "8.000–10.000 km / 1 god. (poznate slabe tačke M54: DISA klapna usisne grane, CCV separator uljnih para, ekspanziona posuda rashladnog sistema i vanos gumice)",
+          "timing_drive_key": "timing_chain",
+          "timing_interval": "Razvodni lanac (M54B30)",
+          "wiper_front": "600 mm / 550 mm (Bosch Aerotwin AR601S)",
+          "wiper_rear": "450 mm (Bosch Rear H450)"
+        }
+      }
+    },
+    {
+      "name": "4.4i, 4.6is & 4.8is V8 Atmosferac (210–265 kW / 286–360 KS)",
+      "slug": "petrol-x5-e53-v8",
+      "engine_codes": [
+        "M62B44TÜ (4.4i 286 KS – 1999–2003)",
+        "M62B46 (4.6is 347 KS – Alpina-razvijeni V8 2001–2003)",
+        "N62B44 (4.4i 320 KS – LCI 2003–2006, Valvetronic)",
+        "N62B48 (4.8is 360 KS – LCI 2004–2006, Valvetronic)"
+      ],
+      "fuel": "petrol",
+      "specs": {
+        "oil": {
+          "viscosity": "5W-40 / 0W-40 / 5W-30 (preporuka 5W-40 puna sintetika sa fiksnim intervalom 7.500–10.000 km)",
+          "oem_spec": "BMW Longlife-01 (LL-01 – najbolji izbor za M62 i N62 V8) ili BMW Longlife-04 (LL-04)",
+          "capacity_with_filter": "7.5 L (M62 4.4i / 4.6is) | 8.0 L (N62 4.4i / 4.8is)",
+          "drain_plug_torque": "25 Nm (M12x1.5)",
+          "coolant_spec": "BMW LC-87 / Glysantin G48 (plavo-zeleni)",
+          "coolant_capacity": "12.5 L",
+          "ac_gas": "R134a (440 ± 10 g)"
+        },
+        "filters": {
+          "oil_filter_type": "Uložak filtera (Cartridge)",
+          "air_filter_type": "Panelni filter visokog protoka",
+          "cabin_filter_type": "Polen filter sa aktivnim ugljem (u motornom prostoru ispod poklopca kod šoferšajbne – 535 x 220 x 35 mm)",
+          "fuel_filter_type": "Linijski filter ispod podnice (M62) | Integrisan u rezervoaru (N62)"
+        },
+        "battery": {
+          "type_key": "agm_or_efb",
+          "capacity_ah": "95–105 Ah AGM / standardni akumulator (smješten u prtljažniku ispod rezervnog točka)",
+          "cca_en": "850–950 A",
+          "dimensions_mm": "353 x 175 x 190 mm | 393 x 175 x 190 mm",
+          "polarity_key": "right_plus"
+        },
+        "bulbs": {
+          "headlight_type_key": "xenon",
+          "low_beam": "Xenon / Bi-Xenon (standard na V8): D2S (35W)",
+          "high_beam": "Xenon / Bi-Xenon: D2S + HB3 / H7",
+          "fog_light": "H3 (pre-LCI) | H11 (LCI)",
+          "front_turn": "PY21W",
+          "license_plate": "C5W (36 mm)"
+        },
+        "wheels": {
+          "bolt_pattern": "5x120",
+          "center_bore": "72.6 mm",
+          "lug_torque": "140 Nm (M14x1.5)",
+          "rim_sizes": [
+            "8.5Jx18 ET48 (minimum za 4.4i zbog 332/356 mm diskova; za 4.6is/4.8is minimum 18\"/19\" zbog 356 mm prednjih kočionih diskova!)",
+            "9Jx19 ET48 naprijed / 10Jx19 ET45 nazad",
+            "9.5Jx20 ET45 naprijed / 10.5Jx20 ET30 nazad (serijske Style 87 na 4.6is & Style 168 na 4.8is)"
+          ],
+          "tire_sizes": [
+            "255/55 R18",
+            "255/50 R19 naprijed + 285/45 R19 nazad",
+            "275/40 R20 naprijed + 315/35 R20 nazad (serijske na 4.6is i 4.8is)"
+          ],
+          "tire_pressure_normal": "2.3 bar / 2.4 bar",
+          "tire_pressure_loaded": "2.7 bar / 3.1 bar"
+        },
+        "ignition_drivetrain": {
+          "glow_or_spark": "8x platinasta/iridijumska svjećica NGK BKR6EQUP / IZFR6H11 (zamjena na 60.000 km)",
+          "flywheel_type": "Konverter obrtnog momenta (isključivo automatik ZF 5 brzina 5HP24 na M62 4.4i/4.6is i ZF 6 brzina 6HP26 na LCI N62 4.4i/4.8is)",
+          "transmission_oil": "Automatik 5 brzina (ZF 5HP24 – 1999–2003): ~9.5 L (ZF LifeguardFluid 5 / Esso LT 71141) | Automatik 6 brzina (ZF 6HP26 – LCI 2003–2006): ~9.5 L (ZF LifeguardFluid 6 – zamjena svakih 60.000–80.000 km) | Razvodnik pogona (NV125 1999–2003): ~0.8 L Dexron III | xDrive razvodnik pogona (ATC500 2003–2006): ~0.85 L (BMW TF 0870 / DTF-1) | Prednji i zadnji diferencijal: ~0.7 L naprijed + ~1.3 L nazad (75W-90 GL-5)"
+        },
+        "service_intervals": {
+          "oil_change_km": "7.500–10.000 km / 1 god. (na M62 preventivna zamjena plastičnih vodilica razvodnog lanca 'timing chain guides' na ~160.000–200.000 km; na N62 kontrola gumica ventila, centralne cijevi vode kroz V-blok i dihtunga nosača alternatora)",
+          "timing_drive_key": "timing_chain",
+          "timing_interval": "Razvodni lanac (M62 / N62 V8)",
+          "wiper_front": "600 mm / 550 mm (Bosch Aerotwin AR601S)",
+          "wiper_rear": "450 mm (Bosch Rear H450)"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,218 @@
+{
+  "brand": "BMW",
+  "brand_slug": "bmw",
+  "model": "Z4 (E89)",
+  "model_slug": "z4-e89",
+  "years": "2009–2016",
+  "engines": [
+    {
+      "name": "sDrive18i, sDrive20i & sDrive28i 2.0 4-cilindra TwinScroll Turbo (115–180 kW / 156–245 KS)",
+      "slug": "petrol-z4-e89-4cil",
+      "engine_codes": [
+        "N20B20 (sDrive18i 156 KS, sDrive20i 184 KS & sDrive28i 245 KS – 2.0 4-cilindra TwinScroll Turbo, LCI 2011–2016)"
+      ],
+      "fuel": "petrol",
+      "specs": {
+        "oil": {
+          "viscosity": "5W-30 / 0W-40 / 5W-40 (preporuka 5W-30 / 5W-40 puna sintetika sa fiksnim intervalom 7.500–10.000 km)",
+          "oem_spec": "BMW Longlife-01 (LL-01 – najbolji izbor za N20) ili BMW Longlife-04 (LL-04)",
+          "capacity_with_filter": "5.0 L (N20B20 – elektronsko mjerenje nivoa ulja preko iDrive / bord kompjutera)",
+          "drain_plug_torque": "25 Nm (M12x1.5)",
+          "coolant_spec": "BMW LC-87 / Glysantin G48 (plavo-zeleni, bez silikata/nitrita)",
+          "coolant_capacity": "8.0 L",
+          "ac_gas": "R134a (690 ± 10 g)"
+        },
+        "filters": {
+          "oil_filter_type": "Uložak filtera (Cartridge)",
+          "air_filter_type": "Panelni filter",
+          "cabin_filter_type": "Polen filter sa aktivnim ugljem (ispod suvozačeve kasete – 285 x 210 x 35 mm)",
+          "fuel_filter_type": "Integrisan u rezervoaru"
+        },
+        "battery": {
+          "type_key": "agm_or_efb",
+          "capacity_ah": "70–80 Ah AGM (smješten u prtljažniku ispod podnice – obavezna registracija novog akumulatora putem ISTA / BimmerLink / Carly!)",
+          "cca_en": "760–800 A",
+          "dimensions_mm": "278 x 175 x 190 mm | 315 x 175 x 190 mm",
+          "polarity_key": "right_plus"
+        },
+        "bulbs": {
+          "headlight_type_key": "xenon",
+          "low_beam": "Bi-Xenon (standard na svim Z4 E89!): D1S (35W) | Angel Eyes pozicija: H8 (35W – pre-LCI) / LED prstenovi (LCI 2013–2016)",
+          "high_beam": "Bi-Xenon: D1S + H8",
+          "fog_light": "E89 Z4 nema prednje maglenke u braniku",
+          "front_turn": "PY21W (pre-LCI) | Integrisani LED (LCI 2013–2016)",
+          "license_plate": "Fabrički LED modul (svi E89 modeli imaju LED osvjetljenje tablice)"
+        },
+        "wheels": {
+          "bolt_pattern": "5x120",
+          "center_bore": "72.6 mm (standardni BMW hub 72.6 mm)",
+          "lug_torque": "120 Nm (M12x1.5 – konusni šarafi 60°; E89 Z4 zadržava M12x1.5 šarafe i 120 Nm!)",
+          "rim_sizes": [
+            "8Jx17 ET29 (serijske 17\" felge – E89 koristi agresivniji manji offset ET29–ET40 u odnosu na E85!)",
+            "8Jx18 ET29 naprijed / 8.5Jx18 ET40 nazad (M Sport – staggered set)",
+            "8Jx19 ET29 naprijed / 9Jx19 ET40 nazad (M Sport / Style 326M / 313M)"
+          ],
+          "tire_sizes": [
+            "225/45 R17",
+            "225/40 R18 naprijed + 255/35 R18 nazad",
+            "225/35 R19 naprijed + 255/30 R19 nazad"
+          ],
+          "tire_pressure_normal": "2.2 bar / 2.4 bar",
+          "tire_pressure_loaded": "2.5 bar / 2.8 bar"
+        },
+        "ignition_drivetrain": {
+          "glow_or_spark": "4x iridijumska svjećica NGK SILZKBR8D8S (zamjena na 40.000 km)",
+          "flywheel_type": "Plivajući zamajac DMF (manuelni 6 brzina ZF GS6-17BG; konverter obrtnog momenta na automatiku Steptronic 8 brzina ZF 8HP45)",
+          "transmission_oil": "Manuelni 6 brzina (ZF GS6-17BG): 1.5 L (BMW MTF LT-3 / LT-5) | Automatik 8 brzina (ZF 8HP45): ~8.5–9.0 L (ZF LifeguardFluid 8 – preporuka zamjene na 60.000–80.000 km zajedno sa karterom/filterom) | Zadnji diferencijal: ~0.9 L (BMW Hypoid Axle Oil G1 / 75W-90 GL-5)"
+        },
+        "service_intervals": {
+          "oil_change_km": "7.500–10.000 km / 1 god. (na N20 preventivna zamjena razvodnog lanca i lanca uljne pumpe na 110.000–130.000 km; redovno održavati i podmazivati zaptivke i mikroprekidače sklopivog tvrdog krova)",
+          "timing_drive_key": "timing_chain",
+          "timing_interval": "Razvodni lanac (N20B20)",
+          "wiper_front": "550 mm / 500 mm (Bosch Aerotwin A294S / A930S)",
+          "wiper_rear": "Nema zadnji brisač"
+        }
+      }
+    },
+    {
+      "name": "sDrive23i & sDrive30i 2.5 / 3.0 6-cilindara Atmosferci (150 kW / 204 KS & 190 kW / 258 KS)",
+      "slug": "petrol-z4-e89-6cil-na",
+      "engine_codes": [
+        "N52B25 (sDrive23i 204 KS – 2.5 6-cilindara atmosferac 2009–2011)",
+        "N52B30 (sDrive30i 258 KS – 3.0 6-cilindara atmosferac 2009–2011)"
+      ],
+      "fuel": "petrol",
+      "specs": {
+        "oil": {
+          "viscosity": "5W-40 / 0W-40 / 5W-30 (preporuka 5W-40 / 0W-40 puna sintetika sa fiksnim intervalom 8.000–10.000 km)",
+          "oem_spec": "BMW Longlife-01 (LL-01 – najbolji izbor za N52) ili BMW Longlife-04 (LL-04)",
+          "capacity_with_filter": "6.5 L (N52 – elektronsko mjerenje nivoa ulja preko iDrive / bord kompjutera)",
+          "drain_plug_torque": "25 Nm (M12x1.5)",
+          "coolant_spec": "BMW LC-87 / Glysantin G48 (plavo-zeleni – električna vodena pumpa)",
+          "coolant_capacity": "8.5 L",
+          "ac_gas": "R134a (690 ± 10 g)"
+        },
+        "filters": {
+          "oil_filter_type": "Uložak filtera (Cartridge)",
+          "air_filter_type": "Panelni filter",
+          "cabin_filter_type": "Polen filter sa aktivnim ugljem (ispod suvozačeve kasete – 285 x 210 x 35 mm)",
+          "fuel_filter_type": "Integrisan u rezervoaru"
+        },
+        "battery": {
+          "type_key": "agm_or_efb",
+          "capacity_ah": "70–80 Ah AGM (smješten u prtljažniku ispod podnice – obavezna registracija putem ISTA / BimmerLink)",
+          "cca_en": "760–800 A",
+          "dimensions_mm": "278 x 175 x 190 mm | 315 x 175 x 190 mm",
+          "polarity_key": "right_plus"
+        },
+        "bulbs": {
+          "headlight_type_key": "xenon",
+          "low_beam": "Bi-Xenon: D1S (35W)",
+          "high_beam": "Bi-Xenon: D1S + H8",
+          "fog_light": "Nema prednje maglenke",
+          "front_turn": "PY21W",
+          "license_plate": "Fabrički LED modul"
+        },
+        "wheels": {
+          "bolt_pattern": "5x120",
+          "center_bore": "72.6 mm",
+          "lug_torque": "120 Nm (M12x1.5 – konusni šarafi 60°)",
+          "rim_sizes": [
+            "8Jx17 ET29 (300/330 mm prednji kočioni diskovi)",
+            "8Jx18 ET29 naprijed / 8.5Jx18 ET40 nazad (M Sport)",
+            "8Jx19 ET29 naprijed / 9Jx19 ET40 nazad (M Sport)"
+          ],
+          "tire_sizes": [
+            "225/45 R17",
+            "225/40 R18 naprijed + 255/35 R18 nazad",
+            "225/35 R19 naprijed + 255/30 R19 nazad"
+          ],
+          "tire_pressure_normal": "2.2 bar / 2.4 bar",
+          "tire_pressure_loaded": "2.5 bar / 2.8 bar"
+        },
+        "ignition_drivetrain": {
+          "glow_or_spark": "6x iridijumska svjećica NGK ILZFR6D11 (zamjena na 60.000 km)",
+          "flywheel_type": "Plivajući zamajac DMF (manuelni 6 brzina ZF GS6-37BZ; konverter obrtnog momenta na automatiku ZF 6 brzina 6HP19 / 6HP21)",
+          "transmission_oil": "Manuelni 6 brzina (ZF GS6-37BZ): 1.6 L (BMW MTF LT-3) | Automatik 6 brzina (ZF 6HP19 / 6HP21): ~8.5–9.0 L (ZF LifeguardFluid 6 – preporuka zamjene svakih 60.000–80.000 km) | Zadnji diferencijal: ~1.0 L (75W-90 GL-5)"
+        },
+        "service_intervals": {
+          "oil_change_km": "8.000–10.000 km / 1 god. (kontrola električne vodene pumpe, DISA klapni i dihtunga kućišta filtera ulja OFHG)",
+          "timing_drive_key": "timing_chain",
+          "timing_interval": "Razvodni lanac (N52)",
+          "wiper_front": "550 mm / 500 mm (Bosch Aerotwin A294S / A930S)",
+          "wiper_rear": "Nema zadnji brisač"
+        }
+      }
+    },
+    {
+      "name": "sDrive35i & sDrive35is 3.0 6-cilindara Bi-Turbo (225 kW / 306 KS & 250 kW / 340 KS)",
+      "slug": "petrol-z4-e89-35i-35is",
+      "engine_codes": [
+        "N54B30 (sDrive35i 306 KS – 3.0 6-cilindra Bi-Turbo, 2009–2016)",
+        "N54B30TO (sDrive35is 340 KS / 500 Nm Overboost – najsnažniji E89 Z4, 2010–2016)"
+      ],
+      "fuel": "petrol",
+      "specs": {
+        "oil": {
+          "viscosity": "5W-40 / 0W-40 / 5W-30 (preporuka 5W-40 / 0W-40 puna sintetika sa fiksnim intervalom 6.000–8.000 km za N54 Bi-Turbo)",
+          "oem_spec": "BMW Longlife-01 (LL-01 – najbolji izbor za N54) ili BMW Longlife-04 (LL-04)",
+          "capacity_with_filter": "6.5 L (N54B30 – elektronsko mjerenje nivoa preko iDrive / bord kompjutera)",
+          "drain_plug_torque": "25 Nm (M12x1.5)",
+          "coolant_spec": "BMW LC-87 / Glysantin G48 (plavo-zeleni – električna vodena pumpa)",
+          "coolant_capacity": "9.0 L",
+          "ac_gas": "R134a (690 ± 10 g)"
+        },
+        "filters": {
+          "oil_filter_type": "Uložak filtera (Cartridge)",
+          "air_filter_type": "Panelni filter visokog protoka",
+          "cabin_filter_type": "Polen filter sa aktivnim ugljem (ispod suvozačeve kasete – 285 x 210 x 35 mm)",
+          "fuel_filter_type": "Integrisan u rezervoaru"
+        },
+        "battery": {
+          "type_key": "agm_or_efb",
+          "capacity_ah": "70–80 Ah AGM (smješten u prtljažniku ispod podnice – obavezna registracija putem ISTA / BimmerLink)",
+          "cca_en": "760–800 A",
+          "dimensions_mm": "278 x 175 x 190 mm | 315 x 175 x 190 mm",
+          "polarity_key": "right_plus"
+        },
+        "bulbs": {
+          "headlight_type_key": "xenon",
+          "low_beam": "Bi-Xenon: D1S (35W)",
+          "high_beam": "Bi-Xenon: D1S + H8",
+          "fog_light": "Nema prednje maglenke",
+          "front_turn": "PY21W / Integrisani LED (LCI)",
+          "license_plate": "Fabrički LED modul"
+        },
+        "wheels": {
+          "bolt_pattern": "5x120",
+          "center_bore": "72.6 mm",
+          "lug_torque": "120 Nm (M12x1.5 – konusni šarafi 60°)",
+          "rim_sizes": [
+            "8Jx17 ET29 (sDrive35i; za sDrive35is minimum 18\" zbog 348 mm prednjih kočionih diskova!)",
+            "8Jx18 ET29 naprijed / 8.5Jx18 ET40 nazad (serijske 18\" na sDrive35is)",
+            "8Jx19 ET29 naprijed / 9Jx19 ET40 nazad (M Sport / Style 326M 19\")"
+          ],
+          "tire_sizes": [
+            "225/45 R17 (sDrive35i)",
+            "225/40 R18 naprijed + 255/35 R18 nazad",
+            "225/35 R19 naprijed + 255/30 R19 nazad"
+          ],
+          "tire_pressure_normal": "2.3 bar / 2.5 bar",
+          "tire_pressure_loaded": "2.6 bar / 2.9 bar"
+        },
+        "ignition_drivetrain": {
+          "glow_or_spark": "6x iridijumska svjećica NGK ZKBR7A-HTU (zamjena na 30.000 km)",
+          "flywheel_type": "Plivajući zamajac DMF (manuelni 6 brzina ZF GS6-53BZ na sDrive35i; dvostruko kvačilo DKG / DCT 7 brzina Getrag GS7D36SG na sDrive35i DKG i svim sDrive35is!)",
+          "transmission_oil": "Manuelni 6 brzina (ZF GS6-53BZ): 1.6 L (BMW MTF LT-3) | Automatik 7 brzina sa dvostrukim kvačilom DKG / DCT (Getrag GS7D36SG): ~7.5–8.0 L (Pentosin FFL-4 / BMW DCTF-1 – preporuka zamjene svakih 60.000 km zajedno sa filterima!) | Zadnji diferencijal: ~1.1 L (BMW Hypoid Axle Oil G1 / 75W-90 GL-5)"
+        },
+        "service_intervals": {
+          "oil_change_km": "6.000–8.000 km / 1 god. (poznate stavke na N54: visokopritisna pumpa goriva HPFP, piezo dizne Index 12, električna vodena pumpa, turbine wastegate i plastični 'charge pipe')",
+          "timing_drive_key": "timing_chain",
+          "timing_interval": "Razvodni lanac (N54B30)",
+          "wiper_front": "550 mm / 500 mm (Bosch Aerotwin A294S / A930S)",
+          "wiper_rear": "Nema zadnji brisač"
+        }
+      }
+    }
+  ]
+}
